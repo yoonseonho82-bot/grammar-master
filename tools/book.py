@@ -17,6 +17,8 @@ def cw(ch,b):
     k=(ch,b)
     if k not in WC: WC[k]=.5 if ch==' ' else F[b].getlength(ch)/1000
     return WC[k]
+# 아이들이 읽는 책이라 글씨를 키웠다(2026-12): 본문 12, 문제 11.5, 표 11, 해설 10.5pt. 왼쪽은 코드에 적힌 역할별 크기, 오른쪽은 실제 크기
+SZ={8:9,8.5:10.5,9:11,9.5:11.5,10:12,10.5:12.5,11:12.5,11.5:13,12:13.5,12.5:15,17:20,18:20}
 class Book:
     w=BW;H=0;lv=0   # lv: 0 보통, 1·2 단원 설명을 한 쪽에 넣으려고 간격을 줄임
     def height(s,runs,pp):
@@ -35,7 +37,7 @@ class Book:
     def nid(s): s.id+=1; return s.id
     def bf(s,l=0,r=0,t=0,b=0,fill=None,col='#000000'):   # 굵기 mm, 0은 없음
         return s.bs.setdefault((l,r,t,b,fill,col),len(s.bs)+1)
-    def c(s,sz=9.5,b=0,col='#000000',u=0): k=(int(sz*100),b,col,u);i=s.cs.setdefault(k,len(s.cs));s.ck[i]=k;return i
+    def c(s,sz=9.5,b=0,col='#000000',u=0): k=(int(SZ.get(sz,sz)*100),b,col,u);i=s.cs.setdefault(k,len(s.cs));s.ck[i]=k;return i
     def tab(s,*t): return s.ts.setdefault(t,len(s.ts)+1) if t else 0
     def p_(s,al='LEFT',left=0,ind=0,prev=0,nxt=0,ls=155,keep=0,tabs=(),bf=None,lines=1,out=0):
         if s.lv: q=(1,.62,.4)[s.lv];prev=int(prev*q);nxt=int(nxt*q);ls=max(100,ls-(0,10,20)[s.lv]) if ls>130 else ls
@@ -158,12 +160,12 @@ def grid(b,rows,w=BW,keep=1,sz=9,widths=None):
         out.append([(b.P(b.rich(c,sz,hd),b.p_('CENTER' if hd else 'LEFT',ls=135)),f,'CENTER') for c in r])
     return b.T(out,widths,keep=keep,head=1,pad=(350,250,200,200))
 def examples(b,xs):
-    e=int(BW*.5);f=b.bf(0,0,0,.12,None,'#A6A6A6')
+    e=int(max(BW*.36,min(BW*.55,max(vis(x[1]) for x in xs)*1150+1300)));f=b.bf(0,0,0,.12,None,'#A6A6A6')
     return b.T([[(b.P(b.rich(x[1],10,0),b.p_(ls=135)),f,'CENTER'),(b.P(b.rich(x[2],9,0,DK),b.p_(ls=135)),f,'CENTER')] for x in xs],[e,BW-e],pad=(500,250,190,190),anchor=b.p_(ls=100,prev=100,nxt=500))
-FIT=json.load(open('out/fit.json')) if os.path.exists('out/fit.json') else {}
+FIT=json.load(open('out/fit.json')) if os.path.exists('out/fit.json') else {}   # 1이면 간격만 조금 줄여 한 쪽에 넣음 (tools/fit.py)
 def lesson(b,u):
-    f=FIT.get(str(u['n']),0);b.lv=min(f,2) if f<3 else 0
-    try: return lesson_(b,u,f==3)
+    b.lv=FIT.get(str(u['n']),0)
+    try: return lesson_(b,u,False)
     finally: b.lv=0
 def lesson_(b,u,two):
     hs=[i for i,k in enumerate(u['body']) if k[0]=='h'];cut=hs[max(1,round(len(hs)*.6))] if two else -1
@@ -177,7 +179,7 @@ def lesson_(b,u,two):
         if k[0]=='h':
             x=heading(b,k[1]);h+=x.replace('pageBreak="0"','pageBreak="1"',1) if i==cut else x
         elif k[0]=='p': h+=b.P(b.rich(k[1],10),b.p_(ls=160,nxt=250))
-        elif k[0]=='b': h+=b.P([(b.c(10),'• '),*b.rich(k[1],10)],b.p_(left=400,ind=-900,ls=155,nxt=150))
+        elif k[0]=='b': h+=b.P([(b.c(10),'• '),*b.rich(k[1],10)],b.p_(left=400,ind=-1080,ls=155,nxt=150))
         elif k[0]=='t': h+=grid(b,k[1])
         elif k[0]=='n': h+=box(b,'주의',k[1],LT,0)
         elif k[0]=='m':
@@ -190,11 +192,11 @@ def lesson_(b,u,two):
             h+=notes(b,'바로\n확인',R,None,.4);i=j;continue
         elif k[0]=='s': h+=box(b,'정리',k[1],None,.4)
         i+=1
-    if A: h+=b.P([(b.c(9,1),'바로 확인 정답')],b.p_(prev=500,nxt=100,ls=140,keep=1))+''.join(b.P([(b.c(9,1),f'{n}  {x[2]}  '),*b.rich(x[3],8.5,0,DK)],b.p_(left=700,ind=-700,ls=140)) for n,x in enumerate(A,1))
+    if A: h+=b.P([(b.c(9,1),'바로 확인 정답')],b.p_(prev=500,nxt=100,ls=140,keep=1))+''.join(b.P([(b.c(9,1),f'{n}  {x[2]}  '),*b.rich(x[3],8.5,0,DK)],b.p_(left=850,ind=-850,ls=140)) for n,x in enumerate(A,1))
     return h
 CIR='①②③④⑤'
 def question(b,n,q):
-    L=1700;qs=b.p_('LEFT',left=0,ind=-L,prev=820,nxt=150,keep=1,tabs=((L,'LEFT','NONE'),),ls=150)
+    L=2050;qs=b.p_('LEFT',left=0,ind=-L,prev=820,nxt=150,keep=1,tabs=((L,'LEFT','NONE'),),ls=150)
     first,*rest=q['q'].split('\n')
     if q['t']=='o': first='다음 뜻이 되도록 단어를 배열하세요. '+first
     long=bool(rest)
@@ -203,7 +205,7 @@ def question(b,n,q):
     if q['t']=='c':
         o=q['o'];same=all(CIR[i]==x for i,x in enumerate(o))
         lab=[CIR[i] if same else f'{CIR[i]} {x}' for i,x in enumerate(o)]
-        W=(CW-L)/950;m=max(map(vis,lab));k=len(o) if m<W/len(o)-.9 else 2 if m<W/2-.9 else 1
+        W=(CW-L)/1150;m=max(map(vis,lab));k=len(o) if m<W/len(o)-.9 else 2 if m<W/2-.9 else 1
         step=(CW-L)//k;tabs=tuple((L+step*i,'LEFT','NONE') for i in range(1,k))
         rows=[lab[i:i+k] for i in range(0,len(lab),k)]
         for i,r in enumerate(rows):
@@ -211,29 +213,29 @@ def question(b,n,q):
             for j,x in enumerate(r):
                 if j: runs.append((b.c(9.5),'\t'))
                 runs+=b.rich(x,9.5,ul=True)
-            h+=b.P(runs,b.p_('LEFT',left=L,ind=0 if k>1 else -1250,ls=145,keep=int(i<len(rows)-1),tabs=tabs))
+            h+=b.P(runs,b.p_('LEFT',left=L,ind=0 if k>1 else -1520,ls=145,keep=int(i<len(rows)-1),tabs=tabs))
         return h
-    if q['t']=='o': h+=b.P([(b.c(9.5),'( '+' / '.join(q['w'])+' )')],b.p_('LEFT',left=L,ls=150,keep=1))
-    return h+b.P([(b.c(9.5,0,GR),'답')],b.p_('LEFT',left=L,prev=350,ls=150,bf=b.bf(0,0,0,.12,None,'#7F7F7F')))
+    if q['t']=='o': h+=b.P([(b.c(9.5),'('+' / '.join(q['w'])+')')],b.p_('LEFT',left=L,ls=150,keep=1))
+    return h+b.P([(b.c(9.5,0,GR),'답')],b.p_('LEFT',left=L,prev=b.gap,ls=150,bf=b.bf(0,0,0,.12,None,'#7F7F7F')))
 def bar(b,t,first=0):
-    h=b.H;x=b.T([[(b.P([(b.c(10.5,1),t)],b.p_(ls=100,keep=1)),b.bf(fill=MD),'CENTER')]],[CW],pad=(400,200,200,200),anchor=b.p_(ls=100,prev=0 if first else 1100,nxt=0,keep=1));b.H=h+(1500 if first else 2700);return x
+    h=b.H;x=b.T([[(b.P([(b.c(10.5,1),t)],b.p_(ls=100,keep=1)),b.bf(fill=MD),'CENTER')]],[CW],pad=(400,200,200,200),anchor=b.p_(ls=100,prev=0 if first else 1100,nxt=0,keep=1));b.H=h+(1750 if first else 2950);return x
 def flow(b,blocks,top=0):
     """blocks=[(만드는 함수, 앞 조각과 붙일지)] 문제 하나가 단 사이에서 잘리지 않게 단을 나눈다"""
-    b.w=CW;made=[]
-    for f,glue in blocks:
-        b.H=0;x=f();made.append([x,b.H,glue])
-    best=None
-    for lim in (.925,.945,.96,.975):   # 마지막 쪽에 문제 한두 개만 남으면 단을 조금 더 채운다
-        out='';y=top;i=0;col=0
-        while i<len(made):
-            j=i+1;x,h,_=made[i]
-            while made[j-1][2] and j<len(made): x+=made[j][0];h+=made[j][1];j+=1
-            if y and y+h>70012*lim: x=x.replace('columnBreak="0"','columnBreak="1"',1);y=0;col+=1
-            out+=x;y+=h;i=j
-        best=best or out
-        if col%2 or y>70012*.2: best=out;break
-    out=best
-    b.w=BW;return out
+    b.w=CW;best=None
+    # 문제가 단 사이에서 잘리지 않게 나누되, 쪽수가 가장 적은 채우기를 고른다. 그다음 답 쓸 자리를 조금 줄여 본다
+    for gap in (800,500):
+        b.gap=gap;made=[]
+        for f,glue in blocks:
+            b.H=0;x=f();made.append([x,b.H,glue])
+        for lim in (.925,.945,.96,.975):
+            out='';y=top;i=0;col=0
+            while i<len(made):
+                j=i+1;x,h,_=made[i]
+                while made[j-1][2] and j<len(made): x+=made[j][0];h+=made[j][1];j+=1
+                if y and y+h>70012*lim: x=x.replace('columnBreak="0"','columnBreak="1"',1);y=0;col+=1
+                out+=x;y+=h;i=j
+            if best is None or col//2<best[0]: best=(col//2,out)
+    b.w=BW;return best[1]
 def cover(b,sub,desc):
     g=lambda n:''.join(b.P([],b.p_()) for _ in range(n))
     line=b.bf(0,0,1.0,0)
@@ -253,7 +255,7 @@ def toc(b,items,cols):
     w=CW if cols==2 else BW
     h=''
     for i,(t,p,lv) in enumerate(items):
-        pp=b.p_('LEFT',left=0,ind=-1450 if lv else 0,prev=900 if not lv else 0,ls=150 if lv else 150,tabs=((w,'RIGHT','DOT'),),keep=int(not lv))
+        pp=b.p_('LEFT',left=0,ind=-1800 if lv else 0,prev=900 if not lv else 0,ls=150 if lv else 150,tabs=((w,'RIGHT','DOT'),),keep=int(not lv))
         h+=b.P([(b.c(9 if lv else 11,0 if lv else 1),f'{t}\x01{p}')],pp)
     return h
 def exam(b,e):
@@ -263,7 +265,7 @@ def answers(b,qs,ref=0):
     def one(i,q):
         a=CIR[q['a']]+(''if q['o'][q['a']] in CIR or len(q['o'][q['a']])>26 else ' '+re.sub(r'\*\*|[\[\]]','',q['o'][q['a']])) if q['t']=='c' else ' / '.join(q['a'][:3])
         e=q['e']+(f" ({q['u']}단원)" if ref else '')
-        return b.P([(b.c(9,1),f'{i}\t{a}  '),*b.rich(e,8.5,0,DK)],b.p_('LEFT',left=0,ind=-1600,ls=140,nxt=130,tabs=((1600,'LEFT','NONE'),)))
+        return b.P([(b.c(9,1),f'{i}\t{a}  '),*b.rich(e,8.5,0,DK)],b.p_('LEFT',left=0,ind=-1950,ls=140,nxt=170,tabs=((1950,'LEFT','NONE'),)))
     return [(lambda i=i,q=q:one(i,q),0) for i,q in enumerate(qs,1)]
 bars=lambda b,t,first:[(lambda:bar(b,t,first),1)]
 pages=lambda k:json.load(open(f'out/pages-{k}.json')) if os.path.exists(f'out/pages-{k}.json') else {}
