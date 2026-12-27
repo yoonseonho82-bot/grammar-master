@@ -1,0 +1,59 @@
+#U 10|this, that, there is, 비인칭 it|1
+#G 가까운 것과 먼 것을 가리키고, '~이 있다'와 날씨·시간을 말할 수 있다.
+## 지시대명사
+|거리|단수|복수|
+|가까운 것|this (이것)|these (이것들)|
+|먼 것|that (저것)|those (저것들)|
+명사 앞에 붙으면 '이 ~, 저 ~'라는 뜻의 **지시형용사**가 됩니다.
+* These are my gloves. = 이것들은 내 장갑이다.
+* That building is a hospital. = 저 건물은 병원이다.
+대답할 때는 **it**(단수)이나 **they**(복수)로 받습니다.
+* Is this your cap? - Yes, it is. = 이것이 네 모자니? - 응, 그래.
+## There is / There are
+'~이 있다'라는 뜻이며, **뒤에 오는 명사**에 동사를 맞춥니다. 이때 there는 '거기에'라고 해석하지 않습니다.
+|형태|뒤에 오는 말|예문|
+|There is|단수명사, 셀 수 없는 명사|There is a bank here. / There is some milk.|
+|There are|복수명사|There are two parks.|
+* There isn't any water. = 물이 전혀 없다.
+* Are there any questions? - Yes, there are. = 질문 있나요? - 네, 있어요.
+## 비인칭 주어 it
+**시간, 날짜, 요일, 날씨, 거리, 명암**을 말할 때 형식적으로 주어 자리에 it을 씁니다. '그것'이라고 해석하지 않습니다.
+* It is three o'clock. = 세 시이다.
+* It's raining. = 비가 온다.
+* It is two kilometers to the station. = 역까지 2킬로미터이다.
+! There is my bag.보다 My bag is there / My bag is on the desk.처럼, 이미 정해진 물건의 위치를 말할 때는 그 명사를 주어로 쓰는 것이 자연스럽습니다.
+! 비인칭 it과 대명사 it 구별: '그것'이라고 해석해서 자연스러우면 대명사입니다.
+~ There is/are는 뒤 명사가 결정, 날씨·시간은 it.
+=1
+@c 빈칸에 알맞은 말은? (바로 앞의 신발들을 가리키며) ___ are my shoes. :: These | This | That | It :: 가까운 여러 개는 These입니다.
+@c 빈칸에 알맞은 말은? (멀리 있는 한 사람을 가리키며) ___ is my uncle. :: That | These | Those | They :: 먼 하나는 That입니다.
+@c 빈칸에 알맞은 말은? There ___ a cat under the bed. :: is | are | am | be :: 뒤의 명사 a cat이 단수이므로 is입니다.
+@c 빈칸에 알맞은 말은? There ___ many trees in the park. :: are | is | am | be :: 뒤의 명사 many trees가 복수이므로 are입니다.
+@c 빈칸에 알맞은 말은? ___ is Monday today. :: It | This | That | There :: 요일을 나타낼 때는 비인칭 주어 It을 씁니다.
+@c this의 복수형은? :: these | those | that | thises :: this - these, that - those입니다.
+@c 빈칸에 알맞은 말은? What time is it? - ___ is ten thirty. :: It | That | There | This :: 시간을 나타내는 비인칭 주어 It입니다.
+@c 빈칸에 알맞은 말은? ___ there a hospital near here? :: Is | Are | Do | Does :: 단수명사 a hospital에 맞춰 Is로 묻습니다.
+@c 대답으로 알맞은 것은? Are those your books? :: Yes, they are. | Yes, those are they. | Yes, it is. | Yes, there are. :: those로 물으면 they로 답합니다.
+@c '비가 온다'를 바르게 쓴 것은? :: It is raining. | This is raining. | There is raining. | That rains. :: 날씨에는 비인칭 주어 It을 씁니다.
+=2
+@c 밑줄 친 it의 쓰임이 나머지와 다른 것은? :: I have a bike. [It] is new. | [It] is very cold today. | [It] is five o'clock now. | [It] is Friday. :: a bike를 가리키는 대명사 '그것'입니다. 나머지는 비인칭 주어입니다.
+@c 어법상 틀린 문장은? :: There are a pen on the desk. | There is some bread. | There are three rooms. | There isn't a bus stop here. :: a pen은 단수이므로 There is가 맞습니다.
+@c 어법상 바른 문장은? :: Those boys are my friends. | That boys are my friends. | These boy is my friend. | This are my friends. :: 복수명사 boys 앞에는 those나 these를 씁니다.
+@c 빈칸에 차례로 알맞은 말은? There ___ some juice and there ___ two cookies on the table. :: is - are | are - is | is - is | are - are :: juice는 셀 수 없으므로 is, two cookies는 are입니다.
+@c 대답으로 알맞은 것은? Is there a library in your town? :: Yes, there is. | Yes, it is. | Yes, this is. | Yes, they are. :: Is there로 물으면 there is로 답합니다.
+@c 밑줄 친 There의 뜻이 '거기에'인 것은? :: Look! My dog is over [there]. | [There] is a problem. | [There] are two eggs. | Is [there] any sugar? :: over there는 '저기에'라는 장소의 부사입니다. 나머지는 뜻이 없는 there입니다.
+@c 밑줄 친 it이 비인칭 주어인 것은? :: [It] is dark outside. | [It] is my favorite song. | Whose bag is this? [It] is mine. | [It] is a gift for you. :: 명암을 나타내므로 비인칭 주어입니다.
+@c 단수 문장을 복수로 바르게 바꾼 것은? This is a pretty flower. :: These are pretty flowers. | These are a pretty flowers. | This are pretty flowers. | Those is pretty flowers. :: this → these, is → are, a는 없애고 복수명사를 씁니다.
+@c 빈칸에 알맞지 않은 것은? There are ___ in the classroom. :: a teacher | five students | many desks | some computers :: are 뒤에는 복수명사가 와야 합니다.
+@c 질문에 알맞은 것은? A: ___ B: It's about 3 kilometers. :: How far is it from here? | What time is it? | What day is it? | How is the weather? :: 거리를 답했으므로 거리를 묻는 질문입니다.
+=3
+@w 빈칸에 알맞은 말을 쓰세요. '저 신발들은 비싸다.' ___ shoes are expensive. :: Those :: 먼 여러 개는 those입니다.
+@w 빈칸에 알맞은 말을 쓰세요. '오늘은 바람이 분다.' ___ is windy today. :: It :: 날씨의 비인칭 주어입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. There is two dogs in the yard. :: There are two dogs in the yard. :: two dogs는 복수입니다.
+@w 부정문으로 바꿔 쓰세요. There is a bank near here. :: There is not a bank near here. / There is no bank near here. :: is 뒤에 not을 붙이거나 no + 명사를 씁니다.
+@w 의문문으로 바꿔 쓰세요. There are seven days in a week. :: Are there seven days in a week? :: be동사를 there 앞으로 옮깁니다.
+@w 복수형 문장으로 바꿔 쓰세요. That is a new car. :: Those are new cars. :: that → those, a car → cars
+@o 냉장고 안에 약간의 우유가 있다. :: There is some milk in the refrigerator. / In the refrigerator there is some milk. :: 셀 수 없는 milk는 단수 취급합니다.
+@o 이 가방들은 매우 무겁다. :: These bags are very heavy. :: 복수명사 앞에는 these
+@o 여기서 해변까지는 5킬로미터이다. :: It is five kilometers from here to the beach. / It is five kilometers to the beach from here. :: 거리의 비인칭 주어 it
+@o 너희 학교에는 수영장이 있니? :: Is there a swimming pool in your school? :: Is there + 단수명사?

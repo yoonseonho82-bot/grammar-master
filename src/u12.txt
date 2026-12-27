@@ -1,0 +1,63 @@
+#U 12|일반동사 과거형|2
+#G 규칙·불규칙 과거형을 만들어 지난 일을 말할 수 있다.
+## 규칙 변화: -ed
+과거형은 주어가 무엇이든 **모양이 하나**입니다. 3인칭 단수라고 -s를 붙이지 않습니다.
+|동사의 끝|붙이는 법|예|
+|대부분|-ed|played, watched|
+|-e|-d|liked, moved|
+|자음 + y|y를 i로 바꾸고 -ed|studied, cried|
+|모음 + y|-ed|enjoyed, stayed|
+|강세 있는 '모음 하나 + 자음 하나'|자음을 겹쳐 쓰고 -ed|stopped, planned|
+* She watched a movie last night. = 그녀는 어젯밤에 영화를 보았다.
+* The car stopped suddenly. = 그 차가 갑자기 멈췄다.
+## 불규칙 변화: 외우기
+|현재|과거|현재|과거|
+|go|went|have|had|
+|do|did|make|made|
+|see|saw|come|came|
+|eat|ate|take|took|
+|buy|bought|give|gave|
+|think|thought|write|wrote|
+|teach|taught|read|read [red]|
+|get|got|put|put|
+* I went to the zoo and saw a panda. = 나는 동물원에 가서 판다를 보았다.
+* He read the book last week. = 그는 지난주에 그 책을 읽었다. (모양은 같지만 레드로 발음)
+## 언제 쓰나?
+이미 끝난 과거의 일과 역사적 사실에 씁니다.
+* King Sejong created Hangeul in 1443. = 세종대왕은 1443년에 한글을 창제했다.
+! visit, open, enter처럼 앞에 강세가 있으면 자음을 겹치지 않습니다. visited(O) visitted(X)
+! read, put, cut, hit, set은 현재와 과거의 모양이 같습니다. 주어가 he인데 -s가 없으면 과거형입니다.
+~ 과거형은 주어를 가리지 않는다. 규칙은 -ed, 불규칙은 암기.
+=1
+@c play의 과거형은? :: played | plaied | playd | plaid :: 모음 + y는 그대로 -ed를 붙입니다.
+@c study의 과거형은? :: studied | studyed | studed | studdied :: 자음 + y는 y를 i로 바꾸고 -ed입니다.
+@c stop의 과거형은? :: stopped | stoped | stopt | stopd :: '모음 하나 + 자음 하나'이므로 p를 겹쳐 씁니다.
+@c go의 과거형은? :: went | goed | gone | goes :: 불규칙 변화 동사입니다. gone은 과거분사입니다.
+@c 빈칸에 알맞은 말은? I ___ a letter yesterday. :: wrote | write | writed | writes :: write의 과거형은 wrote입니다.
+@c 빈칸에 알맞은 말은? She ___ in Japan in 2019. :: lived | lives | live | liveed :: in 2019는 과거이므로 lived입니다.
+@c buy의 과거형은? :: bought | buyed | brought | buied :: brought는 bring의 과거형입니다.
+@c 과거형이 잘못된 것은? :: eat - eated | see - saw | take - took | come - came :: eat의 과거형은 ate입니다.
+@c 현재형과 과거형의 모양이 같은 동사는? :: put | get | make | give :: put - put입니다.
+@c 빈칸에 알맞은 말은? We ___ a good time last weekend. :: had | have | haved | has :: have의 과거형은 had입니다.
+=2
+@c 어법상 틀린 문장은? :: He teached us history. | She cried all night. | They made a cake. | I got up late. :: teach의 과거형은 taught입니다.
+@c 과거형이 바르게 짝지어진 것은? :: plan - planned | visit - visitted | enjoy - enjoied | think - thinked :: visited, enjoyed, thought가 맞습니다.
+@c 빈칸에 알맞지 않은 것은? Mina called me ___. :: tomorrow | yesterday | an hour ago | last night :: called는 과거형이므로 tomorrow와 함께 쓸 수 없습니다.
+@c 밑줄 친 read가 과거형인 것은? :: She [read] the news yesterday. | I [read] books every day. | Do you [read] comics? | They often [read] together. :: yesterday가 있으므로 과거형입니다.
+@c 빈칸에 차례로 알맞은 말은? He usually ___ coffee, but yesterday he ___ tea. :: drinks - drank | drank - drinks | drinks - drinked | drink - drank :: usually는 현재 습관, yesterday는 과거입니다.
+@c 어법상 바른 문장은? :: My father drove to work this morning. | My father drived to work this morning. | My father droves to work this morning. | My father was drove to work this morning. :: drive의 과거형은 주어와 상관없이 drove입니다.
+@c 다음 글에서 틀린 부분은? Last Sunday I (A)[went] to the park. I (B)[meet] my friend there. We (C)[rode] bikes and (D)[ate] ice cream. :: (B) | (A) | (C) | (D) :: 지난 일요일의 일이므로 met이 맞습니다.
+@c 빈칸에 알맞은 말은? World War II ___ in 1945. :: ended | ends | end | is ended :: 역사적 사실은 과거형으로 씁니다.
+@c 다음 문장의 뜻으로 알맞은 것은? He hit the ball. :: 그는 공을 쳤다. | 그는 공을 친다. | 그는 공에 맞고 있다. | 그는 공을 칠 것이다. :: 주어가 he인데 hits가 아니므로 과거형입니다.
+@c 밑줄 친 동사의 과거형이 -ed로 끝나는 것은? :: I [want] a dog. | I [know] him. | I [feel] good. | I [sleep] well. :: want - wanted. 나머지는 knew, felt, slept입니다.
+=3
+@w 괄호 안의 동사를 과거형으로 쓰세요. I (lose) my key yesterday. :: lost :: lose - lost
+@w 괄호 안의 동사를 과거형으로 쓰세요. She (carry) a heavy bag. :: carried :: 자음 + y → -ied
+@w 괄호 안의 동사를 과거형으로 쓰세요. They (sing) beautifully at the concert. :: sang :: sing - sang
+@w 과거형 문장으로 바꿔 쓰세요. He goes to bed early. :: He went to bed early. :: goes → went
+@w 틀린 부분을 고쳐 다시 쓰세요. We swimmed in the lake last summer. :: We swam in the lake last summer. :: swim - swam
+@w 틀린 부분을 고쳐 다시 쓰세요. Amy buys this bag last week. :: Amy bought this bag last week. :: last week가 있으므로 과거형 bought
+@o 나는 어제 할머니를 방문했다. :: I visited my grandmother yesterday. / Yesterday I visited my grandmother. :: visit - visited
+@o 그들은 두 시간 전에 서울을 떠났다. :: They left Seoul two hours ago. / Two hours ago they left Seoul. :: leave - left
+@o 그 소년은 지난주에 창문을 깼다. :: The boy broke the window last week. / Last week the boy broke the window. :: break - broke
+@o 엄마가 나에게 새 자전거를 주셨다. :: Mom gave me a new bike. :: give - gave

@@ -1,0 +1,58 @@
+#U 13|일반동사 과거 부정문과 의문문|2
+#G did를 써서 과거의 일을 부정하고 질문할 수 있다.
+## do / does → did 하나로
+과거에서는 주어와 상관없이 도우미가 **did** 하나뿐입니다.
+|종류|형태|예문|
+|부정문|주어 + did not(didn't) + 동사원형|I didn't go.|
+|의문문|Did + 주어 + 동사원형?|Did you go?|
+|대답|Yes, 주어 + did. / No, 주어 + didn't.|Yes, I did.|
+* She didn't call me. = 그녀는 나에게 전화하지 않았다.
+* Did Tom win the game? - Yes, he did. = Tom이 경기에서 이겼니? - 응, 이겼어.
+## 과거 표시는 한 번만
+did가 이미 과거를 나타내므로 뒤의 동사는 **원형**입니다.
+* He went home. = 그는 집에 갔다.
+* He didn't go home. = 그는 집에 가지 않았다. (didn't went는 틀림)
+* Did he go home? = 그는 집에 갔니? (Did he went는 틀림)
+## be동사 과거와 구별하기
+|문장|부정|의문|
+|She was busy. (be동사)|She wasn't busy.|Was she busy?|
+|She worked. (일반동사)|She didn't work.|Did she work?|
+## 과거 습관: used to
+**used to + 동사원형**은 '(예전에는) ~하곤 했다, ~이었다'라는 뜻으로 지금은 그렇지 않다는 의미를 담습니다.
+* I used to live in Daegu. = 나는 예전에 대구에 살았다. (지금은 아님)
+! didn't 뒤의 과거형은 단골 오답입니다. didn't **ate**(X), didn't **eat**(O)
+! 형용사·명사가 뒤에 오면 be동사, 동작이 오면 did를 고르세요. Did you tired?(X) Were you tired?(O)
+~ did가 나오면 동사는 원형으로.
+=1
+@c 빈칸에 알맞은 말은? I ___ eat lunch yesterday. :: didn't | don't | wasn't | not :: 과거의 일반동사 부정이므로 didn't입니다.
+@c 빈칸에 알맞은 말은? ___ you see the movie last night? :: Did | Do | Were | Does :: last night이 있고 동사원형 see가 있으므로 Did입니다.
+@c 빈칸에 알맞은 말은? Did she ___ the bus? :: miss | missed | misses | missing :: Did 뒤에는 동사원형입니다.
+@c 빈칸에 알맞은 말은? He didn't ___ to the party. :: come | came | comes | coming :: didn't 뒤에는 동사원형입니다.
+@c 대답으로 알맞은 것은? Did you finish your homework? :: Yes, I did. | Yes, I was. | Yes, I do. | Yes, I finish. :: Did로 물으면 did로 답합니다.
+@c 부정문으로 바르게 바꾼 것은? They won the game. :: They didn't win the game. | They didn't won the game. | They weren't win the game. | They don't won the game. :: won은 win의 과거형이며 didn't 뒤에는 원형 win을 씁니다.
+@c 의문문으로 바르게 바꾼 것은? He took a taxi. :: Did he take a taxi? | Did he took a taxi? | Was he take a taxi? | Does he took a taxi? :: Did + 주어 + 동사원형 take입니다.
+@c 빈칸에 알맞은 말은? ___ they at home yesterday? :: Were | Did | Was | Do :: 일반동사가 없고 장소가 있으므로 be동사 Were입니다.
+@c did not의 줄임말은? :: didn't | didnt' | did'nt | don't :: o 자리에 아포스트로피를 넣어 didn't입니다.
+@c '나는 그를 만나지 않았다'를 바르게 쓴 것은? :: I didn't meet him. | I didn't met him. | I wasn't meet him. | I don't met him. :: didn't + 동사원형 meet
+=2
+@c 어법상 틀린 문장은? :: Did your dad bought this car? | Did it rain last night? | We didn't sleep well. | She didn't have time. :: Did 뒤에는 buy가 와야 합니다.
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? :: ___ the soup hot? | ___ you call me last night? | ___ he break the cup? | ___ they arrive on time? :: 형용사 hot이 있으므로 be동사(Was/Is), 나머지는 Did가 들어갑니다.
+@c 대화의 빈칸에 차례로 알맞은 말은? A: ___ you go hiking last Saturday? B: No, I ___. I ___ sick. :: Did - didn't - was | Do - don't - am | Were - wasn't - was | Did - didn't - did :: 일반동사 go는 Did로 묻고, sick은 형용사이므로 was를 씁니다.
+@c 어법상 바른 문장은? :: I used to play the flute. | I used to played the flute. | I used play the flute. | I use to playing the flute. :: used to + 동사원형입니다.
+@c 다음 문장이 뜻하는 것은? My uncle used to be a pilot. :: 삼촌은 지금 조종사가 아니다. | 삼촌은 지금도 조종사이다. | 삼촌은 조종사가 되고 싶어 한다. | 삼촌은 조종사를 이용했다. :: used to는 '예전에는 그랬지만 지금은 아니다'를 나타냅니다.
+@c 다음 대화에서 어색한 것은? :: A: Did you enjoy the trip? B: Yes, I was. | A: Were you late? B: Yes, I was. | A: Did he call? B: No, he didn't. | A: Was it fun? B: No, it wasn't. :: Did로 물었으므로 Yes, I did.가 맞습니다.
+@c 밑줄 친 부분을 바르게 고친 것은? She [doesn't go] to school yesterday. :: didn't go | didn't went | wasn't go | don't go :: yesterday이므로 didn't + 동사원형입니다.
+@c 빈칸에 알맞은 말은? A: Did Sora do her homework? B: No, she didn't ___ it. :: do | did | does | done :: didn't 뒤의 일반동사 do(하다)는 원형입니다.
+@c 다음 글에서 틀린 부분은? I (A)[didn't know] the answer. I (B)[was not ask] the teacher. So I (C)[felt] sorry and (D)[studied] again. :: (B) | (A) | (C) | (D) :: 일반동사 ask의 과거 부정은 didn't ask입니다.
+@c 평서문으로 바르게 바꾼 것은? Did he leave early? :: He left early. | He did left early. | He leaved early. | He leaves early. :: leave의 과거형은 left입니다.
+=3
+@w 부정문으로 바꿔 쓰세요. She drank milk. :: She did not drink milk. :: drank → did not drink
+@w 의문문으로 바꿔 쓰세요. You heard the news. :: Did you hear the news? :: heard → Did ... hear
+@w 부정문으로 바꿔 쓰세요. We were in the gym. :: We were not in the gym. :: be동사 문장이므로 did를 쓰지 않습니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I didn't slept last night. :: I didn't sleep last night. :: didn't + 동사원형
+@w 틀린 부분을 고쳐 다시 쓰세요. Did you happy yesterday? :: Were you happy yesterday? :: happy는 형용사이므로 be동사를 씁니다.
+@w 괄호 안의 말을 사용해 완성하세요. '예전에 여기에 우체국이 있었다.' There (use) be a post office here. → There ___ be a post office here. :: used to :: used to는 과거의 상태도 나타냅니다.
+@o 너는 어제 약을 먹었니? :: Did you take the medicine yesterday? :: Did + 주어 + 동사원형
+@o 그는 나에게 진실을 말하지 않았다. :: He didn't tell me the truth. :: didn't + 동사원형 tell
+@o 나는 어렸을 때 채소를 좋아하지 않았다. :: I didn't like vegetables when I was young. / When I was young I didn't like vegetables. :: 일반동사 부정은 didn't, 상태는 was
+@o 우리는 매주 일요일에 낚시를 가곤 했다. :: We used to go fishing every Sunday. / Every Sunday we used to go fishing. :: used to + 동사원형

@@ -1,0 +1,67 @@
+#U 51|조동사 + have p.p.|5
+#G 과거에 대한 추측과 후회를 조동사로 표현할 수 있다.
+## 조동사로 과거를 말하는 방법
+조동사 뒤에는 동사원형만 오므로 과거를 나타내려면 **have + p.p.**를 붙입니다.
+## 과거에 대한 추측
+|표현|뜻|확신|
+|must have p.p.|~했음에 틀림없다|강한 긍정|
+|may / might have p.p.|~했을지도 모른다|약함|
+|could have p.p.|~했을 수도 있다|약함|
+|cannot / can't have p.p.|~했을 리가 없다|강한 부정|
+* The ground is wet. It must have rained. = 땅이 젖었다. 비가 왔음에 틀림없다.
+* He can't have done it. He was with me. = 그가 했을 리 없다. 그는 나와 함께 있었다.
+* She may have missed the bus. = 그녀는 버스를 놓쳤을지도 모른다.
+## 과거에 대한 후회·유감
+|표현|뜻|실제|
+|should have p.p.|~했어야 했는데|하지 않았다|
+|should not have p.p.|~하지 말았어야 했는데|했다|
+|could have p.p.|~할 수도 있었는데|하지 않았다|
+|need not have p.p.|~할 필요가 없었는데|했다|
+* I should have studied harder. = 더 열심히 공부했어야 했는데. (= I'm sorry I didn't study harder.)
+* You shouldn't have said that. = 그렇게 말하지 말았어야 했다. (실제로는 말했음)
+## 현재 추측과 비교
+|현재|과거|
+|He must be sick. (아픔에 틀림없다)|He must have been sick. (아팠음에 틀림없다)|
+|It can't be true. (사실일 리 없다)|It can't have been true. (사실이었을 리 없다)|
+## 관용 표현
+|표현|뜻|
+|would rather A than B|B하느니 차라리 A하겠다|
+|may well + 동사원형|~하는 것도 당연하다|
+|may(might) as well + 동사원형|~하는 편이 낫다|
+|cannot ~ too|아무리 ~해도 지나치지 않다|
+* You cannot be too careful. = 아무리 조심해도 지나치지 않다.
+! '~해야 했다(실제로 함)'는 **had to**, '~했어야 했는데(안 함)'는 **should have p.p.**입니다. must have p.p.는 '~했음에 틀림없다'이지 '~해야 했다'가 아닙니다.
+~ must have는 확신, should have는 후회.
+=1
+@c 다음 표현의 뜻은? must have p.p. :: ~했음에 틀림없다 | ~해야 했다 | ~했어야 했는데 | ~했을 리 없다 :: 과거에 대한 강한 추측입니다.
+@c 다음 표현의 뜻은? should have p.p. :: ~했어야 했는데 | ~했음에 틀림없다 | ~했을지도 모른다 | ~해야만 했다 :: 하지 않은 일에 대한 후회입니다.
+@c 다음 표현의 뜻은? can't have p.p. :: ~했을 리가 없다 | ~하지 말았어야 했다 | ~할 수 없었다 | ~할 필요가 없었다 :: 과거에 대한 강한 부정의 추측입니다.
+@c 빈칸에 알맞은 말은? The street is wet. It must have ___. :: rained | rain | raining | rains :: must have + p.p.
+@c 빈칸에 알맞은 말은? I failed the test. I ___ have studied harder. :: should | must | can't | may :: 공부하지 않은 것을 후회합니다.
+@c 빈칸에 알맞은 말은? He is late. He ___ have missed the bus. '놓쳤을지도 모른다' :: may | should | can't | need not :: 약한 추측은 may have p.p.입니다.
+@c 다음 문장으로 알 수 있는 사실은? You should have come to the party. :: 너는 파티에 오지 않았다. | 너는 파티에 왔다. | 너는 파티에 올 것이다. | 너는 파티에 와야 했고 실제로 왔다. :: should have p.p.는 실제로 하지 않았음을 뜻합니다.
+@c 다음 문장으로 알 수 있는 사실은? I shouldn't have eaten so much. :: 나는 너무 많이 먹었다. | 나는 많이 먹지 않았다. | 나는 더 먹고 싶다. | 나는 먹지 말아야 해서 먹지 않았다. :: 실제로는 많이 먹고 후회합니다.
+@c 빈칸에 알맞은 말은? I would rather walk ___ wait for the bus. :: than | to | then | as :: would rather A than B
+@c 다음 문장의 뜻은? You cannot be too careful. :: 아무리 조심해도 지나치지 않다. | 너무 조심하면 안 된다. | 너는 조심할 수 없다. | 너는 조심성이 없다. :: cannot ~ too의 관용 표현입니다.
+=2
+@c 두 문장의 뜻이 같은 것은? :: I should have called her. = I'm sorry that I didn't call her. | I should have called her. = I'm sure that I called her. | I should have called her. = I had to call her, and I did. | I should have called her. = I'm sorry that I called her. :: 하지 않은 일에 대한 후회입니다.
+@c 두 문장의 뜻이 같은 것은? :: He must have been sick. = I'm sure that he was sick. | He must have been sick. = I'm sure that he is sick. | He must have been sick. = It is possible that he was not sick. | He must have been sick. = He had to be sick. :: 과거에 대한 확신입니다.
+@c 빈칸에 알맞은 말은? She ___ have written this. She can't write English. :: can't | must | should | may :: 근거로 보아 썼을 리가 없습니다.
+@c 어법상 틀린 문장은? :: He must have leave early. | He must have left early. | He may have left early. | He could have left early. :: have 뒤에는 과거분사 left입니다.
+@c 상황에 알맞은 말은? (어제 우산을 안 가져가서 비를 맞음) :: I should have taken my umbrella. | I must have taken my umbrella. | I can't have taken my umbrella. | I shouldn't have taken my umbrella. :: 가져가지 않은 것을 후회합니다.
+@c 빈칸에 차례로 알맞은 말은? Tom isn't here. He ___ have gone home. I ___ have asked him earlier. :: must - should | should - must | can't - must | must - can't :: 앞은 추측, 뒤는 후회입니다.
+@c 밑줄 친 부분의 뜻이 '~할 필요가 없었는데'인 것은? :: You [need not have bought] it. | You [should not have bought] it. | You [can't have bought] it. | You [may not have bought] it. :: 실제로는 샀지만 살 필요가 없었습니다.
+@c 문장 전환이 바른 것은? :: It is possible that she knew it. → She may have known it. | I'm sure he won. → He should have won. | I regret telling him. → I should have told him. | It is impossible that he slept. → He must have slept. :: 가능성은 may have p.p.입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? The lights are off. They [must go] to bed already. :: must have gone | should have gone | must had gone | 고칠 필요 없음 :: 이미 일어난 일에 대한 추측이므로 must have p.p.입니다.
+@c 어법상 틀린 부분은? My wallet is gone. I (A)[must have dropped] it on the bus. I (B)[should be] more careful then. Someone (C)[may have found] it. I (D)[had to walk] home. :: (B) | (A) | (C) | (D) :: then으로 보아 과거의 후회이므로 should have been입니다.
+=3
+@w 괄호 안의 말을 알맞게 쓰세요. She looks tired. She must (stay) up late last night. :: have stayed :: must have p.p.
+@w should have p.p.를 사용해 완성하세요. I regret not locking the door. = I ___ the door. :: should have locked :: 하지 않은 일에 대한 후회
+@w should not have p.p.를 사용해 완성하세요. I'm sorry that I lied to you. = I ___ to you. :: should not have lied :: 한 일에 대한 후회
+@w can't have p.p.를 사용해 완성하세요. It is impossible that he stole the money. = He ___ the money. :: cannot have stolen / can't have stolen / could not have stolen :: 강한 부정의 추측
+@w 틀린 부분을 고쳐 다시 쓰세요. You should have listen to me. :: You should have listened to me. :: have + p.p.
+@w 빈칸에 알맞은 말을 쓰세요. '너는 지금 떠나는 편이 낫다.' You may as ___ leave now. :: well :: may as well '~하는 편이 낫다'
+@o 그는 그 소식을 들었음에 틀림없다. :: He must have heard the news. :: must have p.p.
+@o 너는 의사의 충고를 따랐어야 했다. :: You should have followed the doctor's advice. :: should have p.p.
+@o 그녀가 그렇게 어리석은 말을 했을 리가 없다. :: She can't have said such a stupid thing. :: can't have p.p.
+@o 나는 포기하느니 차라리 다시 시도하겠다. :: I would rather try again than give up. :: would rather A than B

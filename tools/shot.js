@@ -1,0 +1,5 @@
+const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');
+const R='/home/user/grammar-master/app',O='/tmp/claude-0/s/436651213635/scratchpad/sh/';fs.mkdirSync(O,{recursive:true});
+const T={'.html':'text/html','.js':'text/javascript','.json':'application/json','.mp3':'audio/mpeg'};
+const sv=http.createServer((q,s)=>{const f=path.join(R,decodeURIComponent(q.url.split('?')[0])==='/'?'index.html':q.url.split('?')[0]);if(!fs.existsSync(f)){s.writeHead(404);return s.end()}const b=fs.readFileSync(f),r=/bytes=(\d+)-(\d*)/.exec(q.headers.range||'');const h={'content-type':T[path.extname(f)],'accept-ranges':'bytes'};if(r){const a=+r[1],e=r[2]?+r[2]:b.length-1;s.writeHead(206,{...h,'content-range':`bytes ${a}-${e}/${b.length}`,'content-length':e-a+1});s.end(b.subarray(a,e+1))}else{s.writeHead(200,{...h,'content-length':b.length});s.end(b)}});
+module.exports={O,run:async f=>{await new Promise(r=>sv.listen(0,r));const u=`http://localhost:${sv.address().port}/`,b=await chromium.launch({args:['--autoplay-policy=document-user-activation-required']});try{await f(b,u)}finally{await b.close();sv.close()}}};

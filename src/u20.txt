@@ -1,0 +1,67 @@
+#U 20|부사와 빈도부사|2
+#G 부사를 만들고 빈도부사를 제자리에 놓을 수 있다.
+## 부사 만들기
+|형용사의 끝|방법|예|
+|대부분|-ly|slow → slowly|
+|자음 + y|y를 i로 바꾸고 -ly|happy → happily|
+|-le|e를 빼고 -y|gentle → gently|
+|-ll|-y|full → fully|
+|불규칙|외우기|good → well|
+## 형용사와 모양이 같은 부사
+|단어|형용사|부사|-ly가 붙으면|
+|fast|빠른|빠르게|(fastly는 없음)|
+|hard|어려운, 단단한|열심히|hardly 거의 ~않다|
+|late|늦은|늦게|lately 최근에|
+|high|높은|높이|highly 매우|
+|near|가까운|가까이|nearly 거의|
+* She studies hard. = 그녀는 열심히 공부한다.
+* She hardly studies. = 그녀는 거의 공부하지 않는다.
+## 빈도부사
+얼마나 자주인지 나타내는 부사입니다.
+|always|usually|often|sometimes|seldom, rarely, hardly|never|
+|항상|보통|자주|때때로|거의 ~않다|결코 ~않다|
+**위치: be동사·조동사 뒤, 일반동사 앞**
+* He is always kind. = 그는 항상 친절하다. (be동사 뒤)
+* I usually walk to school. = 나는 보통 걸어서 학교에 간다. (일반동사 앞)
+* You must never lie. = 너는 절대 거짓말해서는 안 된다. (조동사 뒤)
+## too, either / already, yet, still
+|단어|뜻|쓰는 곳|
+|too / either|~도 또한 / ~도 또한 (아니다)|긍정문 / 부정문|
+|already / yet / still|이미 / 아직, 벌써 / 여전히|긍정문 / 부정·의문문 끝 / 계속되는 일|
+* I don't like it, either. = 나도 그것을 좋아하지 않는다.
+! never, seldom, hardly는 이미 부정의 뜻이므로 not과 함께 쓰지 않습니다.
+! '동사 + 대명사 + 부사' 순서를 지키세요. Turn it off.(O) Turn off it.(X) 명사는 둘 다 됩니다. Turn off the TV / Turn the TV off.
+~ 빈도부사는 be·조동사 뒤, 일반동사 앞.
+=1
+@c happy의 부사형은? :: happily | happyly | happly | happiness :: y를 i로 바꾸고 -ly를 붙입니다.
+@c good의 부사형은? :: well | goodly | good | best :: good의 부사는 well입니다.
+@c 빈칸에 알맞은 말은? He drives ___. :: carefully | careful | care | more care :: 동사를 꾸미므로 부사입니다.
+@c 빈도부사의 위치가 바른 것은? :: I always get up early. | I get always up early. | Always I get up early do. | I get up always early do. :: 일반동사 앞에 놓습니다.
+@c 빈도부사의 위치가 바른 것은? :: She is often late. | She often is late do. | Often is late she. | She is late do often. :: be동사 뒤에 놓습니다.
+@c '결코 ~않다'라는 뜻의 빈도부사는? :: never | always | often | usually :: never는 0%를 나타냅니다.
+@c fast의 부사형은? :: fast | fastly | faster | fastest :: fast는 형용사와 부사의 모양이 같습니다.
+@c 빈칸에 알맞은 말은? I like pizza, ___. (긍정문 '나도') :: too | either | yet | never :: 긍정문에는 too를 씁니다.
+@c '그는 열심히 일한다'를 바르게 쓴 것은? :: He works hard. | He works hardly. | He hardly works. | He hard works. :: 부사 hard가 '열심히'라는 뜻입니다. hardly는 '거의 ~않다'입니다.
+@c 다음 중 빈도가 가장 높은 것은? :: always | sometimes | often | seldom :: always는 100%를 뜻합니다.
+=2
+@c 밑줄 친 부분의 뜻이 바르지 않은 것은? :: I [hardly] know him. (열심히) | I got up [late]. (늦게) | Birds fly [high]. (높이) | I haven't seen her [lately]. (최근에) :: hardly는 '거의 ~않다'입니다.
+@c 어법상 틀린 문장은? :: She sings beautiful. | She is a beautiful singer. | She dances well. | She speaks softly. :: 동사 sings를 꾸미므로 beautifully입니다.
+@c 어법상 바른 문장은? :: You should always wear a helmet. | You always should wears a helmet. | You should wear a always helmet. | Always should you wear a helmet. :: 조동사 뒤, 일반동사 앞에 놓습니다.
+@c 밑줄 친 hard의 품사가 나머지와 다른 것은? :: He tried [hard]. | This is a [hard] question. | The bread is [hard]. | It was a [hard] job. :: 동사를 꾸미는 부사 '열심히'입니다. 나머지는 형용사입니다.
+@c 대화의 빈칸에 알맞은 말은? A: I can't swim. B: I can't swim, ___. :: either | too | neither | also :: 부정문에 동의할 때는 either입니다.
+@c 어법상 바른 문장은? :: Put it on. | Put on it. | Turn off it. | Pick up them. :: 목적어가 대명사이면 동사와 부사 사이에 놓습니다.
+@c 의미가 같은 문장은? He is seldom late. :: He is almost never late. | He is always late. | He is often late. | He is never on time. :: seldom은 '거의 ~않다'입니다.
+@c 빈칸에 차례로 알맞은 말은? The train arrived ___. I have been busy ___. :: late - lately | lately - late | late - late | lately - lately :: late는 '늦게', lately는 '최근에'입니다.
+@c 어법상 틀린 문장은? :: I never don't eat meat. | I never eat meat. | I don't eat meat. | I rarely eat meat. :: never에 이미 부정의 뜻이 있어 don't와 함께 쓰지 않습니다.
+@c 형용사와 부사의 짝이 잘못된 것은? :: good - goodly | easy - easily | simple - simply | real - really :: good의 부사는 well입니다.
+=3
+@w 괄호 안의 단어를 알맞게 쓰세요. The rain stopped (sudden). :: suddenly :: 동사를 꾸미는 부사
+@w 괄호 안의 단어를 알맞게 쓰세요. She spoke to the child (gentle). :: gently :: -le로 끝나면 e를 빼고 -y
+@w sometimes를 알맞은 자리에 넣어 다시 쓰세요. My dad cooks dinner. :: My dad sometimes cooks dinner. / Sometimes my dad cooks dinner. / My dad cooks dinner sometimes. :: 일반동사 앞이 기본 위치입니다.
+@w never를 알맞은 자리에 넣어 다시 쓰세요. He is late for class. :: He is never late for class. :: be동사 뒤
+@w 틀린 부분을 고쳐 다시 쓰세요. The light is on. Turn off it, please. → ___, please. :: Turn it off :: 대명사 it은 동사와 부사 사이에 놓습니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. My brother plays soccer good. :: My brother plays soccer well. :: 동사를 꾸미므로 well
+@o 나는 보통 일곱 시에 저녁을 먹는다. :: I usually have dinner at seven. / Usually I have dinner at seven. :: 빈도부사는 일반동사 앞
+@o 그녀는 아침에 항상 바쁘다. :: She is always busy in the morning. / In the morning she is always busy. :: 빈도부사는 be동사 뒤
+@o 그는 밤새 거의 잠을 자지 못했다. :: He hardly slept all night. :: hardly + 동사
+@o 나는 절대 너를 잊지 않을 것이다. :: I will never forget you. :: 조동사 뒤

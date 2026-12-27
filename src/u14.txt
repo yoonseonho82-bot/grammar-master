@@ -1,0 +1,61 @@
+#U 14|현재진행형과 과거진행형|2
+#G 'be + -ing'로 지금 또는 그때 진행 중이던 일을 말할 수 있다.
+## 진행형 만들기
+**be동사 + 동사원형-ing**는 '~하고 있다'라는 뜻입니다. 시제는 be동사가 나타냅니다.
+|시제|형태|예문|
+|현재진행|am/is/are + -ing|I am reading. (읽고 있다)|
+|과거진행|was/were + -ing|I was reading. (읽고 있었다)|
+## -ing 붙이는 법
+|동사의 끝|방법|예|
+|대부분|-ing|playing, studying|
+|-e|e를 빼고 -ing|making, writing|
+|-ie|ie를 y로 바꾸고 -ing|lying, dying, tying|
+|강세 있는 '모음 하나 + 자음 하나'|자음을 겹쳐 쓰고 -ing|running, swimming, sitting|
+## 부정문과 의문문
+be동사가 있으므로 be동사 문장과 똑같이 만듭니다.
+* She isn't sleeping. = 그녀는 자고 있지 않다.
+* Are you listening to me? - Yes, I am. = 내 말 듣고 있니? - 응.
+* What were you doing at nine? = 너는 아홉 시에 무엇을 하고 있었니?
+## 현재형과 현재진행형의 차이
+* I walk to school. = 나는 (평소에) 걸어서 학교에 다닌다. (습관)
+* I am walking to school. = 나는 (지금) 학교에 걸어가고 있다. (지금 이 순간)
+## 진행형으로 쓰지 않는 동사
+상태를 나타내는 동사는 진행형으로 쓰지 않습니다: know, like, love, want, need, believe, belong, have(가지고 있다)
+단, have가 '먹다, 시간을 보내다'라는 동작이면 가능합니다.
+* I am having lunch. = 나는 점심을 먹고 있다.
+! I am have a car.도, I am having a car.도 틀립니다. '가지고 있다'는 I have a car.입니다.
+! 현재진행형은 **가까운 미래의 정해진 계획**도 나타냅니다. I'm meeting Tom tomorrow.
+~ 진행형 = be + -ing. 둘 중 하나라도 빠지면 틀린 문장.
+=1
+@c 빈칸에 알맞은 말은? I ___ reading a book now. :: am | is | do | was :: 현재진행형은 am + -ing입니다.
+@c 빈칸에 알맞은 말은? They are ___ soccer now. :: playing | play | plays | played :: be동사 뒤에 -ing형을 씁니다.
+@c run의 -ing형은? :: running | runing | runeing | runying :: '모음 하나 + 자음 하나'이므로 n을 겹쳐 씁니다.
+@c make의 -ing형은? :: making | makeing | makking | makeying :: e를 빼고 -ing를 붙입니다.
+@c lie(눕다)의 -ing형은? :: lying | lieing | liing | lyeing :: ie를 y로 바꾸고 -ing를 붙입니다.
+@c 빈칸에 알맞은 말은? She ___ sleeping at ten last night. :: was | is | were | did :: 과거의 진행 중인 일이므로 was입니다.
+@c 의문문으로 바르게 바꾼 것은? He is cooking dinner. :: Is he cooking dinner? | Does he cooking dinner? | Is he cook dinner? | Do he is cooking dinner? :: be동사 Is를 앞으로 보냅니다.
+@c 부정문으로 바르게 바꾼 것은? We are watching TV. :: We aren't watching TV. | We don't watching TV. | We aren't watch TV. | We not are watching TV. :: are 뒤에 not을 붙입니다.
+@c -ing형이 잘못된 것은? :: swim - swiming | study - studying | write - writing | sit - sitting :: swimming이 맞습니다.
+@c 대답으로 알맞은 것은? Are you doing your homework? :: Yes, I am. | Yes, I do. | Yes, I doing. | Yes, you are. :: be동사로 물으면 be동사로 답합니다.
+=2
+@c 어법상 틀린 문장은? :: I am knowing the answer. | I am having dinner. | He is tying his shoes. | It was raining then. :: know는 상태 동사이므로 I know the answer.가 맞습니다.
+@c 빈칸에 알맞은 말은? Be quiet! The baby ___. :: is sleeping | sleeps | sleep | was sleeping :: 지금 이 순간 자고 있으므로 현재진행형입니다.
+@c 빈칸에 차례로 알맞은 말은? He usually ___ glasses, but he ___ them today. :: wears - isn't wearing | is wearing - doesn't wear | wear - isn't wear | wears - not wearing :: usually는 습관(현재형), today는 오늘의 일시적인 상황(진행형)입니다.
+@c 밑줄 친 부분이 미래의 계획을 나타내는 것은? :: We [are leaving] tomorrow morning. | Look! It [is snowing]. | She [is singing] now. | He [is taking] a shower at the moment. :: tomorrow morning이 있으므로 정해진 미래 계획입니다.
+@c 어법상 바른 문장은? :: She has two sons. | She is having two sons. | She is have two sons. | She having two sons. :: '가지고 있다'는 뜻의 have는 진행형으로 쓰지 않습니다.
+@c 질문에 알맞은 대답은? What were you doing when I called? :: I was taking a bath. | I take a bath. | I am taking a bath. | I will take a bath. :: 과거진행으로 물었으므로 과거진행으로 답합니다.
+@c 빈칸에 알맞지 않은 것은? She is ___ now. :: wanting some water | drinking water | studying | dancing :: want는 진행형으로 쓰지 않는 상태 동사입니다.
+@c 밑줄 친 having의 쓰임이 어색한 것은? :: I am [having] a new phone. | We are [having] fun. | They are [having] lunch. | She is [having] a party. :: '소유하다'라는 뜻일 때는 I have a new phone.입니다.
+@c 다음 두 문장의 차이를 바르게 설명한 것은? (A) He plays the piano. (B) He is playing the piano. :: (A)는 평소 습관, (B)는 지금 하는 동작 | (A)는 지금 하는 동작, (B)는 습관 | (A)는 과거, (B)는 현재 | 뜻의 차이가 없다 :: 현재형은 습관·사실, 현재진행형은 지금 진행 중인 일입니다.
+@c 다음 글에서 틀린 부분은? I (A)[was walking] home when it (B)[started] to rain. People (C)[was running]. I (D)[didn't have] an umbrella. :: (C) | (A) | (B) | (D) :: People은 복수이므로 were running입니다.
+=3
+@w 현재진행형으로 바꿔 쓰세요. She writes a letter. :: She is writing a letter. :: is + writing
+@w 과거진행형으로 바꿔 쓰세요. We sat on the bench. :: We were sitting on the bench. :: were + sitting
+@w 부정문으로 바꿔 쓰세요. They are swimming in the pool. :: They are not swimming in the pool. :: are 뒤에 not
+@w 의문문으로 바꿔 쓰세요. You were using this computer. :: Were you using this computer? :: Were를 앞으로
+@w 틀린 부분을 고쳐 다시 쓰세요. My brother is fix his bike. :: My brother is fixing his bike. :: be + -ing
+@w 틀린 부분을 고쳐 다시 쓰세요. This bag is belonging to me. :: This bag belongs to me. :: belong은 상태 동사라 진행형으로 쓰지 않습니다.
+@o 그녀는 부엌에서 쿠키를 만들고 있다. :: She is making cookies in the kitchen. :: is + making
+@o 우리는 그때 숙제를 하고 있지 않았다. :: We were not doing our homework then. :: were not + doing
+@o 너는 지금 누구를 기다리고 있니? :: Who are you waiting for now? / Who are you now waiting for? :: 의문사 + be + 주어 + -ing
+@o 그 개는 소파 위에 누워 있다. :: The dog is lying on the sofa. :: lie → lying

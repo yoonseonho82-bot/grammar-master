@@ -1,0 +1,63 @@
+#U 31|to부정사 ① 명사적 용법|4
+#G to부정사를 주어·목적어·보어 자리에 쓸 수 있다.
+## 준동사가 필요한 이유
+한 문장에 동사는 하나가 원칙입니다. 그런데 '나는 수영하기를 원한다'에는 동작이 둘 있습니다. 이때 두 번째 동사의 모양을 바꿔 **명사·형용사·부사처럼** 쓰는데, 이것을 **준동사**(to부정사, 동명사, 분사)라고 합니다.
+* I want to swim. = 나는 수영하기를 원한다. (want가 진짜 동사, to swim은 준동사)
+## to부정사: to + 동사원형
+주어나 시제가 바뀌어도 모양은 언제나 'to + 동사원형'입니다. 부정은 **not to + 동사원형**입니다.
+* He wants to be a cook. = 그는 요리사가 되고 싶어 한다. (to is는 틀림)
+* I decided not to go. = 나는 가지 않기로 결정했다.
+## 명사적 용법: ~하는 것, ~하기
+|자리|예문|
+|주어|To learn English is fun. (영어를 배우는 것은)|
+|보어|My dream is to become a pilot. (조종사가 되는 것)|
+|목적어|She likes to read. (읽는 것을)|
+## 가주어 it
+주어로 쓴 to부정사가 길면 뒤로 보내고 그 자리에 뜻이 없는 **it**을 놓습니다.
+* It is important to eat breakfast. = 아침을 먹는 것은 중요하다. (It은 가주어, to 이하가 진주어)
+## to부정사를 목적어로 쓰는 동사
+want, hope, wish, plan, decide, promise, agree, expect, learn, need, refuse, choose
+대체로 '앞으로 할 일'을 나타내는 동사입니다.
+## 의문사 + to부정사
+|표현|뜻|
+|what to do|무엇을 해야 할지|
+|how to swim|수영하는 방법|
+|where to go|어디로 가야 할지|
+|when to leave|언제 떠나야 할지|
+* I don't know what to say. = 무슨 말을 해야 할지 모르겠다. (= what I should say)
+! 전치사 to와 구별하세요. go **to school**의 to는 뒤에 명사가 오는 전치사입니다.
+! to부정사 주어는 단수로 취급합니다. To make friends **is** not easy.
+~ to + 동사원형 = '~하는 것'.
+=1
+@c 빈칸에 알맞은 말은? I want ___ a new phone. :: to buy | buy | buying | bought :: want는 to부정사를 목적어로 씁니다.
+@c 빈칸에 알맞은 말은? She hopes to ___ a writer. :: be | is | being | becomes :: to 뒤에는 동사원형입니다.
+@c 빈칸에 알맞은 말은? ___ is fun to play soccer. :: It | That | This | There :: 진주어 to play soccer를 대신하는 가주어 It입니다.
+@c 빈칸에 알맞은 말은? My plan is ___ the mountain. :: to climb | climb | climbs | climbed :: 보어 자리에 쓰인 to부정사입니다.
+@c to부정사의 부정이 바른 것은? :: I decided not to buy it. | I decided to don't buy it. | I decided to not buying it. | I decided don't to buy it. :: not은 to 앞에 놓습니다.
+@c '수영하는 방법'을 바르게 쓴 것은? :: how to swim | how swim | how to swimming | to how swim :: 의문사 + to부정사
+@c 다음 중 to부정사를 목적어로 쓰는 동사는? :: decide | enjoy | finish | avoid :: decide는 to부정사, 나머지는 동명사를 씁니다.
+@c 밑줄 친 to가 to부정사가 아닌 것은? :: I go [to] the park. | I like [to] cook. | He needs [to] rest now. | We want [to] win. :: 뒤에 명사 the park가 온 전치사입니다.
+@c 빈칸에 알맞은 말은? To keep a promise ___ important. :: is | are | be | were :: to부정사 주어는 단수로 취급합니다.
+@c 다음 문장의 진주어는? It is dangerous to swim here. :: to swim here | It | dangerous | here :: It은 가주어이고 to swim here가 진짜 주어입니다.
+=2
+@c 밑줄 친 to부정사의 역할이 나머지와 다른 것은? :: [To tell] the truth is important. | I like [to draw] pictures. | He wants [to leave]. | She plans [to study] abroad. :: 주어 역할입니다. 나머지는 목적어 역할입니다.
+@c 밑줄 친 It의 쓰임이 나머지와 다른 것은? :: [It] is my new bike. | [It] is hard to get up early. | [It] is good to help others. | [It] is fun to learn new things. :: '그것'이라는 대명사입니다. 나머지는 가주어입니다.
+@c 어법상 틀린 문장은? :: He promised to calls me. | He promised to call me. | He refused to answer. | He learned to drive. :: to 뒤에는 동사원형 call입니다.
+@c 두 문장의 뜻이 같도록 할 때 빈칸에 알맞은 말은? I don't know where to go. = I don't know where I ___ go. :: should | to | did | had :: 의문사 + to부정사 = 의문사 + 주어 + should + 동사원형
+@c 가주어 It을 사용해 바르게 바꾼 것은? To solve this problem is difficult. :: It is difficult to solve this problem. | It is to solve this problem difficult. | It difficult to solve this problem. | It is difficult solve this problem. :: It is + 형용사 + to부정사
+@c 빈칸에 알맞지 않은 것은? She ___ to go to Paris. :: enjoyed | wanted | planned | hoped :: enjoy는 동명사를 목적어로 씁니다.
+@c 어법상 바른 문장은? :: I promised not to be late. | I promised to be not late again do. | I promised don't be late. | I promised to not late. :: not to + 동사원형
+@c 빈칸에 알맞은 말은? The recipe shows ___ to make bread. :: how | what | who | where to :: '만드는 방법'이므로 how to make입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? We agreed [meeting] at six. :: to meet | meet | met | 고칠 필요 없음 :: agree는 to부정사를 목적어로 씁니다.
+@c 어법상 틀린 부분은? My goal (A)[is] (B)[to speak] English well. It is not easy (C)[learn] a language, but I decided (D)[not to give up]. :: (C) | (A) | (B) | (D) :: 가주어 It에 대한 진주어이므로 to learn입니다.
+=3
+@w 괄호 안의 동사를 알맞게 쓰세요. They decided (travel) around the world. :: to travel :: decide + to부정사
+@w 괄호 안의 말을 알맞게 쓰세요. He told us the rule and we learned (how, use) the machine. :: how to use :: 의문사 + to부정사
+@w It으로 시작하는 문장으로 바꿔 쓰세요. To exercise every day is good. :: It is good to exercise every day. :: 가주어 It, 진주어 to부정사
+@w 틀린 부분을 고쳐 다시 쓰세요. I hope see you again. :: I hope to see you again. :: hope + to부정사
+@w 틀린 부분을 고쳐 다시 쓰세요. My dream is become a vet. :: My dream is to become a vet. / My dream is becoming a vet. :: 보어 자리에는 to부정사나 동명사가 옵니다.
+@w 의문사 + to부정사로 바꿔 쓰세요. Tell me what I should bring. → Tell me ___. :: what to bring :: what + to부정사
+@o 다른 사람을 돕는 것은 중요하다. :: It is important to help others. :: It is + 형용사 + to부정사
+@o 나는 언제 출발해야 할지 모르겠다. :: I don't know when to start. :: when + to부정사
+@o 그녀는 아무에게도 말하지 않기로 약속했다. :: She promised not to tell anyone. :: not to + 동사원형
+@o 내 취미는 오래된 동전을 모으는 것이다. :: My hobby is to collect old coins. :: 보어로 쓰인 to부정사

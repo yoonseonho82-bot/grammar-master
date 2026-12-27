@@ -1,0 +1,70 @@
+#U 52|시제 일치와 화법|5
+#G 주절과 종속절의 시제를 맞추고 직접화법을 간접화법으로 바꿀 수 있다.
+## 시제 일치
+|주절|종속절에 올 수 있는 시제|
+|현재|현재, 과거, 미래, 완료 모두 가능|
+|과거|**과거** 또는 **과거완료**|
+* I think that he is honest. → I thought that he was honest. = 나는 그가 정직하다고 생각했다.
+* I think that he was sick. → I thought that he had been sick. = 나는 그가 아팠다고 생각했다.
+## 시제 일치의 예외
+|경우|시제|예문|
+|변하지 않는 진리, 속담|항상 현재|We learned that the earth **is** round.|
+|지금도 계속되는 습관·사실|현재 가능|He said that he **gets** up at six.|
+|역사적 사실|항상 과거|I knew that the war **ended** in 1953.|
+## 직접화법 → 간접화법: 평서문
+말을 그대로 옮기면 직접화법, 내용만 전하면 간접화법입니다.
+|바꾸는 것|방법|
+|전달동사|say → say, say to → tell|
+|따옴표|없애고 that으로 연결 (생략 가능)|
+|인칭|전하는 사람의 입장에서|
+|시제|주절이 과거면 한 칸 앞으로 (현재→과거, 과거→과거완료)|
+* He said to me, "I am busy." = 그가 내게 "나는 바빠"라고 말했다.
+* He told me that he was busy. = 그가 내게 바쁘다고 말했다.
+|직접화법|간접화법|직접화법|간접화법|
+|now|then|here|there|
+|today|that day|this|that|
+|tomorrow|the next day|yesterday|the day before|
+|ago|before|last night|the night before|
+## 의문문의 전달: ask
+|종류|방법|예문|
+|의문사 있음|ask + (사람) + 의문사 + 주어 + 동사|He asked me where I lived.|
+|의문사 없음|ask + (사람) + if/whether + 주어 + 동사|He asked me if I was hungry.|
+## 명령문의 전달
+**tell/ask/order/advise + 사람 + to부정사**, 부정은 **not to**
+* She said to me, "Don't run." → She told me not to run. = 그녀는 내게 뛰지 말라고 말했다.
+! 간접의문문 어순은 '주어 + 동사'입니다. He asked me where did I live.(X)
+! tell 뒤에는 사람이 바로 오고, say 뒤에는 to + 사람이 옵니다. He said me that(X)
+~ 주절이 과거면 종속절도 한 칸 뒤 과거로.
+=1
+@c 빈칸에 알맞은 말은? I thought that she ___ happy. :: was | is | will be | has been :: 주절이 과거이므로 종속절도 과거입니다.
+@c 빈칸에 알맞은 말은? We learned that water ___ at 100℃. :: boils | boiled | had boiled | boiling :: 변하지 않는 진리는 항상 현재형입니다.
+@c 빈칸에 알맞은 말은? He said that he ___ help me. :: would | will | is | has :: will의 과거형 would입니다.
+@c 빈칸에 알맞은 말은? She ___ me that she was tired. :: told | said | spoke | talked :: 뒤에 사람이 바로 오므로 tell을 씁니다.
+@c 간접화법에서 tomorrow는 무엇으로 바뀌는가? :: the next day | the day before | that day | yesterday :: 말한 때를 기준으로 '그다음 날'입니다.
+@c 간접화법에서 now는 무엇으로 바뀌는가? :: then | here | ago | today :: now → then
+@c 빈칸에 알맞은 말은? He asked me ___ I liked music. (Do you like music?) :: if | that | what | to :: 의문사가 없는 의문문은 if나 whether입니다.
+@c 빈칸에 알맞은 말은? Mom told me ___ my room. ("Clean your room.") :: to clean | clean | cleaning | that clean :: 명령문은 to부정사로 전달합니다.
+@c 빈칸에 알맞은 말은? The history teacher said that World War I ___ in 1914. :: began | had begun | begins | has begun :: 역사적 사실은 항상 과거형입니다.
+@c 간접화법으로 바르게 바꾼 것은? He said, "I am hungry." :: He said that he was hungry. | He said that I am hungry. | He said that I was hungry. | He told that he was hungry. :: I → he, am → was
+=2
+@c 간접화법으로 바르게 바꾼 것은? She said to me, "I met your brother yesterday." :: She told me that she had met my brother the day before. | She told me that I had met your brother the day before. | She said me that she met my brother yesterday. | She told me that she has met my brother the next day. :: 과거 → 과거완료, your → my, yesterday → the day before
+@c 간접화법으로 바르게 바꾼 것은? He said to me, "Where do you live?" :: He asked me where I lived. | He asked me where did I live. | He told me where do you live. | He asked me that where I lived. :: ask + 사람 + 의문사 + 주어 + 동사
+@c 간접화법으로 바르게 바꾼 것은? The doctor said to me, "Don't smoke." :: The doctor told me not to smoke. | The doctor told me to not smoking. | The doctor told me don't smoke. | The doctor said me not to smoke. :: 부정 명령문 → not to
+@c 어법상 틀린 문장은? :: He said me that he was sick. | He said that he was sick. | He told me that he was sick. | He said to me that he was sick. :: say 뒤에는 사람을 바로 쓸 수 없습니다.
+@c 어법상 바른 문장은? :: Galileo proved that the earth moves around the sun. | Galileo proved that the earth will move around the sun yesterday. | Galileo proved that the earth moving around the sun. | Galileo proves that the earth had moved around the sun. :: 진리는 현재형으로 씁니다.
+@c 직접화법으로 바르게 바꾼 것은? She asked me if I was busy then. :: She said to me, "Are you busy now?" | She said to me, "Am I busy then?" | She said to me, "Were you busy now?" | She said to me, "If you are busy now?" :: I → you, was → are, then → now
+@c 주절을 과거로 바꿀 때 빈칸에 알맞은 말은? I believe that he told the truth. → I believed that he ___ the truth. :: had told | told to | tells | has told :: 과거보다 앞선 일이므로 과거완료입니다.
+@c 간접화법으로 바르게 바꾼 것은? Tom said, "Did you finish your work?" to me. :: Tom asked me if I had finished my work. | Tom asked me if I finish my work. | Tom asked me did I finish my work. | Tom asked me that I had finished my work. :: 의문사가 없으므로 if, 과거 → 과거완료
+@c 밑줄 친 부분을 바르게 고친 것은? He asked me what [did I want]. :: I wanted | I want did | do I want | 고칠 필요 없음 :: 의문사 + 주어 + 동사
+@c 어법상 틀린 부분은? My teacher told us (A)[that honesty is] the best policy. She asked (B)[who had broken] the vase. She told me (C)[don't be] afraid, so I said that I (D)[had done] it. :: (C) | (A) | (B) | (D) :: 부정 명령문의 전달은 not to be입니다.
+=3
+@w 괄호 안의 동사를 알맞게 쓰세요. The ancient Greeks already knew that the earth (be) round. :: is :: 변하지 않는 진리는 현재형
+@w 간접화법으로 바꿔 완성하세요. He said, "I will come back." = He said that he ___ back. :: would come :: will → would
+@w 간접화법으로 바꿔 완성하세요. She said to him, "Please wait here." = She asked him ___ there. :: to wait :: 부탁의 명령문 → ask + 사람 + to부정사
+@w 간접화법으로 바꿔 완성하세요. He said to me, "Can you swim?" = He asked me if ___. :: I could swim :: can → could
+@w 간접화법으로 바꿔 완성하세요. I said to her, "What is your name?" = I asked her what ___. :: her name was :: 의문사 + 주어 + 동사, is → was
+@w 틀린 부분을 고쳐 다시 쓰세요. I thought that he will win. :: I thought that he would win. :: 주절이 과거이므로 would
+@o 그녀는 내게 내가 어디 가는지 물었다. :: She asked me where I was going. :: 의문사 + 주어 + 동사
+@o 선생님은 우리에게 늦지 말라고 말씀하셨다. :: The teacher told us not to be late. :: tell + 사람 + not to
+@o 그는 전에 그 영화를 본 적이 있다고 말했다. :: He said that he had seen the movie before. :: 과거보다 앞선 경험은 과거완료
+@o 엄마는 내게 숙제를 다 했는지 물으셨다. :: Mom asked me if I had finished my homework. :: ask + 사람 + if + 주어 + 동사

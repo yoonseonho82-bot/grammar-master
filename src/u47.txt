@@ -1,0 +1,62 @@
+#U 47|복합관계사|5
+#G whoever, whatever, however 등을 명사절과 부사절로 구별해 쓸 수 있다.
+## 관계사 + ever
+|복합관계대명사|명사절 '~하는 …라면 (모두)'|부사절 '…하더라도'|
+|whoever|~하는 사람은 누구나|누가 ~하더라도|
+|whomever|~하는 사람은 누구든지(목적격)|누구를 ~하더라도|
+|whatever|~하는 것은 무엇이든|무엇을 ~하더라도|
+|whichever|~하는 것은 어느 것이든|어느 것을 ~하더라도|
+* Whoever comes first can choose. = 먼저 오는 사람은 누구나 고를 수 있다. (= Anyone who comes first, 주어인 명사절)
+* Whoever comes, don't open the door. = 누가 오더라도 문을 열지 마라. (= No matter who comes, 부사절)
+|복합관계부사|뜻|= no matter ~|
+|whenever|~할 때마다 / 언제 ~하더라도|no matter when|
+|wherever|~하는 곳은 어디든 / 어디서 ~하더라도|no matter where|
+|however|아무리 ~하더라도 / 어떻게 ~하더라도|no matter how|
+## 명사절인가 부사절인가
+- 문장의 **주어·목적어 자리**에 있으면 명사절
+- 쉼표로 떨어져 있고 **빼도 문장이 되면** 부사절
+* You can eat whatever you like. = 좋아하는 것은 무엇이든 먹어도 된다. (= anything that, 목적어)
+* Whatever you say, I won't believe you. = 네가 무슨 말을 해도 나는 너를 믿지 않을 것이다.
+## however의 어순
+**however + 형용사/부사 + 주어 + 동사**
+* However hard it is, I will finish it. = 아무리 어려워도 나는 끝낼 것이다. (However it is hard는 틀림)
+## 뒤 문장의 완전함
+복합관계대명사(whoever, whatever) 뒤는 **불완전**, 복합관계부사(whenever, however) 뒤는 **완전**합니다.
+## whoever와 whomever
+격은 **절 안에서의 역할**로 정합니다. 앞의 전치사에 속지 마세요.
+* Give it to whoever needs it. = 필요한 사람 누구에게나 주어라. (needs의 주어이므로 주격)
+! '그러나'라는 부사 however와 구별하세요. However, I disagree.
+~ 주어·목적어 자리면 '누구든·무엇이든', 부사절이면 no matter ~.
+=1
+@c 빈칸에 알맞은 말은? ___ comes first will get a gift. :: Whoever | Whenever | However | Wherever :: '먼저 오는 사람은 누구나'이며 comes의 주어입니다.
+@c 빈칸에 알맞은 말은? You can order ___ you want. '무엇이든' :: whatever | whoever | whenever it | however :: want의 목적어가 되는 whatever입니다.
+@c 빈칸에 알맞은 말은? Call me ___ you need help. '필요할 때마다, 언제든지' :: whenever | whatever | whoever | whichever :: 시간의 복합관계부사입니다.
+@c 빈칸에 알맞은 말은? I will follow you ___ you go. '어디를 가든' :: wherever | whatever | whoever | however far do :: 장소의 복합관계부사입니다.
+@c 빈칸에 알맞은 말은? ___ hard I try, I can't do it. '아무리 열심히' :: However | Whatever | Whenever | Whoever :: however + 부사 + 주어 + 동사
+@c whoever와 바꿔 쓸 수 있는 말은? [Whoever] says so is a liar. :: Anyone who | Anything that | No matter what | At any time when :: 명사절의 whoever = anyone who
+@c whatever와 바꿔 쓸 수 있는 말은? [Whatever] happens, stay calm. :: No matter what | Anyone who | No matter how | At any place where :: 부사절의 whatever = no matter what
+@c 어순이 바른 것은? :: however tired you are | however you are tired | how ever are you tired | however tired are you :: however + 형용사 + 주어 + 동사
+@c no matter where와 뜻이 같은 것은? :: wherever | whenever | whichever | whoever :: wherever = no matter where
+@c 빈칸에 알맞은 말은? Take ___ book you like. '둘 중 어느 것이든' :: whichever | whoever | whenever | however :: 정해진 것 중 고를 때는 whichever입니다.
+=2
+@c 밑줄 친 부분의 쓰임이 나머지와 다른 것은? :: [Whatever] you do, do your best. | I will buy [whatever] you want. | [Whatever] he says is true. | Eat [whatever] you like. :: 양보의 부사절입니다. 나머지는 명사절입니다.
+@c 어법상 틀린 문장은? :: However you are rich, you can't buy love. | However rich you are, you can't buy love. | No matter how rich you are, you can't buy love. | Even if you are rich, you can't buy love. :: However rich you are의 순서가 맞습니다.
+@c 빈칸에 알맞은 말은? Give this ticket to ___ wants it. :: whoever | whomever | whatever | whom :: wants의 주어 역할이므로 주격입니다.
+@c 두 문장의 뜻이 같은 것은? :: Whenever I see him, he is smiling. = Every time I see him, he is smiling. | Whenever I see him, he is smiling. = Because I see him, he is smiling. | Whenever I see him, he is smiling. = Though I see him, he is smiling. | Whenever I see him, he is smiling. = Wherever I see him, he is smiling. :: whenever = every time '~할 때마다'
+@c 문장의 뜻이 바른 것은? However cold it is, she goes swimming. :: 아무리 추워도 그녀는 수영하러 간다. | 추울 때마다 그녀는 수영하러 간다. | 그러나 추워서 그녀는 수영하러 간다. | 추우면 그녀는 수영하러 가지 않는다. :: 양보의 however입니다.
+@c 밑줄 친 However의 쓰임이 나머지와 다른 것은? :: [However], I don't agree with you. | [However] fast he runs, he can't win. | [However] busy you are, call me. | [However] small it is, I like it. :: '그러나'라는 연결 부사입니다. 나머지는 '아무리 ~해도'입니다.
+@c 빈칸에 차례로 알맞은 말은? ___ breaks the rule must leave. ___ you break the rule, you must pay. :: Whoever - Whenever | Whenever - Whoever | Whatever - Whoever | Whoever - Whatever :: 앞은 주어 역할, 뒤는 완전한 문장이 이어지는 부사입니다.
+@c 어법상 바른 문장은? :: Whichever you choose, you won't regret it. | Whichever you choose it, you won't regret it. | However you choose one it, you won't regret. | Whoever you choose it, you won't regret it. :: choose의 목적어 역할을 whichever가 합니다.
+@c 밑줄 친 부분을 바르게 고친 것은? [Who] wants to join us is welcome. :: Whoever | Whomever | Whatever | 고칠 필요 없음 :: '원하는 사람은 누구나'이므로 Whoever입니다.
+@c 어법상 틀린 부분은? (A)[Wherever] he goes, he makes friends. (B)[Whoever] meets him likes him. (C)[However] is he busy, he listens to others and does (D)[whatever] he can to help. :: (C) | (A) | (B) | (D) :: However busy he is의 순서가 맞습니다.
+=3
+@w 한 단어로 바꿔 쓰세요. [Anyone who] knows the answer can speak. = ___ knows the answer can speak. :: Whoever :: anyone who = whoever
+@w 한 단어로 바꿔 쓰세요. [No matter where] you are, I'll find you. = ___ you are, I'll find you. :: Wherever :: no matter where = wherever
+@w 한 단어로 바꿔 쓰세요. I'll give you [anything that] you need. = I'll give you ___ you need. :: whatever :: anything that = whatever
+@w No matter를 사용해 완성하세요. However late it is, call me. = ___ late it is, call me. :: No matter how :: however = no matter how
+@w 틀린 부분을 고쳐 다시 쓰세요. However it is difficult, I will solve it. :: However difficult it is, I will solve it. :: however + 형용사 + 주어 + 동사
+@w 밑줄 친 부분을 한 단어로 바꿔 쓰세요. You may invite [anyone who] wants to come. = You may invite ___ wants to come. :: whoever :: wants의 주어 역할이므로 주격
+@o 네가 어디에 있든 나는 너를 생각할 것이다. :: Wherever you are, I will think of you. / I will think of you wherever you are. :: 양보의 부사절
+@o 규칙을 어기는 사람은 누구든지 벌을 받을 것이다. :: Whoever breaks the rules will be punished. :: 주어로 쓰인 명사절
+@o 아무리 바쁘더라도 아침을 거르지 마라. :: However busy you are, don't skip breakfast. / Don't skip breakfast however busy you are. :: however + 형용사 + 주어 + 동사
+@o 네가 무엇을 결정하든 나는 너를 지지할 것이다. :: Whatever you decide, I will support you. / I will support you whatever you decide. :: 양보의 부사절

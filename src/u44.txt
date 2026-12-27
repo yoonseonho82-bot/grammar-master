@@ -1,0 +1,62 @@
+#U 44|관계대명사 ② what, that, 계속적 용법|5
+#G what과 that을 구별하고 쉼표가 있는 관계대명사를 이해한다.
+## what = the thing(s) which
+**what**은 선행사를 품고 있어 앞에 명사가 **없습니다**. '~하는 것'으로 해석하고 명사절을 이끕니다.
+* What he said is true. = 그가 말한 것은 사실이다. (주어)
+* I believe what you said. = 나는 네가 말한 것을 믿는다. (목적어)
+* This is what I want. = 이것이 내가 원하는 것이다. (보어)
+## what, that, which 구별
+|단어|앞에 선행사|뒤 문장|
+|관계대명사 what|없음|불완전|
+|관계대명사 that, which|있음|불완전|
+|접속사 that|없음(또는 동격 명사)|완전|
+'불완전'하다는 것은 주어나 목적어가 하나 빠졌다는 뜻입니다.
+* I know what he bought. = 그가 산 것을 안다. (bought의 목적어가 없음 → 불완전)
+* I know that he bought a car. = 그가 차를 샀다는 것을 안다. (완전)
+## that을 주로 쓰는 경우
+- 선행사에 the only, the very, the same, 최상급, 서수가 있을 때
+- 선행사가 all, everything, nothing, something 등일 때
+- 선행사가 '사람 + 동물·사물'일 때
+* This is the only book that I have. = 이것은 내가 가진 유일한 책이다.
+## 계속적 용법: 쉼표 + 관계대명사
+|용법|의미|예문|
+|한정적|선행사를 꾸밈|He has two sons who are doctors. (아들이 더 있을 수 있음)|
+|계속적|덧붙여 설명|He has two sons, who are doctors. (아들이 딱 둘)|
+- 계속적 용법에는 **that과 what을 쓸 수 없고**, 생략도 할 수 없습니다.
+- which는 **앞 문장 전체**를 받을 수도 있습니다.
+* He passed the test, which surprised us. = 그가 시험에 합격했는데, 그것이 우리를 놀라게 했다.
+! 수능 공식: 앞에 명사가 없고 뒤가 불완전하면 **what**, 뒤가 완전하면 **that**.
+~ 선행사가 없으면 what, 쉼표 뒤에는 that 금지.
+=1
+@c 빈칸에 알맞은 말은? ___ I need is your help. :: What | That | Which | Who :: 선행사가 없고 need의 목적어가 없으므로 What입니다.
+@c 빈칸에 알맞은 말은? Tell me ___ you want. :: what | that | which thing it | whose :: 선행사 없이 '네가 원하는 것'입니다.
+@c 빈칸에 알맞은 말은? My aunt, ___ lives in Busan, visited us. :: who | that | what | which :: 쉼표 뒤에는 that을 쓰지 않으며 선행사가 사람이므로 who입니다.
+@c what과 바꿔 쓸 수 있는 말은? :: the thing which | which the thing | the thing what | that thing who :: what = the thing(s) which
+@c 다음 문장의 뜻은? This is what he made. :: 이것은 그가 만든 것이다. | 이것은 그가 무엇을 만드는지이다. | 그는 이것을 만들지 않았다. | 이것이 그를 만들었다. :: what = ~하는 것
+@c 계속적 용법으로 쓸 수 없는 관계대명사는? :: that | who | which | whose :: 쉼표 뒤에는 that을 쓸 수 없습니다.
+@c 빈칸에 알맞은 말은? This is the only key ___ opens the door. :: that | what | who | whose :: 선행사에 the only가 있으면 주로 that을 씁니다.
+@c 빈칸에 알맞은 말은? I like the shoes ___ you bought. :: that | what | whose | who :: 선행사 the shoes가 있으므로 what을 쓸 수 없습니다.
+@c 빈칸에 알맞은 말은? I think ___ she is honest. :: that | what | which | whose :: 뒤가 완전한 문장이므로 접속사 that입니다.
+@c 빈칸에 알맞은 말은? He gave me a watch, ___ was too big for me. :: which | that | what | who :: 계속적 용법이고 선행사가 사물이므로 which입니다.
+=2
+@c 어법상 틀린 문장은? :: The thing what he said was a lie. | What he said was a lie. | The thing which he said was a lie. | The thing he said was a lie. :: 선행사 The thing이 있으므로 what을 쓸 수 없습니다.
+@c 밑줄 친 what의 쓰임이 나머지와 다른 것은? :: I wonder [what] his name is. | [What] I like is music. | This is [what] I bought. | I can't believe [what] I saw. :: '무엇인지'라는 의문사입니다. 나머지는 '~하는 것'이라는 관계대명사입니다.
+@c 밑줄 친 which가 가리키는 것은? She said nothing, [which] made him angry. :: 그녀가 아무 말도 하지 않은 것 | 그녀 | 그 남자 | 화 :: 앞 문장 전체를 받는 계속적 용법입니다.
+@c 문장의 뜻이 바른 것은? I have two brothers, who live in Seoul. :: 나는 형제가 둘뿐이며, 둘 다 서울에 산다. | 서울에 사는 형제가 둘이고 다른 형제가 더 있다. | 내 형제 중 한 명만 서울에 산다. | 두 형제 모두 서울에 살지 않는다. :: 계속적 용법은 형제가 두 명임을 말하고 덧붙여 설명합니다.
+@c 빈칸에 차례로 알맞은 말은? ___ matters most is health. Everything ___ you do should be safe. :: What - that | That - what | Which - what | What - what :: 선행사가 없으면 what, everything이 있으면 that입니다.
+@c 어법상 바른 문장은? :: Mr. Kim, who teaches us math, is funny. | Mr. Kim, that teaches us math, is funny. | Mr. Kim, what teaches us math, is funny. | Mr. Kim, teaches us math, is funny. :: 계속적 용법의 주격 관계대명사 who입니다.
+@c 밑줄 친 that의 쓰임이 나머지와 다른 것은? :: It is true [that] he left. | He is the only person [that] knows it. | All [that] glitters is not gold. | This is the best movie [that] I've ever seen. :: 뒤가 완전한 문장인 접속사입니다. 나머지는 관계대명사입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? I was late again, [that] made my teacher angry. :: which | what | who | 고칠 필요 없음 :: 앞 문장 전체를 받는 계속적 용법의 which입니다.
+@c 빈칸에 what이 들어갈 수 없는 것은? :: This is the song ___ she wrote. | ___ she wrote was a song. | I love ___ she wrote. | That is not ___ she wrote. :: 선행사 the song이 있으므로 that이나 which를 씁니다.
+@c 어법상 틀린 부분은? I found (A)[what] I was looking for. It was a letter (B)[that] my father wrote. He wrote (C)[that] he was proud of me, (D)[what] made me cry. :: (D) | (A) | (B) | (C) :: 앞 문장 전체를 받으므로 which입니다.
+=3
+@w 빈칸에 알맞은 한 단어를 쓰세요. The thing that I want is sleep. = ___ I want is sleep. :: What :: the thing that = what
+@w 빈칸에 알맞은 관계대명사를 쓰세요. My phone, ___ I bought last week, is broken. :: which :: 계속적 용법, 사물 선행사
+@w that 또는 what을 쓰세요. I hope ___ you will be happy. :: that :: 뒤가 완전한 문장
+@w that 또는 what을 쓰세요. Don't put off ___ you can do today. :: what :: do의 목적어가 없고 선행사도 없습니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. That he bought yesterday was a camera. :: What he bought yesterday was a camera. :: bought의 목적어가 빠진 불완전한 절
+@w 틀린 부분을 고쳐 다시 쓰세요. She has a son, that is a doctor. :: She has a son, who is a doctor. :: 쉼표 뒤에는 that을 쓰지 않습니다.
+@o 네가 본 것을 나에게 말해 줘. :: Tell me what you saw. :: what = ~하는 것
+@o 중요한 것은 네가 최선을 다했다는 것이다. :: What is important is that you did your best. / That you did your best is what is important. :: 주어 what절, 보어 that절
+@o 이것은 내가 읽은 것 중 가장 재미있는 책이다. :: This is the most interesting book that I have ever read. :: 최상급 선행사 + that
+@o 그녀는 나를 도와주었는데, 그것은 매우 친절한 일이었다. :: She helped me, which was very kind. :: 앞 문장 전체를 받는 which

@@ -1,0 +1,60 @@
+#U 45|전치사 + 관계대명사|5
+#G 전치사가 있는 관계대명사절을 두 가지 순서로 쓸 수 있다.
+## 전치사는 어디에 둘까?
+관계대명사가 전치사의 목적어일 때 전치사는 **끝에 남기거나 관계대명사 앞으로** 옮길 수 있습니다.
+* This is the house. + I live in the house. = 이것은 그 집이다. + 나는 그 집에 산다.
+* This is the house which I live in. = 이것은 내가 사는 집이다. (전치사가 끝에)
+* This is the house in which I live. = 이것은 내가 사는 집이다. (전치사가 앞으로, 격식체)
+## 전치사가 앞에 오면 생기는 제한
+|규칙|틀린 예|바른 예|
+|that을 쓸 수 없음|the house **in that** I live|the house in which I live|
+|who 대신 whom|the man **to who** I spoke|the man to whom I spoke|
+|생략할 수 없음|the house **in** I live|the house in which I live / the house I live in|
+## 뒤 문장의 완전함
+|형태|뒤 문장|예|
+|관계대명사만|불완전|the city **which** I visited (목적어 없음)|
+|전치사 + 관계대명사|**완전**|the city **in which** I was born|
+수능에서는 which와 in which를 고르는 문제가 자주 나옵니다. 뒤 문장이 완전하면 **전치사 + which**입니다.
+## 어떤 전치사를 쓸까?
+선행사를 뒤 문장에 넣어 보면 됩니다.
+- the pen / I write **with** the pen → the pen with which I write
+- the topic / we talked **about** the topic → the topic about which we talked
+- the speed / it moves **at** the speed → the speed at which it moves
+## 수량 표현 + of + which/whom
+'그중 몇몇은' 하고 덧붙일 때 씁니다. 접속사 없이 두 문장이 연결됩니다.
+* He has many friends, some of whom live abroad. = 그는 친구가 많은데, 그중 몇 명은 외국에 산다. (some of them은 접속사가 없어 틀림)
+! look for, take care of, listen to 같은 동사구는 전치사를 빠뜨리기 쉽습니다. the music which I listened **to**
+~ 뒤가 완전하면 전치사 + which, 전치사 뒤에는 that·who 금지.
+=1
+@c 빈칸에 알맞은 말은? This is the chair ___ which I sat. :: on | at of | to | with by :: sit on the chair이므로 on입니다.
+@c 빈칸에 알맞은 말은? The girl with ___ I danced is Sora. :: whom | who | that | which :: 전치사 뒤, 선행사가 사람이므로 whom입니다.
+@c 빈칸에 알맞은 말은? This is the house in ___ he was born. :: which | that | what | where :: 전치사 뒤에는 that을 쓸 수 없습니다.
+@c 빈칸에 알맞은 말은? The music which we listened ___ was beautiful. :: to | at | for | with :: listen to의 to가 끝에 남습니다.
+@c 전치사 바로 뒤에 쓸 수 없는 관계대명사는? :: that | which | whom | whose :: in that, to that 형태의 관계대명사절은 쓰지 않습니다.
+@c 두 문장을 바르게 연결한 것은? He is the man. I spoke to him. :: He is the man to whom I spoke. | He is the man to who I spoke. | He is the man to that I spoke. | He is the man whom I spoke to him. :: 전치사 + whom
+@c 빈칸에 알맞은 말은? The pen with ___ she writes is old. :: which | whom | that | what :: 선행사가 사물이므로 which입니다.
+@c 다음과 뜻이 같은 것은? the bed in which I sleep :: the bed which I sleep in | the bed which I sleep | the bed in that I sleep | the bed in I sleep :: 전치사를 끝에 남긴 형태입니다.
+@c 빈칸에 알맞은 말은? This is the topic ___ which we talked. :: about | of to | on at | for with :: talk about the topic
+@c 빈칸에 알맞은 말은? I have ten cousins, all of ___ are girls. :: whom | them | who | which :: 접속사가 없으므로 them이 아니라 whom입니다.
+=2
+@c 어법상 틀린 문장은? :: The town in that I live is quiet. | The town in which I live is quiet. | The town which I live in is quiet. | The town I live in is quiet. :: 전치사 뒤에는 that을 쓸 수 없습니다.
+@c 빈칸에 알맞은 말은? The hotel ___ we stayed was near the sea. :: in which | which | that | what :: 뒤가 완전한 문장이므로 전치사가 필요합니다.
+@c 빈칸에 알맞은 말은? The hotel ___ we chose was near the sea. :: which | in which | at which | what :: chose의 목적어가 없는 불완전한 문장입니다.
+@c 어법상 틀린 문장은? :: She bought five books, two of them were novels. | She bought five books, two of which were novels. | She bought five books, and two of them were novels. | She bought five books. Two of them were novels. :: 접속사 없이 연결하려면 which가 필요합니다.
+@c 밑줄 친 관계대명사를 생략할 수 없는 것은? :: the friend with [whom] I live | the friend [whom] I live with | the friend [whom] I met | the friend [that] I like :: 전치사 바로 뒤의 관계대명사는 생략할 수 없습니다.
+@c 어법상 바른 문장은? :: The dog I took care of was cute. | The dog I took care was cute. | The dog of that I took care was cute. | The dog which I took care of it was cute. :: 목적격 관계대명사가 생략되고 of가 남습니다.
+@c 빈칸에 차례로 알맞은 말은? The ladder ___ which he climbed was old. The speed ___ which he climbed was amazing. :: on - at | at - on | with - to | to - with :: climb on the ladder, at the speed입니다.
+@c 두 문장을 바르게 연결한 것은? The people were kind. I worked with them. :: The people with whom I worked were kind. | The people whom I worked were kind. | The people with who I worked were kind. | The people whom I worked with them were kind. :: with + whom
+@c 밑줄 친 부분을 바르게 고친 것은? This is the reason [which] he left early. :: for which | of which | that which | 고칠 필요 없음 :: 뒤가 완전하고 leave for the reason의 관계이므로 for which입니다.
+@c 어법상 틀린 부분은? The school (A)[to which] I go has a garden (B)[in which] students grow vegetables. The teacher (C)[who runs] it has many books, some of (D)[them] are about plants. :: (D) | (A) | (B) | (C) :: 두 문장을 연결할 접속사가 없으므로 which입니다.
+=3
+@w 빈칸에 알맞은 관계대명사를 쓰세요. The bus for ___ I waited came late. :: which :: 전치사 for 뒤, 선행사가 사물
+@w 빈칸에 알맞은 전치사를 쓰세요. The company ___ which she works is big. '그녀가 일하는 회사' :: for / in / at :: work for the company
+@w 전치사 + which를 사용해 바꿔 쓰세요. the knife which I cut the bread with = the knife ___ I cut the bread :: with which :: 전치사를 앞으로 옮깁니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The man to who I talked is a lawyer. :: The man to whom I talked is a lawyer. / The man who I talked to is a lawyer. / The man whom I talked to is a lawyer. / The man I talked to is a lawyer. :: 전치사 뒤에는 whom
+@w 틀린 부분을 고쳐 다시 쓰세요. This is the key for that I was looking. :: This is the key for which I was looking. / This is the key that I was looking for. / This is the key I was looking for. / This is the key which I was looking for. :: 전치사 뒤에는 that을 쓰지 않습니다.
+@w 빈칸에 알맞은 관계대명사를 쓰세요. There were 30 students, most of ___ were boys. :: whom :: 사람 + 수량 표현 of whom
+@o 이것은 내가 태어난 병원이다. :: This is the hospital in which I was born. / This is the hospital which I was born in. :: 전치사 + which
+@o 내가 함께 여행한 친구는 요리를 잘한다. :: The friend with whom I traveled cooks well. / The friend whom I traveled with cooks well. :: 전치사 + whom
+@o 그가 말하고 있는 영화는 재미있다. :: The movie which he is talking about is fun. / The movie about which he is talking is fun. :: talk about
+@o 그는 차가 세 대 있는데, 그중 하나는 전기차이다. :: He has three cars, one of which is electric. :: 수량 표현 + of which

@@ -1,0 +1,64 @@
+#U 16|의문사 의문문|2
+#G 누가·언제·어디서·무엇을·어떻게·왜를 물을 수 있다.
+## 의문사의 종류
+|의문사|뜻|대답에 나올 내용|
+|who / whose / whom|누가 / 누구의 / 누구를|사람|
+|what|무엇|사물, 직업, 행동|
+|which|어느 것|정해진 것 중 하나|
+|when / where|언제 / 어디서|시간 / 장소|
+|why|왜|이유 (Because ~)|
+|how|어떻게, 어떤|방법, 상태|
+## 어순: 의문사를 맨 앞에
+나머지는 앞에서 배운 의문문과 같습니다.
+|동사|어순|예문|
+|be동사|의문사 + be + 주어?|Where is my phone?|
+|일반동사|의문사 + do/does/did + 주어 + 동사원형?|When did you get up?|
+|조동사|의문사 + 조동사 + 주어 + 동사원형?|What can I do?|
+## 의문사가 주어일 때
+'누가', '무엇이'처럼 의문사 자신이 주어이면 do를 쓰지 않고 **바로 동사**가 옵니다. 현재형에서는 보통 3인칭 단수로 취급합니다.
+* Who lives here? = 누가 여기에 사니?
+* What happened? = 무슨 일이 일어났니?
+## 의문사 + 명사, how + 형용사·부사
+* What color do you like? = 무슨 색을 좋아하니?
+* Whose bag is this? = 이것은 누구의 가방이니?
+|표현|묻는 것|표현|묻는 것|
+|how old|나이|how far|거리|
+|how tall|키, 높이|how long|길이, 기간|
+|how much|양, 가격|how many + 복수명사|개수|
+|how often|횟수|how come + 주어 + 동사|왜(어째서)|
+! 의문사로 시작한 질문에는 Yes / No로 답하지 않습니다.
+! how come 뒤는 의문문 순서가 아니라 '주어 + 동사' 순서입니다. How come you are late?
+~ 의문사 + do/be/조동사 + 주어 + 동사. 의문사가 주어면 바로 동사.
+=1
+@c 빈칸에 알맞은 말은? ___ is your name? :: What | Who | Where | When :: 이름은 What으로 묻습니다.
+@c 빈칸에 알맞은 말은? A: ___ do you live? B: I live in Incheon. :: Where | When | Who | Why :: 장소를 답했으므로 Where입니다.
+@c 빈칸에 알맞은 말은? A: ___ is that girl? B: She's my cousin. :: Who | What time | Where | When :: 사람이 누구인지 물으므로 Who입니다.
+@c 빈칸에 알맞은 말은? A: ___ is your birthday? B: It's May 5th. :: When | Where | Who | Why :: 날짜를 답했으므로 When입니다.
+@c 빈칸에 알맞은 말은? A: ___ are you sad? B: Because I lost my dog. :: Why | How old | What | Who :: Because로 답했으므로 Why입니다.
+@c 빈칸에 알맞은 말은? A: ___ do you go to school? B: By bike. :: How | What | When | Who :: 방법(교통수단)을 물으므로 How입니다.
+@c 빈칸에 알맞은 말은? How ___ books do you have? :: many | much | long | often :: 셀 수 있는 복수명사 books이므로 many입니다.
+@c 빈칸에 알맞은 말은? How ___ is this shirt? - It's 20 dollars. :: much | many | long | far :: 가격은 How much로 묻습니다.
+@c 빈칸에 알맞은 말은? What ___ you do yesterday? :: did | do | were | does :: yesterday가 있고 일반동사 do가 있으므로 did입니다.
+@c 빈칸에 알맞은 말은? A: ___ umbrella is this? B: It's Mina's. :: Whose | Who | Whom | Which :: '누구의'는 Whose입니다.
+=2
+@c 어법상 바른 문장은? :: Where does she work? | Where does she works? | Where she works? | Where is she work? :: 의문사 + does + 주어 + 동사원형
+@c 어법상 틀린 문장은? :: Who did break the window? (강조 없이 묻는 경우) | What are you doing? | Why did he leave? | How is the weather? :: 의문사가 주어이면 do를 쓰지 않고 Who broke the window?라고 합니다.
+@c 대화가 어색한 것은? :: A: When did you meet him? B: At the station. | A: How often do you exercise? B: Twice a week. | A: Who made this? B: My dad did. | A: Which do you want, tea or milk? B: Milk, please. :: When은 시간을 묻는데 장소로 답했습니다.
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? :: How ___ apples do you want? | How ___ water do you drink? | How ___ money do you need? | How ___ is it? - Ten dollars. :: apples는 셀 수 있으므로 many, 나머지는 much입니다.
+@c 질문에 알맞은 것은? A: ___ B: It takes thirty minutes. :: How long does it take? | How far is it? | What time is it? | How often do you go? :: 걸리는 시간은 How long으로 묻습니다.
+@c 질문에 알맞은 것은? A: ___ B: She is a dentist. :: What does your mother do? | How is your mother? | Where is your mother? | What is your mother doing? :: What does ~ do?는 직업을 묻는 표현입니다.
+@c 빈칸에 알맞은 말은? ___ do you like better, summer or winter? :: Which | Who | How | Why :: 정해진 것 중에서 고르게 할 때는 Which를 씁니다.
+@c 의문사가 주어로 쓰인 것은? :: Who wants ice cream? | Who do you like? | What did you buy? | What is he reading? :: '누가' 원하는지 묻고 있으므로 Who가 주어입니다.
+@c 어법상 바른 문장은? :: How come you didn't call me? | How come didn't you call me? | How come did you not call me? | How come not you called me? :: How come 뒤는 '주어 + 동사' 순서입니다.
+@c 밑줄 친 부분을 묻는 질문으로 알맞은 것은? He goes to the gym [three times a week]. :: How often does he go to the gym? | How long does he go to the gym? | How many does he go to the gym? | When does he go to the gym? :: 횟수는 How often으로 묻습니다.
+=3
+@w 빈칸에 알맞은 두 단어를 쓰세요. A: ___ is your brother? B: He's 12 years old. :: How old :: 나이는 How old로 묻습니다.
+@w 빈칸에 알맞은 두 단어를 쓰세요. A: ___ is the bridge? B: It's 200 meters long. :: How long :: 길이는 How long으로 묻습니다.
+@w 밑줄 친 부분을 묻는 의문문을 쓰세요. She lives [in London]. :: Where does she live? :: 장소는 Where
+@w 밑줄 친 부분을 묻는 의문문을 쓰세요. [Tom] won the prize. :: Who won the prize? :: 의문사가 주어이므로 did를 쓰지 않습니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. What time you get up? :: What time do you get up? / What time did you get up? :: 일반동사 의문문에는 do가 필요합니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. How many money do you have? :: How much money do you have? :: money는 셀 수 없으므로 much입니다.
+@o 너는 왜 어제 학교에 늦었니? :: Why were you late for school yesterday? :: 의문사 + be동사 + 주어
+@o 너의 형은 어떤 음악을 좋아하니? :: What kind of music does your brother like? :: what kind of + 명사
+@o 누가 이 케이크를 만들었니? :: Who made this cake? :: 의문사 주어 + 동사
+@o 여기서 공항까지 얼마나 머니? :: How far is it from here to the airport? / How far is it to the airport from here? :: 거리는 How far, 주어는 비인칭 it

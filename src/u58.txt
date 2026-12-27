@@ -1,0 +1,62 @@
+#U 58|수능 어법 ⑥ 본동사와 준동사|6
+#G 문장의 진짜 동사를 찾아 동사 자리와 준동사 자리를 구별할 수 있다.
+## 수능 어법의 1순위
+밑줄 친 동사를 보면 가장 먼저 물어보세요. **"여기가 진짜 동사 자리인가?"**
+|자리|형태|
+|진짜 동사(본동사) 자리|시제·수가 있는 동사 (is, went, has done)|
+|준동사 자리|to부정사, -ing, p.p.|
+## 동사 개수 공식
+**진짜 동사의 수 = 접속사(관계사·의문사 포함)의 수 + 1**
+* The man standing at the door is my uncle. = 문에 서 있는 남자는 내 삼촌이다. (접속사 0개 → 동사 1개: is. standing은 준동사)
+* I know the man who is standing at the door. = 나는 문에 서 있는 남자를 안다. (접속사 1개 → 동사 2개: know, is)
+생략된 접속사도 셉니다. I think (that) he is right.
+## 풀이 순서
+|순서|할 일|
+|1|접속사·관계사를 센다|
+|2|이미 있는 진짜 동사를 센다|
+|3|모자라면 본동사, 충분하면 준동사|
+|4|준동사라면 능동(-ing)인지 수동(p.p.)인지 판단|
+* Computers, invented in the 20th century, changed our lives. = 20세기에 발명된 컴퓨터는 우리의 삶을 바꿨다. (본동사는 changed)
+## -ed의 두 얼굴
+규칙동사는 과거형과 과거분사의 모양이 같습니다. '~했다'이면 본동사, '~된'이면 과거분사입니다.
+* The letter delivered yesterday was from Tom. = 어제 배달된 편지는 Tom이 보낸 것이었다. (delivered는 과거분사, 본동사는 was)
+## 명령문과 주어로 쓰인 준동사
+|문장|자리|
+|**Reading** books **is** fun.|주어 → 준동사|
+|**Read** the text and answer.|명령문 → 동사원형이 본동사|
+|If you want to win, **practice** hard.|주절이 명령문|
+! 쉼표만으로는 두 문장을 이을 수 없습니다. He was tired, he went home.(X)
+~ 동사 수 = 접속사 수 + 1.
+=1
+@c 다음 문장의 본동사는? The girl wearing glasses is my cousin. :: is | wearing | glasses | wearing is :: wearing glasses는 The girl을 꾸미는 준동사구입니다.
+@c 다음 문장의 본동사는? The car parked outside belongs to me. :: belongs | parked | outside | to :: parked는 '주차된'이라는 과거분사입니다.
+@c 빈칸에 알맞은 말은? The boy ___ over there is Tom. :: running | runs | ran | is running :: 본동사 is가 있으므로 준동사가 필요합니다.
+@c 빈칸에 알맞은 말은? The boy running over there ___ Tom. :: is | being | to be | been :: 본동사가 필요합니다.
+@c 접속사가 한 개인 문장에 필요한 본동사의 수는? :: 2개 | 1개 | 3개 | 0개 :: 접속사 수 + 1 = 2
+@c 빈칸에 알맞은 말은? ___ a foreign language takes time. :: Learning | Learn | Learned | Learns :: 본동사 takes의 주어 자리이므로 동명사입니다.
+@c 빈칸에 알맞은 말은? If you feel tired, ___ a break. :: take | taking | to take | taken :: 주절이 명령문이므로 동사원형입니다.
+@c 빈칸에 알맞은 말은? The picture ___ by him was sold. :: painted | painting | was painted | paints :: 본동사 was sold가 있으므로 과거분사로 꾸밉니다.
+@c 다음 중 문장이 아닌 것은? :: The man living next door. | The man lives next door. | The man living next door is kind. | Is the man living next door? :: living은 준동사이므로 본동사가 없습니다.
+@c 다음 중 준동사가 아닌 것은? :: goes | to go | going | gone :: goes는 수와 시제가 있는 본동사입니다.
+=2
+@c 어법상 틀린 문장은? :: The students waiting in line looking bored. | The students waiting in line look bored. | The students who are waiting in line look bored. | The students are waiting in line, looking bored. :: 본동사가 없으므로 look으로 고칩니다.
+@c 밑줄 친 부분이 본동사인 것은? :: The team [trained] hard for months. | The team [trained] by Mr. Kim won. | A dog [trained] well is a good friend. | The soldiers [trained] there were brave. :: '훈련했다'라는 과거 동사입니다. 나머지는 '훈련된'이라는 과거분사입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? The tower [builds] in 1889 is still popular. :: built | was built | building | 고칠 필요 없음 :: 본동사 is가 있으므로 '지어진'이라는 과거분사가 필요합니다.
+@c 밑줄 친 부분을 바르게 고친 것은? People who exercise regularly [tending] to live longer. :: tend | to tend | tended being | 고칠 필요 없음 :: 접속사(who) 1개이므로 동사 2개가 필요합니다. exercise와 tend입니다.
+@c 빈칸에 알맞은 말은? When you travel abroad, ___ sure to carry your passport. :: be | being | to be | are :: 주절에 본동사가 필요하고 주어가 없으므로 명령문의 동사원형입니다.
+@c 빈칸에 차례로 알맞은 말은? The machine ___ in this factory ___ by a robot. :: made - is controlled | is made - controlled | making - is controlled | made - controlling :: 앞은 꾸미는 과거분사, 뒤는 본동사 수동태입니다.
+@c 어법상 바른 문장은? :: He opened the window, letting the fresh air in. | He opened the window, let the fresh air in. | He opened the window, he let the fresh air in. | He opening the window, letting the fresh air in. :: 접속사가 없으므로 뒤의 동사는 분사여야 합니다.
+@c 어법상 틀린 문장은? :: What he told us being a lie. | What he told us was a lie. | He told us a lie. | It was a lie that he told us. :: 접속사(What) 1개이므로 동사 2개가 필요합니다. told와 was입니다.
+@c 다음 문장에서 접속사(생략된 것 포함)와 본동사의 수는? I believe the story you told me is true. :: 접속사 2개, 본동사 3개 | 접속사 1개, 본동사 2개 | 접속사 0개, 본동사 1개 | 접속사 2개, 본동사 2개 :: 생략된 접속사 that과 관계대명사 that, 본동사 believe, told, is입니다.
+@c 다음 글의 밑줄 친 부분 중 어법상 틀린 것은? Bees (A)[play] an important role in nature. A single bee (B)[visiting] many flowers a day helps plants (C)[produce] seeds. Scientists studying bees (D)[warning] that their number is falling. :: (D) | (A) | (B) | (C) :: 본동사가 없으므로 warn이 필요합니다.
+=3
+@w 괄호 안의 동사를 현재형 또는 준동사로 알맞게 쓰세요. The man (sit) next to me is a lawyer. :: sitting :: 본동사 is가 있음
+@w 괄호 안의 동사를 현재형 또는 준동사로 알맞게 쓰세요. The people living in this town (be) friendly. :: are :: 본동사 자리, 복수 주어
+@w 괄호 안의 동사를 알맞게 쓰세요. The language (use) most widely in the world is English. :: used :: '사용되는'이라는 과거분사
+@w 틀린 부분을 고쳐 다시 쓰세요. The woman lives upstairs is a singer. :: The woman living upstairs is a singer. / The woman who lives upstairs is a singer. / The woman that lives upstairs is a singer. :: 동사가 둘이므로 준동사로 바꾸거나 관계사를 넣습니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. To keeping a promise is important. :: To keep a promise is important. / Keeping a promise is important. :: 주어로 쓰인 to부정사는 to + 동사원형
+@w 다음 문장의 본동사를 찾아 쓰세요. The students chosen by the teacher cleaned the hall. :: cleaned :: chosen은 '선택된'이라는 과거분사
+@o 한국에서 만들어진 자동차들은 전 세계에서 팔린다. :: Cars made in Korea are sold all over the world. :: made는 과거분사, are sold가 본동사
+@o 창가에 앉아 있는 고양이는 졸려 보인다. :: The cat sitting by the window looks sleepy. :: sitting은 현재분사, looks가 본동사
+@o 네가 성공하고 싶다면 일찍 일어나라. :: If you want to succeed, get up early. / Get up early if you want to succeed. :: 주절은 명령문
+@o 그 문제를 해결하는 것은 많은 시간이 걸렸다. :: Solving the problem took a lot of time. :: 동명사 주어 + 본동사 took

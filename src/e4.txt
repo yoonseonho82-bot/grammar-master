@@ -1,0 +1,31 @@
+#E m4|모의고사 4회: 절과 가정법|5부(43~52단원) 범위의 내신형 시험입니다.|35
+@c 빈칸에 차례로 알맞은 말은? I have an aunt ___ is a pilot and a cousin ___ hobby is cooking. :: who - whose | whose - who | who - who | whom - whose :: 뒤에 동사가 오면 주격, 명사가 오면 소유격입니다. #43
+@c 밑줄 친 관계대명사를 생략할 수 있는 것은? :: The cookies [that] you baked were great. | The boy [who] won is Jiho. | A dog [which] bites is dangerous. | I like stories [that] end happily. :: 목적격 관계대명사입니다. #43
+@c 어법상 틀린 문장은? :: The teacher whom I respect him is retiring. | The teacher whom I respect is retiring. | The teacher I respect is retiring. | The teacher that I respect is retiring. :: 관계대명사가 목적어이므로 him이 필요 없습니다. #43
+@c 빈칸에 what이 들어갈 수 있는 것은? :: Show me ___ you have in your hand. | Show me the thing ___ you have. | Everything ___ he said was right. | I know ___ he is honest. :: 선행사가 없고 have의 목적어가 없습니다. #44
+@c 밑줄 친 which가 앞 문장 전체를 가리키는 것은? :: He was rude, [which] upset everyone. | I read a book, [which] was boring. | She wore a dress, [which] was red. | He has a car, [which] is old. :: 무례했다는 사실 전체가 모두를 화나게 했습니다. #44
+@c 어법상 바른 문장은? :: The girl to whom I wrote never replied. | The girl to who I wrote never replied. | The girl to that I wrote never replied. | The girl whom I wrote to her never replied. :: 전치사 + whom #45
+@c 빈칸에 알맞은 말은? He has two sons, both of ___ are soldiers. :: whom | them | who | which :: 접속사가 없으므로 관계대명사 whom입니다. #45
+@c 빈칸에 차례로 알맞은 말은? This is the beach ___ we visited, and that is the hotel ___ we stayed. :: which - where | where - which | where - where | which - which :: visited의 목적어가 없으면 which, 뒤가 완전하면 where입니다. #46
+@c 어법상 틀린 문장은? :: That is the way how he succeeded. | That is how he succeeded. | That is the way he succeeded. | That is the reason why he succeeded. :: the way와 how는 함께 쓰지 않습니다. #46
+@c 빈칸에 알맞은 말은? ___ you do, don't press this button. :: Whatever | However | Whenever | Whoever :: do의 목적어 역할을 하는 '무엇을 하더라도'입니다. #47
+@c 어법상 바른 문장은? :: However expensive it is, I will buy it. | However it is expensive, I will buy it. | However is it expensive, I will buy it. | However expensive is it, I will buy it. :: however + 형용사 + 주어 + 동사 #47
+@c 밑줄 친 that의 쓰임이 나머지와 다른 것은? :: The hope [that] she will return keeps him alive. | The song [that] she sang was moving. | The cake [that] she made is gone. | The man [that] she loves is kind. :: 뒤가 완전한 동격의 접속사입니다. #48
+@c 빈칸에 알맞은 말은? It depends on ___ you want to go or not. :: whether | if | that | what :: 전치사 뒤이고 or not이 있으므로 whether입니다. #48
+@c 어법상 바른 문장은? :: They insisted that he pay the bill. | They insisted that he paying the bill. | They insisted him to pay the bill. | They insisted that he to pay the bill. :: insist that + 주어 + (should) + 동사원형 #48
+@c 직설법으로 바르게 바꾼 것은? If I were not sick, I could go with you. :: As I am sick, I can't go with you. | As I was sick, I couldn't go with you. | As I am not sick, I can go with you. | As I am sick, I can go with you. :: 가정법 과거 → 현재, 긍정과 부정을 바꿉니다. #49
+@c 빈칸에 알맞은 말은? If she had taken a map, she ___ lost. :: would not have gotten | would not get | will not get | did not get :: 가정법 과거완료의 주절입니다. #49
+@c 빈칸에 알맞은 말은? If he had not hurt his leg last month, he ___ in the game now. :: would be playing | would have played | had played | will play :: now가 있으므로 혼합가정법입니다. #50
+@c 밑줄 친 부분과 뜻이 같은 것은? [Had it not been for] the map, we would have been lost. :: Without | With | Because of | Instead of :: If it had not been for의 도치입니다. #50
+@c 상황에 알맞은 말은? (그녀가 문을 열어 주지 않는다. 불도 꺼져 있다.) :: She must have gone out. | She should have gone out. | She can't have gone out. | She need not have gone out. :: 근거가 있는 과거의 강한 추측입니다. #51
+@c 간접화법으로 바르게 바꾼 것은? She said to me, "Did you call me last night?" :: She asked me if I had called her the night before. | She asked me if I had called me last night. | She told me that I had called her the night before. | She asked me did I call her the night before. :: if, 과거완료, 인칭과 시간을 바꿉니다. #52
+@w 관계대명사를 사용해 한 문장으로 쓰세요. The boy is my friend. His bike was stolen. :: The boy whose bike was stolen is my friend. :: His → whose #43
+@w 한 단어로 고쳐 쓰세요. Can you tell me that you want for dinner? (that → ?) :: what :: 선행사가 없고 want의 목적어가 없습니다. #44
+@w 전치사 + 관계대명사를 쓰세요. The city is Suwon. He lives in it. = The city ___ he lives is Suwon. :: in which :: live in the city #45
+@w 한 단어로 바꿔 쓰세요. [No matter when] you come, you are welcome. = ___ you come, you are welcome. :: Whenever :: no matter when = whenever #47
+@w 가정법으로 바꿔 완성하세요. I'm sorry you aren't here. = I wish you ___ here. :: were :: 현재 사실의 반대 #50
+@w 간접화법으로 바꿔 완성하세요. He said to us, "Don't touch the wall." = He told us ___ the wall. :: not to touch :: 부정 명령문의 전달 #52
+@o 우리가 어제 본 영화는 실화에 바탕을 둔 것이다. :: The movie we saw yesterday is based on a true story. :: 목적격 관계대명사의 생략 #43
+@o 그가 돌아왔다는 소문은 사실이 아니다. :: The rumor that he came back is not true. :: 동격의 that #48
+@o 내가 충분한 시간이 있었다면 너를 방문했을 텐데. :: If I had had enough time, I would have visited you. / I would have visited you if I had had enough time. :: 가정법 과거완료 #49
+@o 너는 그 편지를 읽지 말았어야 했다. :: You should not have read the letter. :: should not have p.p. #51

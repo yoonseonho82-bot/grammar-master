@@ -1,0 +1,64 @@
+#U 18|조동사 must, have to, should|2
+#G 의무, 금지, 불필요, 충고, 강한 추측을 구별해 표현할 수 있다.
+## 의무와 충고
+|표현|뜻|세기|
+|must|~해야 한다|강한 의무|
+|have to / has to|~해야 한다|상황상 해야 함|
+|should|~하는 것이 좋다|충고, 권유|
+|had better|~하는 게 좋을 거야|강한 충고, 경고|
+* You must wear a seat belt. = 안전벨트를 매야 한다.
+* She has to finish this today. = 그녀는 오늘 이것을 끝내야 한다.
+* You should see a doctor. = 병원에 가 보는 게 좋겠어.
+## 부정하면 뜻이 갈라진다
+긍정일 때는 비슷하지만 **부정에서는 완전히 다릅니다**. 시험에 가장 자주 나옵니다.
+|표현|뜻|예문|
+|must not|~하면 안 된다 (금지)|You must not run here.|
+|don't have to|~할 필요가 없다 (불필요)|You don't have to run. We have time.|
+|don't need to / need not|~할 필요가 없다|You need not worry.|
+|should not|~하지 않는 게 좋다|You shouldn't skip breakfast.|
+|had better not|~하지 않는 게 좋을 거야|You'd better not go out.|
+## 과거와 미래
+must에는 과거형이 없으므로 have to를 빌려 씁니다.
+* I had to wait for an hour. = 나는 한 시간을 기다려야 했다.
+* You will have to choose one. = 너는 하나를 골라야 할 것이다.
+## must의 또 다른 뜻: 강한 추측
+'~임에 틀림없다'라는 뜻입니다. 반대말은 can't be(~일 리 없다)입니다.
+* He must be tired. He worked all night. = 그는 피곤함에 틀림없다. 밤새 일했다.
+## 추측의 강도
+must be(틀림없이) > may be(~일지도) > can't be(~일 리 없다)
+! had better는 과거의 뜻이 아닙니다. 뒤에 동사원형이 오고 부정의 not은 better 뒤에 옵니다.
+! have to의 의문문·부정문에는 do를 씁니다. Do I have to go? / He doesn't have to go.
+~ must not은 금지, don't have to는 불필요.
+=1
+@c 빈칸에 알맞은 말은? You must ___ quiet in the library. :: be | are | is | being :: 조동사 뒤에는 동사원형 be입니다.
+@c 빈칸에 알맞은 말은? He ___ to do his homework. :: has | have | must | should :: 뒤에 to가 있고 주어가 He이므로 has to입니다.
+@c 빈칸에 알맞은 말은? You look sick. You ___ see a doctor. :: should | shouldn't | don't have to | must not :: 충고하는 상황이므로 should입니다.
+@c '여기서 수영하면 안 된다'를 바르게 쓴 것은? :: You must not swim here. | You don't have to swim here. | You must swim here. | You not must swim here. :: 금지는 must not입니다.
+@c '너는 올 필요가 없다'를 바르게 쓴 것은? :: You don't have to come. | You must not come. | You haven't to come. | You have not come. :: 불필요는 don't have to입니다.
+@c must의 과거를 나타내는 말은? :: had to | musted | must had | has to :: must는 과거형이 없으므로 had to를 씁니다.
+@c 빈칸에 알맞은 말은? You had better ___ now. :: leave | to leave | left | leaving :: had better 뒤에는 동사원형입니다.
+@c 의문문으로 바르게 바꾼 것은? You have to go. :: Do you have to go? | Have you to go? | Are you have to go? | Do you has to go? :: have to의 의문문에는 do를 씁니다.
+@c 밑줄 친 must의 뜻은? She won the lottery. She [must] be happy. :: ~임에 틀림없다 | ~해야 한다 | ~해도 된다 | ~할 수 있다 :: 근거가 있는 강한 추측입니다.
+@c 빈칸에 알맞은 말은? We ___ waste water. :: shouldn't | should | don't should | not should :: '낭비하지 말아야 한다'이므로 shouldn't입니다.
+=2
+@c 밑줄 친 must의 뜻이 나머지와 다른 것은? :: He [must] be her brother. They look alike. | You [must] stop at a red light. | I [must] study tonight. | Students [must] wear uniforms. :: 닮았다는 근거로 하는 강한 추측입니다. 나머지는 의무입니다.
+@c 빈칸에 알맞은 말은? Tomorrow is Sunday. I ___ get up early. :: don't have to | must not | has to | had to :: 일요일이라 일찍 일어날 필요가 없습니다.
+@c 어법상 틀린 문장은? :: You had better not to eat it. | She doesn't have to pay. | We should be careful. | Did you have to wait? :: had better not 뒤에는 동사원형 eat이 옵니다.
+@c 어법상 바른 문장은? :: He had to walk home last night. | He must walked home last night. | He musted walk home last night. | He had to walked home last night. :: 과거의 의무는 had to + 동사원형입니다.
+@c 두 문장의 뜻이 같은 것은? :: You need not hurry. = You don't have to hurry. | You must not hurry. = You don't have to hurry. | You must hurry. = You may hurry. | You should hurry. = You can hurry. :: need not과 don't have to는 모두 불필요를 나타냅니다.
+@c 표지판 'NO PARKING'의 뜻을 바르게 옮긴 것은? :: You must not park here. | You don't have to park here. | You should park here. | You had to park here. :: 주차 금지이므로 must not입니다.
+@c 빈칸에 알맞은 말은? He ate three pizzas. He ___ be hungry now. :: can't | must | has to | should :: 피자를 세 판 먹었으니 배고플 리 없습니다.
+@c 빈칸에 차례로 알맞은 말은? You ___ have to bring food, but you ___ be late. The bus leaves at 8 sharp. :: don't - must not | must - don't have to | don't - don't have to | must not - must :: 음식은 필요 없고, 늦으면 안 됩니다.
+@c 어법상 틀린 부분은? Mina (A)[has to] help her mom, so she (B)[can't] (C)[goes] out. She (D)[will have to] stay home. :: (C) | (A) | (B) | (D) :: 조동사 can't 뒤에는 동사원형 go입니다.
+@c not의 위치가 바른 것은? :: You had better not drive tonight. | You had not better drive tonight. | You not had better drive tonight. | You had better drive not tonight. :: not은 had better 바로 뒤에 놓습니다.
+=3
+@w 과거형으로 바꿔 쓰세요. I have to work late. :: I had to work late. :: have to → had to
+@w 부정문으로 바꿔 쓰세요. She has to wear a uniform. :: She does not have to wear a uniform. :: has to의 부정은 doesn't have to
+@w 의문문으로 바꿔 쓰세요. He has to take the exam. :: Does he have to take the exam? :: Does + 주어 + have to
+@w will을 넣어 미래형으로 바꿔 쓰세요. We must clean the room. :: We will have to clean the room. :: will must는 불가능하므로 will have to
+@w 틀린 부분을 고쳐 다시 쓰세요. You should to exercise. :: You should exercise. :: should 뒤에는 to 없이 동사원형
+@w 빈칸에 알맞은 조동사를 쓰세요. '그 소문은 사실임에 틀림없다.' The rumor ___ be true. :: must :: 강한 추측 must be
+@o 너는 그것에 대해 걱정할 필요가 없다. :: You don't have to worry about it. :: 불필요 don't have to
+@o 우리는 교통 법규를 따라야 한다. :: We must follow the traffic rules. :: 의무 must
+@o 너는 밤에 커피를 마시지 않는 게 좋겠다. :: You had better not drink coffee at night. / At night you had better not drink coffee. :: had better not + 동사원형
+@o 그는 어제 일찍 떠나야 했다. :: He had to leave early yesterday. / Yesterday he had to leave early. :: 과거의 의무 had to

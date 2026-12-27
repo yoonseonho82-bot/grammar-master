@@ -1,0 +1,64 @@
+#U 57|수능 어법 ⑤ 강조, 도치, 생략, 동격|6
+#G 순서가 바뀌거나 말이 빠진 문장의 원래 모습을 찾을 수 있다.
+## 강조
+|강조하는 것|방법|예문|
+|동사|do/does/did + 동사원형 '정말로'|I **do** love you. / He **did** come.|
+|그 밖의 말|It is/was ~ that ... '…한 것은 바로 ~이다'|It was Tom **that** broke the cup.|
+|명사|the very + 명사 '바로 그'|This is **the very** book.|
+* Tom met Amy in the park yesterday. = Tom은 어제 공원에서 Amy를 만났다.
+- It was **Tom** that(who) met Amy in the park yesterday.
+- It was **in the park** that Tom met Amy yesterday.
+## It ~ that 강조 구문과 가주어 구별
+It is/was와 that을 **지웠을 때** 문장이 되면 강조 구문입니다.
+|문장|지운 결과|판단|
+|It was yesterday that he came.|yesterday he came (문장이 됨)|강조 구문|
+|It is true that he came.|true he came (안 됨)|가주어-진주어|
+## 부정어 도치
+never, little, hardly, seldom, not only, not until, only ~ 등이 문장 앞에 오면 **의문문 순서**가 됩니다.
+* Never have I seen such a thing. = 나는 그런 것을 본 적이 없다.
+* Little did I know the truth. = 나는 진실을 전혀 알지 못했다. (일반동사는 do/does/did를 빌림)
+* Only then did he realize it. = 그제야 그는 그것을 깨달았다.
+* Not until noon did she wake up. = 정오가 되어서야 그녀는 깼다.
+## 장소 부사구 도치
+장소 부사구가 앞에 오면 **동사 + 주어** 순서입니다(do를 쓰지 않음). 주어가 대명사이면 도치하지 않습니다.
+* On the hill stood a castle. = 언덕 위에 성이 서 있었다.
+* Here comes the bus. / Here it comes. = 버스가 온다. / 그것이 온다.
+## 생략과 동격
+- 부사절의 '주어 + be동사': When (I was) young, I lived there.
+- 반복되는 말: She can swim, but I can't (swim).
+- 동격(콤마, of, that): Seoul, **the capital of Korea**, is crowded.
+! 부정어가 앞에 있는데 '주어 + 동사' 순서이면 틀린 문장입니다. Never I have seen(X)
+~ 부정어가 앞에 오면 의문문 순서.
+=1
+@c 빈칸에 알맞은 말은? I ___ believe you. '정말로 믿는다' :: do | am | have | very :: 동사를 강조하는 do입니다.
+@c 빈칸에 알맞은 말은? It was in 2002 ___ the World Cup was held in Korea. :: that | which it | what | who :: It was ~ that 강조 구문입니다.
+@c 빈칸에 알맞은 말은? Never ___ such a beautiful sunset. :: have I seen | I have seen | I saw | have seen I :: 부정어 never가 앞에 와서 도치됩니다.
+@c 빈칸에 알맞은 말은? He did ___ the truth. '정말로 말했다' :: tell | told | tells | telling :: do/does/did + 동사원형
+@c 빈칸에 알맞은 말은? Here ___ the teacher. '선생님이 오신다' :: comes | come | coming | does come :: Here + 동사 + 주어이고 주어가 단수입니다.
+@c 생략된 말은? When ___ young, he was poor. :: he was | he is | was he | it was :: 부사절의 주어 + be동사를 생략할 수 있습니다.
+@c 다음 문장에서 강조된 말은? It was Mina that called me last night. :: Mina | called | me | last night :: It was와 that 사이의 말이 강조됩니다.
+@c 다음 문장에서 동격을 이루는 말은? My friend Paul, a famous chef, opened a restaurant. :: My friend Paul과 a famous chef | a famous chef와 a restaurant | opened와 a restaurant | My friend와 opened :: 콤마로 덧붙여 설명하는 동격입니다.
+@c 빈칸에 알맞은 말은? Little ___ that he would be famous. :: did I think | I thought | thought I | I did think :: 부정어 little이 앞에 오면 did + 주어 + 동사원형입니다.
+@c 동사를 강조한 문장은? :: She does like you. | She does her homework. | Does she like you? | She doesn't like you. :: does + 동사원형 '정말로 좋아한다'
+=2
+@c 밑줄 친 It ~ that의 쓰임이 나머지와 다른 것은? :: [It] is important [that] you be honest. | [It] was Tom [that] I met. | [It] is music [that] makes me happy. | [It] was yesterday [that] he left. :: 가주어-진주어 구문입니다. 나머지는 강조 구문입니다.
+@c 밑줄 친 do의 쓰임이 나머지와 다른 것은? :: I [do] my best. | I [do] hope you win. | They [do] look alike. | We [do] need your help. :: '하다'라는 일반동사입니다. 나머지는 강조의 do입니다.
+@c 어법상 틀린 문장은? :: Hardly he could speak. | Hardly could he speak. | He could hardly speak. | Never did he speak. :: 부정어가 앞에 오면 조동사 + 주어의 순서입니다.
+@c 도치 문장으로 바르게 바꾼 것은? He not only sings but also dances. :: Not only does he sing but he also dances. | Not only he sings but he also dances. | Not only sings he but he also dances. | Not only does he sings but he also dances. :: Not only + does + 주어 + 동사원형
+@c 어법상 바른 문장은? :: On the table were three books. | On the table was three books. | On the table did three books be. | On the table three books was. :: 장소 부사구 도치이며 주어 three books가 복수입니다.
+@c 강조 구문으로 바르게 바꾼 것은? I lost my ring in the garden. (장소 강조) :: It was in the garden that I lost my ring. | It was the garden that I lost my ring. | It was in the garden what I lost my ring. | It is in the garden that I lose my ring. :: 전치사 in까지 함께 강조합니다.
+@c 빈칸에 알맞은 말은? Only after the accident ___ the importance of safety. :: did he learn | he learned | learned he | he did learn :: only + 부사구가 앞에 오면 도치됩니다.
+@c 밑줄 친 부분을 바르게 고친 것은? Not until yesterday [I heard] the news. :: did I hear | heard I | I did hear | 고칠 필요 없음 :: not until ~이 앞에 오면 도치됩니다.
+@c 어법상 틀린 문장은? :: Here comes he. | Here he comes. | Here comes the bus. | There goes our train. :: 주어가 대명사이면 도치하지 않습니다.
+@c 다음 글의 밑줄 친 부분 중 어법상 틀린 것은? Not only (A)[did the storm destroy] houses, but it also cut the power. Never before (B)[the town had seen] such damage. In the middle of the square (C)[stood] an old tree. It was this tree (D)[that] survived. :: (B) | (A) | (C) | (D) :: 부정어 Never before 뒤에는 had the town seen입니다.
+=3
+@w 동사를 강조해 완성하세요. She likes music. = She ___ like music. :: does :: 3인칭 단수 현재는 does
+@w Never로 시작하는 문장으로 바꿔 쓰세요. I have never been there. :: Never have I been there. :: Never + have + 주어 + p.p.
+@w It was ~ that으로 Kate를 강조해 쓰세요. Kate won the race. :: It was Kate that won the race. / It was Kate who won the race. :: 사람을 강조할 때는 who도 가능
+@w 틀린 부분을 고쳐 다시 쓰세요. Seldom he goes out at night. :: Seldom does he go out at night. / He seldom goes out at night. :: 부정어 도치
+@w 틀린 부분을 고쳐 다시 쓰세요. He did finished it by himself. :: He did finish it by himself. / He finished it by himself. :: did + 동사원형
+@w 생략된 두 단어를 쓰세요. While ___ in Paris, I met an old friend. (내가 파리에 있는 동안) :: I was :: 주어 + be동사의 생략
+@o 내가 원하는 것은 바로 네 도움이다. :: It is your help that I want. :: It is ~ that 강조 구문
+@o 그는 자신이 틀렸다고 꿈에도 생각하지 않았다. :: Never did he dream that he was wrong. :: 부정어 도치
+@o 그제야 나는 그녀의 말을 이해했다. :: Only then did I understand her words. :: only then + 도치
+@o 언덕 꼭대기에 작은 교회가 서 있다. :: At the top of the hill stands a small church. :: 장소 부사구 도치

@@ -1,0 +1,4 @@
+const{run}=require('./shot.js');run(async(b,u)=>{const c=await b.newContext(),p=await c.newPage();p.on('pageerror',e=>console.log('ERR',e.message));let bad=true;await p.route('**/u05.mp3',r=>bad?r.abort():r.continue());
+ await p.goto(u+'#unit-5');await p.click('#lecgo');await p.waitForSelector('#pp');await p.waitForTimeout(500);const g=()=>p.evaluate(()=>[document.querySelector('#cp').textContent.slice(0,30),document.querySelector('#pp').ariaLabel||document.querySelector('#pp').getAttribute('aria-label'),document.querySelector('#tm').textContent]);
+ console.log('실패',await g());bad=false;await p.click('#pp');await p.waitForTimeout(1500);console.log('다시',await g());
+ await p.click('#pp');await p.evaluate(()=>{location.hash='units'});await p.waitForSelector('#go');await p.waitForTimeout(300);console.log(await p.evaluate(()=>localStorage['grammar-master-v1']))});

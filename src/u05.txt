@@ -1,0 +1,57 @@
+#U 5|be동사 부정문과 의문문|1
+#G be동사 문장을 '아니다'와 '~이니?'로 바꾸고 바르게 대답할 수 있다.
+## 부정문: be동사 뒤에 not
+'~이 아니다', '~에 없다'는 be동사 **바로 뒤에 not**을 붙입니다.
+|긍정|부정|줄임말|
+|I am|I am not|I'm not|
+|you / we / they are|are not|aren't 또는 you're not|
+|he / she / it is|is not|isn't 또는 he's not|
+* I am not tired. = 나는 피곤하지 않다.
+* They aren't at school. = 그들은 학교에 없다.
+## 의문문: be동사를 맨 앞으로
+주어와 be동사의 **자리를 바꾸고** 물음표를 붙입니다.
+* She is your sister. = 그녀는 네 여동생이다.
+* Is she your sister? = 그녀는 네 여동생이니?
+## 대답하기
+|질문|긍정|부정|
+|Are you ...?|Yes, I am.|No, I'm not.|
+|Is he ...?|Yes, he is.|No, he isn't.|
+|Are they ...?|Yes, they are.|No, they aren't.|
+- 대답의 주어는 **대명사**로 바꿉니다. Is Tom busy? → Yes, **he** is.
+- 질문의 you는 대답에서 I(너) 또는 we(너희)로 바뀝니다.
+! am not은 amn't로 줄이지 않습니다. I'm not만 가능합니다.
+! 긍정의 짧은 대답은 줄이지 않습니다. Yes, I'm.(X) → Yes, I am.(O)
+~ 부정은 be + not, 질문은 be를 앞으로.
+=1
+@c 빈칸에 알맞은 말은? I ___ a doctor. I'm a nurse. :: am not | not am | isn't | aren't :: be동사 am 뒤에 not을 씁니다.
+@c 빈칸에 알맞은 말은? He ___ in his office now. He's at home. :: isn't | aren't | not is | am not :: 3인칭 단수이므로 is not = isn't입니다.
+@c 의문문으로 바르게 바꾼 것은? You are hungry. :: Are you hungry? | You are hungry. | Is you hungry? | Do you are hungry? :: be동사 Are를 주어 앞으로 보냅니다.
+@c 빈칸에 알맞은 말은? ___ your parents at home? :: Are | Is | Am | Do :: your parents는 복수이므로 Are입니다.
+@c 대답으로 알맞은 것은? Is Mina your friend? :: Yes, she is. | Yes, Mina's. | Yes, she's. | No, she is. :: 대명사 she로 받고, 긍정의 짧은 대답은 줄이지 않습니다.
+@c 대답으로 알맞은 것은? Are you a student? :: Yes, I am. | Yes, I'm. | Yes, you are. | No, I amn't. :: 질문의 you는 대답에서 I가 됩니다.
+@c 줄임말이 바르지 않은 것은? :: I amn't | she isn't | we aren't | it's not :: am not은 amn't로 줄이지 않습니다.
+@c 부정문으로 바르게 바꾼 것은? They are my shoes. :: They aren't my shoes. | They not are my shoes. | They don't are my shoes. | Not they are my shoes. :: are 뒤에 not을 붙입니다.
+@c 빈칸에 알맞은 말은? A: Is it cold outside? B: No, ___. It's warm. :: it isn't | it is | it aren't | isn't it :: 부정의 대답은 No, it isn't.입니다.
+@c '우리는 늦지 않았다'를 바르게 쓴 것은? :: We are not late. | We not late. | We are late not. | We don't late. :: be동사 바로 뒤에 not을 씁니다.
+=2
+@c 어법상 틀린 문장은? :: Is your brothers tall? | Is she a nurse? | Are we late? | Am I right? :: your brothers는 복수이므로 Are를 써야 합니다.
+@c 대화가 자연스럽지 않은 것은? :: A: Are Tom and Jane here? B: Yes, he is. | A: Is this your pen? B: Yes, it is. | A: Are you busy? B: No, I'm not. | A: Is he a singer? B: No, he isn't. :: Tom and Jane은 두 명이므로 Yes, they are.라고 답해야 합니다.
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? :: ___ the boxes heavy? | ___ your room clean? | ___ the test easy? | ___ Mr. Lee a teacher? :: the boxes는 복수이므로 Are, 나머지는 모두 Is입니다.
+@c 빈칸에 알맞은 말은? A: Are you and Sora in the same class? B: Yes, ___. :: we are | I am | they are | you are :: '너와 소라'를 물었으니 '우리'로 답합니다.
+@c 어법상 바른 문장은? :: My uncle isn't a farmer. | My uncle aren't a farmer. | My uncle not is a farmer. | My uncle is no a farmer. :: 단수 주어 + is not = isn't입니다.
+@c 빈칸에 차례로 알맞은 말은? A: ___ this bag yours? B: No, it ___. :: Is - isn't | Are - aren't | Is - is | Does - isn't :: this bag은 단수이므로 Is로 묻고 isn't로 답합니다.
+@c 질문에 알맞은 것은? A: ___ B: No, they aren't. They are my cousins. :: Are they your brothers? | Are you my cousin? | Is he your brother? | Are they your cousins? :: they로 답했고 '사촌'이라고 바로잡았으므로 '형제인지' 물은 것입니다.
+@c not이 들어갈 알맞은 위치는? The ( ① ) movie ( ② ) is ( ③ ) very ( ④ ) long. :: ③ | ① | ② | ④ :: not은 be동사 is 바로 뒤에 옵니다.
+@c 밑줄 친 부분을 줄여 쓸 수 없는 것은? :: Yes, [he is]. | [He is] tall. | [I am] not sad. | [They are] kind. :: 긍정의 짧은 대답 끝에서는 줄여 쓰지 않습니다.
+@c 의미가 '그것들은 비싸지 않다'인 것은? :: They're not expensive. | They're expensive. | It's not expensive. | Are they expensive? :: 복수 They + are not입니다.
+=3
+@w 부정문으로 바꿔 쓰세요. She is angry. :: She is not angry. :: is 뒤에 not을 붙입니다.
+@w 의문문으로 바꿔 쓰세요. The store is open. :: Is the store open? :: be동사를 주어 앞으로 옮깁니다.
+@w 부정문으로 바꿔 쓰세요. I am from Japan. :: I am not from Japan. :: am 뒤에 not을 붙입니다.
+@w 빈칸을 세 단어 이내로 채우세요. A: Is your dog big? B: No, ___. It's small. :: it is not / it's not :: your dog을 it으로 받습니다. it isn't도 맞습니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Is they your friends? :: Are they your friends? :: they에는 are를 씁니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Tom not is lazy. :: Tom is not lazy. :: not은 be동사 뒤에 옵니다.
+@o 이 질문은 어렵지 않다. :: This question is not difficult. :: 주어 + is + not + 형용사
+@o 너희 선생님은 친절하시니? :: Is your teacher kind? :: Is + 주어 + 형용사?
+@o 나는 지금 집에 있지 않다. :: I am not at home now. / I am not now at home. :: be동사 + not + 장소
+@o 그들은 같은 반이니? :: Are they in the same class? :: Are + 주어 + 장소?

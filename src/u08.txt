@@ -1,0 +1,63 @@
+#U 8|셀 수 있는 명사와 없는 명사|1
+#G 명사의 복수형을 만들고 셀 수 없는 명사의 양을 나타낼 수 있다.
+## 셀 수 있는 명사
+하나, 둘 셀 수 있는 명사는 하나일 때 **a/an**, 둘 이상일 때 **복수형**으로 씁니다. 우리말은 '사과 세 개'처럼 명사를 바꾸지 않지만 영어는 three apple**s**입니다.
+|명사의 끝|복수형|예|
+|대부분|-s|books, dogs|
+|-s, -x, -ch, -sh|-es|buses, boxes, watches, dishes|
+|자음 + o|대개 -es|potatoes, tomatoes (예외: photos, pianos)|
+|자음 + y|y를 i로 바꾸고 -es|babies, cities|
+|모음 + y|-s|boys, days|
+|-f, -fe|대개 -ves|leaves, knives (예외: roofs)|
+## 불규칙 복수형
+|바뀌는 유형|예|
+|모음이 바뀜|man → men, woman → women, foot → feet, tooth → teeth, mouse → mice|
+|-en이 붙음|child → children, ox → oxen|
+|모양이 같음|fish, sheep, deer|
+## 셀 수 없는 명사
+- 물질: water, milk, bread, paper, rice, money
+- 추상적인 것: love, advice, information, homework, news
+- 고유한 이름: Korea, Tom
+셀 수 없는 명사는 **a/an도 -s도 붙이지 않고 단수로 취급**합니다. 양은 그릇이나 단위로 셉니다.
+* I drink two glasses of milk a day. = 나는 하루에 우유 두 잔을 마신다. (glass가 복수형)
+* She gives me a piece of advice. = 그녀는 나에게 충고 한마디를 해 준다.
+|단위|함께 쓰는 명사|
+|a cup of / a glass of|coffee, tea / water, milk|
+|a piece of|cake, paper, advice, information, furniture|
+|a loaf of / a slice of|bread / bread, pizza, cheese|
+|a pair of|shoes, glasses, pants|
+! information, advice, homework, furniture, news는 우리말로는 셀 것 같지만 영어에서는 셀 수 없습니다.
+~ 셀 수 있으면 a 또는 -s, 셀 수 없으면 둘 다 금지.
+=1
+@c baby의 복수형은? :: babies | babys | babyes | baby :: 자음 + y → -ies
+@c box의 복수형은? :: boxes | boxs | boxies | boxen :: -x로 끝나면 -es를 붙입니다.
+@c child의 복수형은? :: children | childs | childes | childrens :: child의 복수형은 불규칙하게 children입니다.
+@c 다음 중 셀 수 없는 명사는? :: money | coin | desk | student :: 동전(coin)은 셀 수 있지만 돈(money) 자체는 셀 수 없습니다.
+@c 빈칸에 알맞은 말은? I have three ___. :: pencils | pencil | a pencil | pencil's :: three 뒤에는 복수형을 씁니다.
+@c 복수형이 잘못된 것은? :: knife - knifes | leaf - leaves | city - cities | day - days :: knife의 복수형은 knives입니다.
+@c tooth의 복수형은? :: teeth | tooths | teeths | toothes :: 모음이 oo에서 ee로 바뀝니다.
+@c 빈칸에 알맞은 말은? I want a ___ of coffee. :: cup | loaf | pair | sheet :: 커피는 cup으로 셉니다.
+@c 단수형과 복수형이 같은 것은? :: sheep | mouse | foot | woman :: sheep의 복수형은 sheep입니다.
+@c 빈칸에 알맞은 말은? There is ___ in the bottle. :: water | a water | waters | two water :: 물질을 나타내는 water는 a도 -s도 붙이지 않습니다.
+=2
+@c 어법상 틀린 문장은? :: I need an information. | I have a dream. | She eats two eggs. | We drink tea. :: information은 셀 수 없으므로 an을 붙이지 않습니다.
+@c 어법상 바른 문장은? :: He has a lot of homework. | He has a lot of homeworks. | He has many homework. | He has a homework. :: homework는 셀 수 없는 명사라 복수형이 없습니다.
+@c '우유 두 잔'을 바르게 쓴 것은? :: two glasses of milk | two glass of milks | two glasses of milks | two milk glass :: 단위인 glass를 복수로 쓰고 milk는 그대로 둡니다.
+@c 빈칸에 알맞은 말은? The news ___ very surprising. :: is | are | am | be :: news는 -s로 끝나지만 셀 수 없는 명사로 단수 취급합니다.
+@c 밑줄 친 부분이 바른 것은? :: I bought a pair of [shoes]. | I have two [childs]. | Three [mans] are here. | She has nice [furnitures]. :: a pair of 뒤에는 짝을 이루는 복수명사를 씁니다.
+@c 빈칸에 들어갈 수 없는 것은? I have a ___. :: bread | book | question | cat :: bread는 셀 수 없어서 a loaf of bread처럼 씁니다.
+@c 복수형이 바르게 짝지어진 것은? :: potato - potatoes | photo - photoes | roof - rooves | monkey - monkies :: photo - photos, roof - roofs, monkey - monkeys가 맞습니다.
+@c 빈칸에 차례로 알맞은 말은? Two ___ and five ___ are on the farm. :: women - sheep | womans - sheeps | women - sheeps | woman - sheep :: woman → women, sheep은 단수와 복수가 같습니다.
+@c 단위 표현이 어색한 것은? :: a loaf of water | a slice of cheese | a piece of paper | a glass of juice :: loaf는 빵 덩어리를 셀 때 씁니다.
+@c 빈칸에 알맞은 말은? She gave me two ___ of advice. :: pieces | piece | cups | pairs :: advice는 piece로 세며 두 개이므로 pieces입니다.
+=3
+@w 복수형으로 쓰세요. mouse(쥐) → ___ :: mice :: 불규칙 복수형입니다.
+@w 괄호 안의 단어를 알맞게 쓰세요. My (foot) are cold. :: feet :: 동사가 are이므로 복수형 feet입니다.
+@w 괄호 안의 단어를 알맞게 쓰세요. There are many (city) in Korea. :: cities :: many 뒤에는 복수형이 옵니다.
+@w 영어로 쓰세요. '종이 한 장' (piece 사용) → ___ paper :: a piece of :: 종이는 셀 수 없으므로 단위를 씁니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I have two homeworks today. :: I have two pieces of homework today. / I have homework today. :: homework는 셀 수 없으므로 수를 셀 때 단위가 필요합니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Five child are in the room. :: Five children are in the room. :: 숫자 five 뒤에는 복수형입니다.
+@o 나는 물 두 잔이 필요하다. :: I need two glasses of water. :: 단위 glass만 복수형으로 씁니다.
+@o 그 아기는 이가 네 개 있다. :: The baby has four teeth. :: tooth → teeth
+@o 그녀는 청바지 한 벌을 산다. :: She buys a pair of jeans. :: 바지는 a pair of로 셉니다.
+@o 나뭇잎들이 가을에 빨갛게 변한다. :: The leaves turn red in fall. / In fall the leaves turn red. :: leaf → leaves

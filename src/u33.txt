@@ -1,0 +1,59 @@
+#U 33|to부정사 ③ 의미상 주어, too ~ to, enough to|4
+#G to부정사의 주어를 나타내고 정도를 나타내는 구문을 바꿔 쓸 수 있다.
+## 의미상 주어: 누가 하는지
+to부정사의 동작을 하는 사람이 문장의 주어와 다르면 to 앞에 **for + 목적격**을 씁니다.
+* It is easy for me to swim. = 나에게는 수영하는 것이 쉽다.
+사람의 **성격·성품**을 나타내는 형용사 뒤에서는 **of + 목적격**을 씁니다.
+|전치사|형용사|예문|
+|for|easy, hard, important, possible, necessary, dangerous|It is hard for him to wait.|
+|of|kind, nice, wise, foolish, rude, careless, generous, polite|It is kind of you to help me.|
+구별법: '사람 is 형용사'가 말이 되면 of입니다. You are kind.(O) → of
+## too ~ to: 너무 ~해서 …할 수 없다
+* He is too young to drive. = 그는 너무 어려서 운전할 수 없다.
+- = He is so young that he can't drive.
+## enough to: …할 만큼 충분히 ~하다
+어순이 중요합니다. **형용사/부사 + enough + to부정사**
+* She is old enough to vote. = 그녀는 투표할 만큼 충분히 나이가 들었다.
+- = She is so old that she can vote.
+명사는 enough 뒤에 옵니다. enough money to buy it
+## 완료부정사 to have p.p.
+문장의 동사보다 **앞선 때**를 나타냅니다.
+* He seems to be rich. = 그는 부자인 것 같다. (= It seems that he is rich.)
+* He seems to have been rich. = 그는 부자였던 것 같다. (= It seems that he was rich.)
+## 독립부정사
+to tell the truth(사실대로 말하면), to be honest(솔직히 말해서), to begin with(우선), strange to say(이상한 이야기지만), so to speak(말하자면), needless to say(말할 필요도 없이)
+! that절로 바꿀 때는 to부정사의 목적어를 되살립니다. The tea is too hot to drink. = The tea is so hot that I can't drink **it**.
+~ 성격이면 of, 나머지는 for. enough는 형용사 뒤.
+=1
+@c 빈칸에 알맞은 말은? It is difficult ___ me to get up early. :: for | of | to | with :: 일반 형용사 difficult 뒤에는 for입니다.
+@c 빈칸에 알맞은 말은? It is kind ___ you to help me. :: of | for | to | by :: 성격을 나타내는 kind 뒤에는 of입니다.
+@c 빈칸에 알맞은 말은? I am ___ tired to walk. '너무 피곤해서 걸을 수 없다' :: too | so | enough | very :: too ~ to '너무 ~해서 …할 수 없다'
+@c 어순이 바른 것은? :: He is tall enough to touch it. | He is enough tall to touch it. | He is tall to touch it enough do. | He enough is tall to touch it. :: 형용사 + enough + to부정사
+@c of를 쓰는 형용사는? :: foolish | important | possible | necessary :: foolish는 사람의 성품을 나타냅니다.
+@c 빈칸에 알맞은 말은? The box is too heavy for ___ to lift. :: her | she | hers | she's :: 의미상 주어는 for + 목적격입니다.
+@c 다음 문장의 뜻은? She is too busy to call you. :: 그녀는 너무 바빠서 너에게 전화할 수 없다. | 그녀는 너에게 전화하느라 바쁘다. | 그녀는 전화할 만큼 한가하다. | 그녀는 바쁘지만 전화할 수 있다. :: too ~ to는 부정의 뜻을 담고 있습니다.
+@c 빈칸에 알맞은 말은? He is rich ___ to buy the car. :: enough | too | so | very :: 형용사 + enough + to
+@c 빈칸에 알맞은 말은? ___ tell the truth, I don't like him. :: To | For | So | That :: 독립부정사 to tell the truth '사실대로 말하면'
+@c 다음 문장의 의미상 주어는? It is important for students to read books. :: students | It | books | important :: for 뒤의 students가 읽는 주체입니다.
+=2
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? :: It was careless ___ him to lose it. | It is easy ___ me to cook. | It is necessary ___ us to rest. | It is dangerous ___ kids to play here. :: careless는 성품이므로 of, 나머지는 for입니다.
+@c 두 문장의 뜻이 같은 것은? :: He is too weak to work. = He is so weak that he can't work. | He is too weak to work. = He is so weak that he can work. | He is too weak to work. = He is weak enough to work. | He is too weak to work. = He is weak because he works. :: too ~ to = so ~ that + 주어 + can't
+@c 두 문장의 뜻이 같도록 할 때 빈칸에 알맞은 말은? She is smart enough to solve it. = She is so smart that she ___ solve it. :: can | can't | could | must not :: enough to = so ~ that + 주어 + can
+@c 어법상 틀린 문장은? :: It is wise for you to say so. | It is wise of you to say so. | It is hard for me to say so. | It was rude of him to say so. :: wise는 성품을 나타내므로 of입니다.
+@c 어법상 바른 문장은? :: The soup is so hot that I can't eat it. | The soup is so hot to I can't eat it. | The soup is too hot that I can't eat it. | The soup is hot enough that I can't to eat it. :: so + 형용사 + that + 주어 + can't '너무 ~해서 …할 수 없다'입니다.
+@c 빈칸에 알맞은 말은? He seems ___ sick last week. :: to have been | to be | to being | have been :: last week로 보아 seems보다 앞선 일이므로 완료부정사입니다.
+@c 두 문장의 뜻이 같도록 할 때 빈칸에 알맞은 말은? It seems that she knows him. = She seems ___ him. :: to know | to have known | knowing | knows :: 같은 때의 일이므로 to + 동사원형입니다.
+@c 어법상 틀린 문장은? :: I have money enough buy it. | I have enough money to buy it. | The house is big enough to live in. | The coat is warm enough to wear. :: enough + 명사 + to부정사로 써야 합니다.
+@c 밑줄 친 부분을 바르게 고친 것은? It was nice [for you] to invite us. :: of you | to you | by you | 고칠 필요 없음 :: nice(친절한)는 성품이므로 of입니다.
+@c 어법상 틀린 부분은? It is (A)[impossible for] him to win. He is (B)[too slow] to win a race. But he is (C)[enough strong] (D)[to finish] it. :: (C) | (A) | (B) | (D) :: strong enough의 순서가 맞습니다.
+=3
+@w 빈칸에 for 또는 of를 쓰세요. It was generous ___ her to share her food. :: of :: generous(너그러운)는 성품입니다.
+@w too ~ to를 사용해 바꿔 쓰세요. He was so sleepy that he couldn't study. :: He was too sleepy to study. :: so ~ that ~ can't = too ~ to
+@w enough를 사용해 바꿔 쓰세요. She is so strong that she can carry it. :: She is strong enough to carry it. :: 형용사 + enough + to
+@w 틀린 부분을 고쳐 다시 쓰세요. The bag is too small for I to use. :: The bag is too small for me to use. :: for + 목적격
+@w 틀린 부분을 고쳐 다시 쓰세요. He is enough old to travel alone. :: He is old enough to travel alone. :: 형용사 + enough
+@w to부정사를 사용해 바꿔 쓰세요. It seems that he was a soldier. = He seems ___ a soldier. :: to have been :: 앞선 때는 to have p.p.
+@o 우리가 물을 아끼는 것은 필요하다. :: It is necessary for us to save water. :: It is + 형용사 + for + 목적격 + to부정사
+@o 문을 잠그지 않다니 너는 부주의했다. :: It was careless of you not to lock the door. :: 성품 형용사 + of + 목적격 + not to
+@o 그 질문은 내가 답하기에 너무 어려웠다. :: The question was too difficult for me to answer. :: too + 형용사 + for + 목적격 + to
+@o 이 가방은 책 열 권을 담을 만큼 충분히 크다. :: This bag is big enough to hold ten books. :: 형용사 + enough + to

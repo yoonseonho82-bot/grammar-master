@@ -1,0 +1,71 @@
+#U 34|동명사|4
+#G 동사에 -ing를 붙여 명사처럼 쓰고 관용 표현을 익힌다.
+## 동명사: 동사 + -ing = ~하는 것
+동사의 성질을 가진 채 **명사 역할**을 합니다.
+|자리|예문|
+|주어|Swimming is good for you. (수영하는 것은)|
+|보어|My hobby is taking pictures. (사진 찍는 것)|
+|동사의 목적어|I enjoy cooking. (요리하는 것을)|
+|전치사의 목적어|He is good at drawing. (그리는 것을)|
+* Learning languages is fun. = 언어를 배우는 것은 재미있다. (동명사 주어는 단수 취급)
+부정은 바로 앞에 not을 붙입니다.
+* I'm sorry for not calling you. = 전화하지 않아서 미안해.
+## 동명사와 현재분사
+모양은 같지만 하는 일이 다릅니다.
+|종류|뜻|예|
+|동명사|~하는 것, ~하기 위한|a sleeping bag (자기 위한 가방, 침낭)|
+|현재분사|~하고 있는|a sleeping baby (자고 있는 아기)|
+* My job is teaching math. = 내 일은 수학을 가르치는 것이다. (job = teaching, 동명사)
+* She is teaching math. = 그녀는 수학을 가르치고 있다. (진행형, 현재분사)
+## 의미상 주어와 시제
+의미상 주어는 **소유격**(또는 목적격)으로 씁니다.
+* I don't like his singing at night. = 나는 그가 밤에 노래하는 것이 싫다.
+주절보다 앞선 일은 **having p.p.**로 나타냅니다. He is proud of having won the prize.
+## 꼭 외울 관용 표현
+|표현|뜻|
+|go -ing|~하러 가다|
+|be busy -ing|~하느라 바쁘다|
+|feel like -ing|~하고 싶다|
+|cannot help -ing|~하지 않을 수 없다|
+|look forward to -ing|~하기를 고대하다|
+|be used to -ing|~하는 데 익숙하다|
+|spend 시간/돈 -ing|~하는 데 쓰다|
+|It is no use -ing|~해도 소용없다|
+|be worth -ing|~할 가치가 있다|
+|on -ing / by -ing|~하자마자 / ~함으로써|
+! look forward to, be used to, object to의 to는 **전치사**입니다. 뒤에 동사원형이 아니라 -ing가 옵니다.
+! used to + 동사원형(~하곤 했다) / be used to -ing(~에 익숙하다) / be used to + 동사원형(~하는 데 사용되다)
+~ -ing가 '~하는 것'이면 동명사, 주어로 쓰면 단수.
+=1
+@c 빈칸에 알맞은 말은? I enjoy ___ to music. :: listening | listen | to listen | listened :: enjoy는 동명사를 목적어로 씁니다.
+@c 빈칸에 알맞은 말은? ___ books is my hobby. :: Reading | Read | Reads | To reading :: 주어 자리에 동명사를 씁니다.
+@c 빈칸에 알맞은 말은? She is good at ___ pictures. :: drawing | draw | to draw | drew :: 전치사 at 뒤에는 동명사입니다.
+@c 빈칸에 알맞은 말은? Making new friends ___ exciting. :: is | are | be | were :: 동명사 주어는 단수로 취급합니다.
+@c 빈칸에 알맞은 말은? We went ___ last Saturday. :: fishing | to fishing | fish to | fished :: go -ing '~하러 가다'
+@c 빈칸에 알맞은 말은? I'm looking forward to ___ you. :: seeing | see | saw | seen :: 여기서 to는 전치사입니다.
+@c 빈칸에 알맞은 말은? He is busy ___ his report. :: writing | to writing | write | wrote :: be busy -ing '~하느라 바쁘다'
+@c 밑줄 친 부분의 뜻은? I feel like [eating] pizza. :: 피자를 먹고 싶다 | 피자를 먹은 것 같다 | 피자를 좋아한다 | 피자처럼 느껴진다 :: feel like -ing '~하고 싶다'
+@c '오지 않은 것에 대해'를 바르게 쓴 것은? :: for not coming | for coming not | not for come | for don't coming :: not은 동명사 바로 앞에 놓습니다.
+@c 밑줄 친 부분의 역할은? My dream is [traveling] around the world. :: 보어 | 주어 | 목적어 | 수식어 :: My dream = traveling이므로 보어입니다.
+=2
+@c 밑줄 친 -ing의 쓰임이 나머지와 다른 것은? :: Look at the [crying] baby. | He likes [skating]. | [Walking] is good exercise. | My hobby is [baking]. :: '울고 있는'이라는 현재분사입니다. 나머지는 동명사입니다.
+@c 밑줄 친 -ing의 쓰임이 나머지와 다른 것은? :: She is [washing] the dishes. | Her job is [washing] dishes. | I hate [washing] dishes. | Thank you for [washing] the dishes. :: 진행형의 현재분사입니다. 나머지는 동명사입니다.
+@c 어법상 틀린 문장은? :: She is used to live alone. (익숙하다는 뜻) | She is used to living alone. | She used to live alone. | The knife is used to cut bread. :: '~에 익숙하다'는 be used to -ing입니다.
+@c 어법상 바른 문장은? :: I couldn't help laughing. | I couldn't help laugh at it to. | I couldn't help to laughing. | I couldn't helping laugh. :: cannot help -ing '~하지 않을 수 없다'
+@c 빈칸에 알맞은 말은? This movie is worth ___ twice. :: watching | to watch | watched | watch :: be worth -ing '~할 가치가 있다'
+@c 빈칸에 알맞은 말은? I spent two hours ___ my room. :: cleaning | to clean | cleaned | clean :: spend + 시간 + -ing
+@c 어법상 틀린 문장은? :: Playing online games are fun. | Playing online games is fun. | To play online games is fun. | It is fun to play online games. :: 동명사 주어는 단수이므로 is입니다.
+@c 문장의 뜻이 바른 것은? It is no use crying over spilt milk. :: 엎질러진 우유를 두고 울어도 소용없다. | 우유를 쏟고 울지 않았다. | 엎질러진 우유는 쓸 수 있다. | 우유를 쏟지 않는 것이 좋다. :: It is no use -ing '~해도 소용없다'
+@c 빈칸에 차례로 알맞은 말은? On ___ the news, he started ___ his bag. :: hearing - packing | hear - packing | hearing - pack | heard - to pack :: on -ing '~하자마자', start -ing/to
+@c 어법상 틀린 부분은? I'm interested in (A)[cooking]. I learned it by (B)[watch] videos. I spend a lot of time (C)[making] food, and I don't mind (D)[washing] dishes. :: (B) | (A) | (C) | (D) :: 전치사 by 뒤이므로 watching입니다.
+=3
+@w 괄호 안의 동사를 알맞게 쓰세요. Thank you for (come) to my party. :: coming :: 전치사 + 동명사
+@w 괄호 안의 동사를 알맞게 쓰세요. He left without (say) goodbye. :: saying :: without -ing '~하지 않고'
+@w 괄호 안의 동사를 알맞게 쓰세요. I am not used to (get) up early. '일찍 일어나는 데 익숙하지 않다' :: getting :: be used to + -ing
+@w 틀린 부분을 고쳐 다시 쓰세요. I look forward to hear from you. :: I look forward to hearing from you. :: to가 전치사이므로 동명사
+@w 틀린 부분을 고쳐 다시 쓰세요. Collect stamps is my hobby. :: Collecting stamps is my hobby. / To collect stamps is my hobby. :: 주어 자리에는 동명사나 to부정사
+@w 빈칸에 알맞은 말을 쓰세요. '나는 그녀를 사랑하지 않을 수 없다.' I can't help ___ her. :: loving :: cannot help -ing
+@o 매일 걷는 것은 건강에 좋다. :: Walking every day is good for your health. :: 동명사 주어 + 단수동사
+@o 그는 거짓말한 것을 부끄러워한다. :: He is ashamed of telling a lie. :: 전치사 of + 동명사
+@o 나는 오늘 외출하고 싶지 않다. :: I don't feel like going out today. :: feel like -ing
+@o 우리는 저녁을 준비하느라 바쁘다. :: We are busy preparing dinner. :: be busy -ing

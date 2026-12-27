@@ -1,0 +1,62 @@
+#U 38|분사구문 심화|4
+#G 완료·수동·독립 분사구문과 with 구문을 이해한다.
+## 수동 분사구문: (Being) p.p.
+주절의 주어가 **당하는** 관계이면 Being p.p.가 되고, 보통 Being을 생략합니다.
+* (Being) Written in easy English, the book is popular. = 쉬운 영어로 쓰여서 그 책은 인기가 있다. (책이 쓰임)
+* Seen from the sky, the island looks like a heart. = 하늘에서 보면 그 섬은 하트처럼 보인다. (섬이 보임)
+## 완료 분사구문: Having p.p.
+주절보다 **먼저 일어난 일**을 나타냅니다.
+|종류|형태|예문|
+|능동|Having p.p.|Having finished the work, he went home.|
+|수동|(Having been) p.p.|(Having been) Born in Canada, she speaks English.|
+* Having lost my key, I couldn't open the door. = 열쇠를 잃어버려서 문을 열 수 없었다. (= Because I had lost my key)
+## 독립 분사구문: 주어가 다를 때
+부사절의 주어가 주절과 다르면 주어를 **남겨 둡니다**.
+* It being cold, we stayed inside. = 날씨가 추워서 우리는 안에 있었다. (= Because it was cold)
+* There being no bus, I had to walk. = 버스가 없어서 걸어야 했다.
+## 관용 표현
+|표현|뜻|
+|Generally speaking|일반적으로 말해서|
+|Frankly speaking|솔직히 말해서|
+|Judging from|~으로 판단하건대|
+|Considering (that)|~을 고려하면|
+|Speaking of|~ 이야기가 나와서 말인데|
+## with + 명사 + 분사: ~가 …한 채로
+명사가 스스로 하면 -ing, 당하면 p.p.입니다.
+* He was sitting with his eyes closed. = 그는 눈을 감은 채 앉아 있었다. (눈이 감겨짐)
+* She ran with her dog following her. = 개가 뒤따르는 채로 그녀는 달렸다. (개가 따라옴)
+! 수능 포인트: 분사구문의 -ing / p.p.는 **주절의 주어와의 관계**로 결정합니다. 뒤에 목적어가 있으면 대개 -ing입니다.
+~ 주어가 하면 -ing, 당하면 p.p., 먼저 일어났으면 having p.p.
+=1
+@c 빈칸에 알맞은 말은? ___ in simple words, the poem is easy to read. :: Written | Writing | Wrote | To write :: 시가 쓰인 것이므로 수동입니다.
+@c 빈칸에 알맞은 말은? ___ from here, the house looks small. :: Seen | Seeing | Saw | See :: 집이 보이는 것이므로 수동입니다.
+@c 빈칸에 알맞은 말은? ___ finished his homework, he watched TV. :: Having | Have | Had | Being :: 먼저 끝낸 일이므로 완료 분사구문입니다.
+@c 빈칸에 알맞은 말은? She listened with her eyes ___. :: closed | closing | close to | closes :: 눈이 감겨지는 것이므로 과거분사입니다.
+@c 다음 표현의 뜻은? Generally speaking :: 일반적으로 말해서 | 솔직히 말해서 | 엄밀히 말해서 | 간단히 말해서 :: 관용적으로 쓰는 분사구문입니다.
+@c 다음 표현의 뜻은? Judging from his accent :: 그의 억양으로 판단하건대 | 그의 억양 때문에 | 그의 억양을 고치려고 | 그의 억양에도 불구하고 :: judging from '~으로 판단하건대'
+@c 밑줄 친 부분에서 생략된 말은? [Left alone], the baby began to cry. :: Being | Having | To be | Been :: 수동 분사구문의 Being이 생략되었습니다.
+@c 빈칸에 알맞은 말은? ___ being rainy, we canceled the picnic. :: It | We | There | That :: 날씨를 나타내는 주어 It을 남긴 독립 분사구문입니다.
+@c 완료 분사구문의 형태는? :: Having + p.p. | Being + -ing | To have + 동사원형 | Have + -ing :: 주절보다 앞선 때를 나타냅니다.
+@c 빈칸에 알맞은 말은? He fell asleep with the TV ___ on. '켜진 채로' :: turned | turning | turns | to turn :: 텔레비전이 켜진 것이므로 과거분사입니다.
+=2
+@c 어법상 틀린 문장은? :: Painting white, the house looks bigger. (흰색으로 칠해져서) | Painted white, the house looks bigger. | Having painted the house, he was tired. | Painting the house, he sang. :: 집이 칠해진 것이므로 Painted입니다.
+@c 부사절로 바르게 바꾼 것은? Having read the book, I know the story. :: Because I read the book, I know the story. | Because I will read the book, I know the story. | Though I read the book, I know the story. | Because the book read, I know the story. :: 먼저 읽었기 때문에 지금 아는 것입니다.
+@c 빈칸에 알맞은 말은? ___ by a dog, the cat climbed up the tree. :: Chased | Chasing | Having chased | To chase :: 고양이가 쫓긴 것이고 뒤에 by가 있으므로 수동입니다.
+@c 빈칸에 알맞은 말은? ___ the cat, the dog ran into the garden. :: Chasing | Chased | Being chased | Chase :: 개가 쫓는 것이고 뒤에 목적어 the cat이 있으므로 능동입니다.
+@c 분사구문으로 바르게 바꾼 것은? As the weather was fine, we went out. :: The weather being fine, we went out. | Being fine, we went out. | The weather was being fine, we went out. | We being fine, the weather went out. :: 주어가 다르므로 The weather를 남깁니다.
+@c 빈칸에 차례로 알맞은 말은? He stood with his arms ___ and with tears ___ down his face. :: folded - running | folding - running | folded - run | folding - ran :: 팔은 접히고(수동), 눈물은 흘러내립니다(능동).
+@c 어법상 바른 문장은? :: Compared with her brother, she is quiet. | Comparing with her brother, she is quiet. | Compare with her brother, she is quiet. | Having comparing with her brother, she is quiet. :: 그녀가 비교되는 것이므로 Compared with입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? [Raising] in the country, he knows a lot about farming. (시골에서 자라서) :: Raised | Having raising | To raise | 고칠 필요 없음 :: raise는 '기르다'이므로 그가 길러진 것, 즉 Raised입니다.
+@c 문장의 뜻이 바른 것은? There being no seats, I stood all the way. :: 자리가 없어서 나는 내내 서 있었다. | 자리가 있었지만 나는 서 있었다. | 자리가 없다면 나는 서 있을 것이다. | 나는 자리를 찾으려고 서 있었다. :: Because there were no seats의 뜻입니다.
+@c 어법상 틀린 부분은? (A)[Having lived] in France, she speaks French well. (B)[Knowing] many people there, she often visits Paris. (C)[Locating] near the river, her house is lovely, and she sits there with the window (D)[wide open]. :: (C) | (A) | (B) | (D) :: 집이 위치되는 것이므로 Located입니다.
+=3
+@w 괄호 안의 동사를 알맞게 쓰세요. (Surround) by mountains, the village is beautiful. :: Surrounded :: 마을이 둘러싸인 수동
+@w 괄호 안의 동사를 알맞게 쓰세요. She walked with her hair (blow) in the wind. '머리카락이 바람에 날리며' :: blowing :: 머리카락이 날리는 능동
+@w 완료 분사구문으로 바꿔 완성하세요. After he had eaten dinner, he took a walk. = ___ dinner, he took a walk. :: Having eaten :: 먼저 일어난 일은 having p.p.
+@w 분사구문으로 바꿔 완성하세요. As it was dark, I turned on the light. = ___ dark, I turned on the light. :: It being :: 주어가 다르므로 It을 남깁니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Making in Italy, the shoes are expensive. :: Made in Italy, the shoes are expensive. :: 신발이 만들어진 것이므로 수동
+@w 틀린 부분을 고쳐 다시 쓰세요. He sat with his legs crossing. :: He sat with his legs crossed. :: 다리가 꼬인 상태이므로 과거분사
+@o 숙제를 끝마치고 나서 그녀는 잠자리에 들었다. :: Having finished her homework, she went to bed. :: 완료 분사구문
+@o 하늘에서 보면 그 강은 뱀처럼 보인다. :: Seen from the sky, the river looks like a snake. :: 수동 분사구문
+@o 솔직히 말해서 나는 그 계획이 마음에 들지 않는다. :: Frankly speaking, I don't like the plan. :: 관용 분사구문
+@o 그는 불을 켜 놓은 채로 잠들었다. :: He fell asleep with the light turned on. / With the light turned on he fell asleep. :: with + 명사 + p.p.

@@ -1,0 +1,57 @@
+#U 7|일반동사 부정문과 의문문|1
+#G do와 does를 써서 일반동사 문장을 부정하고 질문할 수 있다.
+## do가 도와준다
+be동사는 스스로 not을 붙이고 앞으로 나가지만, 일반동사는 혼자 못 합니다. 도우미 **do / does**를 불러야 합니다.
+|주어|부정문|의문문|
+|I, you, we, they, 복수|do not(don't) + 동사원형|Do + 주어 + 동사원형?|
+|he, she, it, 단수|does not(doesn't) + 동사원형|Does + 주어 + 동사원형?|
+* I don't like carrots. = 나는 당근을 좋아하지 않는다.
+* She doesn't eat meat. = 그녀는 고기를 먹지 않는다.
+* Does he play tennis? = 그는 테니스를 치니?
+## -s는 does가 가져간다
+does에 이미 3인칭 단수 표시(-es)가 들어 있으므로 뒤의 동사는 **원형**으로 돌아갑니다.
+* He plays tennis. = 그는 테니스를 친다.
+* Does he play tennis? = 그는 테니스를 치니? (plays가 아니라 play)
+## 대답하기
+* Do you like math? - Yes, I do. / No, I don't. = 너는 수학을 좋아하니? - 응. / 아니.
+* Does Sora have a pet? - Yes, she does. / No, she doesn't. = 소라는 반려동물이 있니? - 응. / 아니.
+## do의 세 얼굴
+- 도우미(조동사): **Do** you know him?
+- 일반동사 '하다': I **do** my homework.
+- 둘이 함께: I don't **do** my homework at night.
+! He doesn't has(X) → He doesn't have(O). 내신에 가장 자주 나오는 함정입니다.
+! 한 문장에 be동사와 do를 섞지 마세요. Are you like it?(X) → Do you like it?(O)
+~ don't / doesn't 뒤에는 무조건 동사원형.
+=1
+@c 빈칸에 알맞은 말은? I ___ like spiders. :: don't | doesn't | am not | not :: 일반동사 like의 부정이고 주어가 I이므로 don't입니다.
+@c 빈칸에 알맞은 말은? He ___ drink coffee. :: doesn't | don't | isn't | not :: 3인칭 단수이므로 doesn't입니다.
+@c 빈칸에 알맞은 말은? ___ you speak English? :: Do | Does | Are | Is :: 일반동사 speak의 의문문이고 주어가 you이므로 Do입니다.
+@c 빈칸에 알맞은 말은? Does your sister ___ glasses? :: wear | wears | wearing | to wear :: Does 뒤에는 동사원형을 씁니다.
+@c 대답으로 알맞은 것은? Do they live here? :: Yes, they do. | Yes, they are. | Yes, they live. | No, they aren't. :: Do로 물으면 do로 답합니다.
+@c 대답으로 알맞은 것은? Does Tom play the drums? :: No, he doesn't. | No, he isn't. | No, he don't. | Yes, he plays. :: Does로 물으면 does로 답합니다.
+@c 부정문으로 바르게 바꾼 것은? She has a brother. :: She doesn't have a brother. | She doesn't has a brother. | She don't have a brother. | She hasn't have a brother. :: doesn't + 동사원형 have입니다.
+@c 의문문으로 바르게 바꾼 것은? You need help. :: Do you need help? | Are you need help? | Need you help? | Does you need help? :: Do + 주어 + 동사원형입니다.
+@c 빈칸에 알맞은 말은? My parents ___ work on Sundays. :: don't | doesn't | aren't | isn't :: 복수 주어이므로 don't입니다.
+@c '그것은 작동하지 않는다'를 바르게 쓴 것은? :: It doesn't work. | It doesn't works. | It isn't work. | It don't work. :: it은 3인칭 단수, 동사는 원형입니다.
+=2
+@c 어법상 틀린 문장은? :: Does she likes flowers? | Do we have time? | He doesn't know me. | They don't eat fish. :: Does 뒤에는 동사원형 like가 와야 합니다.
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? :: ___ you tired? | ___ you like cats? | ___ they go to school by bus? | ___ your friends play chess? :: tired는 형용사이므로 Are, 나머지는 일반동사가 있으므로 Do입니다.
+@c 밑줄 친 do의 쓰임이 나머지와 다른 것은? :: I [do] the dishes after dinner. | [Do] you like dogs? | I [do] not have a car. | [Do] they live near here? :: '하다'라는 일반동사입니다. 나머지는 부정문·의문문을 만드는 조동사입니다.
+@c 어법상 바른 문장은? :: Mina doesn't do her homework. | Mina doesn't does her homework. | Mina don't do her homework. | Mina isn't do her homework. :: doesn't(조동사) + do(일반동사 원형)입니다.
+@c 빈칸에 차례로 알맞은 말은? A: ___ your brother have a bike? B: Yes, he ___. :: Does - does | Do - does | Is - is | Does - has :: 3인칭 단수이므로 Does로 묻고 does로 답합니다.
+@c 대화가 어색한 것은? :: A: Are you like soccer? B: Yes, I am. | A: Do you walk to school? B: No, I don't. | A: Does it snow here? B: Yes, it does. | A: Is she your aunt? B: No, she isn't. :: like는 일반동사이므로 Do you like soccer?로 물어야 합니다.
+@c 빈칸에 들어갈 수 없는 것은? ___ doesn't watch TV. :: My friends | My friend | Jinho | She :: My friends는 복수이므로 don't를 씁니다.
+@c 밑줄 친 부분을 바르게 고친 것은? The store [isn't] open on Mondays, and it [don't] sell books. :: 두 번째만 doesn't로 | 첫 번째만 doesn't로 | 둘 다 doesn't로 | 고칠 필요 없음 :: open은 형용사로 쓰여 isn't가 맞고, sell은 일반동사이며 주어가 it이므로 doesn't가 맞습니다.
+@c 질문에 대한 대답으로 알맞은 것은? Do you and your brother fight? :: No, we don't. | No, I don't. | No, they don't. | No, he doesn't. :: '너와 네 동생'은 대답할 때 '우리'입니다.
+@c 다음을 부정문으로 바꿀 때 필요 없는 단어는? He goes to bed late. :: goes | doesn't | go | late :: He doesn't go to bed late. 동사는 원형 go를 씁니다.
+=3
+@w 부정문으로 바꿔 쓰세요. I know his name. :: I do not know his name. :: don't know로 줄여 써도 됩니다.
+@w 부정문으로 바꿔 쓰세요. The bus stops here. :: The bus does not stop here. :: stops → does not stop
+@w 의문문으로 바꿔 쓰세요. She studies at night. :: Does she study at night? :: studies → study 원형으로 돌아갑니다.
+@w 의문문으로 바꿔 쓰세요. They want some water. :: Do they want some water? / Do they want any water? :: Do + 주어 + 동사원형
+@w 틀린 부분을 고쳐 다시 쓰세요. My dad doesn't cooks. :: My dad doesn't cook. :: doesn't 뒤에는 동사원형
+@w 빈칸에 알맞은 말을 두 단어로 쓰세요. A: Does your mom drive? B: No, ___. :: she doesn't :: your mom을 she로 받아 doesn't로 답합니다.
+@o 그녀는 아침을 먹지 않는다. :: She doesn't eat breakfast. :: doesn't + 동사원형
+@o 너희 학교는 여덟 시에 시작하니? :: Does your school start at eight? :: Does + 단수 주어 + 동사원형
+@o 우리는 주말에 숙제를 하지 않는다. :: We don't do homework on weekends. / On weekends we don't do homework. :: don't(조동사) + do(하다)
+@o 너는 네 여동생과 방을 함께 쓰니? :: Do you share a room with your sister? :: Do + 주어 + 동사원형

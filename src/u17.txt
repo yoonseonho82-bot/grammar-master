@@ -1,0 +1,58 @@
+#U 17|조동사 can과 may|2
+#G 능력, 허락, 부탁, 추측을 can과 may로 표현할 수 있다.
+## 조동사의 공통 규칙
+조동사는 동사 앞에서 의미를 더해 주는 **도우미 동사**입니다. 규칙은 모두 같습니다.
+- 주어가 바뀌어도 모양이 그대로입니다. He **can** (cans는 틀림)
+- 뒤에는 **동사원형**이 옵니다. She can **swim**.
+- 부정은 바로 뒤에 not, 의문문은 앞으로 보냅니다.
+- 조동사 두 개를 나란히 쓸 수 없습니다. will can(X) → will be able to(O)
+## can의 뜻
+|뜻|예문|바꿔 쓰기|
+|능력 '~할 수 있다'|I can speak Chinese.|be able to|
+|허락 '~해도 된다'|You can use my pen.|may|
+|부탁 '~해 줄래?'|Can you open the door?|Could you ~? (더 공손)|
+|강한 부정 추측 '~일 리 없다'|It can't be true.||
+* He could read at the age of four. = 그는 네 살 때 글을 읽을 수 있었다. (can의 과거)
+* You will be able to pass the test. = 너는 시험에 합격할 수 있을 것이다.
+## may의 뜻
+|뜻|예문|
+|허락 '~해도 된다'|May I sit here? / You may go now.|
+|약한 추측 '~일지도 모른다'|She may be sick. / It may rain.|
+* You may not enter the room. = 방에 들어가면 안 된다. (금지)
+* He may not come today. = 그는 오늘 안 올지도 모른다. (추측)
+! may be(조동사 + be동사, ~일지도 모른다)와 maybe(부사, 아마도)를 구별하세요. Maybe she is sick. = She may be sick.
+! can과 be able to를 함께 쓰면 안 됩니다. I can able to swim(X)
+~ 조동사 + 동사원형, 조동사는 한 번에 하나만.
+=1
+@c 빈칸에 알맞은 말은? She can ___ fast. :: run | runs | running | ran :: 조동사 뒤에는 동사원형입니다.
+@c 빈칸에 알맞은 말은? He ___ play the violin. :: can | cans | is can | can to :: 조동사는 주어에 따라 모양이 바뀌지 않습니다.
+@c 빈칸에 알맞은 말은? ___ I use your phone? :: May | Am | Will be | Do be :: 허락을 구할 때 May I ~?를 씁니다.
+@c can의 과거형은? :: could | canned | cans | was can :: can - could
+@c 부정문으로 바르게 바꾼 것은? I can drive. :: I can't drive. | I don't can drive. | I not can drive. | I can't driving. :: can 뒤에 not을 붙입니다.
+@c 의문문으로 바르게 바꾼 것은? She can cook. :: Can she cook? | Does she can cook? | Can she cooks? | Is she can cook? :: Can을 앞으로 보냅니다.
+@c can과 바꿔 쓸 수 있는 말은? I can swim. = I ___ swim. :: am able to | am able | able to | can able to :: can(능력) = be able to
+@c 밑줄 친 may의 뜻은? It [may] rain tonight. :: ~일지도 모른다 | ~해야 한다 | ~해도 된다 | ~할 수 있다 :: 약한 추측을 나타냅니다.
+@c 대답으로 알맞은 것은? Can you ride a bike? :: Yes, I can. | Yes, I am. | Yes, I do can. | Yes, I ride. :: 조동사로 물으면 조동사로 답합니다.
+@c '여기서 사진을 찍으면 안 됩니다'를 바르게 쓴 것은? :: You may not take pictures here. | You not may take pictures here. | You may take not pictures here. | You don't may take pictures here. :: may 바로 뒤에 not을 씁니다.
+=2
+@c 밑줄 친 can의 뜻이 나머지와 다른 것은? :: The class is over. You [can] go home now. | I [can] lift this box. | Birds [can] fly. | She [can] speak French. :: '가도 된다'는 허락이고, 나머지는 능력입니다.
+@c 밑줄 친 may의 뜻이 나머지와 다른 것은? :: You [may] come in. (문을 두드린 사람에게) | He [may] be at home. | It [may] be too late. | She [may] know the answer. :: '들어와도 된다'는 허락, 나머지는 추측입니다.
+@c 어법상 틀린 문장은? :: I will can help you. | I can't find my key. | May I come in? | He could walk again. :: 조동사를 나란히 쓸 수 없으므로 will be able to가 맞습니다.
+@c 빈칸에 알맞은 말은? She ___ swim when she was five. :: could | can | is able to | may :: when she was five가 과거이므로 could입니다.
+@c 두 문장의 뜻이 같도록 할 때 빈칸에 알맞은 말은? Maybe he is a spy. = He ___ a spy. :: may be | maybe | may is | maybe be :: 조동사 may + 동사원형 be입니다.
+@c 어법상 바른 문장은? :: They weren't able to find the way. | They couldn't able to find the way. | They weren't able find the way. | They didn't able to find the way. :: be able to의 과거 부정은 were not able to입니다.
+@c 밑줄 친 부분의 뜻으로 알맞은 것은? That [can't be] true! He's too young. :: ~일 리 없다 | ~일 수 있다 | ~해서는 안 된다 | ~일지도 모른다 :: can't be는 강한 부정의 추측입니다.
+@c 부탁하는 말로 가장 공손한 것은? :: Could you help me? | Help me. | Can you help me? | You help me. :: Could you ~?는 Can you ~?보다 공손합니다.
+@c 대화의 빈칸에 알맞은 말은? A: May I borrow this book? B: ___ I'm reading it. :: I'm sorry, but you can't. | Yes, you may. | Sure, go ahead. | Of course. :: 읽고 있다는 이유가 이어지므로 거절해야 합니다.
+@c 빈칸에 알맞은 말은? Tom ___ able to finish it tomorrow. :: will be | will | can | is will :: 미래의 능력은 will be able to로 나타냅니다.
+=3
+@w can을 사용한 문장으로 바꿔 쓰세요. He plays chess. :: He can play chess. :: can + 동사원형
+@w be able to를 사용해 바꿔 쓰세요. We can see the sea. :: We are able to see the sea. :: 주어 We에 맞춰 are
+@w 과거형으로 바꿔 쓰세요. I can't sleep. :: I could not sleep. / I was not able to sleep. :: can't → couldn't
+@w 틀린 부분을 고쳐 다시 쓰세요. My sister cans dance well. :: My sister can dance well. :: 조동사에는 -s를 붙이지 않습니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. She maybe at the library. :: She may be at the library. / Maybe she is at the library. :: 동사가 필요하므로 may be로 띄어 씁니다.
+@w 빈칸에 알맞은 조동사를 쓰세요. '그는 배고플 리가 없다. 방금 먹었다.' He ___ be hungry. He just ate. :: cannot / can't / can not :: 강한 부정의 추측 can't
+@o 제가 창문을 열어도 될까요? :: May I open the window? :: 허락 구하기 May I + 동사원형
+@o 너는 그 문제를 풀 수 있을 것이다. :: You will be able to solve the problem. :: will + be able to + 동사원형
+@o 그녀는 우리와 함께 가지 않을지도 모른다. :: She may not go with us. :: may not + 동사원형
+@o 소금 좀 건네주실 수 있나요? :: Could you pass me the salt? :: 공손한 부탁 Could you ~?

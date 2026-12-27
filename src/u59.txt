@@ -1,0 +1,67 @@
+#U 59|수능 어법 ⑦ 접속사, 전치사, 관계사|6
+#G 뒤에 오는 구조를 보고 연결어를 고를 수 있다.
+## 뒤 구조가 답을 정한다
+|연결어|뒤에 오는 것|
+|접속사|완전한 문장(주어 + 동사)|
+|전치사|명사, 대명사, 동명사|
+|관계대명사, what|불완전한 문장|
+|관계부사, 전치사 + 관계대명사|완전한 문장|
+## 접속사와 전치사 짝
+|뜻|접속사 (+ 주어 + 동사)|전치사 (+ 명사)|
+|~ 때문에|because, since, as|because of, due to|
+|~에도 불구하고|although, though, even though|despite, in spite of|
+|~ 동안|while|during, for|
+|~까지|until|until, by|
+* Although it rained, we went out. = 비가 왔지만 우리는 나갔다.
+* Despite the rain, we went out. = 비에도 불구하고 우리는 나갔다.
+## that의 네 얼굴
+|종류|앞|뒤|예문|
+|관계대명사|선행사|불완전|the book **that** I read|
+|명사절 접속사|동사 등|완전|I know **that** he left.|
+|동격 접속사|fact, news 등|완전|the fact **that** he left|
+|so ~ that|so/such|완전|so tired **that** I slept|
+## that / what / which / where 결정표
+|선행사|뒤 문장|답|
+|없음|불완전|what|
+|없음|완전|that (또는 whether, 의문사)|
+|있음|불완전|which, who, that|
+|있음|완전|where, when, why, 전치사 + which, 동격 that|
+* This is what I wanted. / This is the place where I met him. = 이것이 내가 원했던 것이다. / 이곳은 내가 그를 만난 곳이다.
+## 연결 부사는 접속사가 아니다
+however, therefore, moreover는 부사라서 쉼표만으로 두 문장을 이을 수 없습니다. 마침표나 세미콜론(;)이 필요합니다.
+* It was late; however, he kept working. = 늦었다. 그러나 그는 계속 일했다.
+! '불완전'을 확인할 때는 **주어, 목적어, 전치사의 목적어**가 있는지 차례로 봅니다. the house which I live **in**은 in의 목적어가 빠진 불완전한 문장입니다.
+~ 앞에 명사가 있나? 뒤가 완전한가? 두 질문이면 끝.
+=1
+@c 빈칸에 알맞은 말은? ___ the heavy snow, the bus arrived on time. :: Despite | Although | Because | While :: 뒤에 명사구만 있고 '~에도 불구하고'의 뜻입니다.
+@c 빈칸에 알맞은 말은? ___ it snowed heavily, the bus arrived on time. :: Although | Despite | In spite of | Because of :: 뒤에 주어 + 동사가 있으므로 접속사입니다.
+@c 빈칸에 알맞은 말은? He fell asleep ___ the class. :: during | while | when | because :: 뒤에 명사만 있으므로 전치사 during입니다.
+@c 빈칸에 알맞은 말은? He fell asleep ___ he was watching TV. :: while | during | for | despite :: 뒤에 주어 + 동사가 있으므로 while입니다.
+@c 빈칸에 알맞은 말은? The flight was delayed ___ the fog. :: due to | because | since | although :: 뒤에 명사만 있으므로 due to입니다.
+@c 뒤에 불완전한 문장이 오는 것은? :: what | because | where | although :: 관계대명사 what 뒤에는 주어나 목적어가 빠집니다.
+@c 빈칸에 알맞은 말은? The fact ___ he lied is clear. :: that | what | which | where :: 뒤가 완전하고 fact의 내용이므로 동격의 that입니다.
+@c 빈칸에 알맞은 말은? That is ___ I want to know. :: what | that | which | where :: 선행사가 없고 know의 목적어가 없습니다.
+@c 접속사가 아닌 것은? :: however | although | because | while :: however는 연결 부사입니다.
+@c 빈칸에 알맞은 말은? He was ___ kind that everyone liked him. :: so | such | very | too :: so + 형용사 + that
+=2
+@c 어법상 틀린 문장은? :: Despite he was sick, he went to work. | Although he was sick, he went to work. | Despite his sickness, he went to work. | In spite of being sick, he went to work. :: despite는 전치사라서 뒤에 주어 + 동사가 올 수 없습니다.
+@c 빈칸에 차례로 알맞은 말은? I like the town ___ I was born, and I like the people ___ live there. :: where - who | which - who | where - whom | that - which :: 뒤가 완전하면 where, 주어가 없으면 who입니다.
+@c 어법상 바른 문장은? :: The house which he lives in is old. | The house which he lives is old. | The house where he lives in is old. | The house what he lives in is old. :: in의 목적어가 빠진 불완전한 문장이므로 which입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? She believes [what] honesty is important. :: that | which | where | 고칠 필요 없음 :: 뒤가 완전한 문장이므로 접속사 that입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? The reason [which] he was late is unknown. :: why | what | where | 고칠 필요 없음 :: 뒤가 완전하고 선행사가 reason입니다.
+@c 밑줄 친 that의 쓰임이 나머지와 다른 것은? :: The idea [that] the earth is flat is wrong. | The idea [that] he suggested was great. | The idea [that] came to me was simple. | The idea [that] we discussed is new. :: 뒤가 완전한 동격의 접속사입니다. 나머지는 관계대명사입니다.
+@c 어법상 틀린 문장은? :: It was raining, therefore, we stayed home. | It was raining, so we stayed home. | It was raining. Therefore, we stayed home. | Because it was raining, we stayed home. :: therefore는 부사라서 쉼표만으로 두 문장을 이을 수 없습니다.
+@c 빈칸에 알맞은 말은? We are living in an age ___ information is everywhere. :: when | which | what | who :: 뒤가 완전하고 선행사 age가 시간입니다.
+@c 빈칸에 알맞은 말은? The extent ___ they agreed was surprising. (agree to an extent) :: to which | which | what | in that :: 뒤가 완전하므로 전치사 + 관계대명사입니다.
+@c 다음 글의 밑줄 친 부분 중 어법상 틀린 것은? (A)[Although] sharks look scary, attacks on humans are rare. The idea (B)[which] sharks hunt people comes from movies. (C)[What] sharks really like is fish. They live in seas (D)[where] food is plentiful. :: (B) | (A) | (C) | (D) :: 뒤가 완전하고 The idea의 내용을 설명하므로 동격의 that입니다.
+=3
+@w because 또는 because of를 쓰세요. We were late ___ the traffic was heavy. :: because :: 뒤에 주어 + 동사
+@w while 또는 during을 쓰세요. My phone rang ___ the movie. :: during :: 뒤에 명사
+@w that 또는 what을 쓰세요. The news ___ the war ended spread quickly. :: that :: 뒤가 완전한 동격절
+@w which 또는 where를 쓰세요. This is the lake ___ we swam last summer. :: where :: swim은 목적어가 필요 없으므로 뒤가 완전
+@w 틀린 부분을 고쳐 다시 쓰세요. In spite of she was tired, she smiled. :: Although she was tired, she smiled. / Though she was tired, she smiled. / In spite of being tired, she smiled. / Even though she was tired, she smiled. / Despite being tired, she smiled. :: 뒤에 주어 + 동사가 있으므로 접속사
+@w 틀린 부분을 고쳐 다시 쓰세요. I visited the museum where my friend recommended. :: I visited the museum which my friend recommended. / I visited the museum that my friend recommended. / I visited the museum my friend recommended. :: recommended의 목적어가 없으므로 관계대명사
+@o 그의 노력에도 불구하고 그는 시험에 떨어졌다. :: Despite his efforts, he failed the exam. / He failed the exam despite his efforts. :: despite + 명사
+@o 우리는 그가 살아 있다는 소식에 기뻐했다. :: We were happy at the news that he was alive. :: 동격의 that
+@o 그녀가 요리한 것은 정말 맛있었다. :: What she cooked was really delicious. :: 선행사 없는 what
+@o 내가 자란 도시는 많이 변했다. :: The city where I grew up has changed a lot. :: 뒤가 완전하므로 where

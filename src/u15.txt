@@ -1,0 +1,58 @@
+#U 15|미래 표현 will과 be going to|2
+#G 앞으로의 일을 will과 be going to로 말할 수 있다.
+## 영어에는 미래형 동사가 없다
+과거형은 went처럼 동사 모양이 바뀌지만, 미래는 **도우미**를 앞에 세워 표현합니다.
+|표현|형태|부정|의문|
+|will|will + 동사원형|will not(won't)|Will + 주어 + 동사원형?|
+|be going to|am/is/are going to + 동사원형|be not going to|Be + 주어 + going to + 동사원형?|
+* I will call you tonight. = 오늘 밤에 너에게 전화할게.
+* She is going to study in Canada. = 그녀는 캐나다에서 공부할 예정이다.
+* It won't take long. = 오래 걸리지 않을 것이다.
+## 어떻게 다를까?
+- **will**: 그 자리에서 정한 일, 단순한 미래·예측, 약속
+- **be going to**: 이미 정해 둔 계획, 눈앞의 근거로 하는 예측
+* The phone is ringing. I'll get it. = 전화가 울리네. 내가 받을게. (방금 결정)
+* I'm going to visit my aunt this weekend. = 이번 주말에 이모를 방문할 것이다. (이미 계획)
+* Look at the clouds! It's going to rain. = 저 구름 봐! 비가 오겠어. (눈앞의 근거)
+## be going to와 '가는 중'
+|형태|뜻|
+|be going to + 동사원형|~할 예정이다 (미래)|
+|be going to + 장소|~에 가는 중이다 (현재진행)|
+* I'm going to buy a cap. = 나는 모자를 살 예정이다.
+* I'm going to the store. = 나는 가게에 가는 중이다.
+! will은 주어가 he여도 wills가 되지 않고, 뒤에 항상 **동사원형**이 옵니다. He will goes(X)
+! will과 be going to를 섞어 쓰지 마세요. I will going to(X)
+~ will이든 be going to든 뒤에는 동사원형.
+=1
+@c 빈칸에 알맞은 말은? I will ___ you tomorrow. :: help | helps | helped | helping :: will 뒤에는 동사원형입니다.
+@c 빈칸에 알맞은 말은? She ___ going to buy a new bag. :: is | will | does | are :: be going to에서 be동사는 주어에 맞춰 is입니다.
+@c will not의 줄임말은? :: won't | willn't | wo'nt | wasn't :: will not = won't
+@c 빈칸에 알맞은 말은? We are going to ___ our grandparents. :: visit | visiting | visited | visits :: be going to 뒤에는 동사원형입니다.
+@c 다음 중 미래를 나타내는 말은? :: next Sunday | last Sunday | an hour ago | yesterday :: next Sunday는 '다음 일요일'입니다.
+@c 의문문으로 바르게 바꾼 것은? He will come back. :: Will he come back? | Does he will come back? | Will he comes back? | Is he will come back? :: Will을 앞으로 보냅니다.
+@c 대답으로 알맞은 것은? Are you going to join the club? :: Yes, I am. | Yes, I will going. | Yes, I do. | Yes, I going to. :: be동사로 물었으므로 Yes, I am.입니다.
+@c 부정문으로 바르게 바꾼 것은? I am going to sleep. :: I am not going to sleep. | I am going not to sleep. | I don't going to sleep. | I won't going to sleep. :: be동사 뒤에 not을 붙입니다.
+@c 빈칸에 알맞은 말은? It ___ be sunny tomorrow. :: will | is | going to | was :: tomorrow의 날씨를 예측하며 뒤에 원형 be가 있으므로 will입니다.
+@c '그들은 오지 않을 것이다'를 바르게 쓴 것은? :: They won't come. | They don't will come. | They won't comes. | They willn't come. :: won't + 동사원형
+=2
+@c 밑줄 친 부분의 쓰임이 나머지와 다른 것은? :: I'm [going to] the library. | I'm [going to] read a book. | She is [going to] cook dinner. | We are [going to] have a test. :: 뒤에 장소가 왔으므로 '~에 가는 중'입니다. 나머지는 미래의 계획입니다.
+@c 어법상 틀린 문장은? :: He will plays the guitar. | Will you be at home? | I won't be late. | They are going to win. :: will 뒤에는 동사원형 play입니다.
+@c 어법상 바른 문장은? :: Is she going to leave today? | Does she going to leave today? | Is she going to leaves today? | Will she going to leave today? :: Is + 주어 + going to + 동사원형?
+@c 상황에 알맞은 말은? (친구가 무거운 상자를 드는 것을 보고 그 자리에서 결정) :: I'll help you. | I'm going to help you yesterday. | I helped you. | I help you every day. :: 말하는 순간에 결정한 일은 will로 나타냅니다.
+@c 두 문장의 뜻이 같도록 할 때 빈칸에 알맞은 말은? I will learn Spanish. = I ___ learn Spanish. :: am going to | going to | am going | will going to :: will은 be going to와 바꿔 쓸 수 있는 경우가 많습니다.
+@c 빈칸에 알맞지 않은 것은? We are going to have a party ___. :: last Friday | tomorrow | this weekend | next month :: 미래 표현과 과거 시간 last Friday는 함께 쓸 수 없습니다.
+@c 대화의 빈칸에 알맞은 말은? A: What are you going to do this Sunday? B: ___ :: I'm going to clean my room. | I clean my room yesterday. | Yes, I am. | I was cleaning my room. :: 의문사로 물으면 Yes/No가 아니라 계획을 답합니다.
+@c 어법상 틀린 부분은? Tomorrow (A)[is] my mom's birthday. I (B)[am going to] (C)[baking] a cake. She (D)[will] love it. :: (C) | (A) | (B) | (D) :: be going to 뒤에는 동사원형 bake가 옵니다.
+@c 빈칸에 알맞은 말은? There ___ a school festival next week. :: will be | will is | is going be | will :: There will be ~는 '~이 있을 것이다'입니다.
+@c 다음 문장에서 알 수 있는 것은? Look out! You are going to fall! :: 지금 상황으로 보아 곧 넘어질 것이다. | 넘어지는 곳으로 가는 중이다. | 이미 넘어졌다. | 자주 넘어진다. :: 눈앞의 근거로 하는 예측에는 be going to를 씁니다.
+=3
+@w will을 사용한 문장으로 바꿔 쓰세요. I go to bed early. :: I will go to bed early. :: will + 동사원형
+@w be going to를 사용한 문장으로 바꿔 쓰세요. He sells his car. :: He is going to sell his car. :: is going to + sell
+@w 부정문으로 바꿔 쓰세요. She will be angry. :: She will not be angry. :: will 뒤에 not
+@w 의문문으로 바꿔 쓰세요. They are going to move to Busan. :: Are they going to move to Busan? :: be동사를 앞으로
+@w 틀린 부분을 고쳐 다시 쓰세요. I will going to travel alone. :: I will travel alone. / I am going to travel alone. :: 둘 중 하나만 사용합니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. My team will wins the game. :: My team will win the game. :: will + 동사원형
+@o 우리는 내일 소풍을 가지 않을 것이다. :: We won't go on a picnic tomorrow. / Tomorrow we won't go on a picnic. :: won't + 동사원형
+@o 너는 저녁으로 무엇을 먹을 예정이니? :: What are you going to eat for dinner? :: 의문사 + be + 주어 + going to + 동사원형
+@o 그녀는 내년에 열다섯 살이 될 것이다. :: She will be fifteen years old next year. / Next year she will be fifteen years old. :: will + be
+@o 그는 새 컴퓨터를 사지 않을 예정이다. :: He is not going to buy a new computer. :: is not going to + 동사원형

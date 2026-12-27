@@ -1,0 +1,58 @@
+#U 9|관사 a, an, the|1
+#G 처음 말할 때 a/an, 서로 아는 것을 말할 때 the를 쓸 수 있다.
+## 관사는 명사의 이름표
+우리말에는 없는 품사라서 어렵게 느껴집니다. '아무거나 하나'면 **a/an**, '바로 그것'이면 **the**입니다.
+* I have a dog. The dog is big. = 나는 개가 한 마리 있다. 그 개는 크다. (처음은 a, 다시 말할 때는 the)
+## a와 an
+뒤에 오는 단어의 **첫소리**가 모음(아·에·이·오·우 계열)이면 an을 씁니다. 철자가 아니라 **소리**가 기준입니다.
+|a|an|
+|a book, a university([ju]로 시작)|an apple, an umbrella|
+|a uniform, a European|an hour, an honest boy (h가 소리 나지 않음)|
+|a one-way street([w]로 시작)|an MP3 file([em]으로 시작)|
+## the를 쓰는 경우
+- 앞에서 말했거나 서로 아는 것: Close **the** door.
+- 세상에 하나뿐인 것: **the** sun, **the** moon, **the** earth
+- 뒤에서 꾸며 정해진 것: **the** book on the desk
+- 악기 이름: play **the** piano
+- 서수·최상급 앞: **the** first day, **the** tallest boy
+## 관사를 쓰지 않는 경우
+- 운동: play soccer / 식사: have lunch / 과목·언어: study math, speak English
+- 교통수단 by + 무관사: by bus, by car (걸어서는 on foot)
+- 본래 목적으로 간 장소: go to school(공부하러), go to bed(자러)
+* She goes to church on Sundays. = 그녀는 일요일마다 (예배 보러) 교회에 간다.
+! play **the** piano(악기)와 play soccer(운동)를 짝으로 외우세요.
+! a/an에는 '~마다'라는 뜻도 있습니다. once **a** week(일주일에 한 번)
+~ 처음은 a, 아는 것은 the, 운동·식사·과목은 무관사.
+=1
+@c 빈칸에 알맞은 말은? She has ___ umbrella. :: an | a | two | 필요 없음 :: umbrella는 모음 소리로 시작하므로 an입니다.
+@c 빈칸에 알맞은 말은? He is ___ doctor. :: a | an | some | 필요 없음 :: doctor는 자음 소리로 시작하므로 a입니다.
+@c 빈칸에 알맞은 말은? I have a cat. ___ cat is white. :: The | A | An | 필요 없음 :: 앞에서 말한 고양이를 다시 가리키므로 The입니다.
+@c 빈칸에 알맞은 말은? ___ moon is bright tonight. :: The | A | An | 필요 없음 :: 하나뿐인 것에는 the를 씁니다.
+@c 빈칸에 알맞은 말은? We play ___ soccer after school. (X는 관사 없음) :: X | the | a | an :: 운동 이름 앞에는 관사를 쓰지 않습니다.
+@c 빈칸에 알맞은 말은? She plays ___ violin. :: the | a pair of | many | an :: 악기 이름 앞에는 보통 the를 씁니다.
+@c 빈칸에 알맞은 말은? I'll be back in ___ hour. :: an | a | two | X :: hour의 h는 소리 나지 않아 모음 소리로 시작합니다.
+@c 빈칸에 알맞은 말은? Please open ___ window. It's hot in here. (둘이 있는 방에 창문이 하나) :: the | an | X | some :: 서로 알고 있는 창문이므로 the입니다.
+@c an을 쓰는 것이 맞는 단어는? :: egg | uniform | house | year :: egg만 모음 소리로 시작합니다. uniform은 [ju], year는 [j] 소리입니다.
+@c '버스로'를 바르게 쓴 것은? :: by bus | by a bus | by the bus | on by bus :: 교통수단을 나타내는 by 뒤에는 관사를 쓰지 않습니다.
+=2
+@c 어법상 틀린 문장은? :: We have the dinner at seven. | He is an honest man. | The earth is round. | I play the drums. :: 식사 이름 앞에는 관사를 쓰지 않습니다. have dinner가 맞습니다.
+@c 빈칸에 들어갈 관사가 나머지와 다른 것은? :: ___ university student | ___ old lady | ___ orange | ___ interesting book :: university는 [ju] 소리로 시작하므로 a, 나머지는 an입니다.
+@c 밑줄 친 a의 뜻이 나머지와 다른 것은? :: I swim twice [a] week. | This is [a] notebook. | He is [a] cook. | I need [a] pen. :: '일주일에 두 번'에서 a는 '~마다'라는 뜻입니다.
+@c 빈칸에 차례로 알맞은 말은? I bought ___ book yesterday. ___ book is about space. :: a - The | the - A | a - A | an - The :: 처음은 a, 다시 말할 때는 The입니다.
+@c 어법상 바른 문장은? :: She goes to school by subway. | She goes to school by a subway. | He plays the baseball. | I study the science at school. :: by + 무관사 교통수단입니다. 운동과 과목에도 관사를 쓰지 않습니다.
+@c 빈칸에 the가 필요한 것은? :: Who is ___ first student in line? | I speak ___ Korean. | Let's have ___ lunch. | They play ___ tennis. :: 서수 first 앞에는 the를 씁니다.
+@c 밑줄 친 부분이 어법상 틀린 것은? :: She wears [an uniform]. | It is [an old story]. | He is [a hero]. | I waited for [an hour]. :: uniform은 [ju] 소리이므로 a uniform입니다.
+@c '학교에 (공부하러) 간다'를 바르게 쓴 것은? :: go to school | go to a school | go school | go to the school :: 본래 목적으로 갈 때는 관사를 쓰지 않습니다.
+@c 빈칸에 차례로 알맞은 말은? (X는 관사 없음) My sister plays ___ piano, and I play ___ basketball. :: the - X | X - the | the - the | a - a :: 악기는 the, 운동은 무관사입니다.
+@c the를 쓰는 까닭이 '뒤에서 꾸며 정해졌기 때문'인 것은? :: [The girl] next to me is Sora. | [The sun] is hot. | She plays [the guitar]. | It is on [the third] floor. :: next to me가 girl을 꾸며 누구인지 정해 줍니다.
+=3
+@w a 또는 an을 쓰세요. ___ honest answer :: an :: honest의 h는 소리 나지 않습니다.
+@w a 또는 an을 쓰세요. ___ yellow bus :: a :: yellow는 [j] 소리로 시작합니다.
+@w 빈칸에 알맞은 관사를 쓰세요. Look at ___ sky! It's so blue. :: the :: 하늘은 하나뿐이므로 the입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I have the breakfast at eight. :: I have breakfast at eight. :: 식사 이름 앞에는 관사를 쓰지 않습니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. He is best player on our team. :: He is the best player on our team. :: 최상급 best 앞에는 the가 필요합니다.
+@w 빈칸에 알맞은 관사를 쓰세요. '하루에 세 번' three times ___ day :: a :: a가 '~마다'라는 뜻으로 쓰였습니다.
+@o 탁자 위에 있는 그 책은 내 것이다. :: The book on the table is mine. :: on the table이 book을 정해 주므로 The book입니다.
+@o 그녀는 매일 피아노를 친다. :: She plays the piano every day. / Every day she plays the piano. :: 악기 앞에는 the
+@o 우리는 버스를 타고 박물관에 간다. :: We go to the museum by bus. / We go by bus to the museum. :: by bus에는 관사가 없습니다.
+@o 그는 한 시간 동안 텔레비전을 본다. :: He watches TV for an hour. :: hour 앞에는 an

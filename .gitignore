@@ -1,0 +1,5 @@
+lec/wav/
+lec/say/
+app/lec/*.mp3
+app/say/*.mp3
+__pycache__/

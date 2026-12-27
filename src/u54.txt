@@ -1,0 +1,65 @@
+#U 54|수능 어법 ② 대명사와 대동사|6
+#G 대명사가 가리키는 대상을 찾고 재귀대명사, 부정대명사, 대동사를 고를 수 있다.
+## 대명사의 수 일치
+밑줄 친 대명사가 **무엇을 가리키는지** 앞에서 찾습니다. 단수면 it/its/that, 복수면 they/their/them/those입니다.
+* Plants need light. They cannot grow without it. = 식물은 빛이 필요하다. 그것 없이는 자랄 수 없다.
+## 재귀대명사 -self
+|쓰임|설명|예문|
+|재귀 용법|주어 = 목적어. 생략 불가|She looked at **herself** in the mirror.|
+|강조 용법|명사 강조 '직접'. 생략 가능|I made it **myself**.|
+관용 표현: by oneself(혼자서), for oneself(스스로), help yourself(마음껏 드세요), enjoy oneself(즐기다), between ourselves(우리끼리 얘기지만)
+to부정사나 동명사의 목적어는 **의미상 주어**와 비교합니다.
+* I want you to believe in yourself. = 나는 네가 너 자신을 믿기를 바란다. (believe의 주체가 you)
+## 부정대명사
+|상황|표현|
+|둘 중|one ~, **the other** ~|
+|셋 이상에서 하나, 또 하나|one ~, **another** ~|
+|나머지 전부(여럿)|**the others**|
+|막연한 일부와 또 다른 일부|some ~, **others** ~|
+another + 단수명사 / other + 복수명사
+* I have two dogs. One is white, and the other is black. = 개가 두 마리 있다. 하나는 희고 다른 하나는 검다.
+one은 앞에 나온 명사와 **같은 종류**, it은 **바로 그것**입니다.
+* I lost my pen. I need to buy one. = 펜을 잃어버렸다. 하나 사야 한다.
+## 대동사: 동사의 반복 피하기
+|앞의 동사|대동사|
+|일반동사|do / does / did|
+|be동사|am / are / is / was / were|
+|조동사, 완료 have|그대로 조동사, have|
+* She runs faster than I do. = 그녀는 나보다 빨리 달린다. (do = run)
+* He is taller than I am. = 그는 나보다 키가 크다.
+! those who ~ = '~하는 사람들'. Those who **work** hard succeed.
+! every, each, everyone은 단수이지만, 이를 받는 대명사로는 성별을 피해 their도 널리 씁니다.
+~ 가리키는 말을 찾아 수를 맞추고, 주어와 목적어가 같으면 -self.
+=1
+@c 빈칸에 알맞은 말은? She taught ___ to play the guitar. '혼자 배웠다' :: herself | her | she | hers :: 주어와 목적어가 같으므로 재귀대명사입니다.
+@c 빈칸에 알맞은 말은? I have two cats. One is black, and ___ is white. :: the other | another | other | others :: 둘 중 나머지 하나는 the other입니다.
+@c 빈칸에 알맞은 말은? This cup is dirty. Can I have ___ one? :: another | other | others | the others :: '또 다른 하나'는 another입니다.
+@c 빈칸에 알맞은 말은? Some people like summer, and ___ like winter. :: others | the other | another | other :: 막연한 또 다른 일부는 others입니다.
+@c 빈칸에 알맞은 말은? I don't have a pen. Can you lend me ___? :: one | it | them | ones :: 같은 종류의 아무 펜이나 하나이므로 one입니다.
+@c 빈칸에 알맞은 말은? He speaks English better than I ___. :: do | am | does | have :: 일반동사 speak를 대신하며 주어가 I이므로 do입니다.
+@c '마음껏 드세요'를 바르게 쓴 것은? :: Help yourself. | Help you. | Enjoy your self food. | Eat by yourself. :: help oneself '마음껏 먹다'
+@c 다음 표현의 뜻은? by oneself :: 혼자서 | 저절로만 | 다른 사람과 함께 | 다른 사람을 위해 :: by oneself = alone
+@c 빈칸에 알맞은 말은? ___ who help others are happy. :: Those | They | Them | That :: those who '~하는 사람들'
+@c 빈칸에 알맞은 말은? Koalas sleep a lot. ___ need about 20 hours of sleep. :: They | It | That | One :: 복수명사 Koalas를 받습니다.
+=2
+@c 밑줄 친 재귀대명사를 생략할 수 있는 것은? :: I fixed the car [myself]. | He hurt [himself]. | She introduced [herself]. | They enjoyed [themselves]. :: '직접'이라는 강조 용법입니다.
+@c 어법상 틀린 문장은? :: He looked at himself. The mirror showed himself clearly. | He looked at himself in the mirror. | She herself wrote the letter. | I cooked dinner for myself. :: 두 번째 문장의 주어는 The mirror이므로 him을 써야 합니다.
+@c 빈칸에 알맞은 말은? My mom told me to take care of ___. (내가 나 자신을) :: myself | herself | me | her :: take care의 주체가 me이므로 myself입니다.
+@c 빈칸에 차례로 알맞은 말은? I have three sisters. One is a nurse, ___ is a teacher, and ___ is a student. :: another - the other | the other - another | other - the others | another - others :: 셋 중 하나 one, 또 하나 another, 마지막 하나 the other입니다.
+@c 밑줄 친 did가 대신하는 것은? She finished the work earlier than I [did]. :: finished the work | was early | worked for her | finished earlier than her :: 앞의 동사구를 대신하는 대동사입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? The leaves of this plant are larger than [that] of others. :: those | them | it | 고칠 필요 없음 :: 복수명사 The leaves를 대신합니다.
+@c 어법상 바른 문장은? :: The company changed its name. | The company changed it's name. | The company changed itself name. | The company changed their's name. :: 단수명사의 소유격은 its입니다.
+@c 빈칸에 알맞은 말은? There were ten boys. Two went home, and ___ stayed. (나머지 모두) :: the others | the other | another | others who :: 나머지 전부(여럿)는 the others입니다.
+@c 어법상 틀린 문장은? :: Do you have other question? | Do you have another question? | Do you have any other questions? | Do you have other questions? :: other 뒤에는 복수명사가 옵니다.
+@c 다음 글의 밑줄 친 부분 중 어법상 틀린 것은? Many animals protect (A)[themselves] by changing color. When a chameleon feels cold, (B)[it] turns darker. Its skin works differently from (C)[those] of other lizards. Scientists study chameleons to understand (D)[them] better. :: (C) | (A) | (B) | (D) :: 단수명사 skin을 대신하므로 that입니다.
+=3
+@w 알맞은 재귀대명사를 쓰세요. We enjoyed ___ at the festival. :: ourselves :: 주어 We
+@w 알맞은 대동사를 쓰세요. My brother eats more than I ___. :: do :: eat을 대신
+@w another 또는 the other를 쓰세요. I have two hands. One is clean, but ___ is dirty. :: the other :: 둘 중 나머지 하나
+@w that 또는 those를 쓰세요. The roads here are wider than ___ in my town. :: those :: 복수명사 The roads
+@w 틀린 부분을 고쳐 다시 쓰세요. She cut her with a knife by accident. (자신을 베었다) :: She cut herself with a knife by accident. :: 주어 = 목적어
+@w 틀린 부분을 고쳐 다시 쓰세요. The dog wagged it's tail. :: The dog wagged its tail. :: 소유격은 its
+@o 하늘은 스스로 돕는 자를 돕는다. :: Heaven helps those who help themselves. :: those who + 복수동사 + themselves
+@o 그는 혼자서 세계를 여행했다. :: He traveled around the world by himself. :: by oneself '혼자서'
+@o 한국의 여름은 영국의 여름보다 덥다. :: The summer of Korea is hotter than that of England. :: 단수명사 반복을 피하는 that
+@o 어떤 학생들은 걸어서 오고 다른 학생들은 버스를 탄다. :: Some students walk and others take a bus. :: some ~ others

@@ -1,0 +1,62 @@
+#U 19|형용사와 수량 표현|2
+#G 형용사의 자리를 알고 many, much, some, any를 구별해 쓸 수 있다.
+## 형용사의 두 자리
+|쓰임|자리|예문|
+|한정적 용법|명사 앞에서 꾸밈|a **beautiful** garden|
+|서술적 용법|be·look 등의 뒤에서 설명|The garden is **beautiful**.|
+- **-thing, -body, -one**으로 끝나는 말은 뒤에서 꾸밉니다.
+* I want something cold. = 나는 시원한 것을 원한다. (cold something은 틀림)
+- alive, asleep, alone, afraid, awake 같은 a- 형용사는 명사 앞에 쓰지 못합니다.
+* The baby is asleep. = 아기가 잠들어 있다. (an asleep baby는 틀림 → a sleeping baby)
+## 많은, 적은
+|뜻|셀 수 있는 명사(복수)|셀 수 없는 명사|둘 다|
+|많은|many|much|a lot of, lots of, plenty of|
+|약간 있는|a few|a little|some|
+|거의 없는|few|little||
+* I have a few friends here. = 나는 여기에 친구가 몇 명 있다. (긍정적)
+* I have few friends here. = 나는 여기에 친구가 거의 없다. (부정적)
+## some과 any
+|단어|주로 쓰는 곳|예문|
+|some|긍정문, 권유하는 의문문|I need some help. / Would you like some tea?|
+|any|부정문, 의문문|I don't have any money. / Do you have any pets?|
+긍정문의 any는 '어떤 ~라도'라는 뜻입니다. Any student can join.
+## the + 형용사
+**the + 형용사**는 '~한 사람들'이라는 복수명사가 됩니다. the rich = rich people
+* The young are our future. = 젊은이들은 우리의 미래이다.
+## every, each, all
+every·each + **단수명사** + 단수동사 / all + 복수명사 + 복수동사 (셀 수 없는 명사는 단수동사)
+! few와 little에는 이미 '거의 없다'는 부정의 뜻이 있어 not과 함께 쓰지 않습니다.
+~ 셀 수 있으면 many/few, 없으면 much/little. a가 있으면 '조금 있다'.
+=1
+@c 빈칸에 알맞은 말은? There are ___ cars on the road. :: many | much | a little | little :: cars는 셀 수 있는 복수명사입니다.
+@c 빈칸에 알맞은 말은? I don't have ___ time. :: much | many | a few | few :: time은 여기서 셀 수 없는 명사입니다.
+@c 빈칸에 알맞은 말은? She has ___ friends in Seoul. They often meet. :: a few | a little | little | much :: friends는 셀 수 있고 자주 만난다고 했으므로 '몇 명 있다'입니다.
+@c 빈칸에 알맞은 말은? Add ___ sugar to the tea. :: a little | a few | many | few :: sugar는 셀 수 없으므로 a little입니다.
+@c 빈칸에 알맞은 말은? Do you have ___ questions? :: any | much | a little | an :: 의문문에서 셀 수 있는 복수명사 앞에 any를 씁니다.
+@c 빈칸에 알맞은 말은? I don't have ___ brothers. :: any | some | much | little :: 부정문에는 any를 씁니다.
+@c many와 much 둘 다 대신할 수 있는 말은? :: a lot of | a few | a little | few :: a lot of는 셀 수 있는 명사와 없는 명사 모두에 씁니다.
+@c 어순이 바른 것은? :: a tall building | tall a building | a building tall | building a tall :: 관사 + 형용사 + 명사
+@c '따뜻한 무언가'를 바르게 쓴 것은? :: something warm | warm something | warm some thing | a warm something :: -thing으로 끝나는 말은 뒤에서 꾸밉니다.
+@c 빈칸에 알맞은 말은? Every ___ has a name. :: child | children | childs | the children :: every 뒤에는 단수명사가 옵니다.
+=2
+@c 어법상 틀린 문장은? :: I saw an asleep cat. | The cat is asleep. | He is still alive. | She is afraid of dogs. :: asleep은 명사 앞에 쓰지 못하므로 a sleeping cat입니다.
+@c 문장의 뜻이 바른 것은? Few people know the secret. :: 그 비밀을 아는 사람은 거의 없다. | 몇몇 사람이 그 비밀을 안다. | 많은 사람이 그 비밀을 안다. | 모든 사람이 그 비밀을 모른다. :: a 없는 few는 '거의 없는'입니다.
+@c 빈칸에 차례로 알맞은 말은? I have ___ money but ___ friends. :: little - many | few - much | many - little | a few - many :: money는 셀 수 없고 friends는 셀 수 있습니다.
+@c 어법상 바른 문장은? :: Would you like some cake? | I don't have some money. | There isn't some milk. | He didn't buy some books, not even one. :: 권유할 때는 의문문에도 some을 씁니다.
+@c 빈칸에 알맞은 말은? The rich ___ not always happy. :: are | is | be | was :: the rich = rich people이므로 복수입니다.
+@c 밑줄 친 형용사의 쓰임이 나머지와 다른 것은? :: This is an [easy] question. | The test was [easy]. | She looks [happy]. | The soup is [hot]. :: 명사를 앞에서 꾸미는 한정적 용법입니다. 나머지는 서술적 용법입니다.
+@c 밑줄 친 부분을 바꿔 쓸 수 없는 것은? :: He has [a lot of] homework. → many | I read [a lot of] books. → many | We don't have [a lot of] snow. → much | [A lot of] people came. → Many :: homework는 셀 수 없으므로 much로 바꿔야 합니다.
+@c 어법상 틀린 문장은? :: Each students has a computer. | All students have computers. | Every student has a computer. | Many students have computers. :: each 뒤에는 단수명사 student가 옵니다.
+@c 빈칸에 알맞은 말은? There is ___ water in the bottle, so we need to buy some. :: little | a little | few | a few :: 물을 사야 하므로 '거의 없다'는 little입니다.
+@c 어법상 틀린 부분은? I'm (A)[hungry]. I want to eat (B)[delicious something]. Do you have (C)[any] food? Just (D)[a little] bread is okay. :: (B) | (A) | (C) | (D) :: something delicious가 맞습니다.
+=3
+@w few 또는 little을 알맞게 쓰세요. '이길 희망이 거의 없었다.' There was ___ hope of winning. :: little :: hope는 여기서 셀 수 없는 명사입니다.
+@w a few 또는 a little을 쓰세요. I'll be back in ___ minutes. :: a few :: minutes는 셀 수 있는 복수명사입니다.
+@w 같은 뜻이 되도록 한 단어를 쓰세요. old people = the ___ :: old / elderly :: the + 형용사 = ~한 사람들
+@w 틀린 부분을 고쳐 다시 쓰세요. There is many snow in winter. :: There is much snow in winter. / There is a lot of snow in winter. / There is lots of snow in winter. :: snow는 셀 수 없습니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I didn't do wrong anything. :: I didn't do anything wrong. :: -thing은 형용사가 뒤에서 꾸밉니다.
+@w 빈칸에 알맞은 be동사를 쓰세요. Every room in this hotel ___ clean now. :: is :: every + 단수명사는 단수 취급합니다.
+@o 나는 특별한 것을 보지 못했다. :: I didn't see anything special. :: anything + 형용사
+@o 물 좀 드시겠어요? :: Would you like some water? :: 권유의 some
+@o 그 컵에는 커피가 조금 있다. :: There is a little coffee in the cup. :: 셀 수 없는 명사 + a little
+@o 이 마을에는 젊은 사람이 거의 살지 않는다. :: Few young people live in this village. :: few + 복수명사

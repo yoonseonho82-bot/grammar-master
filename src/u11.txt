@@ -1,0 +1,55 @@
+#U 11|be동사 과거형|2
+#G was와 were로 지난 일을 말하고 묻고 부정할 수 있다.
+## was와 were
+|주어|현재|과거|부정 줄임말|
+|I|am|was|wasn't|
+|he, she, it, 단수|is|was|wasn't|
+|you, we, they, 복수|are|were|weren't|
+뜻은 **'~이었다'** 또는 **'(~에) 있었다'**입니다.
+* I was sick yesterday. = 나는 어제 아팠다.
+* They were at the beach last Sunday. = 그들은 지난 일요일에 해변에 있었다.
+## 과거를 알려 주는 말
+yesterday(어제), last night(어젯밤), last week(지난주), two days ago(이틀 전), in 2020(2020년에), then / at that time(그때)
+## 부정문과 의문문
+현재형과 똑같습니다. 뒤에 **not**을 붙이고, 질문할 때는 **앞으로** 보냅니다.
+* The test wasn't easy. = 그 시험은 쉽지 않았다.
+* Were you at home last night? - No, I wasn't. = 너 어젯밤에 집에 있었니? - 아니, 없었어.
+## There was / There were
+* There was a big tree here. = 여기에 큰 나무가 있었다.
+* There were many people in the park. = 공원에 많은 사람들이 있었다.
+! 시간 표현을 먼저 찾으세요. yesterday가 있으면 is/are가 아니라 was/were입니다.
+! 두 시점을 비교하는 문장: I **was** short last year, but now I **am** tall.
+~ am/is → was, are → were.
+=1
+@c 빈칸에 알맞은 말은? I ___ tired last night. :: was | am | were | is :: I의 과거는 was입니다.
+@c 빈칸에 알맞은 말은? They ___ in Busan last week. :: were | was | are | is :: 복수 주어의 과거는 were입니다.
+@c are의 과거형은? :: were | was | ared | been :: are → were
+@c 빈칸에 알맞은 말은? It ___ cold yesterday. :: was | is | were | are :: yesterday가 있고 주어가 It이므로 was입니다.
+@c 빈칸에 알맞은 말은? We ___ late for school this morning, so the teacher was angry. :: were | was | are | is :: we의 과거는 were입니다.
+@c 의문문으로 바르게 바꾼 것은? She was a singer. :: Was she a singer? | Did she was a singer? | Were she a singer? | Is she was a singer? :: Was를 주어 앞으로 보냅니다.
+@c 부정문으로 바르게 바꾼 것은? You were wrong. :: You weren't wrong. | You wasn't wrong. | You didn't were wrong. | You aren't wrong. :: were + not = weren't
+@c 다음 중 과거를 나타내는 말이 아닌 것은? :: tomorrow | yesterday | last month | three years ago :: tomorrow는 '내일'로 미래입니다.
+@c 대답으로 알맞은 것은? Was the movie fun? :: Yes, it was. | Yes, it is. | Yes, it were. | Yes, it did. :: Was로 물으면 was로 답합니다.
+@c 빈칸에 알맞은 말은? There ___ two cars here an hour ago. :: were | was | are | is :: 복수명사이고 과거이므로 were입니다.
+=2
+@c 어법상 틀린 문장은? :: My shoes was dirty yesterday. | He was my teacher in 2020. | Were you busy yesterday? | It wasn't my fault. :: My shoes는 복수이므로 were입니다.
+@c 빈칸에 차례로 알맞은 말은? He ___ a student last year, but he ___ a teacher now. :: was - is | is - was | was - was | were - is :: last year는 과거, now는 현재입니다.
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? :: Tom and I ___ hungry then. | The baby ___ sick last night. | My mom ___ at work yesterday. | It ___ sunny last Monday. :: Tom and I는 복수이므로 were, 나머지는 was입니다.
+@c 대화의 빈칸에 알맞은 말은? A: Were you and Jinho at the library? B: No, ___. :: we weren't | I wasn't | they weren't | you weren't :: '너와 진호'는 대답할 때 '우리'입니다.
+@c 밑줄 친 was의 뜻이 '있었다'인 것은? :: She [was] in the garden. | She [was] happy. | She [was] a nurse. | She [was] very young. :: 뒤에 장소가 왔으므로 '있었다'입니다.
+@c 어법상 바른 문장은? :: Were your parents at home? | Was your parents at home? | Did your parents were at home? | Are your parents at home yesterday? :: 복수 주어 your parents에는 Were를 씁니다.
+@c 빈칸에 알맞지 않은 것은? I was in Jeju ___. :: next week | last week | two days ago | yesterday :: was는 과거이므로 next week와 함께 쓸 수 없습니다.
+@c 질문에 알맞은 것은? A: ___ B: It was Tuesday. :: What day was it yesterday? | What day is it today? | How was your day? | Where were you yesterday? :: 과거의 요일을 답하고 있습니다.
+@c 밑줄 친 부분을 바르게 고친 것은? There [was] many books on the shelf last year. :: were | are | is | 고칠 필요 없음 :: many books는 복수이고 last year가 있으므로 were입니다.
+@c 우리말을 바르게 옮긴 것은? '그 문제들은 어렵지 않았다.' :: The questions weren't difficult. | The questions aren't difficult. | The questions wasn't difficult. | The questions didn't difficult. :: 복수 주어 과거 부정은 weren't입니다.
+=3
+@w 빈칸에 알맞은 be동사를 쓰세요. My grandparents ___ farmers a long time ago. :: were :: 복수 주어의 과거형입니다.
+@w 과거형 문장으로 바꿔 쓰세요. The room is clean. :: The room was clean. :: is → was
+@w 부정문으로 바꿔 쓰세요. We were ready. :: We were not ready. :: were 뒤에 not
+@w 의문문으로 바꿔 쓰세요. Your sister was at the party. :: Was your sister at the party? :: Was를 앞으로 보냅니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I am at the dentist yesterday. :: I was at the dentist yesterday. :: yesterday가 있으므로 과거형을 씁니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Was Mina and Sora in the same club last year? :: Were Mina and Sora in the same club last year? :: 두 사람이므로 Were입니다.
+@o 어젯밤에 하늘에 많은 별이 있었다. :: There were many stars in the sky last night. / Last night there were many stars in the sky. :: 복수명사 + 과거 = There were
+@o 그 콘서트는 환상적이었니? :: Was the concert fantastic? :: Was + 주어 + 형용사?
+@o 우리는 그때 같은 팀이 아니었다. :: We were not on the same team then. / We were not then on the same team. :: were + not
+@o 내 방은 3년 전에 매우 작았다. :: My room was very small three years ago. / Three years ago my room was very small. :: 과거 시간 표현은 보통 문장 끝에 놓습니다.

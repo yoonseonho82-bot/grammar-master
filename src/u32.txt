@@ -1,0 +1,65 @@
+#U 32|to부정사 ② 형용사적·부사적 용법|4
+#G to부정사가 명사를 꾸미는지, 목적·감정의 이유 등을 나타내는지 구별할 수 있다.
+## 형용사적 용법: ~할, ~하는
+**명사 바로 뒤**에서 그 명사를 꾸밉니다.
+* I have a lot of homework to do. = 나는 해야 할 숙제가 많다.
+* Give me something to drink. = 마실 것을 주세요.
+* I want something cold to drink. = 시원한 마실 것을 원한다. (-thing + 형용사 + to부정사)
+## 전치사를 빠뜨리지 말 것
+꾸밈을 받는 명사가 전치사의 목적어이면 전치사가 **끝에 남습니다**.
+|표현|원래 관계|
+|a chair to sit **on**|sit on a chair|
+|a house to live **in**|live in a house|
+|a pen to write **with**|write with a pen|
+|a friend to talk **to(with)**|talk to a friend|
+## 부사적 용법
+|뜻|해석|예문|
+|목적|~하기 위해서|I went to the store to buy milk.|
+|감정의 원인|~해서|I'm happy to see you.|
+|판단의 근거|~하다니|He must be a fool to say so.|
+|결과|~해서 (결국) …하다|He grew up to be a doctor.|
+|형용사 수식|~하기에|This water is safe to drink.|
+목적을 분명히 할 때는 **in order to, so as to**를 씁니다.
+* She studied hard in order to pass the test. = 그녀는 시험에 합격하기 위해 열심히 공부했다.
+## 용법 구별하기
+- '~하는 것'이면 **명사적**
+- 바로 앞 명사를 '~할'로 꾸미면 **형용사적**
+- 빼도 문장이 되고 '~하기 위해, ~해서'이면 **부사적**
+## be to 용법
+be동사 + to부정사가 예정, 의무, 가능, 운명, 의도를 나타내기도 합니다.
+* The president is to visit Japan next week. = 대통령은 다음 주에 일본을 방문할 예정이다.
+! '목적'의 부정은 in order not to, so as not to를 씁니다.
+~ 명사 뒤 '~할'은 형용사적, '~하기 위해·~해서'는 부사적.
+=1
+@c 빈칸에 알맞은 말은? I need a book ___ on the train. :: to read | read | reads | to reading :: '읽을 책'이므로 명사 뒤에 to부정사를 씁니다.
+@c 빈칸에 알맞은 말은? She went to the library ___ books. :: to borrow | borrow | borrowed | for borrow :: '빌리기 위해서'라는 목적을 나타냅니다.
+@c 밑줄 친 부분의 뜻은? I'm glad [to meet] you. :: 만나서 | 만나는 것 | 만나기 위해서 | 만날 :: 감정의 원인을 나타내는 부사적 용법입니다.
+@c 밑줄 친 부분의 뜻은? I have something [to tell] you. :: 말할 | 말하는 것을 | 말하기 위해서 | 말해서 :: something을 꾸미는 형용사적 용법입니다.
+@c 빈칸에 알맞은 말은? I need a chair to sit ___. :: on | with | to | of :: sit on a chair이므로 on이 남습니다.
+@c 빈칸에 알맞은 말은? Do you have a pen to write ___? :: with | on | in | of :: write with a pen이므로 with입니다.
+@c '마실 차가운 것'을 바르게 쓴 것은? :: something cold to drink | cold something to drink | something to drink cold thing | to drink something cold thing :: -thing + 형용사 + to부정사
+@c 빈칸에 알맞은 말은? He got up early ___ order to catch the train. :: in | on | for | so :: in order to '~하기 위해서'
+@c 다음 문장의 뜻은? She grew up to be a singer. :: 그녀는 자라서 가수가 되었다. | 그녀는 가수가 되기 위해 태어났다. | 그녀는 가수가 되어 기쁘다. | 그녀는 가수가 될 것이다. :: 결과를 나타내는 부사적 용법입니다.
+@c 빈칸에 알맞은 말은? We were surprised ___ the news. :: to hear | hear | heard | to hearing :: 감정의 원인을 나타냅니다.
+=2
+@c 밑줄 친 to부정사의 용법이 나머지와 다른 것은? :: I want [to take] a walk. | I ran [to catch] the bus. | He was sad [to lose] the game. | She came here [to help] us. :: want의 목적어인 명사적 용법입니다. 나머지는 부사적 용법입니다.
+@c 밑줄 친 to부정사의 용법이 나머지와 다른 것은? :: He has many friends [to help] him. | My job is [to teach] children. | It is fun [to cook]. | They hope [to win]. :: friends를 꾸미는 형용사적 용법입니다. 나머지는 명사적 용법입니다.
+@c 어법상 틀린 문장은? :: She is looking for a house to live. | She needs a friend to talk to. | I have a letter to write. | There is nothing to eat. :: live in a house이므로 to live in이 맞습니다.
+@c 밑줄 친 부분을 바꿔 쓴 것 중 알맞은 것은? I saved money [to buy] a guitar. :: in order to buy | so that buy | for to buy | because buy :: 목적을 나타내는 to부정사 = in order to
+@c 보기와 용법이 같은 것은? <보기> I have no time to waste. :: Is there anything to see here? | I went out to get some air. | To ski is exciting. | He is happy to be here. :: 명사를 꾸미는 형용사적 용법입니다.
+@c 보기와 용법이 같은 것은? <보기> I turned on the TV to watch the news. :: He stopped by to say hello. | I need water to drink. | She likes to travel. | It is easy to use. :: '~하기 위해서'라는 목적입니다.
+@c 어법상 바른 문장은? :: I left early in order not to be late. | I left early in order to not late. | I left early not in order be late. | I left early in order to don't be late. :: in order not to + 동사원형
+@c 밑줄 친 부분의 의미가 '판단의 근거'인 것은? :: He must be kind [to help] the stranger. | He was happy [to help] me. | He came [to help] me. | He wants [to help] me. :: '돕는 것을 보니'라는 판단의 근거입니다.
+@c 빈칸에 차례로 알맞은 말은? I need some paper to write ___ and someone to play ___. :: on - with | with - on | in - to | on - on :: write on paper, play with someone입니다.
+@c 어법상 틀린 부분은? I went to the market (A)[to buying] some fruit. There were many things (B)[to see]. I was happy (C)[to find] fresh apples. They were good (D)[to eat]. :: (A) | (B) | (C) | (D) :: 목적의 to부정사이므로 to buy입니다.
+=3
+@w 빈칸에 알맞은 전치사를 쓰세요. The child has no toys to play ___. :: with :: play with toys
+@w to부정사를 사용해 한 문장으로 완성하세요. I went to the park. I wanted to jog. = I went to the park ___. :: to jog / in order to jog / so as to jog :: 목적의 to부정사
+@w to부정사를 사용해 완성하세요. I was sorry because I heard that. = I was sorry ___ that. :: to hear :: 감정의 원인
+@w 틀린 부분을 고쳐 다시 쓰세요. I want hot something to eat. :: I want something hot to eat. :: something + 형용사 + to부정사
+@w 틀린 부분을 고쳐 다시 쓰세요. He studied hard to passed the exam. :: He studied hard to pass the exam. :: to + 동사원형
+@w 빈칸에 알맞은 말을 두 단어로 쓰세요. '이 강은 수영하기에 위험하다.' This river is dangerous ___ in. :: to swim :: 형용사 dangerous를 꾸미는 부사적 용법
+@o 나는 너에게 보여 줄 사진이 있다. :: I have a picture to show you. :: 명사 + to부정사
+@o 그녀는 의사가 되기 위해 열심히 공부한다. :: She studies hard to become a doctor. :: 목적의 to부정사
+@o 우리는 쓸 돈이 거의 없었다. :: We had little money to spend. :: money를 꾸미는 형용사적 용법
+@o 그 책은 이해하기 어렵다. :: The book is difficult to understand. :: 형용사를 꾸미는 부사적 용법

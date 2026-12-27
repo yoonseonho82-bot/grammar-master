@@ -1,0 +1,64 @@
+#U 56|수능 어법 ④ 병렬 구조|6
+#G 접속사로 연결된 말의 모양을 맞출 수 있다.
+## 병렬 구조란?
+and, or, but 등으로 이어진 말은 **문법적으로 같은 모양**이어야 합니다. 밑줄이 and 뒤에 있으면 병렬 문제일 가능성이 큽니다.
+|종류|예문|
+|명사|She needs **love** and **attention**.|
+|형용사|He is **smart** and **kind**.|
+|부사|She spoke **slowly** and **clearly**.|
+|동사|He **opened** the door and **went** out.|
+|to부정사|I want **to eat** and (to) **sleep**.|
+|동명사|I like **reading** and **writing**.|
+|절|I know **that he is rich** and **that he is kind**.|
+## to부정사의 병렬
+두 번째 to는 생략할 수 있어 **동사원형**만 보일 때가 많습니다.
+* He decided to quit his job and travel. = 그는 일을 그만두고 여행하기로 결정했다. (travel = to travel)
+## 풀이 순서
+|순서|할 일|
+|1|접속사(and, or, but) 뒤의 모양을 본다|
+|2|앞에서 같은 모양 후보를 찾는다|
+|3|**뜻이 통하는** 짝인지 해석한다|
+* The boy walking down the street and singing loudly is my son. = 거리를 걸으며 크게 노래하는 소년은 내 아들이다. (walking과 singing이 짝)
+## 상관접속사의 병렬
+both A and B, either A or B, neither A nor B, not only A but also B, not A but B의 A와 B도 같은 모양입니다.
+* She is not only beautiful but also wise. = 그녀는 아름다울 뿐만 아니라 현명하다.
+## 비교 구문의 병렬
+than이나 as 앞뒤에서 비교되는 말도 모양을 맞춥니다.
+* Reading a book is better than watching TV. = 책을 읽는 것이 텔레비전을 보는 것보다 낫다.
+## 세 개 이상: A, B, and C
+* He got up, washed his face, and had breakfast. = 그는 일어나서 세수하고 아침을 먹었다.
+! 가까운 동사가 아니라 **뜻이 통하는 동사**와 짝입니다. She stopped **reading** the letter she had received and **looked** at me. (looked의 짝은 stopped)
+~ and 뒤의 모양은 앞의 짝과 똑같이.
+=1
+@c 빈칸에 알맞은 말은? I like swimming and ___. :: running | run | to run | ran :: 동명사 swimming과 짝입니다.
+@c 빈칸에 알맞은 말은? He came home and ___ dinner. :: ate | eat | eating | to eat :: 과거 동사 came과 짝입니다.
+@c 빈칸에 알맞은 말은? She is kind and ___. :: honest | honestly | honesty | to be honest :: 형용사 kind와 짝입니다.
+@c 빈칸에 알맞은 말은? I want to go home and ___. :: rest | resting | rested | rests :: to go와 짝이며 to가 생략된 동사원형입니다.
+@c 빈칸에 알맞은 말은? He speaks clearly and ___. :: loudly | loud | loudness | louder one :: 부사 clearly와 짝입니다.
+@c 빈칸에 알맞은 말은? You can either stay here or ___ home. :: go | going | went | to going :: 동사원형 stay와 짝입니다.
+@c 빈칸에 알맞은 말은? Walking is healthier than ___ a car. :: driving | drive | drove | driven :: 비교 대상 Walking과 모양을 맞춥니다.
+@c 병렬 구조를 만드는 접속사가 아닌 것은? :: because | and | or | but :: because는 부사절을 이끄는 종속접속사입니다.
+@c 빈칸에 알맞은 말은? She washed the dishes, cleaned the floor, and ___ the trash out. :: took | take | taking | to take :: 과거 동사 세 개의 병렬입니다.
+@c 빈칸에 알맞은 말은? The job requires patience and ___. :: creativity | creative | creatively | create :: 명사 patience와 짝입니다.
+=2
+@c 어법상 틀린 문장은? :: He enjoys cooking and to bake. | He enjoys cooking and baking. | He likes to cook and bake. | He likes to cook and to bake. :: enjoy의 목적어인 동명사끼리 짝을 이룹니다.
+@c 어법상 바른 문장은? :: The movie was long, boring, and confusing. | The movie was long, boring, and confusingly. | The movie was long, bore, and confusing. | The movie was long, boring, and confuse. :: 형용사 세 개의 병렬입니다.
+@c 빈칸에 알맞은 말은? Turn off the light, close the window, and ___ the door. :: lock | locked | locking | to lock :: 명령문의 동사원형 세 개가 병렬을 이룹니다.
+@c 밑줄 친 부분을 바르게 고친 것은? He was sitting on the bench and [read] a book. '벤치에 앉아서 책을 읽고 있었다' :: reading | to read | reads | 고칠 필요 없음 :: was에 이어지는 sitting과 짝이므로 reading입니다.
+@c 빈칸에 알맞은 말은? She spent the weekend not studying but ___ with friends. :: playing | play | played | to play :: not A but B의 병렬입니다.
+@c 어법상 틀린 문장은? :: The plan is simple, cheap, and effectively. | The plan is simple, cheap, and effective. | The plan works simply and effectively. | The plan is simple and it works. :: 형용사의 병렬이므로 effective입니다.
+@c 밑줄 친 looked와 병렬을 이루는 것은? He closed the book he was reading and [looked] out the window. :: closed | was reading | was | reading :: '책을 덮고 창밖을 보았다'이므로 closed와 짝입니다.
+@c 빈칸에 차례로 알맞은 말은? The program helps students to think deeply and ___ their ideas ___. :: express - freely | expressing - freely | express - free | expresses - free :: to think와 짝인 동사원형, 동사를 꾸미는 부사입니다.
+@c 어법상 바른 문장은? :: It is better to try and fail than never to try at all. | It is better to try and failing than never trying. | It is better trying and fail than never to try. | It is better to try and failed than never to try at all. :: to부정사끼리 비교합니다.
+@c 다음 글의 밑줄 친 부분 중 어법상 틀린 것은? To make kimchi, you need to wash the cabbage, (A)[cut] it into pieces, and (B)[putting] salt on it. After a few hours, rinse it and (C)[mix] it with spices. Then store it in a cool and (D)[dark] place. :: (B) | (A) | (C) | (D) :: need to wash, cut, and put의 병렬입니다.
+=3
+@w 괄호 안의 동사를 알맞게 쓰세요. She sat down and (begin) to cry. :: began :: 과거 sat과 짝
+@w 괄호 안의 동사를 알맞게 쓰세요. I'm interested in drawing and (take) photos. :: taking :: 전치사 in의 목적어 drawing과 짝
+@w 괄호 안의 단어를 알맞게 쓰세요. He did the work quickly and (perfect). :: perfectly :: 부사 quickly와 짝
+@w 틀린 부분을 고쳐 다시 쓰세요. My plans are to exercise more and eating less. :: My plans are to exercise more and eat less. / My plans are to exercise more and to eat less. :: to부정사끼리 짝
+@w 틀린 부분을 고쳐 다시 쓰세요. She is not only a singer but also acts. :: She is not only a singer but also an actor. / She is not only a singer but also an actress. / She not only sings but also acts. :: 명사끼리 또는 동사끼리 짝
+@w 괄호 안의 동사를 알맞게 쓰세요. He avoids eating fast food and (drink) soda. :: drinking :: avoid의 목적어 eating과 짝
+@o 그는 문을 열고 밖으로 뛰어나갔다. :: He opened the door and ran out. :: 과거 동사의 병렬
+@o 나는 돈을 모아서 세계를 여행하고 싶다. :: I want to save money and travel around the world. :: to save와 (to) travel의 병렬
+@o 말하는 것보다 듣는 것이 더 중요하다. :: Listening is more important than speaking. :: 비교 구문의 병렬
+@o 좋은 친구는 네 말을 듣고 너를 이해한다. :: A good friend listens to you and understands you. :: 3인칭 단수 동사의 병렬

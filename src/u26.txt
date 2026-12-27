@@ -1,0 +1,65 @@
+#U 26|전치사|3
+#G 시간·장소·방향의 전치사를 상황에 맞게 골라 쓸 수 있다.
+## 시간의 전치사 at, on, in
+좁은 시점에서 넓은 기간으로 갈수록 at → on → in입니다.
+|전치사|쓰는 곳|예|
+|at|시각, 한 시점|at seven, at noon, at night|
+|on|요일, 날짜, 특정한 날|on Monday, on May 5th, on Christmas Day|
+|in|월, 계절, 연도, 아침·오후·저녁|in March, in summer, in 2020, in the morning|
+* on Friday morning = 금요일 아침에 (특정한 날의 아침은 on)
+this, last, next, every 앞에는 전치사를 쓰지 않습니다. See you **next Monday**.
+## 헷갈리는 시간 전치사
+|짝|차이|예|
+|for / during|for + 숫자 기간 / during + 특정 기간 명사|for two weeks / during the vacation|
+|by / until|by 완료 기한(~까지는) / until 계속(~까지 쭉)|Finish it by six. / Wait until six.|
+|from / since|~부터 / ~부터 지금까지(완료형)|from Monday / since Monday|
+|in / after|~ 후에(미래) / ~ 후에|I'll be back in an hour.|
+## 장소의 전치사
+|전치사|뜻|예|
+|at|좁은 지점|at the bus stop|
+|on|표면에 닿은 위|on the wall, on the second floor|
+|in|안, 넓은 곳|in the room, in Seoul|
+|over / under|바로 위 / 바로 아래|a bridge over the river|
+|between / among|둘 사이 / 셋 이상 사이|between you and me / among students|
+|next to, by|~ 옆에|next to the bank|
+|in front of / behind|~ 앞에 / ~ 뒤에|in front of the door|
+## 방향과 그 밖의 전치사
+into(안으로), out of(밖으로), across(가로질러), along(따라서), through(통과하여), to(~로)
+with(~와 함께, ~을 가지고), without(~ 없이), by(~로: 수단), about(~에 대하여), like(~처럼), as(~로서)
+* He cut the paper with scissors. = 그는 가위로 종이를 잘랐다.
+* She works as a nurse. = 그녀는 간호사로 일한다.
+! 전치사 뒤에는 **명사·대명사(목적격)·동명사**만 옵니다. Thank you for **helping** me.
+~ 시각 at, 날짜·요일 on, 월·계절·연도 in.
+=1
+@c 빈칸에 알맞은 말은? The class starts ___ nine. :: at | on | in | for :: 시각 앞에는 at입니다.
+@c 빈칸에 알맞은 말은? We have a test ___ Friday. :: on | at | in | for :: 요일 앞에는 on입니다.
+@c 빈칸에 알맞은 말은? It is hot ___ summer. :: in | on | at | by :: 계절 앞에는 in입니다.
+@c 빈칸에 알맞은 말은? She was born ___ 2010. :: in | on | at | to :: 연도 앞에는 in입니다.
+@c 빈칸에 알맞은 말은? There is a picture ___ the wall. :: on | in | among | into :: 표면에 붙어 있으므로 on입니다.
+@c 빈칸에 알맞은 말은? The cat is ___ the table. (탁자 아래에) :: under | over | on | in :: '아래에'는 under입니다.
+@c 빈칸에 알맞은 말은? The bank is ___ the school and the park. :: between | among | into | during :: between A and B '둘 사이에'입니다.
+@c 빈칸에 알맞은 말은? He lives ___ his grandparents. (~와 함께) :: with | without | of | about :: '함께'는 with입니다.
+@c 빈칸에 알맞은 말은? I studied ___ three hours. :: for | during | since | at :: 숫자로 나타낸 기간 앞에는 for입니다.
+@c 빈칸에 알맞은 말은? My birthday is ___ October 9th. :: on | in | at | to :: 날짜 앞에는 on입니다.
+=2
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? :: Let's meet ___ Sunday morning. | I get up early ___ the morning. | It snows a lot ___ January. | We moved here ___ 2015. :: 특정한 날의 아침은 on, 나머지는 in입니다.
+@c 어법상 틀린 문장은? :: I slept for the movie. | I slept during the movie. | I slept for two hours. | I slept until noon. :: the movie는 특정 기간을 나타내는 명사이므로 during입니다.
+@c 빈칸에 알맞은 말은? Please hand in your homework ___ Thursday. (늦어도 목요일까지) :: by | until | for | during :: 완료해야 하는 기한은 by입니다.
+@c 빈칸에 알맞은 말은? The store is open ___ 10 p.m. (10시까지 계속) :: until | by | in | on :: 계속되는 상태의 끝은 until입니다.
+@c 어법상 바른 문장은? :: Thank you for inviting me. | Thank you for invite me. | Thank you for to invite me. | Thank you for invited me. :: 전치사 뒤에는 동명사가 옵니다.
+@c 어법상 틀린 문장은? :: See you on next Monday. | See you on Monday. | See you next Monday. | See you at noon. :: next 앞에는 전치사를 쓰지 않습니다.
+@c 밑줄 친 like의 쓰임이 나머지와 다른 것은? :: He swims [like] a fish. | I [like] swimming. | We [like] our teacher. | They [like] spicy food. :: '~처럼'이라는 전치사입니다. 나머지는 '좋아하다'라는 동사입니다.
+@c 빈칸에 차례로 알맞은 말은? He walked ___ the bridge and went ___ the building. (다리를 건너, 건물 안으로) :: across - into | along - out of | through - on | over - among :: across '가로질러', into '안으로'입니다.
+@c 빈칸에 알맞은 말은? This song is popular ___ teenagers. (셋 이상 사이에서) :: among | between | during | behind :: 셋 이상일 때는 among입니다.
+@c 어법상 틀린 부분은? (A)[In] Saturday, I met Sora (B)[at] the bus stop. We went to a museum (C)[by] subway and stayed there (D)[for] three hours. :: (A) | (B) | (C) | (D) :: 요일 앞에는 On입니다.
+=3
+@w 빈칸에 알맞은 전치사를 쓰세요. My room is ___ the second floor. :: on :: 층수 앞에는 on입니다.
+@w 빈칸에 알맞은 전치사를 쓰세요. '그는 말 한마디 없이 떠났다.' He left ___ saying a word. :: without :: without + 동명사 '~하지 않고'
+@w 빈칸에 알맞은 전치사를 쓰세요. '방학 동안에' ___ the vacation :: during / over :: 특정 기간 명사 앞에는 during
+@w 빈칸에 알맞은 전치사를 쓰세요. '나는 한 시간 후에 돌아올 것이다.' I'll be back ___ an hour. :: in :: 지금부터 ~ 후에는 in
+@w 틀린 부분을 고쳐 다시 쓰세요. She is good at sing. :: She is good at singing. :: 전치사 at 뒤에는 동명사
+@w 틀린 부분을 고쳐 다시 쓰세요. The secret is between you and I. :: The secret is between you and me. :: 전치사 뒤에는 목적격
+@o 우체국은 은행 옆에 있다. :: The post office is next to the bank. :: next to '~ 옆에'
+@o 학교 앞에 큰 나무가 한 그루 있다. :: There is a big tree in front of the school. / In front of the school there is a big tree. :: in front of '~ 앞에'
+@o 우리는 강을 따라 걸었다. :: We walked along the river. :: along '~을 따라'
+@o 나는 일곱 시까지 너를 기다릴 것이다. :: I will wait for you until seven. :: 계속은 until

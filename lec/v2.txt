@@ -1,0 +1,262 @@
+#6
+=# 매일 하는 일을 말하는 동사
+= 보통 동사, 일반동사
+- 안녕하세요. 오늘은 매일 하는 일을 영어로 말하는 방법을 배워요.
+- 우리는 날마다 일어나고, 먹고, 학교에 가요. 이렇게 움직임이나 상태를 알려 주는 말을 동사라고 해요.
+@s go=가다 / eat=먹다 / study=공부하다
+- 몸을 움직이는 일에는 go, eat, study 같은 동사가 있어요.
+@s like=좋아하다 / want=원하다 / have=가지고 있다
+- 마음이나 상태를 나타내는 like, want, have도 동사예요.
+- 앞에서 배운 am, are, is는 be동사였죠? be동사와 can 같은 조동사를 뺀 나머지가 일반동사예요. 그냥 보통 동사라는 뜻이에요.
+=# 현재형은 '늘 그래요'
+= 습관과 변하지 않는 사실
+@ I **get up** at seven every day.
+"" I get up at seven every day.
+- 나는 매일 일곱 시에 일어나요. 지금 막 일어났다는 말이 아니에요. 날마다 그렇게 하는 습관이에요.
+@ We **play** soccer on Sundays.
+"" We play soccer on Sundays.
+- 우리는 일요일마다 축구를 해요. 이것도 습관이죠.
+@ The sun **rises** in the east.
+"" The sun rises in the east.
+- 해는 동쪽에서 떠요. 어제도, 오늘도, 내일도 변하지 않는 사실이에요.
+@n 뒤에 "늘 그래요"를 붙여서 말이 되면 현재형
+- 이렇게 외워 볼까요? 말 뒤에 '늘 그래요'를 붙여 보세요. 나는 일곱 시에 일어나요. 늘 그래요. 말이 되죠? 그러면 현재형이에요.
+=# 현재형과 친한 말
+= 얼마나 자주 하나요?
+@s always=항상 / usually=보통 / often=자주 / sometimes=가끔
+- 현재형과 자주 함께 나오는 친구들이 있어요. always는 항상, usually는 보통, often은 자주, sometimes는 가끔이에요.
+@ I **always** brush my teeth.
+"" I always brush my teeth.
+- 나는 항상 이를 닦아요.
+@ They **often** eat out.
+"" They often eat out.
+- 그들은 자주 외식해요.
+@s every day=매일 / on Sundays=일요일마다 / once a week=일주일에 한 번
+- every day는 매일이에요. 문제에서 이런 말이 보이면 현재형을 먼저 떠올리세요.
+=# he, she, it이면 동사에 -s
+= 어, s가 붙었어요
+@ I **like** pizza.
+" I like pizza.
+@ You **like** pizza.
+" You like pizza.
+- 나는 피자를 좋아해요. 너는 피자를 좋아해요. 여기까지는 like 모양이 똑같아요.
+@ He like**s** pizza.
+"" He likes pizza.
+- 이번에는 '그는 피자를 좋아해요'예요. 무엇이 달라졌나요? 맞아요. like 끝에 s가 붙었어요.
+= he, she, it에게 붙여요
+@ **he** 그 / **she** 그녀 / **it** 그것
+- 나도 아니고 너도 아닌, 다른 한 사람이나 물건 하나. 영어로는 he, she, it이에요. 이때 동사에 s를 붙여요.
+- 이것을 삼인칭 단수라고 불러요. 이 이름이 어려우면 he, she, it만 기억해도 충분해요.
+@n 혼자라 심심한 he, she, it에게 친구 **s**를 붙여 주기
+- 재미있게 외워 봐요. he, she, it은 혼자라서 심심해요. 그래서 동사 뒤에 친구 s를 하나 붙여 줘요.
+- they는 '그들'이에요. 벌써 여럿이라 심심하지 않죠? 그래서 친구 s가 필요 없어요.
+- 나와 너, I와 you는 마주 보고 이야기하니까 역시 심심하지 않아요. 그래서 s를 안 붙여요.
+= 이름이 나오면 바꿔 보세요
+@s My brother=우리 형 (→ he) / studies hard=열심히 공부한다
+"" My brother studies hard.
+- 우리 형은 열심히 공부해요. 우리 형은 '그', he로 바꿀 수 있죠? 그래서 동사에 s가 붙었어요.
+@s My brothers=우리 형들 (→ they) / study hard=열심히 공부한다
+"" My brothers study hard.
+- 이번에는 우리 형들이에요. 여럿이니까 '그들', they로 바뀌죠. 그래서 s 없이 study예요.
+- 누가 나와도 방법은 같아요. he, she, it으로 바꿔 보고, 바뀌면 s를 붙이세요.
+=# -s를 붙이는 방법
+= 대부분은 그냥 s
+@ play → play**s**
+@ run → run**s**
+- 붙이는 방법은 쉬워요. 거의 모든 동사는 끝에 s만 붙이면 끝이에요.
+= 바람 소리로 끝나면 es
+@ watch → watch**es**
+- 그런데 watch 뒤에 바로 s를 붙이면 소리 내기가 힘들어요. 그래서 사이에 e를 하나 끼워서 es를 붙여요.
+@ wash → wash**es**
+@ fix → fix**es**
+@n 스, 쉬, 치 바람 소리로 끝나면 **es**
+- 단어 끝에서 스, 쉬, 치 하고 바람 새는 소리가 나면 es예요. wash는 쉬, fix는 스로 끝나죠?
+@ She watch**es** TV after dinner.
+"" She watches TV after dinner.
+- 그녀는 저녁을 먹고 나서 텔레비전을 봐요.
+@ go → go**es** / do → do**es**
+- 바람 소리는 아니지만, go와 do에도 es를 붙여요. 이 둘은 자주 나오니까 따로 외워 두세요.
+@ He go**es** to school by bus.
+"" He goes to school by bus.
+- 그는 버스를 타고 학교에 다녀요.
+= y는 바로 앞 글자를 보세요
+@ stud**y** → stud**ies**
+- y로 끝나는 말은 y 앞을 보세요. study는 y 앞이 d예요. 이럴 때는 y를 i로 바꾸고 es를 붙여요.
+@ pl**ay** → pl**ays**
+- play는 y 앞이 a예요. 이럴 때는 y를 그대로 두고 s만 붙여요.
+@n y 앞에 **a, e, i, o, u** 친구가 있으면 y는 그대로
+- 이렇게 외워요. y 앞에 a, e, i, o, u 가운데 하나가 있으면, y는 든든해서 안 변해요. 그 친구가 없으면 y는 i로 변신해요.
+= 혼자만 다른 have
+@x haves
+@ have → **has**
+- 말을 안 듣는 동사도 하나 있어요. have는 haves가 아니라 has가 돼요.
+@ She **has** two cats.
+"" She has two cats.
+- 그녀는 고양이가 두 마리 있어요.
+@n **h**e **h**as, 둘 다 **h**로 시작
+- he has. 둘 다 h로 시작해서 입에 잘 붙어요. 소리 내서 세 번만 말해 보세요.
+=# 자주 틀리는 것
+= s 스티커는 한 장뿐
+@ The boy run**s**.
+"" The boy runs.
+@ The boy**s** run.
+"" The boys run.
+- 소년이 한 명이면 동사에 s가 붙어요. 소년들이면 소년 쪽에 s가 붙어요.
+@n s 스티커는 한 장! 보통 한쪽에만 붙어요
+- s 스티커가 딱 한 장 있다고 생각해 보세요. 한쪽에 붙이면, 다른 쪽에는 붙일 게 없겠죠?
+= 중간에 낀 말에 속지 마세요
+@s The girl=그 소녀 / with two dogs=개 두 마리와 함께 있는 / lives here=여기 산다
+"" The girl with two dogs lives here.
+- 개 두 마리와 함께 있는 그 소녀는 여기 살아요. 문장의 주인공은 누구예요? 개들이 아니라 소녀 한 명이에요. 그래서 lives예요.
+- 동사 바로 앞에 dogs가 있다고 깜빡 속으면 안 돼요. 진짜 주인공을 먼저 찾으세요.
+=# 풀어 보고 정리하기
+= 함께 풀어 봐요
+@? My mom (drink / drinks) coffee. >> drinks
+- 우리 엄마는 커피를 마셔요. 엄마를 he, she, it 가운데 하나로 바꿔 보세요.
+! 엄마는 '그녀', she예요. 그래서 친구 s를 붙여서 drinks가 정답이에요.
+@? He ___ hard. (study) >> studies
+- 그는 열심히 공부해요. study를 알맞게 바꿔 보세요. y 앞 글자를 꼭 보세요.
+! y 앞이 d니까 y는 i로 변신해요. 그리고 es. 정답은 studies예요.
+@? Tom ___ a bike. (have) >> has
+- 탐은 자전거가 있어요. 탐은 한 명이고, 말 안 듣는 동사 have가 나왔어요.
+! haves가 아니라 has예요. 어려운 것까지 푸느라 수고했어요.
+= 한눈에 정리
+@t 주어|동사|예
+@t I, you, we, they|그대로|They **play**
+@t he, she, it|-s / -es|She **plays**
+- 오늘 배운 것을 모아 볼게요. 늘 그런 일은 현재형으로 말해요. 그리고 he, she, it이면 동사에 친구 s를 붙여요.
+@ 바람 소리는 **es**, y는 **앞 글자**, have는 **has**
+- 바람 소리로 끝나면 es, y로 끝나면 앞 글자를 보기, have는 has. 이제 문제를 풀면서 내 것으로 만들어 봐요.
+
+#43
+=# 설명을 붙여 주는 말
+= 어떤 친구인지 알려 주기
+- 안녕하세요. 오늘은 관계대명사를 배워요. 이름이 참 어렵죠? 하지만 하는 일은 아주 간단해요.
+@ 나 **어떤 애**를 알아.
+- 친구에게 이렇게 말한다고 해 볼게요. '나 어떤 애를 알아.' 그러면 친구가 묻겠죠? '어떤 애?'
+@ **춤을 잘 추는** 애!
+- 그때 '춤을 잘 추는 애' 하고 알려 주잖아요. 영어에서 이 설명을 붙여 주는 말이 바로 관계대명사예요.
+= 풀로 붙이듯이
+@ I know a girl. + **She** dances well.
+"" I know a girl.
+"" She dances well.
+- 나는 한 소녀를 알아요. 그녀는 춤을 잘 춰요. 문장이 두 개죠? 이제 하나로 붙여 볼게요.
+@ I know a girl. + ~~She~~ **who** dances well.
+- 두 번째 문장의 She를 지우고, 그 자리에 who를 놓아요. 이게 전부예요.
+@s I know a girl=나는 한 소녀를 안다 / who dances well=춤을 잘 추는
+"" I know a girl who dances well.
+- 나는 춤을 잘 추는 한 소녀를 알아요. 두 문장이 하나가 됐어요.
+@n who = 풀 + 그 사람
+- who는 풀이라고 생각하세요. 두 문장을 딱 붙여 주고, '그 사람'이라는 뜻도 가지고 있어요. 그래서 She는 또 쓰지 않아요.
+= 우리말과 순서가 반대
+@ **춤을 잘 추는** 소녀
+@ a girl **who dances well**
+- 우리말은 설명을 앞에 붙여요. 춤을 잘 추는 소녀. 그런데 영어는 소녀를 먼저 말하고, 설명을 뒤에 붙여요.
+@n who를 만나면 "그런데 그 사람은"
+- 그래서 읽을 때는 이렇게 해 보세요. who를 만나면 마음속으로 '그런데 그 사람은' 하고 이어 읽는 거예요.
+- 나는 한 소녀를 알아. 그런데 그 사람은 춤을 잘 춰. 순서대로 술술 읽히죠?
+@@ 설명을 받는 앞의 명사 = 선행사
+- 그리고 설명을 받는 앞말, 여기서는 소녀를 선행사라고 해요. 앞에 가는 말이라는 뜻이에요.
+=# 사람은 who, 나머지는 which
+= 앞의 명사를 보세요
+@ a friend **who** ...
+@ a book **which** ...
+- 앞에 있는 말이 사람이면 who를 써요. 물건이나 동물이면 which를 써요.
+@ I have a dog **which** runs fast.
+"" I have a dog which runs fast.
+- 나는 빨리 달리는 개가 있어요. 개는 사람이 아니니까 which죠.
+@ This is a book **which** has many pictures.
+"" This is a book which has many pictures.
+- 이것은 그림이 많은 책이에요. 책은 물건이니까 역시 which예요.
+@ a friend **that** ... / a book **that** ...
+- 그리고 that은 사람에게도, 물건에게도 쓸 수 있어요. 문을 다 여는 만능 열쇠 같아요.
+@ I like the song **that** you sang.
+"" I like the song that you sang.
+- 나는 네가 부른 노래가 좋아요. 다만 that은 조금 뒤에 배울 whose 자리에는 쓸 수 없어요.
+=# who, whom, whose 고르기
+= 빈자리를 찾아요
+- 사람을 설명하는 말은 세 가지예요. who, whom, whose. 어떤 것을 쓸지는 바로 뒤를 보면 알 수 있어요.
+@ The man **who** ▢ lives next door is a doctor.
+"" The man who lives next door is a doctor.
+- 옆집에 사는 남자는 의사예요. who 바로 뒤에 lives, 산다가 나왔어요. 누가 사는지, 주인공 자리가 비어 있죠.
+@@ 뒤에 바로 동사 → who (주격)
+- 이렇게 뒤에 바로 동사가 나오면 who예요. 주인공 자리라서 주격이라고 불러요.
+= 뒤에 "누가 한다"가 있으면 whom
+@ The man **whom** I met ▢ was kind.
+"" The man whom I met was kind.
+- 내가 만난 남자는 친절했어요. 이번에는 뒤에 '내가 만났다'가 있어요. 누구를 만났는지, 그 자리가 비어 있죠.
+@@ 뒤에 주어 + 동사 → whom (목적격)
+- 이렇게 '누구를' 자리가 비면 whom이에요. 말할 때는 whom 대신 who도 많이 써요.
+= 뒤에 명사가 딱 붙으면 whose
+@ The man **whose** car is red is my uncle.
+"" The man whose car is red is my uncle.
+- 차가 빨간 남자는 우리 삼촌이에요. 뒤에 car, 자동차라는 명사가 바로 나왔어요. 누구의 차예요? 그 남자의 차죠.
+@@ 뒤에 바로 명사 → whose (소유격)
+- 이렇게 '누구의'라는 뜻이면 whose예요. whose는 물건에도 써요. 그리고 물건일 때 who와 whom 자리에는 모두 which를 쓰면 돼요.
+= 끝 글자로 외우기
+@t 원래 말|관계대명사|뜻
+@t he|who|그가
+@t hi**m**|who**m**|그를
+@t hi**s**|who**s**e|그의
+- 이 표 하나면 안 헷갈려요. 왼쪽 말과 가운데 말의 글자를 견주어 보세요.
+@n hi**m**과 who**m**은 **m** 짝꿍, hi**s**와 who**s**e는 **s** 짝꿍
+- him과 whom은 둘 다 m으로 끝나요. his와 whose에는 둘 다 s가 들어 있어요. 짝꿍이죠?
+- 그러니까 him이 들어갈 자리면 whom, his가 들어갈 자리면 whose예요.
+- 내가 그를 만났다. '그를'은 him이죠? 그러면 짝꿍 whom을 쓰면 돼요.
+=# 뒤의 동사는 선행사에 맞추기
+= who 앞의 명사를 보세요
+@ a friend who speak**s** French
+"" I have a friend who speaks French.
+- 나는 프랑스어를 하는 친구가 한 명 있어요. 친구가 한 명이니까 speak에 s가 붙어요.
+@ friends who **speak** French
+"" I have friends who speak French.
+- 이번에는 친구들이에요. 여럿이니까 s 없이 speak예요. who 앞에 있는 명사를 보고 정하면 돼요.
+=# 빼도 되는 관계대명사
+= 목적격은 빼도 돼요
+@ The book **which I read** was fun.
+"" The book which I read was fun.
+- 내가 읽은 책은 재미있었어요. which 뒤에 '내가 읽었다'가 있으니까 목적격이에요. 목적격은 빼도 돼요.
+@ The book ~~which~~ **I read** was fun.
+"" The book I read was fun.
+- which를 빼도 뜻이 똑같이 통하죠?
+@n 명사 뒤에 갑자기 "누가 한다"가 나오면 which나 whom이 숨어 있어요
+- 이렇게 기억하세요. 명사 뒤에 갑자기 '누가 한다'가 나오면, 그 사이에 which나 whom이 숨어 있는 거예요.
+= 주격은 혼자 못 빼요
+@x The man lives next door is a doctor.
+- 주격 who는 혼자 뺄 수 없어요. 빼면 어디까지가 설명인지 알 수 없거든요.
+@ The girl **who is singing** is Mina.
+"" The girl who is singing is Mina.
+- 노래하고 있는 소녀는 미나예요. 이렇게 뒤에 be동사가 있으면, 둘을 함께 뺄 수 있어요.
+@ The girl ~~who is~~ **singing** is Mina.
+"" The girl singing is Mina.
+- who is를 한꺼번에 뺐어요. 뜻은 그대로예요.
+=# 자주 틀리는 것
+= 같은 말을 두 번 쓰지 않기
+@x the book which I bought **it**
+@o the book which I bought
+"" The book which I bought.
+- 내가 산 책이에요. which가 벌써 '그것'이라는 뜻을 가지고 있어요. 그래서 it을 또 쓰면 틀려요.
+= 사람이라고 모두 who는 아니에요
+@x the boy who bag is blue
+@o the boy **whose** bag is blue
+- 가방이 파란 소년이에요. 사람이라고 무조건 who를 쓰면 안 돼요. 뒤에 bag, 가방이라는 명사가 바로 붙어 있으니까 whose예요.
+=# 풀어 보고 정리하기
+= 함께 풀어 봐요
+@? I have a cat (who / which) sleeps a lot. >> which
+- 잠을 많이 자는 고양이가 있어요. 앞에 있는 말이 사람인가요?
+! 고양이는 사람이 아니니까 which가 정답이에요.
+@? the girl (whom / whose) I met >> whom
+- 내가 만난 소녀예요. 나는 그녀를 만났어요. 어느 자리가 비었을까요?
+! '누구를' 자리가 비었어요. 그러니까 whom이 정답이에요.
+@? people who (live / lives) here >> live
+- 여기 사는 사람들이에요. who 앞에 있는 말을 보세요.
+! 사람들은 여럿이니까 s가 없는 live예요. 어려운 문제인데 잘했어요.
+= 한눈에 정리
+@t 앞의 명사|주격|목적격|소유격
+@t 사람|who|who(m)|whose
+@t 사물, 동물|which|which|whose
+@t 둘 다|that|that|없음
+- 오늘 배운 것을 모아 볼게요. 사람은 who, 물건이나 동물은 which, 만능 열쇠는 that이에요. 단, that에는 소유격이 없어요.
+@ 뒤에 동사 **who** / 누가 한다 **whom** / 명사 **whose**
+- 뒤에 동사가 오면 who, '누가 한다'가 오면 whom, 명사가 오면 whose예요.
+- 그리고 who를 만나면 '그런데 그 사람은' 하고 읽기. 이것만 기억해도 긴 문장이 쉬워져요. 이제 문제로 연습해 봐요.

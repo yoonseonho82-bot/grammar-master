@@ -1,0 +1,71 @@
+#U 55|수능 어법 ③ 형용사와 부사|6
+#G 꾸미는 대상과 보어 자리를 보고 형용사와 부사를 고를 수 있다.
+## 결정 순서
+|질문|답|
+|명사를 꾸미나?|형용사|
+|주어나 목적어의 상태를 설명하는 보어인가?|형용사|
+|동사·형용사·부사·문장 전체를 꾸미나?|부사|
+|이미 완전한 문장인가?|부사|
+* She seems happy. = 그녀는 행복해 보인다. (보어)
+* She sings happily. = 그녀는 행복하게 노래한다. (이미 완전한 문장, 동사 수식)
+## 보어 자리: 2형식과 5형식
+|형식|동사|예문|
+|2형식|be, become, get, remain, stay, keep, look, seem, feel, prove|It remained **silent**.|
+|5형식|make, keep, find, leave, consider|I found the book **useful**.|
+* He found the key easily. = 그는 열쇠를 쉽게 찾았다. (3형식, 찾는 동작을 수식)
+* He found the test easy. = 그는 시험이 쉽다는 것을 알았다. (5형식, test의 상태)
+## 부사가 분사·형용사를 꾸밀 때
+* a highly educated man = 고등 교육을 받은 사람 (부사 → 분사 → 명사)
+* an extremely rare animal = 극히 드문 동물 (부사 → 형용사 → 명사)
+## 헷갈리는 짝
+|-ly 없음|-ly 있음|
+|hard 열심히, 어려운|hardly 거의 ~않다|
+|late 늦게, 늦은|lately 최근에|
+|high 높이, 높은|highly 매우|
+|near 가까이, 가까운|nearly 거의|
+|most 가장, 대부분의|mostly 주로|
+|close 가까이, 가까운|closely 면밀히|
+|deep 깊이, 깊은|deeply (감정·정도가) 깊이|
+## almost와 most
+* Almost all students passed. = 거의 모든 학생이 합격했다. (almost는 부사라서 all을 꾸밈)
+* Most students passed. = 대부분의 학생이 합격했다. (most는 형용사라서 명사를 꾸밈)
+## such와 so의 어순
+- **such** + a/an + 형용사 + 명사: such a kind boy
+- **so** + 형용사 + a/an + 명사: so kind a boy
+## as ~ as 사이
+as를 지우고 문장을 보세요. He drives as **carefully** as you. (drives를 꾸밈)
+! alike, alive, asleep, afraid는 명사 앞에 못 옵니다. live fish(O), alive fish(X)
+~ 보어면 형용사, 완전한 문장 뒤면 부사.
+=1
+@c 빈칸에 알맞은 말은? The problem seems ___. :: simple | simply | simplify | simplicity :: 2형식 동사 seem의 보어는 형용사입니다.
+@c 빈칸에 알맞은 말은? He solved the problem ___. :: easily | easy | ease | easier one :: 완전한 문장의 동사를 꾸미는 부사입니다.
+@c 빈칸에 알맞은 말은? This is an ___ important question. :: extremely | extreme | extremity | extremes :: 형용사 important를 꾸미는 부사입니다.
+@c 빈칸에 알맞은 말은? The air stayed ___ all day. :: fresh | freshly | freshness | freshen :: stay + 형용사
+@c 빈칸에 알맞은 말은? The noise made me ___. :: nervous | nervously | nerve | nervousness :: 5형식의 목적격보어는 형용사입니다.
+@c 빈칸에 알맞은 말은? ___ all the seats were taken. :: Almost | Most | Mostly of | Much :: all을 꾸미는 부사 almost입니다.
+@c 빈칸에 알맞은 말은? ___ people like chocolate. :: Most | Almost | Mostly | The almost :: 명사 people을 꾸미는 형용사 most입니다.
+@c 빈칸에 알맞은 말은? She is ___ a kind girl. :: such | so | very | too :: such + a + 형용사 + 명사
+@c 빈칸에 알맞은 말은? He worked ___ to support his family. :: hard | hardly | harden | hardness :: '열심히'라는 부사는 hard입니다.
+@c 다음 중 뜻이 바르지 않은 것은? :: nearly - 가까이 | hardly - 거의 ~않다 | lately - 최근에 | highly - 매우 :: nearly는 '거의'입니다.
+=2
+@c 어법상 틀린 문장은? :: The room remained silently. | The room was silent. | They waited silently. | They remained silent. :: remain + 형용사이므로 silent입니다.
+@c 어법상 바른 문장은? :: I consider him responsible. | I consider him responsibly. | I consider him responsibility as. | I consider him to responsible. :: consider + 목적어 + 형용사
+@c 빈칸에 차례로 알맞은 말은? The dish smelled ___, and he ate it ___. :: good - quickly | well - quick | goodly - quickly | good - quick :: smell 뒤는 형용사, 동사 ate를 꾸미는 말은 부사입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? It was a [surprising] good movie. '놀랄 만큼 좋은 영화' :: surprisingly | surprised | surprise | 고칠 필요 없음 :: 형용사 good을 꾸미므로 부사입니다.
+@c 어법상 틀린 문장은? :: She is so a smart student. | She is such a smart student. | She is so smart a student. | She is a very smart student. :: so + 형용사 + a + 명사 순서입니다.
+@c 빈칸에 알맞은 말은? Please listen as ___ as possible. :: carefully | careful | care | more careful :: 동사 listen을 꾸미는 부사입니다.
+@c 어법상 틀린 문장은? :: I have been very busy late. | I have been very busy lately. | I arrived late. | The late bus was full. :: '최근에'는 lately입니다.
+@c 문장의 뜻이 바른 것은? He could hardly hear me. :: 그는 내 말을 거의 들을 수 없었다. | 그는 내 말을 열심히 들었다. | 그는 내 말을 듣기 싫어했다. | 그는 내 말을 잘 들을 수 있었다. :: hardly는 부정의 뜻입니다.
+@c 빈칸에 차례로 알맞은 말은? There was a big sign, so I found the shop ___. The owner kept the shop ___. :: easily - clean | easy - cleanly | easily - cleanly | easy - clean :: 앞은 찾는 동작을 꾸미는 부사, 뒤는 가게의 상태를 나타내는 목적격보어입니다.
+@c 다음 글의 밑줄 친 부분 중 어법상 틀린 것은? The desert looks (A)[empty], but it is (B)[surprisingly] full of life. Many animals sleep during the day to keep themselves (C)[coolly] and hunt (D)[actively] at night. :: (C) | (A) | (B) | (D) :: keep + 목적어 + 형용사이므로 cool입니다.
+=3
+@w 괄호 안의 단어를 알맞게 쓰세요. The bridge was (complete) destroyed. :: completely :: 분사 destroyed를 꾸미는 부사
+@w 괄호 안의 단어를 알맞게 쓰세요. The plan proved (success). :: successful :: prove + 형용사 '~임이 드러나다'
+@w 괄호 안의 단어를 알맞게 쓰세요. (Fortunate), no one was hurt. :: Fortunately :: 문장 전체를 꾸미는 부사
+@w Almost 또는 Most를 쓰세요. ___ every house has a garden. :: Almost :: every를 꾸미는 부사
+@w 틀린 부분을 고쳐 다시 쓰세요. Leave the door openly. :: Leave the door open. :: leave + 목적어 + 형용사
+@w 틀린 부분을 고쳐 다시 쓰세요. She caught an alive fish. :: She caught a live fish. :: alive는 명사 앞에 쓰지 못합니다. live는 자음 소리로 시작하므로 a입니다.
+@o 그 과학자는 결과를 면밀히 조사했다. :: The scientist examined the results closely. / The scientist closely examined the results. :: closely '면밀히'
+@o 그것은 정말 아름다운 노래여서 모두가 좋아했다. :: It was such a beautiful song that everyone loved it. :: such + a + 형용사 + 명사 + that
+@o 그녀의 설명은 문제를 분명하게 만들었다. :: Her explanation made the problem clear. :: make + 목적어 + 형용사
+@o 거의 모든 사람이 그 소식에 매우 놀랐다. :: Almost everyone was greatly surprised at the news. :: almost + everyone

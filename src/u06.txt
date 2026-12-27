@@ -1,0 +1,104 @@
+#U 6|일반동사 현재형|1
+#G 주어가 3인칭 단수일 때 동사에 -s/-es를 붙일 수 있다.
+## 매일 하는 일을 말하는 동사
+우리는 날마다 **일어나고**, **먹고**, 학교에 **갑니다**. 이렇게 움직임이나 상태를 알려 주는 말이 동사입니다.
+4단원에서 배운 am, are, is는 be동사였습니다. be동사와 조동사(can처럼 동사를 돕는 말, 17단원)를 뺀 나머지 동사를 **일반동사**라고 합니다. 이름은 어렵지만 '보통 동사'라는 뜻입니다.
+|무엇을 나타내나|일반동사|
+|몸을 움직이는 일|go 가다, eat 먹다, run 달리다, study 공부하다|
+|마음이나 상태|like 좋아하다, want 원하다, know 알다, have 가지고 있다|
+? 일반동사를 고르세요. (are / like / is) >> like :: are와 is는 be동사입니다.
+## 현재형은 '늘 그래요'
+동사를 원래 모양 그대로 쓰면 **현재형**입니다. 그런데 이름과 달리 '지금 이 순간'을 말하는 것이 아닙니다. **날마다 하는 습관**이나 **늘 변하지 않는 사실**을 말할 때 씁니다.
+* I get up at seven every day. = 나는 매일 일곱 시에 일어난다. (습관)
+* We play soccer on Sundays. = 우리는 일요일마다 축구를 한다. (습관)
+* The sun rises in the east. = 해는 동쪽에서 뜬다. (변하지 않는 사실)
+지금 하고 있는 일은 14단원에서 배울 현재진행형으로 말합니다.
+& 우리말 뒤에 '늘 그래요'를 붙여 보세요. '나는 일곱 시에 일어나요. **늘 그래요**.' 말이 되면 현재형입니다.
+? 현재형으로 말할 일은 어느 것일까요? (매일 아침 우유를 마신다 / 지금 우유를 마시고 있다) >> 매일 아침 우유를 마신다 :: 날마다 하는 습관입니다.
+## 현재형과 친한 말
+'얼마나 자주' 하는지 알려 주는 말은 현재형과 자주 함께 나옵니다. 문제에서 이런 말이 보이면 현재형을 먼저 떠올리세요.
+|한 단어|뜻|여러 단어|뜻|
+|always|항상|every day|매일|
+|usually|보통|every morning|매일 아침|
+|often|자주|on Sundays|일요일마다|
+|sometimes|가끔|once a week|일주일에 한 번|
+* I always brush my teeth. = 나는 항상 이를 닦는다.
+* They often eat out. = 그들은 자주 외식한다.
+## he, she, it이면 동사에 -s
+아래 세 문장에서 동사의 모양을 비교해 보세요.
+* I like pizza. = 나는 피자를 좋아한다.
+* You like pizza. = 너는 피자를 좋아한다.
+* He **likes** pizza. = 그는 피자를 좋아한다.
+he가 오니까 like가 **likes**로 바뀌었습니다. 나(I)도 아니고 너(you)도 아닌 **다른 한 사람, 또는 하나**가 주어일 때 동사에 -s를 붙입니다. 이런 주어를 **3인칭 단수**라고 합니다. he, she, it이 여기에 듭니다.
+이름이나 명사가 나오면 대명사로 바꿔 보세요. he, she, it이 되면 -s를 붙입니다.
+|주어|바꿔 보면|동사|
+|my brother 우리 형|he|like**s**|
+|Sora 소라|she|like**s**|
+|the cat 그 고양이|it|like**s**|
+|my brothers 우리 형들|they|like|
+|Tom and Jane 톰과 제인|they|like|
+* My brother **studies** hard. = 우리 형은 열심히 공부한다.
+* My brothers **study** hard. = 우리 형들은 열심히 공부한다.
+& he, she, it은 **혼자라서 심심합니다**. 그래서 동사에 친구 **s**를 붙여 줍니다. they는 벌써 여럿이라 필요 없고, I와 you는 마주 보고 이야기하니까 심심하지 않습니다.
+? My sister (sing / sings) well. >> sings :: my sister는 she로 바꿀 수 있습니다.
+? The dogs (run / runs) fast. >> run :: 개가 여러 마리이므로 they입니다.
+## -s를 붙이는 방법
+거의 모든 동사는 끝에 **-s**만 붙입니다. 바로 붙이면 소리 내기 힘든 말은 사이에 e를 넣어 **-es**를 붙입니다. y로 끝나는 말은 **y 바로 앞 글자**를 봅니다.
+|동사의 끝|붙이는 법|예|
+|대부분|-s|likes, plays, runs|
+|-s, -x, -ch, -sh|-es|passes, fixes, watches, washes|
+|-o|-es|goes, does|
+|자음 + y|y를 i로 바꾸고 -es|stud**y** → stud**ies**, cr**y** → cr**ies**|
+|모음(a, e, i, o, u) + y|-s|pla**ys**, enjo**ys**, sa**ys**|
+|have|모양이 바뀜|**has**|
+* She **watches** TV after dinner. = 그녀는 저녁을 먹고 나서 텔레비전을 본다.
+* He **goes** to school by bus. = 그는 버스를 타고 학교에 다닌다.
+* She **has** two cats. = 그녀는 고양이 두 마리가 있다.
+& 끝에서 **스, 쉬, 치** 하고 바람 새는 소리가 나면 -es입니다.
+& y 앞에 모음 친구 **a, e, i, o, u**가 있으면 y는 든든해서 그대로 있습니다. 없으면 i로 변신합니다.
+& **h**e **h**as는 둘 다 h로 시작합니다. 소리 내어 세 번 읽어 보세요.
+? wash에 붙이면? >> washes :: 쉬 소리로 끝나므로 -es입니다.
+? fly(날다)에 붙이면? >> flies :: y 앞의 l은 자음이므로 y를 i로 바꿉니다.
+? He (have / has) a bike. >> has :: have는 has로 바뀝니다. haves는 없는 말입니다.
+## 자주 틀리는 것
+! **-s는 보통 한쪽에만 붙습니다.** 소년이 한 명이면 The boy run**s**. 여러 명이면 The boy**s** run. s 스티커가 한 장뿐이라고 생각하세요.
+! **중간에 낀 말에 속지 마세요.** The girl with two dogs **lives** here. 여기 사는 것은 개들이 아니라 소녀 한 명이므로 lives입니다.
+? The man with three sons (work / works) here. >> works :: 주어의 핵심은 the man 한 명입니다.
+## 한눈에 정리
+|주어|동사|예|
+|I, you, we, they, 여러 명|그대로|They **play** soccer.|
+|he, she, it, 한 명·하나|-s / -es|She **plays** soccer.|
+~ he, she, it이면 동사에 -s.
+=1
+@c 빈칸에 알맞은 말은? She ___ in Seoul. :: lives | live | living | is live :: 3인칭 단수 주어이므로 -s를 붙입니다.
+@c 빈칸에 알맞은 말은? We ___ English every day. :: study | studies | studys | are study :: we는 1인칭 복수이므로 동사원형을 씁니다.
+@c 빈칸에 알맞은 말은? My cat ___ blue eyes. :: has | have | haves | is :: have의 3인칭 단수형은 has입니다.
+@c watch의 3인칭 단수 현재형은? :: watches | watchs | watchies | watch :: -ch로 끝나면 -es를 붙입니다.
+@c study의 3인칭 단수 현재형은? :: studies | studys | studyes | study :: '자음 + y'는 y를 i로 바꾸고 -es를 붙입니다.
+@c play의 3인칭 단수 현재형은? :: plays | plaies | playes | play :: '모음 + y'는 그냥 -s를 붙입니다.
+@c 빈칸에 알맞은 말은? The sun ___ in the west. :: sets | set | is set | setting :: 변하지 않는 사실은 현재형으로, 단수 주어이므로 sets입니다.
+@c 3인칭 단수형이 잘못된 것은? :: cry - crys | go - goes | fix - fixes | wash - washes :: cry는 cries가 맞습니다.
+@c 빈칸에 알맞은 주어는? ___ walks to school. :: Minsu | I | They | You :: walks에 -s가 있으므로 3인칭 단수 주어가 필요합니다.
+@c 다음 중 일반동사가 아닌 것은? :: is | make | sleep | want :: is는 be동사입니다.
+=2
+@c 어법상 바른 문장은? :: Her sister teaches math. | Her sister teach math. | Her sister teachs math. | Her sister is teach math. :: teach는 -ch로 끝나므로 teaches입니다.
+@c 어법상 틀린 문장은? :: The boys plays baseball. | He washes his hands. | It tastes good. | They have a dog. :: The boys는 복수이므로 play를 써야 합니다.
+@c 빈칸에 들어갈 수 없는 것은? ___ likes pizza. :: My parents | My father | Sora | The boy :: My parents는 복수라서 like를 씁니다.
+@c 빈칸에 차례로 알맞은 말은? Tom ___ TV, but his sisters ___ books. :: watches - read | watch - reads | watches - reads | watch - read :: Tom은 단수, his sisters는 복수입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? The man with three sons [work] here. :: works | working | are working | 고칠 필요 없음 :: 주어의 핵심은 The man이므로 단수입니다.
+@c 현재형을 쓰는 까닭이 나머지와 다른 것은? :: Water boils at 100℃. | I get up at six every day. | He often goes to the gym. | We eat out on Fridays. :: 과학적 사실입니다. 나머지는 습관·반복입니다.
+@c 주어를 He로 바꿀 때 바르게 고친 것은? I do my homework after dinner. :: He does his homework after dinner. | He do his homework after dinner. | He does my homework after dinner. | He dos his homework after dinner. :: do → does로 바꾸고 소유격도 his로 바꿉니다.
+@c 빈칸에 알맞은 말은? Every student ___ a locker. :: has | have | are | having :: every + 단수명사는 단수로 취급합니다.
+@c 어법상 바른 것끼리 짝지은 것은? (A) She trys hard. (B) He enjoys music. (C) It flies high. :: (B), (C) | (A), (B) | (A), (C) | (A), (B), (C) :: (A)는 tries로 고쳐야 합니다.
+@c 밑줄 친 -s의 역할이 나머지와 다른 것은? :: She has two [dogs]. | He [runs] fast. | It [looks] nice. | Sam [sings] well. :: dogs의 -s는 명사의 복수 표시, 나머지는 3인칭 단수 동사 표시입니다.
+=3
+@w 괄호 안의 동사를 알맞게 쓰세요. My mom (go) to work by bus. :: goes :: -o로 끝나는 go에는 -es를 붙입니다.
+@w 괄호 안의 동사를 알맞게 쓰세요. The baby (cry) every night. :: cries :: 자음 + y → -ies
+@w 괄호 안의 동사를 알맞게 쓰세요. My friends (enjoy) computer games. :: enjoy :: 복수 주어이므로 동사원형입니다.
+@w 주어를 She로 바꿔 다시 쓰세요. They have long hair. :: She has long hair. :: have → has
+@w 틀린 부분을 고쳐 다시 쓰세요. My brother brush his teeth. :: My brother brushes his teeth. :: -sh로 끝나므로 -es를 붙입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Jane and Tom likes music. :: Jane and Tom like music. :: 두 사람이므로 동사원형을 씁니다.
+@o 그는 매일 아침 우유를 마신다. :: He drinks milk every morning. / Every morning he drinks milk. :: 3인칭 단수이므로 drinks입니다.
+@o 내 여동생은 피아노를 아주 잘 친다. :: My sister plays the piano very well. :: 주어 + 동사 + 목적어 + 부사
+@o 우리 삼촌은 큰 농장을 가지고 있다. :: My uncle has a big farm. :: have의 3인칭 단수형 has
+@o 그 가게는 아홉 시에 문을 연다. :: The store opens at nine. :: The store는 단수입니다.

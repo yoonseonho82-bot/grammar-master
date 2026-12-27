@@ -1,0 +1,60 @@
+#U 46|관계부사|5
+#G when, where, why, how로 시간·장소·이유·방법을 꾸밀 수 있다.
+## 관계부사 = 전치사 + which
+관계부사는 '접속사 + **부사**' 역할을 합니다. 부사는 문장에 꼭 필요한 성분이 아니므로 **뒤 문장이 완전**합니다.
+|선행사|관계부사|= 전치사 + which|예문|
+|시간 the time, the day|when|at/on/in which|the day **when** we met|
+|장소 the place, the city|where|in/at which|the city **where** I live|
+|이유 the reason|why|for which|the reason **why** he left|
+|방법 (the way)|how|in which|**how** he did it|
+* I remember the day when we first met. = 나는 우리가 처음 만난 날을 기억한다.
+* This is the park where I play soccer. = 이곳은 내가 축구를 하는 공원이다.
+## the way와 how는 함께 쓰지 않는다
+둘 중 하나만 쓰거나 the way (in which)로 씁니다.
+* Tell me how you solved it. = 네가 그것을 어떻게 풀었는지 말해 줘. (= the way you solved it)
+## where와 which 고르기
+장소 명사가 앞에 있다고 무조건 where가 아닙니다. **뒤 문장**을 보세요.
+|문장|뒤 문장|답|
+|the city ___ I visited|visited의 목적어가 없음(불완전)|which|
+|the city ___ I was born|완전|where|
+## 생략
+선행사가 the time, the place, the reason처럼 뻔하면 선행사나 관계부사 중 하나를 생략할 수 있습니다.
+* That's why I like you. = 그것이 내가 너를 좋아하는 이유이다. (the reason이 생략됨)
+## 계속적 용법
+when과 where는 쉼표 뒤에 쓸 수 있습니다. '그런데 그때, 그런데 거기서'로 해석합니다.
+* We went to Rome, where we stayed for a week. = 우리는 로마에 갔고, 거기서 일주일 동안 머물렀다.
+! situation(상황), case(경우), point(점)처럼 추상적인 장소에도 where를 씁니다.
+~ 뒤가 완전하면 관계부사, 불완전하면 관계대명사.
+=1
+@c 빈칸에 알맞은 말은? This is the house ___ I was born. :: where | which | when | why :: 장소 선행사이고 뒤가 완전합니다.
+@c 빈칸에 알맞은 말은? I remember the day ___ we moved here. :: when | where | why | which :: 시간 선행사 the day입니다.
+@c 빈칸에 알맞은 말은? Tell me the reason ___ you are crying. :: why | how | when | where :: 이유 선행사 the reason입니다.
+@c 빈칸에 알맞은 말은? This is ___ she made the cake. '그녀가 케이크를 만든 방법' :: how | what | which | the way how :: the way와 how는 함께 쓰지 않습니다.
+@c 관계부사 where와 바꿔 쓸 수 있는 것은? the room where he sleeps :: in which | which | for which | of which :: sleep in the room이므로 in which입니다.
+@c why와 바꿔 쓸 수 있는 것은? the reason why he left :: for which | in which | on which | at which :: for the reason이므로 for which입니다.
+@c 어법상 틀린 것은? :: the way how he works | the way he works | how he works | the way in which he works :: the way와 how는 둘 중 하나만 씁니다.
+@c 빈칸에 알맞은 말은? Sunday is the day ___ I can rest. :: when | where | how | whom :: 시간 선행사입니다.
+@c 다음 문장의 뜻은? That's why I came here. :: 그것이 내가 여기 온 이유이다. | 나는 왜 여기 왔을까? | 그곳이 내가 온 곳이다. | 그렇게 해서 내가 여기 왔다. :: the reason이 생략된 관계부사절입니다.
+@c 관계부사 뒤에 오는 문장의 특징은? :: 빠진 성분이 없는 완전한 문장 | 주어가 빠진 문장 | 목적어가 빠진 문장 | 동사가 빠진 문장 :: 부사는 필수 성분이 아니기 때문입니다.
+=2
+@c 빈칸에 where가 들어갈 수 없는 것은? :: Paris is the city ___ I want to visit. | Paris is the city ___ I met her. | Paris is the city ___ he works. | Paris is the city ___ they got married. :: visit의 목적어가 없으므로 which나 that입니다.
+@c 어법상 틀린 문장은? :: This is the school where I attend. | This is the school which I attend. | This is the school where I study. | This is the school I attend. :: attend의 목적어가 없으므로 관계대명사가 필요합니다.
+@c 빈칸에 차례로 알맞은 말은? This is the café ___ I like. It is the place ___ I met my wife. :: which - where | where - which | where - where | which - which :: like의 목적어가 없으면 which, 뒤가 완전하면 where입니다.
+@c 밑줄 친 when의 쓰임이 나머지와 다른 것은? :: I don't know [when] he will leave. | Monday is the day [when] I am busiest. | I miss the time [when] we were kids. | Spring is the season [when] flowers bloom. :: 간접의문문의 의문사 '언제'입니다. 나머지는 관계부사입니다.
+@c 두 문장을 바르게 연결한 것은? I know the shop. She bought the ring there. :: I know the shop where she bought the ring. | I know the shop which she bought the ring. | I know the shop where she bought the ring there. | I know the shop where she bought. :: there를 where로 바꿉니다.
+@c 어법상 바른 문장은? :: We visited Rome, where we saw many old buildings. | We visited Rome, that we saw many old buildings. | We visited Rome, which we saw many old buildings. | We visited Rome, what we saw many old buildings. :: 계속적 용법의 관계부사 where입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? May 5th is the day [which] children receive gifts. :: when | where | why | 고칠 필요 없음 :: 뒤가 완전한 문장이고 선행사가 시간입니다.
+@c 빈칸에 알맞은 말은? There are cases ___ this rule doesn't work. :: where | which | what | who :: case는 추상적 장소로 보아 where를 씁니다.
+@c 두 문장의 뜻이 같은 것은? :: I like how she sings. = I like the way she sings. | I like how she sings. = I like the reason she sings. | I like how she sings. = I like what she sings. | I like how she sings. = I like the place she sings. :: how = the way
+@c 어법상 틀린 부분은? The village (A)[where I grew up] is small. I still remember the days (B)[when we swam] in the river. The river, (C)[where] was very clean, is the reason (D)[why I love] the place. :: (C) | (A) | (B) | (D) :: was의 주어가 필요하므로 관계대명사 which입니다.
+=3
+@w 빈칸에 알맞은 관계부사를 쓰세요. The hotel ___ we stayed was clean. :: where :: stay는 목적어가 필요 없으므로 뒤가 완전합니다.
+@w 빈칸에 알맞은 관계부사를 쓰세요. 2002 was the year ___ the World Cup was held in Korea. :: when :: 시간 선행사
+@w 관계부사를 사용해 한 문장으로 쓰세요. That is the park. I lost my dog there. :: That is the park where I lost my dog. :: there → where
+@w 틀린 부분을 고쳐 다시 쓰세요. I like the way how you talk. :: I like the way you talk. / I like how you talk. :: the way와 how 중 하나만
+@w '전치사 + which'로 바꿔 쓰세요. the day when he was born = the day ___ he was born :: on which :: 날짜에는 on
+@w 관계부사로 바꿔 쓰세요. the office in which he works = the office ___ he works :: where :: in which = where
+@o 나는 그가 나를 싫어하는 이유를 모른다. :: I don't know the reason why he hates me. :: 이유의 관계부사
+@o 이곳은 우리가 점심을 먹는 장소이다. :: This is the place where we have lunch. :: 장소의 관계부사
+@o 겨울은 내가 스키를 탈 수 있는 계절이다. :: Winter is the season when I can ski. :: 시간의 관계부사
+@o 나는 그녀가 문제를 푸는 방식이 마음에 든다. :: I like the way she solves problems. :: the way + 주어 + 동사

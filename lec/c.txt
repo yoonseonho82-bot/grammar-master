@@ -1,0 +1,1447 @@
+#31
+= 한 문장에 동사는 하나
+- 4부가 시작됐어요. 여기부터 조금 어려워진다고 하는데, 원리를 알면 오히려 재미있어요. 천천히 갈게요.
+@x I want swim.
+- 나는 수영하기를 원한다. '원하다'와 '수영하다', 동작이 둘이죠. 그런데 영어에는 규칙이 있어요. 한 문장에 동사는 하나! 집에 가장이 둘일 수 없는 것과 같아요.
+@o I want **to swim**.
+" I want to swim.
+- 그래서 두 번째 동사에게 모자를 씌워요. to라는 모자. 모자를 쓰면 더 이상 동사가 아니라 '수영하기'라는 명사처럼 변신해요.
+@@ 수영하다 → 수영하기
+- 우리말도 '수영하다'에서 '다'를 떼고 '하기'를 붙이죠. 똑같은 원리예요. 이름은 to부정사.
+= 모자 규칙
+@ He wants **to be** a cook.
+" He wants to be a cook.
+- to 뒤에는 무조건 원래 모습. he라고 to is가 되지 않아요. 언제나 to be.
+@ I decided **not to** go.
+" I decided not to go.
+- '안 하기'는 모자 앞에 not. not to go, 가지 않기로.
+= 명사 자리 세 곳
+@s To learn English=영어 배우기는 / is=이다 / fun=재미있는
+@s My dream=내 꿈은 / is=이다 / to become a pilot=조종사 되기
+@s She=그녀는 / likes=좋아한다 / to read=읽기를
+" To learn English is fun. My dream is to become a pilot. She likes to read.
+- 명사가 앉는 자리라면 다 앉을 수 있어요. 주어 자리, 보어 자리, 목적어 자리. 뜻은 모두 '~하기, ~하는 것'이에요. 이걸 명사적 용법이라고 해요.
+= 머리가 크면 뒤로 보내요
+@ **To eat breakfast** is important.
+@ **It** is important **to eat breakfast**.
+" It is important to eat breakfast.
+- 영어는 주어가 길면 답답해해요. 그래서 긴 주어를 뒤로 보내고, 빈자리에 it을 앉혀요. 10단원의 허수아비 it, 기억나죠?
+- 가짜 주어 it, 진짜 주어는 뒤의 to. 그래서 '그것은'이라고 해석하지 않고 뒤부터 '아침을 먹는 것은 중요하다'라고 읽어요.
+= to를 좋아하는 동사
+@ want, hope, plan, decide, promise
+" Want. Hope. Plan. Decide. Promise.
+- 원하다, 바라다, 계획하다, 결심하다, 약속하다. 공통점이 보이나요? 전부 앞으로 할 일이에요. to는 앞을 향한 화살표 같은 느낌이에요.
+= 의문사 + to
+@ **what to do** 무엇을 할지
+@ **how to swim** 어떻게 수영하는지, 수영하는 법
+" I don't know what to say. I know how to swim.
+- 의문사 뒤에 to를 붙이면 '할지'가 돼요. '뭘 해야 할지 모르겠어.' 자주 쓰는 말이죠.
+= 함께 풀어 봐요
+@? She wants (buy / to buys / to buy) it. >> to buy
+- 그녀는 그것을 사기를 원한다.
+! 모자를 쓰고, 뒤는 원래 모습. to buy.
+@? It is fun ___ play games. >> to
+- 게임하는 것은 재미있다. 진짜 주어가 뒤에 있어요.
+! to play games가 진짜 주어. 답은 to예요.
+= 오늘의 한 줄
+@ **to + 동사원형** = ~하기, ~하는 것
+- 동사에 to 모자를 씌우면 명사가 된다. 다음 시간에는 이 모자의 다른 변신을 볼게요.
+#32
+= to의 변신은 계속돼요
+- 지난 시간에 to부정사는 명사로 변신했죠. 오늘은 형용사와 부사로 변신해요.
+@s I have=나는 있다 / homework=숙제가 / to do=할
+" I have a lot of homework to do.
+- '할 숙제'가 있다. 어떤 숙제? 할 숙제. 명사를 꾸미니까 형용사 역할이에요.
+@@ 우리말: 할 숙제 / 영어: 숙제 + 할
+- 우리말은 꾸미는 말이 앞에 오지만, to가 붙은 말은 명사 뒤에서 꾸며요. 순서가 반대라는 것만 기억하세요.
+@ something **cold to drink**
+" I want something cold to drink.
+- 시원한 마실 것. something은 뒤에서 꾸민다고 했죠? 형용사 먼저, to는 그다음이에요.
+= 꼬리에 남는 전치사
+@o a chair to sit **on**
+@x a chair to sit
+" A chair to sit on.
+- 앉을 의자. 의자를 앉는 게 아니라 의자 '위에' 앉죠? 그래서 on이 끝에 꼭 남아야 해요.
+@ a pen to write **with** / a house to live **in**
+- 펜을 가지고 쓰니까 with, 집 안에 사니까 in. 원래 문장으로 되돌려 보면 어떤 전치사인지 알 수 있어요. 빠뜨리기 쉬워서 시험에 잘 나와요.
+= 부사 역할: ~하기 위해서
+@s I went to the store=나는 가게에 갔다 / to buy milk=우유를 사기 위해
+" I went to the store to buy milk.
+- 가게에 왜 갔는데? 우유를 사려고. 이렇게 목적을 말할 때가 가장 많아요.
+@ **in order to** buy milk
+- 더 분명하게 말하고 싶으면 앞에 in order를 붙여요. 뜻은 같아요.
+= ~해서 (감정의 이유)
+@ I'm happy **to see** you.
+" I'm happy to see you.
+- 만나서 반가워요. happy, sad, sorry 같은 감정 뒤에 오면 '~해서'예요. 왜 행복해? 널 봐서.
+@ This water is safe **to drink**.
+- 형용사 뒤에서 '~하기에'가 되기도 해요. 마시기에 안전한 물.
+= 세 가지 용법 구별하기
+@@ ~하는 것 → 명사 역할
+@@ ~할 (앞의 명사를 꾸밈) → 형용사 역할
+@@ ~하기 위해, ~해서 → 부사 역할
+- 시험에서 구별하라고 하면, 해석을 넣어 보세요. '것'이면 명사, 바로 앞 명사를 '할'로 꾸미면 형용사, '위해, 해서'면 부사예요.
+= 함께 풀어 봐요
+@? I need a friend to talk ___. >> to (또는 with)
+- 이야기할 친구가 필요해요. 빈칸에 무엇이 필요할까요?
+! 친구'에게' 말하니까 to. with도 좋아요.
+@? He got up early to catch the bus. 어떤 역할? >> 부사 역할 (목적)
+- to catch를 해석해 보세요.
+! '버스를 타기 위해서', 목적이니까 부사 역할이에요.
+@? I have books to read. 어떤 역할? >> 형용사 역할
+- 이번에는요?
+! '읽을 책', 앞의 명사를 꾸미니까 형용사 역할이에요.
+= 오늘의 한 줄
+@ **할 숙제** 형용사 / **하기 위해** 부사
+- 모양은 하나인데 역할은 셋. 해석을 넣어 보면 바로 구별됩니다.
+#33
+= 누가 하는 건데?
+- to부정사 마지막 시간이에요. 오늘은 네 가지 표현을 배우는데, 첫 번째는 '누가'예요.
+@ It is easy **to swim**.
+@ It is easy **for me** to swim.
+" It is easy for me to swim.
+- '수영하는 것은 쉽다.' 누구에게? 나에게는! to 앞에 for me를 넣으면 '누가'가 분명해져요.
+@ It is kind **of you** to help me.
+" It is kind of you to help me.
+- 그런데 이번에는 for가 아니라 of예요. '도와주다니 당신은 친절하군요.' 언제 of를 쓸까요?
+@@ You are kind. (O) → of
+@@ I am easy. (×) → for
+- 이렇게 확인하세요. '너는 친절하다', 말이 되죠? 사람의 성격을 칭찬하거나 나무라면 of. '나는 쉽다'는 이상하죠? 그러면 for예요.
+= 너무 ~해서 못 해: too ~ to
+@s He is=그는 / too young=너무 어리다 / to drive=운전하기에는
+" He is too young to drive.
+- 운전하기에는 너무 어리다. 그러니까 못 한다는 뜻이에요. not이 없는데도 '못 한다'는 뜻이라는 게 핵심!
+@ = He is **so** young **that** he **can't** drive.
+- so that으로 바꾸면 숨어 있던 can't가 나타나요. 바꿔 쓰기 문제로 자주 나옵니다.
+= 할 만큼 충분해: enough to
+@s She is=그녀는 / old enough=충분히 나이 들었다 / to vote=투표할 만큼
+" She is old enough to vote.
+@x enough old
+@o old **enough**
+- 투표할 만큼 나이가 됐다. 순서를 조심하세요. enough는 겸손해서 형용사 뒤에 서요.
+@ **enough** money
+- 그런데 명사 앞에는 서요. 충분한 돈, enough money.
+= 더 먼저 일어난 일
+@ He seems **to be** rich.
+@@ 지금 부자인 것 같다
+@ He seems **to have been** rich.
+@@ 예전에 부자였던 것 같다
+" He seems to be rich. He seems to have been rich.
+- to 뒤에는 과거형을 못 쓰잖아요. 그래서 '먼저 일어났다'를 표시할 때 have p.p.를 써요. '그건 더 옛날 일이야'라는 표시라고 생각하세요.
+= 문장 앞에 툭 던지는 말
+@ To be honest, / To tell the truth, / To begin with,
+" To be honest. To tell the truth. To begin with.
+- 솔직히 말하면, 사실대로 말하면, 우선. 통째로 외워 두면 말하기에도 쓸모가 많아요.
+= 함께 풀어 봐요
+@? It is hard (for / of) him to wait. >> for
+- 그가 기다리는 것은 어렵다. '그는 어렵다', 성격인가요?
+! 성격이 아니니까 for.
+@? It was foolish (for / of) her to go. >> of
+- '그녀는 어리석다', 말이 되나요?
+! 말이 되죠. 성격이니까 of.
+@? He is (enough tall / tall enough) to reach it. >> tall enough
+- 마지막으로 순서 문제.
+! enough는 형용사 뒤. tall enough.
+= 오늘의 한 줄
+@ 성격이면 **of** / **too ~ to**는 못 한다 / **형용사 + enough**
+- to부정사 세 시간을 마쳤어요. 수고했어요! 다음에는 to의 라이벌이 등장합니다.
+#34
+= 동사를 명사로 만드는 두 번째 방법
+- to라는 모자를 쓰면 명사가 됐죠. 다른 방법도 있어요. ing라는 꼬리를 붙이는 거예요. 이름은 동명사, 동사에서 온 명사라는 뜻이에요.
+@ swim → **swimming**
+@@ 수영하다 → 수영하기
+@s Swimming=수영하기는 / is good=좋다 / for you=너에게
+" Swimming is good for you.
+- 수영하기는 몸에 좋다. 명사가 됐으니까 주어 자리에 앉을 수 있어요.
+@ Learning languages **is** fun.
+- 언어들을 배우는 것은 재미있다. languages가 여럿이지만, 주인공은 '배우는 것' 하나예요. 그래서 is. 동명사 주어는 단수, 수능에도 나오는 규칙이에요.
+= 전치사 뒤에는 동명사만
+@o He is good at **drawing**.
+@x He is good at to draw.
+" He is good at drawing.
+- 여기가 to와 다른 점이에요. 전치사 뒤에는 to를 못 쓰고 ing만 와요. to도 원래 전치사 출신이라 둘이 붙으면 싸우거든요.
+@ I'm sorry for **not calling** you.
+- '안 하는 것'은 앞에 not을 붙여요.
+= 모양은 같은데 다른 사람
+@ My job is **teaching** math.
+@@ 내 일 = 가르치는 것 (동명사)
+@ She is **teaching** math.
+@@ 그녀 ≠ 가르치는 것, 가르치는 중 (진행형)
+- 둘 다 is teaching이에요. 등호를 넣어 보세요. '내 일은 곧 가르치기', 되죠? 동명사. '그녀는 곧 가르치기'? 이상하죠. 지금 가르치는 중이에요.
+@ a sleep**ing** bag 침낭 / a sleep**ing** baby 자는 아기
+- 재미있는 예도 있어요. 침낭은 가방이 자나요? 아니죠, 자기 위한 가방. 아기는 정말로 자고 있고요.
+= 통째로 외우는 표현
+@ enjoy, be busy, feel like + **-ing**
+@ **look forward to** + **-ing**
+" I look forward to seeing you.
+- '만나기를 고대해요.' to가 있는데 왜 seeing일까요? 이 to는 모자가 아니라 전치사예요. 그래서 ing가 와요. 대표적인 함정이에요.
+@ **used to live** 예전에 살았다
+@ **be used to living** 사는 데 익숙하다
+" I used to live here. I am used to living here.
+- 비슷하게 생긴 쌍둥이도 조심하세요. be동사가 없으면 '예전에는', be동사가 있고 ing가 오면 '익숙하다'.
+= 함께 풀어 봐요
+@? Thank you for (come / coming). >> coming
+- 와 줘서 고마워요. for는 전치사죠?
+! 전치사 뒤에는 ing. coming.
+@? Reading books (is / are) important. >> is
+- 책들을 읽는 것은 중요하다.
+! '읽는 것' 하나니까 is.
+@? I look forward to (meet / meeting) you. >> meeting
+- 함정 문제예요.
+! 이 to는 전치사. meeting이에요.
+= 오늘의 한 줄
+@ **-ing** = ~하는 것 (단수)
+@ 전치사 뒤에는 **-ing**
+- 동명사는 하나로 센다, 전치사 뒤에는 동명사. 이 두 가지가 오늘의 수확이에요.
+#35
+= to냐 -ing냐, 동사가 정해요
+- '~하기'를 만드는 방법이 둘이니까, 언제 무엇을 쓸지 궁금하죠? 앞에 나온 동사가 취향대로 골라요.
+@ want **to go** / enjoy **going**
+- want는 to를 좋아하고, enjoy는 ing를 좋아해요. 바꿔 쓰면 틀려요. 다행히 느낌으로 나눌 수 있어요.
+@@ to → 앞으로 할 일 / -ing → 하고 있거나 이미 한 일
+- to는 앞을 가리키는 화살표, ing는 지금 하고 있거나 이미 해 본 일. 이 그림을 머리에 넣어 두세요.
+= -ing를 좋아하는 동사
+@ enjoy, finish, mind, avoid, give up, keep
+" Enjoy. Finish. Mind. Avoid. Give up. Keep.
+- 즐기려면 하고 있어야 하고, 끝내려면 하던 일이어야 하고, 포기하려면 해 온 일이어야 하죠. 전부 이미 하고 있는 일이에요.
+@ I finished **doing** my homework.
+" I finished doing my homework.
+- 숙제하던 걸 끝냈다. 그래서 doing.
+= to를 좋아하는 동사
+@ want, hope, plan, decide, promise, refuse
+" Want. Hope. Plan. Decide. Promise. Refuse.
+- 바라고, 계획하고, 결심하고, 약속하고, 거절하고. 모두 아직 안 한 일이에요. 그래서 앞을 향한 to.
+= 둘 다 되지만 뜻이 달라요
+@ I remember **meeting** him.
+@@ 만났던 것을 기억한다 (이미 한 일)
+@ Remember **to lock** the door.
+@@ 잠글 것을 기억해라 (앞으로 할 일)
+" I remember meeting him before. Remember to lock the door.
+- 오늘의 하이라이트. 그런데 방금 배운 그림이면 다 풀려요. ing는 이미 한 일, to는 할 일.
+@ forget **to call** / forget **calling**
+- '전화하는 걸 깜빡했어!' 안 한 거죠? 그러면 to. '전화한 사실을 잊었어'는 했는데 잊은 거니까 ing예요.
+@ He stopped **smoking**. 담배를 끊었다
+@ He stopped **to smoke**. 피우려고 멈췄다
+" He stopped smoking. He stopped to smoke.
+- 하나는 건강해지고, 하나는 그 반대예요. ing는 하던 일을 멈춘 것, to는 '하기 위해서' 발걸음을 멈춘 거예요.
+@ try **to** 노력하다 / try **-ing** 한번 해 보다
+- try도 있어요. 애쓰면 to, 가볍게 시험 삼아 해 보면 ing.
+= 함께 풀어 봐요
+@? He gave up (to smoke / smoking). >> smoking
+- give up의 취향은?
+! 하던 일을 포기하니까 ing, smoking.
+@? Don't forget (to bring / bringing) your umbrella. >> to bring
+- 우산 가져오는 거 잊지 마.
+! 앞으로 할 일이니까 to bring.
+@? She decided (to leave / leaving). >> to leave
+- 떠나기로 결심했다.
+! 아직 안 떠났죠. to leave.
+= 오늘의 한 줄
+@ 할 일은 **to**, 한 일은 **-ing**
+- 외워야 할 동사가 많아 보여도 이 그림 하나로 대부분 풀려요. 헷갈리면 '했나, 안 했나?'를 물어보세요.
+#36
+= 동사가 형용사로 변신!
+- 동사가 명사로 변신하는 건 배웠죠? 오늘은 형용사로 변신해요. 이름은 분사예요.
+@ a **falling** leaf 떨어지고 있는 잎
+@ a **fallen** leaf 떨어진 잎
+" A falling leaf. A fallen leaf.
+- 두 그림을 상상해 보세요. 하나는 공중에서 나풀나풀, 하나는 이미 땅 위에. ing는 '~하고 있는', p.p.는 '~된, 다 끝난'이에요.
+= 하냐, 당하냐
+@s the=그 / broken=깨진 / window=창문
+" The broken window is mine.
+- 창문이 스스로 깨뜨리나요? 아니죠, 깨졌죠. 당하는 쪽이면 p.p., broken.
+@s the girl=소녀 / dancing on the stage=무대에서 춤추는
+" I know the girl dancing on the stage.
+- 소녀는 스스로 춤을 추죠. 직접 하면 ing, dancing.
+@@ 명사가 직접 하면 -ing / 당하면 p.p.
+- 분사 문제는 이 질문 하나예요. '이 명사가 직접 하나, 당하나?' 수능까지 이 질문으로 풀어요.
+= 앞에 설까, 뒤에 설까
+@ a **sleeping** dog
+@ a dog **sleeping on the sofa**
+" A sleeping dog. A dog sleeping on the sofa.
+- 혼자면 앞에, 딸린 식구가 있으면 뒤에. '소파 위에서'까지 데리고 다니면 짐이 많으니까 뒤에 서는 거예요.
+= 감정을 나타내는 분사
+@ The movie was **boring**.
+@ I was **bored**.
+" The movie was boring. I was bored.
+- 영화가 지루했다, 나는 지루했다. 우리말로는 똑같죠. 영어는 달라요. 지루함을 주는 쪽은 boring, 지루함을 받는 쪽은 bored.
+@@ 감정을 주면 -ing / 느끼면 -ed
+@x I am boring.
+- 그래서 I am boring이라고 하면 '나는 지루한 사람이야'라는 자기소개가 돼요. 조심하세요!
+@ exciting – excited / surprising – surprised
+" The game was exciting, and we were excited.
+- 경기는 신나게 하는 것, 우리는 신이 난 것. 짝으로 외우세요.
+= 함께 풀어 봐요
+@? a (breaking / broken) chair 부러진 의자 >> broken
+- 의자는 직접 하나요, 당하나요?
+! 부러뜨림을 당했죠. broken.
+@? The news was (shocking / shocked). >> shocking
+- 그 소식은 충격적이었다.
+! 충격을 주는 쪽이니까 shocking.
+@? the letter (writing / written) by Tom >> written
+- 톰이 쓴 편지. 편지 입장에서 생각하세요.
+! 편지는 쓰였죠. written.
+= 오늘의 한 줄
+@ 하면 **-ing**, 당하면 **p.p.**
+- 명사의 입장이 되어 보세요. '내가 하나, 당하나?' 오늘 배운 이 질문은 뒤에서도 계속 써먹어요.
+#37
+= 긴 문장 다이어트
+- 분사구문. 이름만 들어도 어렵죠? 하지만 이건 그냥 문장 줄이기예요. 살 빼는 순서 세 단계만 따라오세요.
+@ **When I** opened the door, I saw a cat.
+" When I opened the door, I saw a cat.
+- 내가 문을 열었을 때, 나는 고양이를 봤다. '나'가 두 번이나 나와서 길어요. 줄여 볼까요?
+= 세 단계로 줄이기
+@@ 1. 접속사를 지운다
+@ ~~When~~ I opened the door,
+- 첫째, 접속사 when을 지워요.
+@@ 2. 같은 주어를 지운다
+@ ~~I~~ opened the door,
+- 둘째, 뒤와 똑같은 주어 I를 지워요. 뒤에 또 나오니까 없어도 알아요.
+@@ 3. 동사에 -ing를 붙인다
+@ **Opening** the door, I saw a cat.
+" Opening the door, I saw a cat.
+- 셋째, 동사를 ing로. 끝! 접속사 빼고, 주어 빼고, ing. 빼고 빼고 붙이고.
+= 뜻은 어떻게 알아요?
+@ **Walking** home, I met Tom.
+@@ 걸어가다가 (때)
+@ **Feeling** tired, she went to bed.
+@@ 피곤해서 (이유)
+@ He read a book, **listening** to music.
+@@ 들으면서 (동시에)
+" Walking home, I met Tom. Feeling tired, she went to bed. He read a book, listening to music.
+- 접속사를 지웠으니 뜻은 앞뒤를 보고 짐작해요. '~하면서'나 '~해서'를 넣어 보면 대부분 풀려요.
+= 안 해서는 not을 앞에
+@ **Not knowing** what to say, I kept silent.
+" Not knowing what to say, I kept silent.
+- 무슨 말을 해야 할지 몰라서 조용히 있었다. not은 분사 바로 앞이에요.
+= 주인을 확인하세요
+@x **Walking** down the street, the tree fell.
+- 이 문장, 왜 틀렸을까요? 지워진 주어는 뒤의 주어와 같아야 하는데, 뒤의 주어가 나무예요. 그러면 나무가 거리를 걸어간 게 돼요. 무섭죠.
+@ **Walking** is fun.
+- 하나 더 구별할게요. 쉼표 뒤에 '누가 한다'가 또 있으면 분사구문, 바로 동사가 이어지면 '걷기는'이라는 동명사 주어예요.
+= 함께 풀어 봐요
+@? As I was sick, I stayed home. → ___ sick, I stayed home. >> Being
+- 줄여 보세요. 빼고 빼고 붙이고.
+! As를 빼고 I를 빼고 was를 being으로. Being sick.
+@? (Hearing / Heard) the news, she cried. >> Hearing
+- 그 소식을 듣고 그녀는 울었다. 듣는 사람은 누구죠?
+! 그녀가 직접 들었으니까 Hearing.
+= 오늘의 한 줄
+@ 접속사 빼고, 같은 주어 빼고, **-ing** 붙이고
+- 빼고 빼고 붙이고! 독해 지문에서 문장이 ing로 시작하면 오늘 배운 걸 떠올려 보세요.
+#38
+= 분사구문, 한 걸음 더
+@ 당했으면 / 먼저면 / 주어가 다르면 / ~한 채로
+- 지난 시간에 '빼고 빼고 붙이고'를 했죠. 오늘은 조금 특별한 네 가지 경우예요.
+= 당했으면 p.p.로 시작
+@ ~~Because it was~~ **Written** in easy English, the book is popular.
+" Written in easy English, the book is popular.
+- 쉬운 영어로 쓰여서 그 책은 인기가 있다. 원래는 Being written인데, Being은 보통 빼 버려요. 그래서 p.p.만 남아요.
+@ **Seen** from the sky, the island looks like a heart.
+" Seen from the sky, the island looks like a heart.
+- 하늘에서 보면 그 섬은 하트 같다. 섬은 보나요, 보이나요? 보이죠. 그래서 Seen.
+- 결국 36단원의 그 질문이에요. 쉼표 뒤의 주어가 직접 하면 ing, 당하면 p.p.
+= 먼저 일어났으면 having p.p.
+@ **Having lost** my key, I couldn't open the door.
+" Having lost my key, I couldn't open the door.
+- 열쇠를 잃어버린 게 먼저, 문을 못 연 게 나중이죠. 먼저 일어난 일이라고 표시하고 싶으면 having p.p.를 써요.
+@@ 앞에서 배운 to have p.p.와 같은 원리
+- to have p.p., having p.p. 모두 have p.p.가 '이게 더 먼저야'라는 표시예요.
+= 주어가 다르면 남겨요
+@ **It** being cold, we stayed inside.
+" It being cold, we stayed inside.
+- 추워서 우리는 안에 있었다. 추운 건 날씨, 안에 있던 건 우리. 주어가 다르죠? 다르면 지우면 안 되고 남겨 둬야 해요.
+@ Generally speaking, / Judging from ~,
+" Generally speaking.
+- 일반적으로 말하면, ~로 판단하면. 이런 표현은 주어를 따지지 않고 통째로 외워요.
+= with + 명사 + 분사
+@ with his eyes **closed**
+@@ 눈을 감은 채로
+@ with her dog **following** her
+@@ 개가 따라오는 채로
+" He was sitting with his eyes closed. She ran with her dog following her.
+- '~한 채로'라는 표현이에요. 눈은 감기는 거니까 closed, 개는 직접 따라오니까 following. 또 같은 질문이죠?
+= 함께 풀어 봐요
+@? (Building / Built) in 1900, the house is old. >> Built
+- 1900년에 지어져서 그 집은 오래됐다. 집 입장에서 생각하세요.
+! 집은 지어지죠. Built.
+@? with her arms (crossing / crossed) >> crossed
+- 팔짱을 낀 채로. 팔은?
+! 팔은 꼬아지는 거니까 crossed.
+@? (Having finished / Finishing) dinner an hour ago, he is full. >> Having finished
+- 한 시간 전에 먹었어요. 뒤는 지금이고요.
+! 먼저 일어난 일이니까 Having finished.
+= 오늘의 한 줄
+@ 하면 **-ing** / 당하면 **p.p.** / 먼저면 **having p.p.**
+- 어려운 이름은 잊어도 돼요. '하나, 당하나, 먼저인가' 세 질문만 가져가세요.
+#39
+= 우리말에 없는 시제
+- 많은 친구들이 여기서 멈춰요. 우리말에 없는 시제라서 그래요. 그래서 오늘은 그림으로 시작할게요.
+@@ 과거 ●―――――● 지금
+- 점 두 개를 이은 다리를 상상하세요. 왼쪽은 과거, 오른쪽은 지금. 현재완료는 이 다리 전체를 말하는 시제예요.
+@ I **lost** my key.
+@@ 과거의 점 하나. 지금은 모른다
+@ I **have lost** my key.
+@@ 과거부터 지금까지 연결. 지금도 없다
+" I lost my key. I have lost my key.
+- '열쇠를 잃어버렸다.' 과거형은 옛날에 그랬다는 말이고, 지금 찾았는지는 몰라요. 현재완료는 '그래서 지금 없어, 큰일이야!'까지 말해요.
+= 모양은 have + p.p.
+@s She=그녀는 / has eaten=먹었다 / lunch=점심을
+" She has eaten lunch.
+- have나 has 뒤에 과거분사, p.p.를 놓아요. have는 '가지고 있다'가 아니라 '과거를 지금 가지고 있다'는 느낌의 도우미예요.
+@ I **haven't** seen it. / **Have you** been to Jeju?
+- 도우미니까 뒤에 not, 앞으로 보내기. 똑같죠?
+= 네 가지 장면
+@ I have **just** arrived. (완료: 막 도착했다)
+@ I have **never** seen snow. (경험: 본 적 없다)
+" I have just arrived. I have never seen snow.
+- 하나, 막 끝난 일. just, already, yet과 친해요. 둘, 해 본 적 있는 일. ever, never, once와 친해요.
+@ I have lived here **for** ten years. (계속: 살아왔다)
+@ He has gone to Paris. (결과: 가 버렸다)
+" I have lived here for ten years. He has gone to Paris.
+- 셋, 쭉 해 온 일. for, since와 친해요. 넷, 그래서 지금 이렇게 됐다는 결과. 네 장면 모두 다리로 이어져 있어요.
+= been과 gone
+@ She has **been** to London. 가 본 적 있다
+@ She has **gone** to London. 가 버려서 여기 없다
+- been은 다녀온 사람, gone은 가 버린 사람이에요. 눈앞에 있는 친구에게 gone을 쓰면 유령이 돼요.
+= for와 since
+@ **for** three days / **since** Monday
+- for는 길이, 사흘 동안. since는 출발점, 월요일부터. 다리의 길이를 재면 for, 다리의 시작점을 찍으면 since.
+= 절대 함께 못 쓰는 말
+@x I have met him yesterday.
+@o I met him yesterday.
+- 가장 중요한 규칙! yesterday, ago, last week, in 2010. 이렇게 과거에 점을 찍는 말과는 못 써요. 점은 점이고 다리는 다리니까요.
+= 함께 풀어 봐요
+@? I (saw / have seen) him two days ago. >> saw
+- ago가 보이네요. 점일까요, 다리일까요?
+! 점이죠. 과거형 saw.
+@? She has been sick (for / since) Monday. >> since
+- 월요일부터 아팠어요.
+! 출발점이니까 since.
+@? Have you ever (eat / ate / eaten) sushi? >> eaten
+- 초밥 먹어 본 적 있니?
+! have 뒤에는 p.p., eaten.
+= 오늘의 한 줄
+@ 다리면 **have p.p.** / 점이면 **과거형**
+- 시간 단서를 보고 점인지 다리인지 그림을 그려 보세요. 현재완료의 산을 넘었어요!
+#40
+= 과거보다 더 옛날
+- 지난 시간의 다리를 조금 옮겨 볼게요. 오늘은 과거보다 더 옛날 이야기예요.
+@s The train had left=기차가 떠났다 (먼저) / when I arrived=내가 도착했을 때 (나중)
+" The train had left when I arrived.
+- 내가 도착했을 때, 기차는 이미 떠나고 없었어요. 둘 다 과거지만 순서가 있죠? 먼저 일어난 쪽에 had p.p.를 써요.
+@@ had p.p. = 더 먼저
+- had p.p.는 '이게 먼저였어'라고 번호표 1번을 붙이는 거예요. 우리말의 '~했었다'와 비슷한 느낌이죠.
+@ I realized that I **had left** my phone at home.
+" I realized that I had left my phone at home.
+- 깨달은 건 나중, 두고 온 건 먼저. 그래서 두고 온 쪽이 had left예요.
+@ She **had never seen** snow until she came to Korea.
+" She had never seen snow until she came to Korea.
+- 한국에 오기 전까지 눈을 본 적이 없었다. 다리의 끝이 지금이 아니라 '한국에 온 때'로 옮겨졌어요.
+= 혼자서는 못 써요
+@x I had finished it.
+@o I had finished it **before he came**.
+- 하나 조심할 게 있어요. 비교할 과거가 없는데 had p.p.만 덜렁 쓰면 안 돼요. 2번이 있어야 1번이 있잖아요.
+= 지금까지 계속하는 중
+@s It=날씨 / has been raining=계속 비가 오는 중 / for three hours=세 시간째
+" It has been raining for three hours.
+- 세 시간째 비가 오고 있어요. 다리와 진행형을 합친 거예요. have been ing. '지금도 하고 있다'를 강조해요.
+@ How long have you been waiting?
+" How long have you been waiting?
+- 얼마나 기다렸어? 약속에 늦었을 때 꼭 필요한 문장이에요.
+@x I have been knowing him.
+@o I **have known** him for years.
+- 단, know 같은 상태 동사는 진행형이 안 된다고 했죠? 그래서 그냥 have known이에요.
+= 미래의 그때까지
+@ I **will have finished** it by tomorrow.
+" I will have finished it by tomorrow.
+- 내일까지는 끝내 놓을 거야. 다리의 끝을 미래로 옮긴 거예요. will 뒤에 have p.p.
+= 한눈에 보기
+@t 다리의 끝|모양
+@t 지금|have p.p.
+@t 과거의 그때|had p.p.
+@t 미래의 그때|will have p.p.
+- 결국 하나의 다리예요. 끝이 지금이면 have, 과거면 had, 미래면 will have. 이름은 달라도 원리는 같아요.
+= 함께 풀어 봐요
+@? When I got there, the movie (has / had) started. >> had
+- 내가 도착했을 때 영화는 이미 시작했다. 무엇이 먼저죠?
+! 영화 시작이 먼저. had started.
+@? He has been (sleep / sleeping) for ten hours. >> sleeping
+- 열 시간째 자는 중이에요.
+! have been ing, sleeping.
+= 오늘의 한 줄
+@ 더 먼저면 **had p.p.** / 계속 중이면 **have been -ing**
+- 두 일이 나오면 1번과 2번을 매겨 보세요. 1번이 had p.p.입니다.
+#41
+= 하는 쪽, 당하는 쪽
+- 이번 시간은 수동태예요. 36단원에서 '하나, 당하나'를 연습했으니까 이미 절반은 배운 셈이에요.
+@s Tom=톰이 / broke=깼다 / the window=창문을
+@s The window=창문이 / was broken=깨졌다 / by Tom=톰에 의해
+" Tom broke the window. The window was broken by Tom.
+- 같은 사건을 카메라 위치만 바꿔서 찍은 거예요. 위는 톰을 찍고, 아래는 창문을 찍었어요. 주어가 당하면 수동태예요.
+= 만드는 순서
+@@ 1. 목적어를 앞으로
+@@ 2. 동사를 be + p.p.로
+@@ 3. 원래 주어는 by 뒤로
+- 순서는 세 단계. 당하는 쪽을 앞으로, 동사는 be p.p.로, 한 사람은 by 뒤로 보내요.
+@ English **is spoken** in many countries.
+" English is spoken in many countries.
+- 영어는 많은 나라에서 쓰인다. 누가 쓰는지 뻔하거나 모르면 by는 빼요. 실제로는 뺄 때가 더 많아요.
+= 시간은 be동사가 담당
+@t 때|모양
+@t 현재|**is** cleaned
+@t 과거|**was** cleaned
+@t 미래|**will be** cleaned
+@t 진행|**is being** cleaned
+@t 완료|**has been** cleaned
+" The room is cleaned. It was cleaned. It will be cleaned. It is being cleaned. It has been cleaned.
+- 표가 길어 보이지만 잘 보세요. cleaned는 한 번도 안 변해요. 변하는 건 앞의 be동사뿐이에요.
+- can이나 must 뒤에는 be 그대로. must be cleaned. 조동사 뒤에는 원형이니까요.
+@ The letter was **not** written. / **Was** this cake made by you?
+- 부정과 질문은 be동사니까 이제 눈 감고도 하죠?
+= 수동태가 안 되는 동사
+@x The accident was happened.
+@o The accident **happened**.
+" The accident happened last night.
+- 사고가 일어났다. '일어나다'는 '무엇을'이 없죠? 당할 대상이 없으니 수동태를 만들 수 없어요. happen, appear, die가 대표예요.
+= 수능까지 가는 비법
+@@ 동사 뒤에 목적어가 있나? 있으면 능동, 없으면 수동 의심
+- 능동과 수동을 고를 때는 동사 뒤를 보세요. '무엇을'이 있으면 능동, 비어 있으면 수동일 가능성이 커요. 주어가 하나, 당하나도 함께 확인하고요.
+= 함께 풀어 봐요
+@? This book (wrote / was written) by a doctor. >> was written
+- 이 책은 의사가 썼다. 책 입장에서요!
+! 책은 쓰이죠. was written.
+@? The work must (finish / be finished) today. >> be finished
+- 그 일은 오늘 끝나야 한다.
+! 일은 끝내지는 것. must 뒤니까 be finished.
+@? She (disappeared / was disappeared). >> disappeared
+- 그녀가 사라졌다.
+! 사라지다는 '무엇을'이 없으니까 수동태 불가. disappeared예요.
+= 오늘의 한 줄
+@ 당하면 **be + p.p.** / 시간은 **be**가
+- 카메라를 당하는 쪽으로 돌리면 수동태. 이제 뉴스 영어도 보이기 시작할 거예요.
+#42
+= 선물 문장의 수동태는 두 가지
+- 수동태 두 번째 시간, 조금 까다로운 경우를 정리해 볼게요. 4부의 마지막이에요!
+@ She gave **me** **a book**.
+- 4형식 기억나죠? 누구에게, 무엇을. 목적어가 둘이니까 카메라를 들이댈 곳도 둘이에요.
+@s I=나는 / was given=받았다 / a book=책을
+@s A book=책이 / was given=주어졌다 / to me=나에게
+" I was given a book. A book was given to me.
+- 나를 찍으면 '나는 책을 받았다', 책을 찍으면 '책이 나에게 주어졌다'. 물건이 앞에 오면 사람 앞에 to가 필요해요.
+@@ 수동태인데 뒤에 a book이 있다!
+- 잠깐, 지난 시간에 목적어가 있으면 능동이라고 했죠? 이게 예외예요. 두 개 중 하나가 뒤에 남은 거예요.
+@x I was made a cake.
+@o A cake was made **for me**.
+- 만들고 사 주는 동사는 물건만 주인공이 돼요. '내가 케이크로 만들어졌다'가 되면 큰일이니까요.
+= 숨었던 to가 나타나요
+@ She made me **clean** it.
+@ I was made **to clean** it.
+" She made me clean it. I was made to clean it.
+- 시키는 동사 make는 힘이 세서 to를 날려 버렸죠? 그런데 수동태가 되면 숨어 있던 to가 돌아와요.
+@ I saw him **cross** the street.
+@ He was seen **to cross** the street.
+" He was seen to cross the street.
+- 보다 see도 마찬가지예요. 'made to, seen to.' 소리 내어 몇 번 읽어 두세요.
+= by가 아닌 짝꿍
+@ be interested **in** 관심 있다
+@ be covered **with** 덮여 있다
+@ be filled **with** 가득 차다
+@ be known **for** 유명하다
+" I am interested in music. The hill is covered with snow.
+- 수동태라고 늘 by는 아니에요. 관심은 in, 덮이고 채워지면 with, 무엇으로 유명하면 for. 통째로 외우세요.
+@ made **of** wood / made **from** milk
+- 재미있는 짝도 있어요. 나무 책상처럼 재료가 보이면 of, 치즈처럼 우유가 변해서 안 보이면 from이에요.
+= 한 덩어리로 움직이는 동사
+@ The dog was **taken care of** by Jane.
+" The dog was taken care of by Jane.
+- take care of, 돌보다. 세 단어가 한 몸이라 of를 떼어 놓으면 안 돼요. of by가 나란히 와도 맞는 거예요.
+= 사람들이 말하길
+@ It **is said that** he is rich.
+@ He **is said to be** rich.
+" It is said that he is rich. He is said to be rich.
+- '그는 부자라고 한다.' 소문이나 뉴스에서 자주 쓰는 표현이에요. it으로 시작하면 that, 사람으로 시작하면 to예요.
+= 함께 풀어 봐요
+@? I was made (wait / to wait). >> to wait
+- 나는 기다리게 되었다. 수동태에서 돌아온 것은?
+! 숨었던 to. to wait.
+@? The box is filled (by / with) toys. >> with
+- 상자가 장난감으로 가득 차 있다.
+! 채워지면 with.
+= 오늘의 한 줄
+@ 수동태가 되면 **to가 돌아온다**
+- 4부를 끝냈어요! 문법에서 가장 높은 산을 넘은 거예요. 모의고사 3회로 실력을 확인해 보세요.
+#43
+= 두 문장을 하나로
+- 5부는 문장 속에 문장을 넣는 연습이에요. 첫 주인공은 관계대명사. 이름은 무섭지만 하는 일은 단순해요.
+@ I know a girl. + **She** dances well.
+" I know a girl. She dances well.
+- 나는 소녀를 안다. 그녀는 춤을 잘 춘다. 이걸 '나는 춤을 잘 추는 소녀를 안다'로 합쳐 볼게요.
+@s I know a girl=나는 소녀를 안다 / who dances well=(그런데 그 소녀는) 춤을 잘 춘다
+" I know a girl who dances well.
+- She를 지우고 who를 놓으면 끝이에요. who는 풀 역할도 하고, '그녀' 역할도 해요. 접속사와 대명사를 한 몸에!
+- 읽을 때는 who를 만나면 '그런데 그 사람은' 하고 이어 읽어 보세요. 훨씬 쉬워져요.
+@@ 앞의 명사(a girl) = 선행사
+- 꾸밈을 받는 앞의 명사를 선행사라고 불러요. 앞서가는 말이라는 뜻이에요.
+= 사람은 who, 사물은 which
+@ a friend **who** / a book **which** / 둘 다 **that**
+- 사람이면 who, 물건이나 동물이면 which. that은 둘 다 돼요. 만능 열쇠죠.
+= 빠진 자리를 보세요
+@ the man who **lives** next door
+@@ 뒤에 바로 동사 → 주격
+@ the man whom **I met**
+@@ 뒤에 주어 + 동사 → 목적격
+@ the man whose **car** is red
+@@ 뒤에 명사 → 소유격
+" The man who lives next door. The man whom I met. The man whose car is red.
+- 어떤 걸 쓸지는 뒤를 보면 알아요. 바로 동사면 주어가 빠진 것, '누가 한다'가 있으면 목적어가 빠진 것, 명사가 딱 붙으면 '누구의'예요.
+= 동사는 선행사에 맞춰요
+@ a friend who speak**s** / friends who **speak**
+- who 뒤의 동사는 앞의 명사를 보고 정해요. 친구 한 명이면 speaks, 여럿이면 speak. 수능 단골이에요.
+= 빼도 되는 것
+@ The book ~~which~~ **I read** was fun.
+" The book I read was fun.
+- 목적격은 빼도 돼요. 명사 뒤에 갑자기 '누가 한다'가 나오면 '아, 여기 which가 숨었구나' 하고 알아채면 됩니다.
+@x the book which I bought **it**
+- 조심! which가 이미 '그것'이니까 it을 또 쓰면 안 돼요.
+= 함께 풀어 봐요
+@? I have a dog (who / which) barks a lot. >> which
+- 많이 짖는 개가 있다.
+! 동물이니까 which.
+@? the boy (who / whose) bag is blue >> whose
+- 가방이 파란 소년. 뒤에 무엇이 있나요?
+! bag이라는 명사가 붙어 있죠. '소년의 가방', whose.
+@? people who (live / lives) here >> live
+- 여기 사는 사람들.
+! people은 여럿이니까 live.
+= 오늘의 한 줄
+@ 동사 오면 **who**, 주어+동사 오면 **whom**, 명사 오면 **whose**
+- who를 만나면 '그런데 그 사람은'. 이 읽기 습관이 독해 속도를 바꿔 줄 거예요.
+#44
+= what은 특별해요
+- 관계대명사 두 번째 시간. 수능에 가장 많이 나오는 what과 that을 구별해 볼게요.
+@ **the thing which** he said
+@ **what** he said
+@@ 그가 말한 것
+" What he said is true.
+- the thing which, 두 덩어리를 합쳐서 what 하나로 만들었어요. '~하는 것'. 선행사를 이미 삼켜 버린 거예요.
+@s What he said=그가 말한 것은 / is true=사실이다
+@s This is=이것이 / what I want=내가 원하는 것이다
+" This is what I want.
+- 그래서 what 앞에는 명사가 없어요. 이미 배 속에 들어 있으니까요.
+= 구별하는 두 가지 질문
+@@ 질문 1. 앞에 명사가 있나?
+@@ 질문 2. 뒤에 빠진 게 있나?
+- 오늘의 보물이에요. 이 두 질문이면 수능 문제도 풀려요.
+@ I know **what** he bought.
+@@ 앞 명사 없음 + '무엇을'이 빠짐
+@ I know **that** he bought a car.
+@@ 앞 명사 없음 + 빠진 것 없음
+" I know what he bought. I know that he bought a car.
+- 위를 보세요. bought 뒤에 '무엇을'이 비었죠? 그러면 what. 아래는 a car까지 다 있어요. 빈틈이 없으면 that이에요.
+@ the book **which** he bought
+@@ 앞에 명사 있음 + 빠진 것 있음
+- 앞에 명사가 있고 뒤에 빠진 게 있으면 which나 that. 여기에 what을 쓰면 명사가 두 번 나온 꼴이 돼요.
+= that만 좋아하는 짝
+@ the **only** book **that** I have
+@ **everything that** you know
+" This is the only book that I have.
+- 유일한, 가장, 모든 것처럼 특별한 말 뒤에는 that을 주로 써요.
+= 쉼표 하나의 차이
+@ He has two sons **who** are doctors.
+@@ 의사인 아들이 둘 (아들이 더 있을지도)
+@ He has two sons**, who** are doctors.
+@@ 아들이 둘인데, 둘 다 의사
+- 쉼표가 있으면 '그런데 그들은' 하고 설명을 덧붙이는 거예요. 아들은 딱 둘이죠. 쉼표 하나로 식구 수가 달라져요.
+@x , that
+@o He passed the test, **which** surprised us.
+" He passed the test, which surprised us.
+- 쉼표 뒤에는 that을 못 써요. 그리고 which는 앞 문장 전체를 받을 수도 있어요. 합격한 일이 우리를 놀라게 했다.
+= 함께 풀어 봐요
+@? (What / That) I need is time. >> What
+- 내가 필요한 것은 시간이다. 두 질문을 해 보세요.
+! 앞에 명사 없고, need 뒤가 비었죠. What.
+@? I believe (what / that) she is honest. >> that
+- 나는 그녀가 정직하다고 믿는다.
+! 뒤에 빠진 게 없으니까 that.
+@? I like the car (what / which) you bought. >> which
+- 네가 산 차가 마음에 든다.
+! 앞에 the car가 있죠. which.
+= 오늘의 한 줄
+@ 앞에 명사 없고 뒤가 비었으면 **what**
+- 앞에 명사가 있나, 뒤에 빠진 게 있나. 이 두 질문을 오늘 문제 서른 개에 모두 던져 보세요.
+#45
+= 전치사는 어디로 갈까?
+- 오늘은 in which 같은 표현이에요. 독해에서 보면 당황하기 쉬운데, 원래 문장으로 돌아가면 간단해요.
+@ This is the house. + I live **in the house**.
+@ This is the house **which** I live **in**.
+" This is the house which I live in.
+- 이것은 내가 사는 집이다. the house를 which로 바꿔 앞으로 보냈더니, in이 끝에 혼자 남았어요.
+@ This is the house **in which** I live.
+" This is the house in which I live.
+- 혼자 남은 in이 외로워서 which 옆으로 이사했어요. 뜻은 똑같아요. 글에서 쓰는 점잖은 표현이에요.
+= 이사 오면 생기는 규칙
+@x in **that** I live
+@o in **which** I live
+@x to **who** I spoke
+@o to **whom** I spoke
+- 전치사 바로 뒤에는 that이 못 오고, who는 whom으로 바뀌어요. 전치사 뒤에는 목적격이라고 했으니까요.
+= 빈틈이 있나, 없나
+@ the city **which** I visited
+@@ visited 뒤가 비었다
+@ the city **in which** I was born
+@@ I was born. 완전한 문장
+" The city which I visited. The city in which I was born.
+- 시험에서는 which와 in which 중에 고르라고 해요. 뒤를 보세요. '나는 방문했다', 무엇을? 비었죠. 그러면 which.
+- '나는 태어났다.' 빠진 게 없죠. 완전하면 전치사가 함께 와야 해요. in which.
+@@ 빈틈 있음 → which / 빈틈 없음 → 전치사 + which
+- 전치사가 빈 구멍을 데리고 앞으로 가 버려서, 뒤에는 구멍이 안 보이는 거예요.
+= 어떤 전치사일까?
+@ the pen **with which** I write
+@@ I write with the pen.
+" The pen with which I write.
+- 선행사를 뒤 문장에 넣어 보면 돼요. 나는 쓴다, 펜을 가지고. 그러니까 with.
+= 그중 몇 명은
+@ He has many friends, **some of whom** live abroad.
+" He has many friends, some of whom live abroad.
+- 친구가 많은데, 그중 몇 명은 외국에 산다. some of them이라고 하면 두 문장을 이을 풀이 없어요. whom에는 풀이 들어 있어서 이어지죠.
+= 함께 풀어 봐요
+@? the chair (which / on which) she sat >> on which
+- 그녀가 앉은 의자. 뒤 문장 '그녀는 앉았다'에 빈틈이 있나요?
+! 빈틈이 없죠. 의자 '위에' 앉으니까 on which.
+@? the movie (which / in which) we watched >> which
+- 우리가 본 영화.
+! watched 뒤에 '무엇을'이 비었어요. which.
+@? the man to (who / whom) I talked >> whom
+- 내가 이야기한 남자.
+! 전치사 뒤니까 whom.
+= 오늘의 한 줄
+@ 뒤가 완전하면 **전치사 + which**
+- 뒤에 빈틈이 있나 없나. 어제의 질문이 오늘도 답이었어요. 다음 시간에도 또 나와요.
+#46
+= in which를 한 단어로
+- 지난 시간의 '전치사 더하기 which'가 길죠? 그래서 한 단어로 줄인 게 관계부사예요.
+@ the city **in which** I live
+@ the city **where** I live
+" The city where I live.
+- 내가 사는 도시. in which가 where 하나로 쏙. 장소면 where예요.
+@t 앞의 명사|줄인 말
+@t 장소|**where**
+@t 시간|**when**
+@t 이유|**why**
+@t 방법|**how**
+- 네 가지가 있어요. 장소, 시간, 이유, 방법. 어디서 본 말들이죠? 의문사와 모양이 같아서 새로 외울 게 없어요.
+@ the day **when** we first met
+@ the reason **why** he left
+" I remember the day when we first met. I know the reason why he left.
+- 우리가 처음 만난 날, 그가 떠난 이유. 해석도 자연스럽게 앞의 명사를 꾸며 주면 돼요.
+= the way와 how는 앙숙
+@x the way how you did it
+@o **how** you did it / **the way** you did it
+" Tell me how you solved it.
+- 방법만은 특별해요. the way와 how는 절대 함께 안 써요. 둘 중 하나만 남겨야 해요. 시험 단골이에요.
+= 장소라고 무조건 where? 아니에요!
+@ the city **which** I visited
+@ the city **where** I was born
+- 오늘의 핵심. 둘 다 도시인데 왜 다를까요? 또 그 질문이에요. 뒤에 빈틈이 있나요?
+- '나는 방문했다', 무엇을? 비었으니까 which. '나는 태어났다'는 완전하니까 where. 앞의 명사가 아니라 뒤의 문장이 답을 정해요.
+@@ 빈틈 있음 → which / 빈틈 없음 → where
+- 많은 친구들이 장소만 보고 where를 고르다가 틀려요. 여러분은 꼭 뒤를 보세요.
+= 생략과 덧붙이기
+@ That's **why** I like you.
+" That's why I like you.
+- 그게 내가 널 좋아하는 이유야. the reason이 뻔하니까 빠졌어요. 드라마에 정말 자주 나오는 말이에요.
+@ We went to Rome, **where** we stayed for a week.
+" We went to Rome, where we stayed for a week.
+- 쉼표 뒤에 오면 '그런데 거기서'라고 이어 읽으면 돼요. when이면 '그런데 그때'.
+= 함께 풀어 봐요
+@? the park (which / where) I play soccer >> where
+- 내가 축구하는 공원. 빈틈을 찾아보세요.
+! '나는 축구를 한다', 완전하죠. where.
+@? the park (which / where) I like >> which
+- 내가 좋아하는 공원.
+! like 뒤가 비었어요. which.
+@? This is (how / the way how) he works. >> how
+- 이것이 그가 일하는 방식이다.
+! 앙숙은 함께 못 쓰니까 how만.
+= 오늘의 한 줄
+@ 뒤가 완전하면 **where**, 비었으면 **which**
+- 앞이 아니라 뒤! 이 한마디가 수능 한 문제예요.
+#47
+= -ever는 '누구든, 무엇이든'
+- 의문사 뒤에 ever를 붙인 말, whoever, whatever. 노래 가사에서 들어 봤을 거예요. 오늘은 이걸 정복해요.
+@ who + ever = **whoever** 누구든
+@ what + ever = **whatever** 무엇이든
+" Whoever. Whatever. Whenever. Wherever. However.
+- ever는 '든지, 라도'라는 느낌이에요. 누구든, 무엇이든, 언제든, 어디든.
+= 두 가지로 해석돼요
+@s Whoever comes first=먼저 오는 누구나 / can choose=고를 수 있다
+" Whoever comes first can choose.
+- 하나, '~하는 누구나'. 먼저 오는 사람은 누구나 고를 수 있다. 통째로 주어 자리에 앉아 있어요.
+@s Whoever comes,=누가 오더라도 / don't open the door=문을 열지 마
+" Whoever comes, don't open the door.
+- 둘, '누가 ~하더라도'. 누가 와도 문 열지 마. 쉼표 앞부분은 빼도 문장이 되죠.
+@@ 주어·목적어 자리 → ~하는 누구나
+@@ 쉼표로 떨어짐 → 누가 ~하더라도 (= no matter who)
+- 구별은 자리로 해요. 문장에 꼭 필요하면 '누구나', 빼도 되면 '하더라도'. '하더라도'일 때는 no matter who로 바꿀 수 있어요.
+@ You can eat **whatever** you like.
+@ **Whatever** you say, I won't believe you.
+" You can eat whatever you like. Whatever you say, I won't believe you.
+- 하나씩 볼게요. 위는 '무엇이든 먹어도 돼', 목적어 자리. 아래는 '네가 뭐라고 하더라도', 쉼표로 떨어져 있죠.
+= however는 순서가 중요해요
+@o **However hard** it is, I will finish it.
+@x However it is hard,
+" However hard it is, I will finish it.
+- 아무리 어려워도 끝낼 거야. however는 형용사를 손에 꼭 쥐고 다녀요. however hard, 붙어 다닌다고 기억하세요.
+@ **However,** I disagree.
+- 쉼표가 바로 붙은 However는 '그러나'라는 전혀 다른 말이에요. 헷갈리지 마세요.
+= whoever와 whomever
+@ Give it to **whoever** needs it.
+" Give it to whoever needs it.
+- 필요한 누구에게나 줘. to 뒤니까 whomever 같죠? 그런데 바로 뒤에 needs라는 동사가 있어요. 주어가 필요하니까 whoever. 앞이 아니라 뒤를 보세요.
+= 함께 풀어 봐요
+@? (Whoever / Whatever) wants it can take it. >> Whoever
+- 원하는 사람은 누구나 가져갈 수 있다.
+! 사람이니까 Whoever.
+@? However (tired you are / you are tired), do it. >> tired you are
+- 아무리 피곤해도 해라. however의 습관을 떠올리세요.
+! 형용사를 붙들고 다니죠. However tired you are.
+@? Call me ___ you need help. (언제든) >> whenever
+- 도움이 필요하면 언제든 전화해.
+! '언제든'은 whenever.
+= 오늘의 한 줄
+@ 자리에 앉았으면 **누구나**, 떨어졌으면 **~하더라도**
+- 영어 노래를 들을 때 whatever가 나오면 어느 쪽인지 생각해 보세요. 재미있는 복습이 될 거예요.
+#48
+= 문장이 통째로 명사 자리에
+- 명사절. 문장 하나가 통째로 명사 자리에 들어간 거예요. 상자 안에 작은 상자를 넣는다고 생각하세요.
+@s I know=나는 안다 / that he is honest=그가 정직하다는 것을
+" I know that he is honest.
+- 나는 안다, 무엇을? 그가 정직하다는 것을. 목적어 자리에 문장이 통째로 들어갔죠.
+= 확실하면 that, 모르면 if
+@ I know **that** he is honest.
+@@ ~라는 것 (확실)
+@ I wonder **whether** he is honest.
+@@ ~인지 아닌지 (모름)
+" I wonder whether he is honest.
+- that은 '~라는 것', 확실한 내용이에요. if와 whether는 '~인지 아닌지', 아직 몰라요. 앞의 동사가 알다면 that, 궁금하다면 whether가 어울려요.
+= that이 앉는 자리
+@ **It** is certain **that** he lied.
+" It is certain that he lied.
+- 그가 거짓말한 것은 확실하다. 긴 주어를 뒤로 보내고 앞에 it. 31단원의 허수아비가 또 왔어요.
+@ The problem is **that** we have no time.
+@ I think ~~that~~ you are right.
+- 보어 자리도 되고, 목적어 자리에서는 that을 빼도 돼요. '나는 생각해, 네가 옳다고.'
+@ The **news that** he won was true.
+@@ 소식 = 그가 이겼다는 것
+" The news that he won was true.
+- '그가 이겼다는 소식'. 소식의 내용이 바로 뒤의 문장이에요. 이걸 동격이라고 해요. 뒤 문장이 완전하다는 게 특징이에요.
+= if가 못 앉는 자리
+@o **Whether** he will come is not certain.
+@x If he will come is not certain.
+" Whether he will come is not certain.
+- if는 수줍음이 많아서 동사 뒤에만 앉아요. 문장 맨 앞, 전치사 뒤, to 앞에는 whether만 앉을 수 있어요.
+@ I can't decide **whether to** go.
+" I can't decide whether to go.
+- 갈지 말지 결정을 못 하겠어. 여기도 whether만.
+= 제안하면 동사원형
+@ The doctor suggested that he **exercise** more.
+" The doctor suggested that he exercise more.
+- 의사가 운동을 더 하라고 제안했다. he인데 exercises가 아니죠? 사이에 should가 숨어 있어서 그래요. 제안, 주장, 요구하는 동사 뒤의 that절이 '해야 한다'는 뜻이면 원형이에요.
+= 함께 풀어 봐요
+@? I'm not sure (that / whether) he will come or not. >> whether
+- 그가 올지 안 올지 잘 모르겠다.
+! 모르는 일이고 or not도 있죠. whether.
+@? (If / Whether) it is true is important. >> Whether
+- 그것이 사실인지가 중요하다. 자리를 보세요.
+! 문장 맨 앞 주어 자리니까 Whether.
+@? She insisted that he (go / goes) home. >> go
+- 그녀는 그가 집에 가야 한다고 주장했다.
+! should가 숨었으니까 go.
+= 오늘의 한 줄
+@ 확실하면 **that**, 모르면 **whether / if**
+- 문장이 통째로 '무엇을' 자리에 들어간 걸 찾아보세요. 긴 문장이 갑자기 짧아 보일 거예요.
+#49
+= 만약 내가 새라면
+- 오늘은 상상의 문법, 가정법이에요. 복권에 당첨된다면, 내가 너라면. 이런 이야기를 할 거예요.
+@ If it **rains**, I will stay home.
+@@ 비가 올 수도 있다 (가능한 일)
+@ If I **were** a bird, I could fly.
+@@ 나는 새가 아니다 (상상)
+" If it rains, I will stay home. If I were a bird, I could fly.
+- 비는 정말 올 수도 있죠. 하지만 내가 새가 될 일은 없어요. 영어는 '이건 상상이야!'라는 표시를 해 줘요. 어떻게? 시제를 한 칸 뒤로 보내서요.
+@@ 상상 표시 = 시제 한 칸 뒤로
+- 지금 이야기인데 과거형을 써요. 현실에서 한 발짝 물러난 느낌이라고 생각하면 돼요.
+= 지금의 반대: 가정법 과거
+@s If I had time,=시간이 있다면 / I would help you=너를 도울 텐데
+" If I had time, I would help you.
+- 시간이 있다면 도울 텐데. 실제로는? 지금 시간이 없어요. 모양은 과거지만 뜻은 현재예요. 이름에 속지 마세요!
+@@ If + 과거형, would + 동사원형
+- if 쪽은 과거형, 뒤쪽은 would 더하기 원형. 한 세트로 외우세요.
+@ If he **were** here, he would know.
+" If he were here, he would know the answer.
+- be동사는 주어가 누구든 were를 써요. he were, 이상해 보여야 정상이에요. '이건 상상이야'라는 특별한 표시거든요.
+= 과거의 반대: 가정법 과거완료
+@s If I had had time,=시간이 있었다면 / I would have helped you=너를 도왔을 텐데
+" If I had had time, I would have helped you.
+- 그때 시간이 있었다면 도왔을 텐데. 이번에는 이미 지나간 일의 반대예요. 과거에서 한 칸 더 뒤로 가니까 had p.p.
+@@ If + had p.p., would have + p.p.
+- had가 두 번 나와서 놀랐죠? 앞은 도우미, 뒤는 '가지다'의 p.p.예요.
+= 한눈에 비교
+@t 언제의 반대|if 쪽|뒤쪽
+@t 지금|과거형|would 원형
+@t 그때|had p.p.|would have p.p.
+- 표 하나면 끝이에요. '언제의 반대인가?'만 정하면 양쪽 모양이 자동으로 나와요.
+@x If I would have money,
+- 가장 흔한 실수. if 바로 뒤에는 would를 쓰지 않아요.
+= 속마음 읽기
+@ If I knew her number, I could call her.
+@@ 실제: 번호를 몰라서 전화를 못 한다
+- 가정법 문장은 반대로 읽어야 진심이 보여요. 안다면 전화할 텐데, 그러니까 지금은 모르는 거죠. 긍정은 부정으로, 과거는 현재로 뒤집으세요.
+= 함께 풀어 봐요
+@? If I (am / were) you, I would go. >> were
+- 내가 너라면 갈 텐데.
+! 상상이니까 were.
+@? If you had come, you (would see / would have seen) her. >> would have seen
+- 네가 왔었다면 그녀를 봤을 텐데. if 쪽 모양을 보세요.
+! had come이니까 짝은 would have seen.
+= 오늘의 한 줄
+@ 지금의 반대: **과거형 + would**
+@ 그때의 반대: **had p.p. + would have p.p.**
+- 한 칸씩 뒤로. 여러분이라면 If I were rich 다음에 뭐라고 말하고 싶나요?
+#50
+= 키가 더 크면 좋을 텐데
+- 가정법 두 번째 시간이에요. '한 칸 뒤로'만 기억하면 오늘 내용은 다 풀려요.
+@ I wish I **were** taller.
+@@ 지금 키가 작아서 아쉽다
+" I wish I were taller.
+- I wish는 이루어지기 힘든 소망이에요. 지금의 아쉬움이니까 한 칸 뒤, 과거형 were.
+@ I wish I **had studied** harder.
+@@ 그때 공부 안 해서 아쉽다
+" I wish I had studied harder.
+- 시험 끝나고 하는 말이죠. 그때의 아쉬움이니까 한 칸 더 뒤, had studied. 지금이면 과거형, 그때면 had p.p.예요.
+= 마치 ~인 것처럼
+@ He talks **as if** he **were** a teacher.
+" He talks as if he were a teacher.
+- 그는 마치 선생님인 것처럼 말한다. 사실은 아니죠. 그래서 were예요. as if는 '척'이라고 생각하면 쉬워요.
+= ~이 없다면
+@ **Without** water, we could not live.
+@ = **If it were not for** water
+" Without water, we could not live.
+- 물이 없다면 살 수 없을 텐데. Without 한 단어가 If it were not for라는 긴 말을 대신해요.
+@ Without your help, I **would have failed**.
+" Without your help, I would have failed.
+- 네 도움이 없었다면 실패했을 거야. Without은 모양이 안 변하니까, 지금 이야기인지 그때 이야기인지는 뒤쪽 동사를 보고 알아내요.
+= 과거와 현재를 섞기
+@s If I had eaten breakfast,=아침을 먹었더라면 (그때) / I would not be hungry now=지금 배고프지 않을 텐데
+" If I had eaten breakfast, I would not be hungry now.
+- 원인은 아까, 결과는 지금. 그래서 앞은 had p.p., 뒤는 would 원형. 섞였으니까 혼합가정법이에요. now가 힌트예요.
+= if가 사라지면 뒤집혀요
+@ ~~If~~ **Were I** you, I would wait.
+@ ~~If~~ **Had I** known it, I would have come.
+" Were I you, I would wait. Had I known it, I would have come.
+- if를 빼면 were나 had가 맨 앞으로 튀어나와요. 질문도 아닌데 Had로 시작하면 '아, if가 숨었구나!' 하고 알아채세요.
+= 이제 잘 시간이야
+@ It's time you **went** to bed.
+" It's time you went to bed.
+- 벌써 잤어야 할 시간이라는 뜻이에요. 아직 안 자고 있으니까, 현실과 반대라서 went. 부모님이 자주 하시는 말이죠.
+= 함께 풀어 봐요
+@? I wish I (have / had) a car now. >> had
+- 지금 차가 있으면 좋을 텐데.
+! 지금의 아쉬움이니까 had.
+@? He acts as if he (knows / knew) everything. >> knew
+- 그는 모든 걸 아는 척한다. 사실은 모르는데요.
+! 사실이 아니니까 한 칸 뒤, knew.
+@? (Had / If) I been there, I would have helped. >> Had
+- 순서를 잘 보세요. I been there 앞에 무엇이 올까요?
+! if가 사라지고 Had가 앞으로 나온 문장이에요.
+= 오늘의 한 줄
+@ 지금의 아쉬움 **과거형** / 그때의 아쉬움 **had p.p.**
+- 오늘의 I wish 문장을 하나 만들어 보세요. I wish로 시작하는 말은 모두 진심이니까요.
+#51
+= 조동사로 과거를 말하려면
+- 문제 하나 낼게요. '비가 왔음에 틀림없다'를 영어로 하려면? must 뒤에는 원형만 오는데, 과거는 어떻게 말할까요?
+@s It=비가 / must=틀림없다 / have rained=왔던 것이
+" It must have rained.
+- 정답은 have p.p.예요. 앞에서 여러 번 나왔죠? have p.p.는 '이건 지난 일이야'라는 표시라고요.
+= 지난 일을 추측하기
+@ The ground is wet. It **must have rained**.
+@@ 왔음에 틀림없다 (확신)
+@ She **may have missed** the bus.
+@@ 놓쳤을지도 모른다 (반반)
+@ He **can't have done** it.
+@@ 했을 리가 없다 (강한 부정)
+" The ground is wet. It must have rained. She may have missed the bus. He can't have done it.
+- 여러분이 탐정이라고 생각하세요. 땅이 젖었네? 비가 온 게 틀림없어. 그녀가 늦네? 버스를 놓쳤을지도 몰라. 그는 나와 있었는데? 했을 리 없어.
+- 18단원에서 배운 확신의 순서와 똑같아요. must, may, can't. 뒤에 have p.p.만 붙었죠.
+= 후회하기
+@ I **should have studied**.
+@@ 공부했어야 했는데 (안 했다)
+@ You **shouldn't have said** that.
+@@ 말하지 말았어야 했는데 (했다)
+" I should have studied harder. You shouldn't have said that.
+- should have는 후회예요. 공부했어야 했는데, 안 한 거죠. 그 말을 하지 말았어야 했는데, 이미 해 버린 거고요. 항상 실제와 반대예요.
+@ I **could have won**.
+- 이길 수도 있었는데. could have는 아쉬움이에요. 결국 못 이겼다는 뜻이죠.
+= 가장 헷갈리는 것
+@ I **had to** study. (그래서 했다)
+@ I **should have** studied. (그런데 안 했다)
+@ I **must have** studied. (했던 게 틀림없다)
+- 셋 다 '해야 했다'처럼 보이지만 완전히 달라요. had to는 실제로 한 일, should have는 못 한 후회, must have는 추측이에요. 시험이 가장 좋아하는 비교예요.
+= 통째로 외우기
+@ You **cannot** be **too** careful.
+" You cannot be too careful.
+- 아무리 조심해도 지나치지 않다. '너무 조심할 수는 없다'는 말은, 조심은 많이 할수록 좋다는 뜻이에요.
+@ would rather A than B = B보다 차라리 A
+- 하나 더, would rather는 '차라리 하겠다'. 집에 있느니 차라리 걷겠다처럼 쓸 수 있어요.
+= 함께 풀어 봐요
+@? He looks sleepy. He (must / should) have stayed up late. >> must
+- 졸려 보여요. 늦게 잤나 봐요. 추측일까요, 후회일까요?
+! 추측이죠. must have.
+@? I'm wet. I (must / should) have brought an umbrella. >> should
+- 비에 젖었어요. 우산을 가져왔어야 했는데!
+! 후회니까 should have.
+= 오늘의 한 줄
+@ **must have** 틀림없다 / **should have** 했어야 했는데
+- 추측인지 후회인지 앞뒤 상황을 보면 돼요. 오늘 문제를 풀고 나서 후회가 남지 않기를 바라요!
+#52
+= 과거로 맞춰 주세요
+- 5부의 마지막 시간이에요. 다른 사람의 말을 전하는 방법을 배울 거예요. 먼저 준비 운동으로 시제 일치부터.
+@ I **think** he **is** honest.
+@ I **thought** he **was** honest.
+" I think he is honest. I thought he was honest.
+- 앞이 과거로 가면 뒤도 따라서 과거로 가요. 기차 앞 칸이 뒤로 가면 뒤 칸도 같이 가는 것처럼요.
+@ I think he **was** sick. → I thought he **had been** sick.
+- 원래 과거였으면 한 칸 더 뒤, had p.p.로 밀려나요.
+= 예외: 변하지 않는 것
+@ We learned that the earth **is** round.
+" We learned that the earth is round.
+- 우리는 지구가 둥글다고 배웠다. 배운 건 과거지만, 지구는 지금도 둥글죠. 변하지 않는 진리는 언제나 현재예요.
+@ I knew that the war **ended** in 1953.
+- 역사적 사실은 언제나 과거형. had ended로 밀지 않아요.
+= 남의 말 전하기
+@ He said to me, "**I am** busy."
+@ He **told** me that **he was** busy.
+" He told me that he was busy.
+- 친구 말을 전해 볼게요. "나는 바빠." 그대로 옮기면 직접화법, 내 입장에서 바꿔 말하면 간접화법이에요.
+- 바꾸는 건 세 가지예요. said to는 told로, 나는 그로, am은 한 칸 뒤 was로. '그가 자기는 바쁘대.'
+@t 원래 말|바뀐 말
+@t now|then
+@t today|that day
+@t tomorrow|the next day
+@t here|there
+- 말을 전할 때는 시간과 장소도 달라져 있죠. 어제 들은 '내일'은 오늘이니까요. 그래서 이런 말도 바꿔 줘요.
+= 질문을 전할 때
+@ He asked me **where I lived**.
+@x He asked me where did I live.
+" He asked me where I lived.
+- '어디 사니?'를 전하면 '어디 사는지 물었다'. 문장 속에 들어간 질문은 얌전해진다고 했죠? 28단원 그대로예요.
+@ He asked me **if I was hungry**.
+" He asked me if I was hungry.
+- 의문사가 없으면 if를 넣어요. '배고픈지 물었다.'
+= 명령을 전할 때
+@ She **told me not to** run.
+" She told me not to run.
+- "뛰지 마!"를 전하면 '뛰지 말라고 했다'. told 사람 to, 하지 말라면 not to예요. 5형식에서 배운 모양이죠.
+@x He said me that ~
+@o He **told** me that ~
+- 마지막으로 tell 뒤에는 바로 사람, say 뒤에는 to가 있어야 사람이 올 수 있어요.
+= 함께 풀어 봐요
+@? She said that she (is / was) tired. >> was
+- 그녀는 피곤하다고 말했다.
+! 앞이 과거니까 뒤도 was.
+@? He asked me what (I wanted / did I want). >> I wanted
+- 그는 내가 무엇을 원하는지 물었다.
+! 얌전한 순서, I wanted.
+@? Mom told me (don't / not to) go out. >> not to
+- 엄마가 나가지 말라고 하셨다.
+! 명령을 전할 때는 not to.
+= 오늘의 한 줄
+@ 앞이 과거면 뒤도 **한 칸 뒤로**
+- 5부까지 모두 마쳤어요. 이제 문법 개념은 전부 배운 거예요! 모의고사 4회로 확인하고, 다음부터는 수능 문제를 사냥하러 가요.
+#53
+= 수능 어법, 겁먹지 마세요
+- 6부, 수능 어법입니다. 새로운 문법은 거의 없어요. 이미 배운 걸로 함정을 피하는 연습이에요. 첫 번째 함정은 주어와 동사의 짝 맞추기.
+@ The boxes on the old wooden table (is / are) heavy.
+- 낡은 나무 탁자 위의 상자들은 무겁다. 바로 앞의 table을 보고 is를 고르게 유혹하고 있어요.
+@s The boxes=진짜 주어 / (on the old wooden table)=괄호로 묶기 / are heavy=무겁다
+" The boxes on the old wooden table are heavy.
+- 비법은 괄호예요. 꾸미는 말을 괄호로 묶어서 지워 보세요. 상자들은 무겁다. are가 바로 보이죠?
+= 괄호로 묶을 것들
+@ One (of the students) **is** absent.
+@ The people (living in this area) **are** kind.
+@ The book (that my friends recommended) **was** good.
+" One of the students is absent. The people living in this area are kind.
+- 전치사로 시작하는 말, ing나 p.p.로 시작하는 말, who나 that으로 시작하는 말. 주어 뒤에 이런 게 나오면 동사 앞까지 괄호를 치세요.
+= 언제나 하나로 세는 주어
+@ **Eating** vegetables **is** good.
+@ **Every** child **needs** love.
+@ **One of** my friends **lives** in Paris.
+" Eating vegetables is good. Every child needs love. One of my friends lives in Paris.
+- 동명사, every와 each, one of. 이 셋은 뒤에 복수가 보여도 항상 단수예요. '친구들 중 하나'는 결국 하나니까요.
+= the number와 a number
+@ **The number** of cars **is** rising. (수)
+@ **A number of** cars **are** parked. (많은)
+" The number of cars is rising. A number of cars are parked here.
+- the number of는 '~의 수'. 주인공은 '숫자' 하나니까 단수. a number of는 '많은'이라는 뜻이라 주인공은 차들, 복수예요. 관사 하나로 갈려요.
+= 뒤를 보고 정하는 주어
+@ Most of the **water is** clean.
+@ Most of the **students are** smart.
+" Most of the water is clean. Most of the students are smart.
+- most, some, half 같은 부분을 나타내는 말은 of 뒤의 명사를 봐요. 물이면 단수, 학생들이면 복수. 이때만 앞이 아니라 뒤예요.
+= 뒤집힌 문장
+@ On the hill **stand two old trees**.
+" On the hill stand two old trees.
+- 언덕 위에 서 있는 건 나무 두 그루. 장소가 앞에 오면 주어가 동사 뒤로 숨어요. hill을 보고 stands라고 하면 안 돼요.
+= 함께 풀어 봐요
+@? The man with three dogs (is / are) my uncle. >> is
+- 괄호를 쳐 보세요.
+! 개 세 마리와 함께 있는 그 '남자'. is.
+@? One of the most famous places (is / are) here. >> is
+- 가장 유명한 장소들 중 하나.
+! 장소들 중 하나, 결국 하나니까 is예요.
+@? A number of students (was / were) late. >> were
+- a number of의 뜻은?
+! '많은' 학생들이니까 were.
+= 오늘의 한 줄
+@ **괄호**로 묶고 **진짜 주어**에 맞춘다
+- 밑줄 친 동사를 만나면 바로 앞 명사를 의심하세요. 진짜 주인공은 더 앞에 있어요.
+#54
+= 이 대명사는 누구를 가리킬까?
+- 두 번째 함정은 대명사예요. 밑줄 친 it이나 them을 보면 탐정처럼 '이게 누구지?' 하고 거슬러 올라가세요.
+@ **Plants** need light. **They** cannot grow without **it**.
+" Plants need light. They cannot grow without it.
+- They는 누구죠? 식물들, 여럿이니까 They. it은? 빛, 하나니까 it. 가리키는 말을 찾아 숫자를 맞추면 돼요.
+= 나 자신을: -self
+@ She looked at **herself** in the mirror.
+" She looked at herself in the mirror.
+- 그녀는 거울 속의 자신을 봤다. 보는 사람과 보이는 사람이 같죠? 주어와 목적어가 같으면 self를 붙여요.
+@ She looked at **her**.
+- 그냥 her라고 하면 다른 여자를 본 거예요. 그래서 수능은 her와 herself 중에 고르라고 하죠.
+@ I want **you** to believe in **yourself**.
+" I want you to believe in yourself.
+- 한 단계 위! 주어는 I지만, 믿는 사람은 누구죠? 너예요. 그래서 yourself. 문장의 주어가 아니라 그 동작을 하는 사람과 비교해야 해요.
+= 하나, 다른 하나
+@@ 둘: one – **the other**
+@@ 셋 이상: one – **another** – ...
+@@ 나머지 전부: **the others**
+- 사탕을 상상하세요. 두 개면 하나는 one, 남은 하나는 정해져 있으니까 the other. 여러 개 중 또 하나는 아무거나니까 another예요.
+@ One is white, and **the other** is black.
+" I have two dogs. One is white, and the other is black.
+- 개가 두 마리니까 one과 the other.
+@ I lost my pen. I need to buy **one**.
+- 펜을 잃어버려서 하나 사야 해요. 잃어버린 바로 그 펜이 아니라 같은 종류의 펜이니까 it이 아니라 one이에요.
+= 대신 뛰는 동사, 대동사
+@ She runs faster than I **do**.
+@@ do = run
+@ He is taller than I **am**.
+" She runs faster than I do. He is taller than I am.
+- 같은 동사를 두 번 말하기 귀찮아서 대신 쓰는 동사예요. 앞이 일반동사면 do 식구, be동사면 be 식구. 앞의 동사를 찾아 종류를 맞추세요.
+@ those who = ~하는 사람들
+" Those who work hard succeed.
+- 하나 더! those who는 '~하는 사람들'이에요. 여럿이니까 뒤에는 복수 동사가 와요.
+= 함께 풀어 봐요
+@? He hurt (him / himself) while cooking. >> himself
+- 그는 요리하다가 다쳤다. 다치게 한 사람과 다친 사람은?
+! 같은 사람이죠. himself.
+@? She speaks better than I (am / do). >> do
+- 무엇을 대신하나요?
+! speak를 대신하니까 do.
+@? I have two pens. One is red, and (another / the other) is blue. >> the other
+- 펜이 몇 개죠?
+! 두 개뿐이니까 남은 하나는 정해져 있어요. the other.
+= 오늘의 한 줄
+@ **누구를 가리키나?** 찾아서 숫자 맞추기
+- 대명사는 혼자 보면 안 풀려요. 꼭 가리키는 말에 동그라미를 치고 화살표를 그어 보세요.
+#55
+= 형용사냐 부사냐
+- 세 번째 함정, 형용사와 부사예요. 1단원에서 배운 게 수능까지 왔어요. 결정하는 질문은 하나예요.
+@@ 이 자리를 빼면 문장이 무너지나?
+- 빼면 무너지면 형용사, 빼도 멀쩡하면 부사. 정말 그런지 볼게요.
+@ She seems **happy**.
+@ She sings **happily**.
+" She seems happy. She sings happily.
+- '그녀는 보인다'에서 끝내면 무너지죠. 그래서 형용사. '그녀는 노래한다'는 멀쩡해요. 덧붙인 말이니까 부사예요.
+= 5형식이 진짜 함정
+@ He found the test **easy**.
+@@ 시험 = 쉬운 상태
+@ He found the key **easily**.
+@@ 쉽게 찾아냈다
+" He found the test easy. He found the key easily.
+- 같은 found인데 답이 달라요. 등호를 넣어 보세요. 시험이 쉽다, 되죠? 형용사. 열쇠가 쉽다? 이상하죠. 찾는 동작이 쉬웠던 거니까 부사예요.
+@ keep, make, find, leave + 목적어 + **형용사**
+- 이 네 동사가 밑줄 앞에 보이면 등호를 꼭 확인하세요.
+= 부사는 형용사도 꾸며요
+@ a **highly** educated man
+@ an **extremely** rare animal
+" An extremely rare animal.
+- 부사가 형용사를 꾸미고, 형용사가 명사를 꾸미는 기차예요. '극도로 드문 동물'. 드문을 꾸미니까 부사 extremely.
+= 뜻이 변하는 짝, 다시 보기
+@ hard 열심히 – hardly 거의 안
+@ late 늦게 – lately 최근에
+@ near 가까이 – nearly 거의
+- 20단원에서 봤죠? 형용사와 부사 모양이 같은 말들이에요. ly가 붙었다고 무조건 부사 답으로 고르지 말고 뜻을 보세요.
+= almost와 most
+@ **Almost all** students passed.
+@ **Most** students passed.
+@x Almost students
+" Almost all students passed. Most students passed.
+- almost는 '거의'라는 부사, most는 '대부분의'라는 형용사. '거의 학생들'은 말이 안 되니까 almost 뒤에는 all이 필요해요.
+= as ~ as는 지우고 보기
+@ He drives ~~as~~ **carefully** ~~as you~~.
+- as와 as 사이에 무엇이 올지 모르겠으면 as를 지우세요. 그는 운전한다, 조심스럽게. 부사 carefully가 맞죠.
+@x an alive fish
+@o a **live** fish
+- alive, asleep은 명사 앞에 못 앉는다는 것도 다시 기억해 두세요.
+= 함께 풀어 봐요
+@? The soup smells (good / well). >> good
+- 냄새나다, 감각동사죠.
+! 빼면 무너지니까 형용사 good.
+@? Keep the door (open / openly). >> open
+- 문을 열어 두세요.
+! 문이 곧 열린 상태, open.
+@? She answered the question (correct / correctly). >> correctly
+- 그녀는 질문에 정확하게 답했다.
+! 빼도 멀쩡한 문장이죠. 부사 correctly.
+= 오늘의 한 줄
+@ 빼면 무너지면 **형용사**, 멀쩡하면 **부사**
+- 해석이 '~하게'라고 부사를 고르면 함정에 빠져요. 빼 보고, 등호를 넣어 보세요.
+#56
+= and를 보면 멈추세요
+- 네 번째 함정, 병렬이에요. 밑줄이 and나 or 뒤에 있으면 십중팔구 이 문제예요.
+@ I like **reading** and **writing**.
+" I like reading and writing.
+- 29단원에서 양말 짝을 맞췄죠? and 양쪽은 같은 모양이어야 해요. 읽기와 쓰기, 둘 다 ing.
+@ He **opened** the door and **went** out.
+" He opened the door and went out.
+- 동사도 마찬가지. 열었고, 나갔다. 둘 다 과거예요.
+= 짝이 멀리 있을 때
+@s She stopped=멈췄다 / reading the letter=편지 읽기를 / and looked at me=그리고 나를 봤다
+" She stopped reading the letter and looked at me.
+- 여기가 진짜 문제예요. looked의 짝은 누구일까요? 가까이 있는 reading? 뜻을 보세요. 멈췄다, 그리고 봤다. 짝은 stopped예요.
+@@ 1. and 뒤의 모양을 본다
+@@ 2. 앞에서 같은 모양을 찾는다
+@@ 3. 뜻이 통하는지 확인한다
+- 순서는 이렇게. 뒤를 보고, 앞에서 찾고, 해석으로 확인. 세 번째를 빼먹으면 가까운 말에 속아요.
+= 숨은 to
+@ He decided **to quit** his job and **travel**.
+" He decided to quit his job and travel.
+- 일을 그만두고 여행하기로 결심했다. travel 앞에 to가 숨어 있어요. 두 번째 to는 빼도 되거든요. 그래서 동사원형만 보여도 맞는 문장이에요.
+= 짝꿍 접속사도 병렬
+@ **not only** beautiful **but also** wise
+" She is not only beautiful but also wise.
+- both, either, not only. 이런 짝꿍 접속사도 양쪽 모양이 같아야 해요. 형용사와 형용사.
+= 비교할 때도 병렬
+@ **Reading** a book is better than **watching** TV.
+" Reading a book is better than watching TV.
+- than 양쪽도 마찬가지예요. 읽는 것과 보는 것. 앞이 ing면 뒤도 ing.
+= 셋 이상이면
+@ He **got** up, **washed** his face, and **had** breakfast.
+" He got up, washed his face, and had breakfast.
+- 셋 이상이면 쉼표로 늘어놓고 마지막에만 and. 일어났고, 씻었고, 먹었다. 줄을 맞춘 세 명의 병사 같죠?
+= 함께 풀어 봐요
+@? He enjoys swimming and (to run / running). >> running
+- 가장 기본 문제예요.
+! 앞이 swimming이니까 running.
+@? She came in, sat down, and (starts / started) to talk. >> started
+- 세 병사의 줄을 맞춰 보세요.
+! came, sat, started. 모두 과거예요.
+@? The boy standing there and (sing / singing) is Tom. >> singing
+- 저기 서서 노래하는 소년은 톰이다. 짝을 찾아보세요.
+! standing과 singing이 짝이에요.
+= 오늘의 한 줄
+@ **and 뒤**를 보고 **앞의 짝**을 찾는다
+- 가까운 말이 아니라 뜻이 통하는 말! 지문에서 and를 만나면 동그라미를 치는 습관을 들여 보세요.
+#57
+= 특별한 문장 네 가지
+@ 강조 / 도치 / 생략 / 동격
+- 다섯 번째 시간은 평소와 다르게 생긴 문장들이에요. 강조, 도치, 생략, 동격. 하나씩 볼게요.
+= 강조: 정말이라니까!
+@ I **do** love you.
+@ He **did** come.
+" I do love you. He did come.
+- 동사 앞에 do를 넣으면 '정말로'라는 강조예요. 도우미가 시간을 가져가니까 뒤는 원형. did come이에요.
+@ It was **Tom** that broke the cup.
+" It was Tom that broke the cup.
+- '컵을 깬 건 바로 톰이야!' 강조하고 싶은 말을 It was와 that 사이에 넣어요. 스포트라이트를 비추는 거예요.
+= 강조인지 가짜 주어인지
+@ ~~It was~~ yesterday ~~that~~ he came.
+@@ 지워도 문장이 된다 → 강조
+@ ~~It is~~ true ~~that~~ he came.
+@@ 문장이 안 된다 → 가주어
+- 구별법은 지우개예요. It was와 that을 지웠을 때 말이 되면 강조, 안 되면 가짜 주어 it이에요.
+= 도치: 순서가 뒤집혀요
+@ **Never have I** seen such a thing.
+" Never have I seen such a thing.
+- 오늘의 주인공! never, little, hardly 같은 부정어가 맨 앞으로 나오면, 뒤가 질문 순서로 바뀌어요. have I seen.
+@ **Little did I** know.
+" Little did I know the truth.
+- 일반동사면 도우미 did를 불러와요. 질문이 아닌데 질문처럼 생겼죠. 놀라운 일을 드라마틱하게 말하는 느낌이에요.
+@x Never I have seen
+- 그래서 부정어가 앞에 있는데 평범한 순서면 틀린 문장이에요. Only나 Not until로 시작해도 같은 규칙이 적용돼요.
+= 장소가 앞에 오면
+@ On the hill **stood a castle**.
+@ Here **comes the bus**.
+" On the hill stood a castle. Here comes the bus.
+- 장소가 앞으로 나오면 동사와 주어가 자리를 바꿔요. 이때는 do를 부르지 않고 동사가 통째로 앞에 와요.
+@ Here **it comes**.
+- 단, 주어가 it처럼 대명사면 안 바꿔요. '여기 온다!'는 Here it comes.
+= 생략과 동격
+@ When ~~I was~~ young, I lived there.
+" When young, I lived there.
+- 뻔한 말은 빼요. 때를 말하는 절에서 '주어와 be동사'가 함께 사라질 수 있어요.
+@ Seoul**, the capital of Korea,** is crowded.
+" Seoul, the capital of Korea, is crowded.
+- 쉼표 사이에 쏙 들어간 말은 앞의 말을 다시 설명하는 동격이에요. 서울, 한국의 수도. 괄호로 묶고 읽으면 편해요.
+= 함께 풀어 봐요
+@? Never (I saw / did I see) him again. >> did I see
+- 나는 그를 다시는 못 봤다.
+! 부정어가 앞이니까 질문 순서, did I see.
+@? She did (finish / finished) it. >> finish
+- 그녀는 정말로 그걸 끝냈다.
+! 강조의 did가 과거를 가져갔으니까 finish.
+@? It was in Paris (that / which) I met her. >> that
+- 내가 그녀를 만난 건 바로 파리에서였다. 지우개를 써 보세요.
+! 지우면 in Paris I met her, 말이 되죠. 강조니까 that.
+= 오늘의 한 줄
+@ 부정어가 앞에 오면 **질문 순서**
+- 이상하게 생긴 문장을 만나면 '뭐가 앞으로 나왔지?' 하고 물어보세요. 바로 풀립니다.
+#58
+= 여기가 진짜 동사 자리인가?
+- 여섯 번째, 수능 어법에서 가장 중요한 시간이에요. 밑줄 친 동사를 보면 첫 질문은 언제나 이거예요. '진짜 동사 자리인가?'
+@ The man **standing** at the door **is** my uncle.
+" The man standing at the door is my uncle.
+- 문에 서 있는 남자는 내 삼촌이다. standing과 is, 둘 중 진짜 동사는? is죠. standing은 남자를 꾸미는 말이에요.
+- 진짜 동사는 문장에 꼭 있어야 하는 기둥이에요. is, went, has처럼 혼자 설 수 있는 모습이죠. to나 ing는 모자를 쓰고 변신한 말이라 기둥이 될 수 없어요.
+= 마법의 공식
+@@ 진짜 동사 수 = 접속사 수 + 1
+- 이 공식을 꼭 적어 두세요. 접속사가 없으면 동사는 하나, 접속사가 하나면 동사는 둘이에요. 여기서 접속사에는 who, which, that 같은 말도 들어가요.
+@s I know the man=know가 1번 / who=접속사 / is standing at the door=is가 2번
+" I know the man who is standing at the door.
+- 세어 볼까요? who가 하나 있으니까 동사는 둘이어야 해요. know, is. 딱 맞네요.
+= 실전에 써 보기
+@ Computers, (inventing / invented) in the 20th century, **changed** our lives.
+- 접속사가 있나요? 없어요. 그러면 동사는 하나. changed가 이미 있죠. 그러니 빈자리는 진짜 동사가 아니라 변신한 말이에요.
+@ Computers, **invented** in the 20th century, changed our lives.
+" Computers, invented in the twentieth century, changed our lives.
+- 이제 두 번째 질문. 컴퓨터는 발명하나요, 발명되나요? 되죠. invented! 자리를 정하고, 그다음에 하나 당하나를 정하는 거예요.
+= -ed의 두 얼굴
+@ The letter **delivered** yesterday **was** from Tom.
+" The letter delivered yesterday was from Tom.
+- 처음 읽으면 '편지가 배달했다'로 보여요. 그런데 뒤에 was가 또 있죠? 동사는 하나여야 하니까 delivered는 '배달된'이라는 꾸미는 말이에요.
+- 뒤에서 진짜 동사를 하나 더 만나면, 앞의 ed를 의심하세요.
+= 문장을 시작하는 동사
+@ **Reading** books **is** fun.
+@ **Read** the text and answer.
+- 뒤에 진짜 동사 is가 있으면 앞은 주어라서 Reading. 진짜 동사가 없으면 명령문이니까 Read. 역시 공식대로죠.
+@x He was tired, he went home.
+- 쉼표는 접속사가 아니에요. 쉼표만으로 두 문장을 이을 수 없다는 것도 자주 나와요.
+= 함께 풀어 봐요
+@? The girl (wears / wearing) a red hat is Amy. >> wearing
+- 접속사와 동사를 세어 보세요.
+! 접속사 0개, 동사는 is 하나로 충분해요. wearing.
+@? The book that I bought (being / is) fun. >> is
+- 이번에는요? that이 하나 있어요.
+! 동사가 둘이어야 하는데 bought 하나뿐이죠. 그래서 is.
+= 오늘의 한 줄
+@ 동사 수 = **접속사 수 + 1**
+- 자리 먼저, 그다음 하나 당하나. 이 순서만 지키면 수능 어법의 절반은 여러분 거예요.
+#59
+= 뒤를 보면 답이 있다
+- 일곱 번째 시간은 총정리에 가까워요. 접속사, 전치사, 관계사. 이어 주는 말은 모두 뒤를 보면 답이 나와요.
+@t 이어 주는 말|뒤에 오는 것
+@t 접속사|완전한 문장
+@t 전치사|명사
+@t which, what|빈틈 있는 문장
+@t where, in which|완전한 문장
+- 네 줄이 전부예요. 뒤에 문장이 오나 명사만 오나, 문장이면 빈틈이 있나 없나.
+= 뜻이 같은 짝
+@t 뜻|+ 문장|+ 명사
+@t 때문에|because|because of
+@t 비록|although|despite
+@t 동안|while|during
+- 뜻은 같은데 뒤에 오는 게 달라요. 그래서 수능이 좋아하죠.
+@ **Although it rained**, we went out.
+@ **Despite the rain**, we went out.
+" Although it rained, we went out. Despite the rain, we went out.
+- 비가 왔지만 나갔다. 뒤가 '비가 왔다'라는 문장이면 although, '비'라는 명사면 despite. 뒤만 보면 1초 만에 풀려요.
+= that, what, which, where 결정하기
+@@ 앞에 명사 없음 + 빈틈 있음 → **what**
+@@ 앞에 명사 없음 + 완전함 → **that**
+- 5부에서 계속 연습한 두 질문이에요. 앞에 명사가 있나? 뒤에 빈틈이 있나? 명사가 없으면 what 아니면 that.
+@@ 앞에 명사 있음 + 빈틈 있음 → **which, who, that**
+@@ 앞에 명사 있음 + 완전함 → **where, in which**
+- 명사가 있으면 which 아니면 where. 네 칸짜리 서랍에 넣는다고 생각하세요.
+@ This is **what** I wanted.
+@ This is the place **where** I met him.
+" This is what I wanted. This is the place where I met him.
+- 위는 앞에 명사가 없고 wanted 뒤가 비었으니 what. 아래는 place가 있고 뒤가 완전하니 where. 서랍에 쏙 들어가죠.
+= that은 바쁜 단어
+@ the fact **that** he left (완전 → 동격)
+@ so tired **that** I slept (so의 짝)
+- 앞에 명사가 있는데 뒤가 완전한 that도 있어요. fact, news 뒤에서 내용을 설명하는 동격이에요. 그리고 so가 앞에 있으면 '너무 그래서'의 that이고요.
+= however는 접속사가 아니에요
+@x It was late, however, he kept working.
+@o It was late**; however,** he kept working.
+" It was late. However, he kept working.
+- '그러나'라고 해석되지만 however는 부사예요. 문장을 이을 힘이 없어서 마침표나 세미콜론이 필요해요.
+= 함께 풀어 봐요
+@? (Because / Because of) the snow, school closed. >> Because of
+- 뒤를 보세요.
+! the snow, 명사뿐이죠. Because of.
+@? (While / During) I was sleeping, he called. >> While
+- 내가 자는 동안 그가 전화했다.
+! '내가 자고 있었다'라는 문장이니까 While.
+@? I don't know (that / what) happened. >> what
+- 서랍에 넣어 보세요.
+! 앞에 명사가 없고, happened의 주어가 비었어요. what.
+= 오늘의 한 줄
+@ 앞에 **명사**가 있나? 뒤에 **빈틈**이 있나?
+- 두 질문, 네 칸 서랍. 마지막 한 시간만 남았어요. 정말 대단해요!
+#60
+= 마지막 시간이에요
+@ 1단원 → **60단원**
+- 드디어 60번째 시간입니다. 품사가 뭔지 배우던 첫 시간이 기억나나요? 오늘은 배운 걸 모두 꺼내 수능 문제를 푸는 순서를 정리할게요.
+= 밑줄의 종류를 먼저 보세요
+@t 밑줄|던질 질문
+@t 동사|진짜 자리인가? 짝이 맞나?
+@t -ing, p.p.|하나, 당하나?
+@t that, what|앞 명사? 뒤 빈틈?
+@t it, them|누구를 가리키나?
+@t 형용사, 부사|빼면 무너지나?
+@t and 뒤|짝은 어디 있나?
+- 밑줄을 보자마자 할 일은 해석이 아니에요. 종류를 확인하는 거예요. 종류마다 던질 질문이 정해져 있거든요.
+- 병원에서 배가 아프면 배를, 이가 아프면 이를 보는 것과 같아요. 엉뚱한 곳을 보면 시간만 가죠.
+= 직접 해 볼까요
+@ The number of people who use buses (have / has) increased.
+- 밑줄은 동사예요. 질문, 진짜 주어가 누구지?
+@s The number=진짜 주어 / (of people who use buses)=괄호 / has increased=늘었다
+" The number of people who use buses has increased.
+- 괄호를 치니까 '숫자'가 남았어요. people에 속지 않고 has. 53단원에서 배운 그대로죠.
+= 자주 나오는 함정 다섯
+@@ 1. 바로 앞 명사에 동사를 맞춘다
+@@ 2. 동사가 없는데 -ing를 쓴다
+@@ 3. 앞에 명사가 있는데 what을 쓴다
+- 출제자가 좋아하는 함정이에요. 하나, 가까운 명사로 유혹하기. 둘, 문장에 기둥이 없는데 ing를 슬쩍 넣기. 셋, 앞에 명사가 있는데 what 쓰기.
+@@ 4. 보어 자리에 부사를 쓴다
+@@ 5. 당하는데 능동을 쓴다
+- 넷, '~하게'로 해석된다고 부사 넣기. 다섯, 당하는 쪽인데 능동으로 쓰기. 이 다섯 가지만 의심해도 많은 문제가 풀려요.
+= 시험장에서의 태도
+@ 느낌 ✕ → **근거 하나**
+- '왠지 이상해'로 고르지 마세요. '앞에 명사가 있어서 what은 안 돼'처럼 이유를 한마디로 말할 수 있어야 해요.
+- 그리고 1분 30초가 넘어가면 표시해 두고 넘어가세요. 어법 한 문제에 붙잡혀 독해를 놓치면 아까우니까요.
+= 마지막으로 함께 풀어 봐요
+@? The things (what / that) he said were true. >> that
+- 종류는 what과 that. 던질 질문은?
+! 앞에 The things라는 명사가 있죠. that.
+@? The road (building / built) last year is wide. >> built
+- 종류는 ing와 p.p.
+! 진짜 동사 is가 있으니 꾸미는 말. 길은 지어지니까 built.
+@? She felt (strange / strangely) in the new school. >> strange
+- 종류는 형용사와 부사.
+! 감각동사, 빼면 무너지니까 strange.
+= 여기까지 온 여러분에게
+@ You did it!
+" You did it!
+- 60단원을 모두 마쳤어요. 진심으로 축하해요. 이제 모의고사 5회를 풀고, 틀린 단원의 강의를 다시 들어 보세요.
+- 문법은 한 번에 완성되지 않아요. 두 번째 들을 때 훨씬 잘 들릴 거예요. 지금까지 함께해 줘서 고마워요.

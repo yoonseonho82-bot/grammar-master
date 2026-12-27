@@ -1,0 +1,64 @@
+#U 28|부가의문문, 부정의문문, 간접의문문|3
+#G '그렇지?' 하고 확인하고, 문장 속에 질문을 넣을 수 있다.
+## 부가의문문: 그렇지? 그렇지 않니?
+평서문 뒤에 **짧은 꼬리 질문**을 붙입니다.
+- 앞이 긍정이면 부정, 앞이 부정이면 긍정
+- 동사는 앞 문장에 맞춰 be / do·does·did / 조동사
+- 부정은 반드시 줄임말, 주어는 반드시 **대명사**
+|앞 문장|꼬리|예문|
+|be동사|be동사|Tom is kind, isn't he?|
+|일반동사|do / does / did|You like tea, don't you?|
+|조동사|조동사|She can't swim, can she?|
+|명령문|will you?|Open the door, will you?|
+|Let's|shall we?|Let's go, shall we?|
+* I am late, aren't I? = 나 늦었지, 그렇지? (amn't I는 없음)
+## 부정의문문의 대답
+영어는 질문이 긍정이든 부정이든 **내용이 긍정이면 Yes, 부정이면 No**입니다. 우리말 '응/아니'와 반대가 되기도 합니다.
+* Don't you like fish? - No, I don't. = 너 생선 안 좋아하니? - **응**, 안 좋아해.
+* Aren't you hungry? - Yes, I am. = 배고프지 않니? - **아니**, 배고파.
+## 간접의문문: 문장 속으로 들어간 질문
+질문이 다른 문장의 일부가 되면 의문문 순서가 사라지고 **평서문 순서**가 됩니다.
+|종류|어순|예문|
+|의문사가 있을 때|의문사 + 주어 + 동사|I know where he lives.|
+|의문사가 없을 때|if / whether + 주어 + 동사|I wonder if she is busy.|
+|의문사가 주어일 때|의문사 + 동사|Tell me who broke it.|
+* Do you know what time it is? = 지금 몇 시인지 아니? (what time is it이 아님)
+* I don't know where she went. = 그녀가 어디로 갔는지 모른다. (did ~ go → went)
+## do you think가 들어가면
+think, believe, guess, suppose가 있는 의문문에서는 **의문사를 맨 앞**으로 보냅니다.
+* Who do you think he is? = 너는 그가 누구라고 생각하니?
+! 간접의문문에서는 do, does, did가 사라지고 그 표시가 동사로 돌아갑니다.
+~ 간접의문문은 '의문사 + 주어 + 동사'.
+=1
+@c 빈칸에 알맞은 말은? You are tired, ___? :: aren't you | are you | don't you | isn't you :: 긍정의 be동사이므로 aren't you입니다.
+@c 빈칸에 알맞은 말은? She likes music, ___? :: doesn't she | isn't she | does she | don't she :: 일반동사 likes이므로 doesn't she입니다.
+@c 빈칸에 알맞은 말은? He can't drive, ___? :: can he | can't he | does he | is he :: 앞이 부정이므로 긍정 can he입니다.
+@c 빈칸에 알맞은 말은? Tom went home, ___? :: didn't he | doesn't he | wasn't he | didn't Tom :: 과거 일반동사이고 주어는 대명사로 받습니다.
+@c 빈칸에 알맞은 말은? Let's take a rest, ___? :: shall we | will you | don't we | let we :: Let's의 부가의문문은 shall we입니다.
+@c 빈칸에 알맞은 말은? Close the window, ___? :: will you | shall we | don't you do | are you :: 명령문의 부가의문문은 will you입니다.
+@c 빈칸에 알맞은 말은? I know where ___. :: he lives | does he live | lives he | he does live where :: 간접의문문은 의문사 + 주어 + 동사입니다.
+@c 빈칸에 알맞은 말은? Do you know what ___? :: her name is | is her name | does her name | her name :: 의문사 + 주어 + 동사
+@c 빈칸에 알맞은 말은? I wonder ___ he is at home. :: if | what | that who | which :: 의문사가 없는 의문문은 if나 whether로 연결합니다.
+@c 배고프지 않은 사람의 대답은? Aren't you hungry? :: No, I'm not. | Yes, I'm not. | Yes, I am. | No, I am. :: 내용이 부정이면 No로 답합니다.
+=2
+@c 부가의문문이 잘못된 것은? :: Mina doesn't eat meat, doesn't she? | It is cold, isn't it? | You will come, won't you? | They were late, weren't they? :: 앞이 부정이므로 does she가 맞습니다.
+@c 어법상 틀린 문장은? :: Tell me why are you angry. | Tell me why you are angry. | I don't know who she is. | Do you know when he left? :: why you are angry의 순서가 맞습니다.
+@c 두 문장을 하나로 바르게 연결한 것은? I don't know. + What did she buy? :: I don't know what she bought. | I don't know what did she buy. | I don't know what she did buy it. | I don't know what bought she. :: did + buy → bought
+@c 두 문장을 하나로 바르게 연결한 것은? I wonder. + Is it true? :: I wonder if it is true. | I wonder is it true. | I wonder if is it true. | I wonder that is it true. :: if + 주어 + 동사
+@c 어법상 바른 문장은? :: Where do you think he lives? | Do you think where he lives? | Where do you think does he live? | Do you think where does he live? :: think가 있으면 의문사가 맨 앞으로 갑니다.
+@c 대화의 빈칸에 알맞은 말은? A: Didn't you do your homework? B: ___ I forgot about it. :: No, I didn't. | Yes, I didn't. | Yes, I did. | No, I did. :: 잊어버려서 하지 않았으므로 No입니다.
+@c 빈칸에 알맞은 말은? Your parents don't live here, ___? :: do they | don't they | are they | do your parents :: 앞이 부정이므로 긍정, 주어는 they입니다.
+@c 밑줄 친 if의 뜻이 나머지와 다른 것은? :: I don't know [if] she will come. | [If] it rains, we will stay home. | Call me [if] you need help. | [If] you hurry, you can catch it. :: '~인지'라는 뜻입니다. 나머지는 '만약 ~라면'입니다.
+@c 빈칸에 알맞은 말은? There is a park near here, ___? :: isn't there | isn't it | is there | doesn't it :: There is의 부가의문문은 isn't there입니다.
+@c 어법상 틀린 부분은? A: Do you know (A)[where is the library]? B: Yes. Do you want to know (B)[how you can get there]? A: Yes, and I wonder (C)[if it is open] now. (D)[It opens at nine, doesn't it]? :: (A) | (B) | (C) | (D) :: where the library is의 순서가 맞습니다.
+=3
+@w 빈칸에 알맞은 부가의문문을 쓰세요. Your sister speaks French, ___? :: doesn't she :: 일반동사 긍정 → doesn't + 대명사
+@w 빈칸에 알맞은 부가의문문을 쓰세요. You haven't eaten yet, ___? :: have you :: have + p.p. 문장은 have로 만듭니다.
+@w 한 문장으로 연결하세요. Do you know? + Where is she? :: Do you know where she is? :: 의문사 + 주어 + 동사
+@w 한 문장으로 연결하세요. Tell me. + Who made this? → Tell me ___. :: who made this :: 의문사가 주어이면 순서가 그대로입니다.
+@w 한 문장으로 연결하세요. I don't know. + Does he like me? → I don't know if ___. :: he likes me :: does가 사라지고 likes가 됩니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I don't know how old is he. :: I don't know how old he is. :: how old는 함께 움직입니다.
+@o 너는 그가 왜 울고 있는지 아니? :: Do you know why he is crying? :: 의문사 + 주어 + 동사
+@o 버스가 몇 시에 출발하는지 나에게 말해 줘. :: Tell me what time the bus leaves. :: what time + 주어 + 동사
+@o 너는 누가 이길 거라고 생각하니? :: Who do you think will win? :: 의문사를 맨 앞으로
+@o 나는 그녀가 내 말을 이해했는지 궁금하다. :: I wonder if she understood my words. :: if + 주어 + 동사

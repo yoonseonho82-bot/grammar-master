@@ -1,0 +1,62 @@
+#U 25|비교 구문 심화|3
+#G 원급 비교와 여러 비교 표현을 서로 바꿔 쓸 수 있다.
+## as + 원급 + as: ~만큼 …한
+* She is as tall as her mother. = 그녀는 엄마만큼 키가 크다.
+* He runs as fast as a horse. = 그는 말만큼 빨리 달린다.
+* I am not as(so) tall as you. = 나는 너만큼 키가 크지 않다. (= You are taller than I am.)
+as와 as 사이에는 **원급**이 옵니다. 앞이 be·look 등이면 형용사, 일반동사를 꾸미면 부사입니다.
+## 배수 표현
+**배수사 + as + 원급 + as** = 배수사 + 비교급 + than
+* This room is three times as large as mine. = 이 방은 내 방보다 세 배 크다.
+twice(두 배)는 보통 as ~ as와 함께 씁니다.
+## 자주 나오는 비교 표현
+|표현|뜻|예문|
+|비교급 and 비교급|점점 더 ~한|It's getting **warmer and warmer**.|
+|the 비교급, the 비교급|~하면 할수록 더 …하다|**The more** you read, **the more** you learn.|
+|as ~ as possible|가능한 한 ~하게|Come as soon as possible.|
+|as ~ as + 주어 + can|가능한 한 ~하게|Come as soon as you can.|
+|no longer / not ~ any longer|더 이상 ~않다|He is no longer a child.|
+|prefer A to B|B보다 A를 좋아하다|I prefer tea to coffee.|
+## 최상급의 뜻을 나타내는 표현
+* Mt. Everest is the highest mountain in the world. = 에베레스트산은 세계에서 가장 높은 산이다.
+- = No (other) mountain is **as high as** Mt. Everest.
+- = No (other) mountain is **higher than** Mt. Everest.
+- = Mt. Everest is **higher than any other mountain**. (any other + 단수명사)
+## 비교 대상 맞추기
+비교하는 두 대상은 같은 종류여야 합니다. 반복을 피할 때 단수는 **that**, 복수는 **those**를 씁니다.
+* The population of China is larger than that of Japan. = 중국의 인구는 일본의 인구보다 많다.
+! the 비교급 구문에서 형용사와 명사는 떨어지지 않습니다. The more books you read, ... (The more you read books는 틀림)
+~ as와 as 사이는 원급, any other 뒤는 단수명사.
+=1
+@c 빈칸에 알맞은 말은? I am as ___ as my dad. :: tall | taller | tallest | more tall :: as와 as 사이에는 원급입니다.
+@c 빈칸에 알맞은 말은? She can sing as ___ as a singer. :: well | good | better | best :: 동사 sing을 꾸미는 부사의 원급 well입니다.
+@c 빈칸에 알맞은 말은? The more you practice, ___ you become. :: the better | better | the best | good :: the 비교급, the 비교급 구문입니다.
+@c 빈칸에 알맞은 말은? It is getting ___. :: colder and colder | cold and cold | the coldest and coldest | more cold and more :: 비교급 and 비교급 '점점 더 ~한'입니다.
+@c '가능한 한 빨리'를 바르게 쓴 것은? :: as soon as possible | as sooner as possible | soon as possible than | as soon possible as :: as + 원급 + as possible
+@c 빈칸에 알맞은 말은? This box is ___ as heavy as that one. :: twice | two | second | double times :: '두 배'는 twice as ~ as입니다.
+@c 빈칸에 알맞은 말은? I prefer apples ___ oranges. :: to | than | as | for :: prefer A to B
+@c 문장의 뜻이 같은 것은? Tom is not as old as Jane. :: Tom is younger than Jane. | Tom is older than Jane. | Tom and Jane are the same age. | Jane is younger than Tom. :: Tom은 Jane만큼 나이가 많지 않습니다.
+@c 빈칸에 알맞은 말은? He is taller than any other ___ in his class. :: student | students | the students | of student :: any other + 단수명사
+@c '그는 더 이상 여기 살지 않는다'를 바르게 쓴 것은? :: He no longer lives here. | He no long lives here. | He not longer lives here. | He lives no more longer here. :: no longer '더 이상 ~않다'
+=2
+@c 의미가 나머지와 다른 것은? :: Love is as important as other things. | Love is the most important thing of all. | Nothing is more important than love. | Nothing is as important as love. :: '다른 것만큼 중요하다'는 최상급의 뜻이 아닙니다.
+@c 어법상 틀린 문장은? :: The hot it gets, the more water we drink. | The hotter it gets, the more water we drink. | The older he grew, the wiser he became. | The sooner, the better. :: The hotter로 비교급을 써야 합니다.
+@c 어법상 바른 문장은? :: This rope is three times as long as that one. | This rope is as three times long as that one. | This rope is three times as longer as that one. | This rope is three time long than that one. :: 배수사 + as + 원급 + as
+@c 빈칸에 알맞은 말은? The ears of a rabbit are longer than ___ of a cat. :: those | that | it | them :: 복수명사 the ears를 대신하므로 those입니다.
+@c 빈칸에 알맞은 말은? The weather of Jeju is warmer than ___ of Seoul. :: that | those | it | this :: 단수명사 the weather를 대신하므로 that입니다.
+@c 어법상 틀린 문장은? :: Seoul is larger than any other cities in Korea. | No city in Korea is larger than Seoul. | Seoul is the largest city in Korea. | No other city in Korea is as large as Seoul. :: any other 뒤에는 단수명사 city가 옵니다.
+@c 두 문장의 뜻이 같도록 할 때 빈칸에 알맞은 말은? Write as clearly as possible. = Write as clearly as you ___. :: can | possible | are | must :: as ~ as + 주어 + can
+@c 밑줄 친 부분을 바르게 고친 것은? He speaks English as [fluent] as a native speaker. :: fluently | more fluent | fluency | 고칠 필요 없음 :: 동사 speaks를 꾸미므로 부사입니다.
+@c 어법상 바른 문장은? :: The more books you read, the wiser you become. | The more you read books, the wise you become. | More books you read, wiser you become. | The more books you read, you become the wiser. :: the 비교급 + 명사는 함께 앞으로 나갑니다.
+@c 문장의 뜻이 바른 것은? My bag is not so heavy as yours. :: 네 가방이 내 것보다 무겁다. | 내 가방이 네 것보다 무겁다. | 두 가방의 무게가 같다. | 두 가방 모두 무겁지 않다. :: not so(as) ~ as는 '~만큼 …하지 않은'입니다.
+=3
+@w 괄호 안의 단어를 알맞게 쓰세요. The (high) you climb, the colder it gets. :: higher :: the 비교급, the 비교급
+@w 같은 뜻이 되도록 빈칸에 한 단어를 쓰세요. You are taller than I am. = I am not as ___ as you. :: tall :: not as + 원급 + as
+@w 틀린 부분을 고쳐 다시 쓰세요. She is as smarter as her sister. :: She is as smart as her sister. :: as + 원급 + as
+@w 틀린 부분을 고쳐 다시 쓰세요. I prefer walking than running. :: I prefer walking to running. :: prefer A to B
+@w 빈칸에 알맞은 지시대명사를 쓰세요. The price of gold is higher than ___ of silver. :: that :: 단수명사 the price를 대신합니다.
+@w 같은 뜻이 되도록 빈칸에 두 단어를 쓰세요. He is the fastest boy in the school. = He is faster than ___ boy in the school. :: any other :: any other + 단수명사
+@o 그 도시는 점점 더 커지고 있다. :: The city is getting bigger and bigger. :: 비교급 and 비교급
+@o 네가 더 많이 웃을수록 너는 더 행복해진다. :: The more you smile, the happier you become. :: the 비교급, the 비교급
+@o 이 강은 저 강보다 두 배 길다. :: This river is twice as long as that one. :: twice as + 원급 + as
+@o 가능한 한 천천히 말해 주세요. :: Please speak as slowly as possible. :: as + 부사 원급 + as possible

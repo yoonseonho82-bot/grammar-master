@@ -1,0 +1,61 @@
+#U 50|가정법 심화|5
+#G I wish, as if, without, 혼합가정법을 쓸 수 있다.
+## I wish + 가정법: ~라면 좋을 텐데
+|형태|뜻|예문|
+|I wish + 과거형|(지금) ~라면 좋을 텐데|I wish I **were** taller.|
+|I wish + had p.p.|(그때) ~했더라면 좋을 텐데|I wish I **had studied** harder.|
+* I wish I were taller. = I'm sorry that I am not taller. = 키가 더 크면 좋을 텐데.
+* I wish I had studied harder. = I'm sorry that I didn't study harder. = 더 열심히 공부했더라면 좋을 텐데.
+## as if + 가정법: 마치 ~인 것처럼
+* He talks as if he were a teacher. = 그는 마치 선생님인 것처럼 말한다. (사실은 아님)
+* He talks as if he had seen a ghost. = 그는 마치 유령을 봤던 것처럼 말한다. (말하는 때보다 앞선 일)
+## Without / But for: ~이 없다면
+|때|if절|주절|
+|현재|If it were not for ~|would + 동사원형|
+|과거|If it had not been for ~|would have p.p.|
+* Without water, we could not live. = 물이 없다면 우리는 살 수 없을 것이다. (= If it were not for water)
+* Without your help, I would have failed. = 네 도움이 없었다면 나는 실패했을 것이다. (= If it had not been for your help)
+## 혼합가정법: 과거의 원인이 지금까지
+**If + had p.p.(과거), 주어 + would + 동사원형(현재)**. 주절에 now, today가 자주 나옵니다.
+* If I had eaten breakfast, I would not be hungry now. = 아침을 먹었더라면 지금 배고프지 않을 텐데.
+## if 생략과 도치
+if를 생략하면 were, had가 주어 앞으로 나갑니다.
+* Were I you, I would wait. = 내가 너라면 기다릴 텐데. (= If I were you)
+* Had I known it, I would have come. = 그것을 알았다면 왔을 텐데. (= If I had known it)
+## It's time + 가정법 과거
+* It's time you went to bed. = 네가 잠자리에 들 시간이다. (= you should go)
+! hope와 wish 구별: hope는 가능한 일(I hope you **will** come), wish는 사실의 반대(I wish you **would** come)
+~ 지금의 아쉬움은 과거형, 그때의 아쉬움은 had p.p.
+=1
+@c 빈칸에 알맞은 말은? I wish I ___ a sister. (지금 없음) :: had | have | will have | has :: 현재 사실의 반대이므로 과거형입니다.
+@c 빈칸에 알맞은 말은? He acts as if he ___ a king. :: were | is being | be | will be :: 사실이 아닌 일을 '마치 ~인 것처럼' 나타냅니다.
+@c 빈칸에 알맞은 말은? ___ air, we couldn't breathe. :: Without | Within | With | Unless :: '공기가 없다면'이므로 Without입니다.
+@c 다음 문장의 뜻은? I wish I could speak French. :: 프랑스어를 할 수 있으면 좋을 텐데. | 프랑스어를 할 수 있어서 좋다. | 프랑스어를 할 수 있었다. | 프랑스어를 배우고 있다. :: 지금은 할 수 없다는 뜻입니다.
+@c 빈칸에 알맞은 말은? I wish I ___ to the party yesterday. :: had gone | went | go | have gone :: yesterday로 보아 과거의 아쉬움이므로 had p.p.입니다.
+@c 다음 문장으로 알 수 있는 것은? I wish it were Sunday. :: 오늘은 일요일이 아니다. | 오늘은 일요일이다. | 어제는 일요일이었다. | 내일은 일요일이다. :: 현재 사실의 반대를 바랍니다.
+@c Without과 바꿔 쓸 수 있는 말은? :: But for | Because of | In spite of | Instead of :: But for = Without '~이 없다면'
+@c if를 생략한 문장으로 바른 것은? If I were rich :: Were I rich | I were rich | Was I were rich | Rich were I :: were가 주어 앞으로 나갑니다.
+@c 빈칸에 알맞은 말은? It's time you ___ to bed. :: went | going | goes | gone :: It's time + 주어 + 과거형
+@c 빈칸에 알맞은 말은? If I had slept well last night, I would not ___ tired now. :: be | have been | been | was :: now가 있으므로 현재를 나타내는 would + 동사원형입니다.
+=2
+@c 두 문장의 뜻이 같은 것은? :: I wish I had listened to you. = I'm sorry that I didn't listen to you. | I wish I had listened to you. = I'm sorry that I don't listen to you. | I wish I had listened to you. = I'm glad that I listened to you. | I wish I had listened to you. = I'm sorry that I listened to you. :: had p.p. → 과거 사실의 반대
+@c 다음 문장으로 알 수 있는 것은? She talks as if she knew everything. :: 그녀는 모든 것을 알지는 못한다. | 그녀는 모든 것을 안다. | 그녀는 모든 것을 알았다. | 그녀는 아무 말도 하지 않는다. :: as if + 과거형은 현재 사실의 반대입니다.
+@c 밑줄 친 부분을 바꿔 쓴 것으로 알맞은 것은? [Without] your advice, I would have made a mistake. :: If it had not been for | If it were not for | If it is not for | If there is no :: 주절이 would have p.p.이므로 과거입니다.
+@c 밑줄 친 부분을 바꿔 쓴 것으로 알맞은 것은? [But for] the sun, nothing could live. :: If it were not for | If it had not been for | If it is not | Unless it is for :: 주절이 could + 동사원형이므로 현재입니다.
+@c 어법상 틀린 문장은? :: I wish I have more time. | I wish I had more time. | I hope I have more time. | I wish you were here. :: I wish 뒤에는 과거형이나 had p.p.를 씁니다.
+@c 빈칸에 차례로 알맞은 말은? If I ___ the medicine this morning, I ___ better now. :: had taken - would feel | took - would have felt | had taken - would have felt | take - would feel :: 과거의 원인과 현재의 결과인 혼합가정법입니다.
+@c 도치 문장으로 바르게 바꾼 것은? If I had known the truth, I would have told you. :: Had I known the truth, I would have told you. | Had known I the truth, I would have told you. | I had known the truth, I would have told you. | Did I had known the truth, I would have told you. :: if를 생략하고 had를 앞으로 보냅니다.
+@c 어법상 바른 문장은? :: He looked as if he had not slept for days. | He looked as if he not slept for days. | He looked as if he has not sleep for days. | He looked as if he will not sleep for days ago. :: looked보다 앞선 일이므로 had p.p.입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? It's time we [leave]. :: left | leaving | had left | 고칠 필요 없음 :: It's time + 주어 + 과거형
+@c 어법상 틀린 부분은? I wish I (A)[had saved] money last year. If I (B)[had saved] it, I (C)[could buy] a car now. (D)[Was I rich], I wouldn't worry. :: (D) | (A) | (B) | (C) :: If I were rich를 도치하면 Were I rich입니다.
+=3
+@w I wish를 사용해 완성하세요. I'm sorry I can't swim. = I wish I ___ swim. :: could :: can't의 반대, 과거형 could
+@w I wish를 사용해 완성하세요. I'm sorry I didn't bring my camera. = I wish I ___ my camera. :: had brought :: 과거의 아쉬움
+@w as if를 사용해 완성하세요. In fact, he is not a doctor. = He speaks as if he ___ a doctor. :: were / was :: 현재 사실의 반대
+@w if를 생략한 문장으로 바꿔 완성하세요. If I were in your place, I would say no. = ___ in your place, I would say no. :: Were I :: 도치
+@w 틀린 부분을 고쳐 다시 쓰세요. I wish I am a genius. :: I wish I were a genius. / I wish I was a genius. :: I wish + 과거형
+@w 빈칸에 알맞은 말을 쓰세요. If it ___ for music, life would be boring. '음악이 없다면' :: were not / was not :: 현재 사실의 반대
+@o 네 도움이 없었다면 나는 그것을 끝내지 못했을 것이다. :: Without your help, I could not have finished it. / I could not have finished it without your help. :: Without + could have p.p.
+@o 그는 마치 나를 모르는 것처럼 행동했다. :: He acted as if he didn't know me. :: as if + 과거형
+@o 내가 그때 더 신중했더라면 좋을 텐데. :: I wish I had been more careful then. :: I wish + had p.p.
+@o 네가 그 책을 읽었더라면 지금 답을 알 텐데. :: If you had read the book, you would know the answer now. / You would know the answer now if you had read the book. :: 혼합가정법

@@ -1,0 +1,60 @@
+#U 37|분사구문 기본|4
+#G 부사절을 분사구문으로 줄이고 뜻을 되살릴 수 있다.
+## 분사구문: 부사절 줄이기
+'접속사 + 주어 + 동사'를 **-ing 하나로 줄인** 표현입니다. 글을 간결하게 만들어 독해 지문에 아주 자주 나옵니다.
+## 만드는 순서
+|단계|하는 일|문장|
+|0|원래 문장|When I opened the door, I saw a cat.|
+|1|접속사를 없앤다|I opened the door, I saw a cat.|
+|2|주절과 같은 주어를 없앤다|opened the door, I saw a cat.|
+|3|동사를 -ing로 바꾼다|**Opening** the door, I saw a cat.|
+* Opening the door, I saw a cat. = 문을 열었을 때 나는 고양이를 보았다.
+## 분사구문의 뜻
+|뜻|예문|원래 문장|
+|시간|Walking home, I met Tom.|While I was walking home|
+|이유|Feeling tired, she went to bed.|Because she felt tired|
+|조건|Turning left, you'll see it.|If you turn left|
+|양보|Living near the sea, he can't swim.|Though he lives near the sea|
+|동시 동작|He read a book, listening to music.|as he listened to music|
+|연속 동작|The train left at six, arriving at nine.|and it arrived at nine|
+## 부정: 분사 앞에 not
+* Not knowing what to say, I kept silent. = 무슨 말을 해야 할지 몰라서 나는 조용히 있었다.
+## 접속사를 남기기도 한다
+뜻을 분명히 하려고 접속사를 그대로 둘 수 있습니다.
+* While cooking dinner, she sang a song. = 저녁을 요리하는 동안 그녀는 노래를 불렀다.
+! 분사구문의 주어는 **주절의 주어**입니다. Walking down the street, **the tree** fell.은 나무가 걸어간 것이 되어 틀립니다.
+! 동명사 주어와 구별: 쉼표 뒤에 '주어 + 동사'가 또 있으면 분사구문, 바로 동사가 나오면 동명사 주어입니다. Walking is fun.
+~ 접속사 빼고, 같은 주어 빼고, 동사에 -ing.
+=1
+@c 분사구문으로 바르게 바꾼 것은? When she saw me, she smiled. :: Seeing me, she smiled. | Saw me, she smiled. | She seeing me, she smiled. | To see me, she smiled when. :: 접속사와 주어를 없애고 saw를 seeing으로 바꿉니다.
+@c 빈칸에 알맞은 말은? ___ tired, he went to bed early. :: Feeling | Felt | Feels | Feel :: 이유의 분사구문입니다.
+@c 빈칸에 알맞은 말은? She sat on the sofa, ___ TV. :: watching | watched | watches | watch :: 동시 동작을 나타내는 분사구문입니다.
+@c 분사구문의 부정이 바른 것은? :: Not knowing the way, I got lost. | Knowing not the way, I got lost. | Don't knowing the way, I got lost. | No knowing the way, I got lost. :: not은 분사 바로 앞에 놓습니다.
+@c 밑줄 친 부분의 뜻은? [Being sick], he stayed home. :: 아팠기 때문에 | 아프다면 | 아팠지만 | 아픈 것은 :: 집에 있었던 이유를 나타냅니다.
+@c 밑줄 친 부분의 뜻은? [Turning right], you will find the bank. :: 오른쪽으로 돌면 | 오른쪽으로 돌았지만 | 오른쪽으로 돌았기 때문에 | 오른쪽으로 도는 것은 :: 조건을 나타냅니다.
+@c 다음 문장에서 분사구문은? Singing a song, he washed the dishes. :: Singing a song | he washed | the dishes | washed the dishes :: '노래를 부르면서'라는 동시 동작입니다.
+@c 분사구문을 만들 때 가장 먼저 없애는 것은? :: 접속사 | 주절의 주어 | 주절의 동사 | 쉼표 :: 부사절의 접속사부터 없앱니다.
+@c 빈칸에 알맞은 말은? ___ the news, she began to cry. :: Hearing | Heard | Hears | Hear :: When she heard the news의 분사구문입니다.
+@c 빈칸에 알맞은 말은? While ___ in the park, I found a wallet. :: walking | walked | walks | to walk :: 접속사를 남긴 분사구문입니다.
+=2
+@c 밑줄 친 부분의 쓰임이 나머지와 다른 것은? :: [Playing the piano] is my hobby. | [Playing the piano], she smiled. | [Playing soccer], he broke his leg. | [Playing with the dog], I felt happy. :: 주어로 쓰인 동명사입니다. 나머지는 분사구문입니다.
+@c 부사절로 바르게 바꾼 것은? Having no money, I couldn't buy it. :: Because I had no money, I couldn't buy it. | Though I had no money, I couldn't buy it. | If I have no money, I couldn't buy it. | Because it had no money, I couldn't buy it. :: 살 수 없었던 이유를 나타냅니다.
+@c 어법상 틀린 문장은? :: Walked along the street, I met an old friend. | Walking along the street, I met an old friend. | While walking along the street, I met an old friend. | When I walked along the street, I met an old friend. :: 내가 걷는 능동이므로 Walking입니다.
+@c 의미상 자연스러운 문장은? :: Looking out the window, I saw a rainbow. | Looking out the window, a rainbow appeared. | Looking out the window, the sky was blue. | Looking out the window, it was raining. :: 창밖을 보는 사람이 주절의 주어 I여야 합니다.
+@c 밑줄 친 분사구문의 의미가 나머지와 다른 것은? :: [Being rich], he isn't happy. | [Being poor], he couldn't go to college. | [Being hungry], she ate a lot. | [Being busy], I didn't call you. :: '부유하지만'이라는 양보입니다. 나머지는 이유입니다.
+@c 분사구문으로 바르게 바꾼 것은? As I didn't have a key, I couldn't get in. :: Not having a key, I couldn't get in. | Having not a key, I couldn't get in. | Didn't having a key, I couldn't get in. | Not had a key, I couldn't get in. :: 부정은 not + 분사입니다.
+@c 빈칸에 알맞은 말은? The storm hit the town, ___ many houses. :: destroying | destroyed | to destroyed | destroy :: and it destroyed의 의미인 연속 동작입니다.
+@c 두 문장의 뜻이 같도록 할 때 빈칸에 알맞은 접속사는? Living next door, we seldom meet. = ___ we live next door, we seldom meet. :: Though | Because | If | Until :: 옆집에 살지만 거의 만나지 않는다는 양보입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? [Finish] my homework, I went out to play. :: Finishing | Finished it | To finishing | 고칠 필요 없음 :: After I finished의 분사구문입니다.
+@c 어법상 틀린 부분은? (A)[Arriving] at the station, I (B)[looking] for my friend. He was standing there, (C)[holding] a map. (D)[Seeing] me, he waved. :: (B) | (A) | (C) | (D) :: 주절에는 진짜 동사가 필요하므로 looked입니다.
+=3
+@w 괄호 안의 동사를 알맞게 쓰세요. (Open) the box, she found a ring. :: Opening :: 그녀가 여는 능동
+@w 분사구문으로 바꿔 완성하세요. Because he lived alone, he felt lonely. = ___ alone, he felt lonely. :: Living :: lived → Living
+@w 분사구문으로 바꿔 완성하세요. As I don't know her number, I can't call her. = ___ her number, I can't call her. :: Not knowing :: not + 분사
+@w 분사구문으로 바꿔 완성하세요. If you take this bus, you will get there soon. = ___ this bus, you will get there soon. :: Taking :: take → Taking
+@w 틀린 부분을 고쳐 다시 쓰세요. Wave his hand, he said goodbye. :: Waving his hand, he said goodbye. :: 동시 동작의 분사구문
+@w 접속사 because를 사용해 부사절로 바꿔 완성하세요. Being late, she took a taxi. = ___ late, she took a taxi. :: Because she was :: 주절의 주어 she와 과거 시제를 되살립니다.
+@o 음악을 들으면서 그녀는 공부했다. :: Listening to music, she studied. / She studied, listening to music. :: 동시 동작의 분사구문
+@o 배가 고파서 나는 피자를 주문했다. :: Feeling hungry, I ordered a pizza. :: 이유의 분사구문
+@o 무엇을 해야 할지 몰라서 그는 나에게 전화했다. :: Not knowing what to do, he called me. / He called me, not knowing what to do. :: 분사구문의 부정
+@o 그는 손을 흔들면서 기차에 올랐다. :: He got on the train, waving his hand. / Waving his hand, he got on the train. :: 분사구문은 뒤에도 올 수 있습니다.

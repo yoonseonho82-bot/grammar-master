@@ -1,0 +1,63 @@
+#U 53|수능 어법 ① 주어와 동사의 수 일치|6
+#G 긴 주어에서 핵심 명사를 찾아 동사의 수를 맞출 수 있다.
+## 왜 어려운가?
+수능은 주어와 동사 사이에 긴 꾸밈말을 넣어 **가까운 명사로 유혹**합니다. 꾸밈말을 괄호로 묶으면 답이 보입니다.
+* The boxes (on the old wooden table) are heavy. = 낡은 나무 탁자 위의 상자들은 무겁다. (table이 아니라 boxes)
+## 괄호로 묶을 꾸밈말 네 가지
+|꾸밈말|예문|
+|전치사구|One (of the students) **is** absent.|
+|to부정사구|The ability (to speak languages) **is** useful.|
+|분사구|The people (living in this area) **are** kind.|
+|관계사절|The book (that my friends recommended) **was** good.|
+## 단수로 취급하는 주어
+|주어|예문|
+|동명사구, to부정사구, 명사절|Eating vegetables **is** good.|
+|each, every, either, neither + 단수명사|Every child **needs** love.|
+|one of + 복수명사|One of my friends **lives** in Paris.|
+|the number of + 복수명사 (~의 수)|The number of cars **is** rising.|
+|시간·거리·금액의 한 덩어리|Ten dollars **is** enough.|
+## 복수로 취급하는 주어
+- **a number of** + 복수명사(많은 ~): A number of cars **are** parked here.
+- the + 형용사(~한 사람들): The poor **need** help.
+- both A and B
+## 뒤 명사에 맞추는 표현
+**most, some, half, all, the rest, 분수, percent + of + 명사**는 of 뒤 명사가 정합니다.
+* Most of the water is clean. / Most of the students are smart. = 물의 대부분은 깨끗하다. / 학생 대부분은 똑똑하다.
+## 도치 문장
+장소 부사구나 부정어가 앞에 오면 주어가 **동사 뒤**에 있습니다.
+* On the hill stand two old trees. = 언덕 위에 오래된 나무 두 그루가 서 있다. (주어는 two old trees)
+! 주격 관계대명사 뒤의 동사는 **선행사**에 맞춥니다. one of the boys who **play** soccer
+~ 꾸밈말을 괄호로 묶고 핵심 명사에 동사를 맞춘다.
+=1
+@c 빈칸에 알맞은 말은? The flowers in the vase ___ beautiful. :: are | is | was | has been :: 주어의 핵심은 flowers입니다.
+@c 빈칸에 알맞은 말은? One of my teachers ___ from England. :: is | are | were | have been :: 주어의 핵심은 One입니다.
+@c 빈칸에 알맞은 말은? Learning new words ___ time. :: takes | take | taking | have taken :: 동명사구 주어는 단수입니다.
+@c 빈칸에 알맞은 말은? Every student ___ to attend the meeting. :: has | have | are | having :: every + 단수명사는 단수입니다.
+@c 빈칸에 알맞은 말은? The number of tourists ___ increasing. :: is | are | were | have been :: the number of '~의 수'는 단수입니다.
+@c 빈칸에 알맞은 말은? A number of tourists ___ visiting the palace now. :: are | is | was | has been :: a number of '많은 ~'은 복수입니다.
+@c 빈칸에 알맞은 말은? Most of the money ___ spent on food. :: was | were | are | have been :: of 뒤의 money가 셀 수 없는 명사이므로 단수입니다.
+@c 빈칸에 알맞은 말은? Most of the apples ___ rotten. :: are | is | was | has been :: of 뒤의 apples가 복수입니다.
+@c 다음 문장의 주어 중 핵심 명사는? The dog barking at the strangers is mine. :: dog | strangers | barking | mine :: barking at the strangers는 꾸밈말입니다.
+@c 빈칸에 알맞은 말은? The girl who has two brothers ___ my classmate. :: is | are | were | have been :: 주어의 핵심은 The girl입니다.
+=2
+@c 어법상 틀린 문장은? :: The quality of these products are excellent. | The products of this company are excellent. | The quality of this product is excellent. | These products are excellent. :: 핵심 명사는 quality이므로 is입니다.
+@c 어법상 바른 문장은? :: The cost of living in big cities keeps rising. | The cost of living in big cities keep rising. | The costs of living in a big city keeps rising. | The cost of living in big cities keeping rising. :: 핵심 명사 cost가 단수입니다.
+@c 빈칸에 차례로 알맞은 말은? What you say ___ true, but the reasons you gave ___ not clear. :: is - are | are - is | is - is | are - are :: 명사절 주어는 단수, reasons는 복수입니다.
+@c 빈칸에 알맞은 말은? Under the bridge ___ a group of ducks. (한 무리가 있었다) :: was | were being | are | have :: 도치 문장으로 주어는 a group입니다.
+@c 어법상 틀린 문장은? :: Two thirds of the land are desert. | Two thirds of the land is desert. | Two thirds of the students are girls. | Half of the cake is gone. :: of 뒤의 the land가 단수이므로 is입니다.
+@c 빈칸에 알맞은 말은? The students, as well as the teacher, ___ excited. :: were | was | is | has been :: B as well as A는 앞의 The students에 맞춥니다.
+@c 밑줄 친 부분을 바르게 고친 것은? The skills needed to become a pilot [takes] years to learn. :: take | taking | has taken | 고칠 필요 없음 :: needed ~ pilot은 꾸밈말이고 핵심은 skills입니다.
+@c 어법상 바른 문장은? :: Each of the rooms has its own bathroom. | Each of the rooms have its own bathroom. | Each of the rooms have their own bathroom. | Each of the room has its own bathroom. :: each of + 복수명사 + 단수동사
+@c 빈칸에 알맞은 말은? Never ___ she seen such a big fish. :: has | have | is | do :: 부정어 도치이며 주어는 she입니다.
+@c 다음 글의 밑줄 친 부분 중 어법상 틀린 것은? The habit of reading books before going to bed (A)[helps] you sleep well. People who (B)[read] at night often (C)[feel] relaxed. The light from phones, however, (D)[make] it hard to fall asleep. :: (D) | (A) | (B) | (C) :: 주어의 핵심은 The light이므로 makes입니다.
+=3
+@w 괄호 안의 동사를 현재형으로 알맞게 쓰세요. The houses near the river (be) old. :: are :: 핵심 명사 houses
+@w 괄호 안의 동사를 현재형으로 알맞게 쓰세요. The man selling flowers on the streets (look) happy. :: looks :: 핵심 명사 The man
+@w 괄호 안의 동사를 현재형으로 알맞게 쓰세요. To master three languages (require) patience. :: requires :: to부정사구 주어는 단수
+@w 틀린 부분을 고쳐 다시 쓰세요. The rich is not always happy. :: The rich are not always happy. :: the + 형용사 = 복수명사
+@w 틀린 부분을 고쳐 다시 쓰세요. One of the windows were broken. :: One of the windows was broken. :: 핵심은 One
+@w is 또는 are를 쓰세요. The rest of the students ___ in the gym. :: are :: of 뒤의 students가 복수
+@o 벽에 걸린 그림들은 우리 이모가 그렸다. :: The pictures on the wall were painted by my aunt. :: 핵심 명사 pictures
+@o 규칙적으로 운동하는 것은 네 건강을 지켜 준다. :: Exercising regularly protects your health. / Regularly exercising protects your health. :: 동명사구 주어 + 단수동사
+@o 자전거를 타는 사람들의 수가 늘고 있다. :: The number of people who ride bikes is growing. :: the number of + 단수동사
+@o 내가 필요한 모든 정보가 여기 있다. :: All the information that I need is here. :: information은 셀 수 없는 명사

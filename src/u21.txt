@@ -1,0 +1,60 @@
+#U 21|문장의 형식 ① 1형식과 2형식|3
+#G 1형식과 2형식을 구별하고 감각동사 뒤에 형용사를 쓸 수 있다.
+## 문장은 다섯 가지 틀로 정리된다
+영어 문장의 틀은 **동사가 무엇을 필요로 하느냐**에 따라 다섯 가지로 나뉩니다. 이 단원에서는 목적어가 없는 두 가지를 배웁니다.
+|형식|구조|뜻|예문|
+|1형식|주어 + 동사|~가 ~하다|Birds fly.|
+|2형식|주어 + 동사 + 보어|~가 ~이다, ~해지다|She became a doctor.|
+## 1형식: 주어와 동사만으로 완성
+뒤에 긴 말이 붙어도 그것이 시간·장소·방법을 나타내는 **수식어**라면 1형식입니다.
+* The sun rises. = 해가 뜬다.
+* He lives in a small village near the sea. = 그는 바다 근처 작은 마을에 산다. (in 이하는 모두 수식어)
+* There is a book on the desk. = 책상 위에 책이 있다. (There is 구문도 1형식)
+## 2형식: 보어가 필요한 문장
+보어 자리에는 **명사나 형용사**가 옵니다. '주어 = 보어' 관계가 성립합니다.
+|동사의 종류|예|예문|
+|상태 유지 '~이다, ~인 채로 있다'|be, keep, stay, remain|Keep calm.|
+|변화 '~해지다, ~되다'|become, get, turn, grow, go|The leaves turned red.|
+|감각 '~하게 보이다/들리다'|look, sound, smell, taste, feel|It smells good.|
+|판단 '~인 것 같다'|seem, appear|He seems honest.|
+## 감각동사 + 형용사
+우리말로는 '~하게 보인다'라서 부사를 쓰고 싶지만 영어에서는 **형용사**를 씁니다.
+* You look happy. = 너는 행복해 보인다. (happily는 틀림)
+* This soup tastes salty. = 이 수프는 짠맛이 난다.
+뒤에 명사가 오면 **like(~처럼)**를 붙입니다.
+* You look like your father. = 너는 아버지를 닮았다.
+! look at(~을 보다)처럼 동작을 나타낼 때는 부사로 꾸밉니다. She looked at me **angrily**.
+~ 감각동사 뒤에는 형용사, 명사 앞에는 like.
+=1
+@c 다음 중 1형식 문장은? :: The baby cried loudly. | The baby is cute. | She looks tired. | He became a singer. :: 주어 + 동사 + 수식어(부사)이므로 1형식입니다.
+@c 다음 중 2형식 문장은? :: The sky turned dark. | The bird sings. | He runs fast. | They live in Paris. :: dark가 주어의 상태를 설명하는 보어입니다.
+@c 빈칸에 알맞은 말은? This flower smells ___. :: sweet | sweetly | sweetness | sweeten :: 감각동사 뒤에는 형용사를 씁니다.
+@c 빈칸에 알맞은 말은? You look ___ today. :: great | greatly | well done | happiness :: look 뒤의 보어는 형용사입니다.
+@c 빈칸에 알맞은 말은? That sounds ___ a good idea. :: like | as if to | for | X :: 뒤에 명사 a good idea가 왔으므로 like가 필요합니다.
+@c 빈칸에 알맞은 말은? The milk went ___. :: bad | badly | worse than | badness :: go bad는 '상하다'라는 뜻으로 뒤에 형용사가 옵니다.
+@c 다음 문장에서 보어는? My uncle became a pilot. :: a pilot | My uncle | became | 없음 :: 주어 My uncle = a pilot입니다.
+@c 보어 자리에 올 수 없는 것은? :: 부사 | 명사 | 형용사 | 대명사 :: 부사는 보어가 될 수 없습니다.
+@c 다음 문장은 몇 형식인가? He lives in Seoul with his family. :: 1형식 | 2형식 | 3형식 | 5형식 :: in Seoul과 with his family는 모두 수식어입니다.
+@c '그 스카프는 부드럽게 느껴진다'를 바르게 쓴 것은? :: The scarf feels soft. | The scarf feels softly. | The scarf feels like soft. | The scarf is feel soft. :: feel + 형용사
+=2
+@c 어법상 틀린 문장은? :: The music sounds beautifully. | The pizza tastes delicious. | He seems nice. | She got angry. :: sound 뒤에는 형용사 beautiful이 옵니다.
+@c 문장의 형식이 나머지와 다른 것은? :: The train arrived on time. | He got hungry. | The test was hard. | The plan sounds perfect. :: 1형식입니다. 나머지는 보어가 있는 2형식입니다.
+@c 빈칸에 알맞지 않은 것은? He looks ___. :: sadly | sad | like a model | friendly :: 감각동사 뒤에 부사 sadly는 쓸 수 없습니다. friendly는 형용사입니다.
+@c 빈칸에 like가 필요한 문장은? :: It smells ___ roses. | It smells ___ nice. | It tastes ___ sour. | It feels ___ cold. :: 뒤에 명사 roses가 왔으므로 like가 필요합니다.
+@c 밑줄 친 동사의 쓰임이 나머지와 다른 것은? :: The boy [looked] at the picture. | The boy [looked] sleepy. | The cake [tastes] good. | It [feels] smooth. :: look at은 '~을 보다'라는 동작입니다. 나머지는 보어를 이끄는 감각동사입니다.
+@c 어법상 바른 문장은? :: We must stay healthy. | We must stay healthily. | We must stay health. | We must stay to healthy. :: stay + 형용사(~한 상태로 있다)
+@c 밑줄 친 부분을 바르게 고친 것은? She looked at me [cold]. :: coldly | colder | like cold | 고칠 필요 없음 :: look at은 동작이므로 부사로 꾸밉니다.
+@c 다음 중 2형식 문장끼리 짝지은 것은? (A) The door is open. (B) The door opened slowly. (C) The room became quiet. :: (A), (C) | (A), (B) | (B), (C) | (A), (B), (C) :: (B)는 주어 + 동사 + 부사로 1형식입니다.
+@c 빈칸에 차례로 알맞은 말은? The story sounds ___. He told it ___. :: strange - strangely | strangely - strange | strange - strange | strangely - strangely :: sound 뒤는 형용사, 동사 told를 꾸밀 때는 부사입니다.
+@c 어법상 틀린 부분은? The chef (A)[looked] busy. His soup (B)[smelled] (C)[wonderfully], and it (D)[tasted like] my mom's. :: (C) | (A) | (B) | (D) :: smell 뒤에는 형용사 wonderful이 옵니다.
+=3
+@w 괄호 안의 단어를 알맞게 쓰세요. The students kept (silently). :: silent :: keep + 형용사 '~한 상태를 유지하다'
+@w 괄호 안의 단어를 알맞게 쓰세요. This pillow feels (softness). :: soft :: feel + 형용사
+@w 몇 형식인지 숫자로 쓰세요. There are many people in the hall. :: 1 / 1형식 :: There are + 주어 구문은 1형식입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Your voice sounds sadly. :: Your voice sounds sad. :: sound + 형용사
+@w 틀린 부분을 고쳐 다시 쓰세요. The cloud looks a rabbit. :: The cloud looks like a rabbit. :: look like + 명사
+@w 다음 문장에서 보어를 찾아 쓰세요. The weather suddenly turned cold. :: cold :: suddenly는 부사로 수식어입니다.
+@o 그 소문은 사실인 것 같다. :: The rumor seems true. :: seem + 형용사
+@o 그녀의 얼굴이 빨갛게 변했다. :: Her face turned red. :: turn + 형용사
+@o 이 비누는 레몬 같은 냄새가 난다. :: This soap smells like lemon. :: smell like + 명사
+@o 나의 할아버지는 시골에서 행복하게 사신다. :: My grandfather lives happily in the country. / My grandfather happily lives in the country. / My grandfather lives in the country happily. :: 1형식이며 동사는 부사로 꾸밉니다.

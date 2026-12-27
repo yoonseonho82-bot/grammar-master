@@ -1,0 +1,57 @@
+#U 1|문장의 재료, 8품사|1
+#G 단어가 문장 안에서 하는 일에 따라 여덟 가지로 나눌 수 있다.
+## 품사란?
+요리에 고기, 채소, 양념이 있듯이 문장에도 재료가 있습니다. 단어를 하는 일에 따라 나눈 이름이 **품사**이고, 영어에는 여덟 가지가 있습니다.
+|품사|하는 일|예|
+|명사|사람·사물·장소·생각의 이름|book, Mina, school, love|
+|대명사|명사를 대신함|I, she, it, they|
+|동사|동작이나 상태를 나타냄|run, eat, is, like|
+|형용사|명사를 꾸미거나 상태를 설명함|big, happy, new|
+|부사|동사·형용사·다른 부사·문장을 꾸밈|slowly, very, always|
+|전치사|명사 앞에 붙어 시간·장소·방법을 나타냄|in, at, with|
+|접속사|단어와 단어, 문장과 문장을 이음|and, but, because|
+|감탄사|놀람·기쁨 같은 느낌을 나타냄|oh, wow|
+## 형용사와 부사 구별하기
+**형용사**는 명사와 짝이고, **부사**는 명사가 아닌 나머지와 짝입니다. 우리말로 '~한'이면 대개 형용사, '~하게'이면 대개 부사입니다.
+* She is a kind girl. = 그녀는 친절한 소녀이다. (kind가 명사 girl을 꾸밈)
+* She speaks kindly. = 그녀는 친절하게 말한다. (kindly가 동사 speaks를 꾸밈)
+* It is a very tall tree. = 그것은 매우 큰 나무이다. (very가 형용사 tall을 꾸밈)
+## 같은 단어, 다른 품사
+품사는 단어의 생김새가 아니라 **문장에서 하는 일**로 정해집니다.
+* I drink water every day. = 나는 매일 물을 마신다. (water는 명사)
+* I water the flowers. = 나는 꽃에 물을 준다. (water는 동사)
+! friendly(친절한), lovely(사랑스러운), lonely(외로운)는 -ly로 끝나지만 형용사입니다. '명사 + ly'는 대개 형용사입니다.
+~ 이름은 명사, 움직임·상태는 동사, 명사를 꾸미면 형용사, 나머지를 꾸미면 부사.
+=1
+@c 다음 중 명사는? :: teacher | happy | run | slowly :: teacher(선생님)는 사람을 가리키는 이름이므로 명사입니다.
+@c 다음 중 동사는? :: eat | apple | beautiful | with :: eat(먹다)은 동작을 나타내는 동사입니다.
+@c 다음 중 형용사는? :: small | sing | they | quickly :: small(작은)은 명사를 꾸미는 형용사입니다.
+@c 다음 중 부사는? :: quietly | quiet | desk | under :: quietly(조용하게)는 동사를 꾸미는 부사입니다. quiet는 형용사입니다.
+@c 다음 중 대명사는? :: she | Sora | sister | sing :: she는 이름을 대신하는 대명사입니다. Sora와 sister는 명사입니다.
+@c 다음 중 전치사는? :: at | and | am | old :: at은 at school처럼 명사 앞에 쓰는 전치사입니다.
+@c 다음 중 접속사는? :: but | on | big | wow :: but(그러나)은 말과 말을 잇는 접속사입니다.
+@c 단어와 품사가 잘못 짝지어진 것은? :: happy - 명사 | dog - 명사 | sleep - 동사 | oh - 감탄사 :: happy(행복한)는 형용사입니다. 명사는 happiness입니다.
+@c 밑줄 친 단어의 품사는? I [like] music. :: 동사 | 명사 | 형용사 | 전치사 :: like가 '좋아하다'라는 뜻의 동사로 쓰였습니다.
+@c 밑줄 친 단어의 품사는? We live [in] Seoul. :: 전치사 | 접속사 | 부사 | 대명사 :: in이 명사 Seoul 앞에서 장소를 나타내므로 전치사입니다.
+=2
+@c 밑줄 친 단어의 품사가 나머지와 다른 것은? :: He runs [fast]. | She has a [red] bag. | The room is [clean]. | This is an [old] car. :: fast는 동사 runs를 꾸미는 부사이고, 나머지는 모두 형용사입니다.
+@c 다음 중 형용사가 아닌 것은? :: really | friendly | lovely | lonely :: really(정말로)는 부사입니다. 나머지는 -ly로 끝나지만 형용사입니다.
+@c 빈칸에 알맞은 말은? The turtle walks ___. :: slowly | slow | a slow | slowness :: 동사 walks를 꾸미므로 부사 slowly가 필요합니다.
+@c 빈칸에 알맞은 말은? This is a ___ song. :: beautiful | beautifully | beauty | sing :: 명사 song을 꾸미므로 형용사 beautiful이 필요합니다.
+@c 밑줄 친 water의 품사가 나머지와 다른 것은? :: I [water] the plants. | The [water] is cold. | Give me some [water]. | Fish live in [water]. :: '물을 주다'라는 동사로 쓰였습니다. 나머지는 모두 '물'이라는 명사입니다.
+@c 다음 문장에서 접속사는? Tom and I play soccer after school. :: and | after | I | play :: and는 Tom과 I를 잇는 접속사입니다. 여기서 after는 명사 school 앞에 쓴 전치사입니다.
+@c 다음 문장에서 부사는 무엇인가? The very old man smiles. :: very | old | man | smiles :: very가 형용사 old를 꾸미므로 부사입니다.
+@c 밑줄 친 단어와 품사가 같은 것은? The [happy] boy sings. :: new | sadly | boy | dance :: happy는 형용사이고, new(새로운)도 형용사입니다.
+@c 밑줄 친 부분이 꾸미는 말은? She sings [very well]. :: sings | She | very | 없음 :: very well(매우 잘)이 동사 sings를 꾸밉니다.
+@c 다음 중 품사가 모두 같은 단어끼리 묶인 것은? :: book, desk, love | run, go, happy | in, on, and | big, small, slowly :: book, desk, love는 모두 명사로 쓸 수 있습니다. 나머지는 happy(형용사), and(접속사), slowly(부사)가 섞여 있습니다.
+=3
+@w 형용사를 부사로 바꿔 쓰세요. quick → ___ :: quickly :: 대부분의 형용사는 -ly를 붙이면 부사가 됩니다.
+@w 형용사를 부사로 바꿔 쓰세요. easy → ___ :: easily :: '자음 + y'로 끝나면 y를 i로 바꾸고 -ly를 붙입니다.
+@w 괄호 안의 단어를 알맞은 형태로 쓰세요. He closed the door (careful). :: carefully :: 동사 closed를 꾸미므로 부사 carefully를 씁니다.
+@w 다음 문장에서 전치사를 찾아 쓰세요. The cat sleeps under the table. :: under :: under가 명사 the table 앞에서 위치를 나타냅니다.
+@w 다음 문장에서 대명사를 찾아 쓰세요. Mina likes him. :: him :: him은 남자를 대신 가리키는 대명사입니다.
+@w 다음 문장에서 형용사를 찾아 쓰세요. The brave girl runs fast. :: brave :: brave가 명사 girl을 꾸밉니다. fast는 부사입니다.
+@w 빈칸에 알맞은 접속사를 쓰세요. '나는 피곤하지만 행복하다.' I am tired ___ happy. :: but :: 반대되는 내용은 but으로 잇습니다.
+@o 그 작은 개는 빨리 달린다. :: The small dog runs fast. :: 형용사 small은 명사 앞에, 부사 fast는 동사 뒤에 놓습니다.
+@o 그녀는 매우 친절한 선생님이다. :: She is a very kind teacher. :: '관사 + 부사 + 형용사 + 명사' 순서입니다.
+@o 그들은 공원에서 행복하게 논다. :: They play happily in the park. / They happily play in the park. / They play in the park happily. :: 부사 happily가 동사 play를 꾸밉니다.

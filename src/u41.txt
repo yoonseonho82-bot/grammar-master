@@ -1,0 +1,63 @@
+#U 41|수동태 기본|4
+#G 능동태를 수동태로 바꾸고 시제별 형태를 쓸 수 있다.
+## 하는 쪽과 당하는 쪽
+주어가 동작을 하면 **능동태**, 동작을 당하면 **수동태**입니다.
+* Tom broke the window. = Tom이 창문을 깼다. (능동)
+* The window was broken by Tom. = 창문이 Tom에 의해 깨졌다. (수동)
+## 만드는 법
+|단계|하는 일|
+|1|능동태의 목적어를 주어로|
+|2|동사를 be + p.p.로 (시제는 be동사에)|
+|3|능동태의 주어를 by + 목적격으로|
+행위자가 일반인이거나 분명하지 않으면 by ~를 생략합니다.
+* English is spoken in many countries. = 영어는 많은 나라에서 사용된다.
+## 시제별 형태
+|시제|형태|예문|
+|현재|am/are/is + p.p.|The room is cleaned every day.|
+|과거|was/were + p.p.|The room was cleaned yesterday.|
+|미래·조동사|will/can/must be + p.p.|It will be cleaned soon.|
+|진행|be being + p.p.|It is being cleaned now.|
+|완료|have/has been + p.p.|It has been cleaned.|
+## 부정문과 의문문
+* The letter was not written by her. = 그 편지는 그녀가 쓴 것이 아니다.
+* Was this cake made by you? = 이 케이크는 네가 만든 것이니?
+* When was the bridge built? = 그 다리는 언제 지어졌니?
+## 수동태로 쓸 수 없는 동사
+- **자동사**(목적어가 없음): happen, appear, disappear, arrive, die, occur, remain
+- 상태·소유: have(가지다), resemble, belong to, fit, cost
+* The accident happened last night. = 사고는 어젯밤에 일어났다. (was happened는 틀림)
+! 수능 어법의 핵심: 동사 뒤에 **목적어가 있으면 능동, 없으면 수동**을 먼저 의심하고, 자동사인지 확인합니다.
+~ 당하면 be + p.p., 시제는 be가 나타낸다.
+=1
+@c 빈칸에 알맞은 말은? This picture was ___ by Picasso. :: painted | painting | paint | paints :: be + p.p.입니다.
+@c 빈칸에 알맞은 말은? English ___ spoken in Australia. :: is | are | does | has :: 단수 주어의 현재 수동태입니다.
+@c 빈칸에 알맞은 말은? The cookies were made ___ my sister. :: by | with | to | from :: 행위자는 by로 나타냅니다.
+@c 수동태로 바르게 바꾼 것은? She wrote the letter. :: The letter was written by her. | The letter was wrote by her. | The letter is written by she. | The letter wrote by her. :: 과거이므로 was + p.p., by 뒤는 목적격입니다.
+@c 빈칸에 알맞은 말은? The work will ___ finished tomorrow. :: be | is | been | being :: 조동사 뒤에는 be + p.p.입니다.
+@c 다음 중 수동태 문장은? :: The car was washed. | He washed the car. | He was washing the car. | He has washed the car. :: be + p.p. 형태입니다.
+@c build의 과거분사는? :: built | builded | build | building :: build - built - built
+@c 빈칸에 알맞은 말은? ___ the window broken by Tom? :: Was | Did | Does | Has :: 수동태의 의문문은 be동사로 시작합니다.
+@c 부정문으로 바르게 바꾼 것은? The book was stolen. :: The book was not stolen. | The book did not stolen. | The book was stolen not. | The book not was stolen. :: be동사 뒤에 not
+@c 수동태로 쓸 수 없는 동사는? :: happen | make | use | invite :: happen은 목적어가 없는 자동사입니다.
+=2
+@c 어법상 틀린 문장은? :: The accident was happened yesterday. | The accident happened yesterday. | The car was damaged. | The road was closed. :: happen은 수동태로 쓰지 않습니다.
+@c 수동태로 바르게 바꾼 것은? They are building a new school. :: A new school is being built. | A new school is building. | A new school is been built. | A new school was being build. :: 진행형 수동태 be being p.p.
+@c 수동태로 바르게 바꾼 것은? Someone has stolen my bike. :: My bike has been stolen. | My bike has stolen. | My bike has being stolen. | My bike was been stolen. :: 완료형 수동태 have been p.p.
+@c 능동태로 바르게 바꾼 것은? The song was sung by the children. :: The children sang the song. | The children sing the song. | The children were sung the song. | The song sang the children. :: was sung이 과거이므로 sang입니다.
+@c 어법상 바른 문장은? :: The problem must be solved soon. | The problem must solved soon. | The problem must be solve soon. | The problem must is solved soon. :: 조동사 + be + p.p.
+@c 빈칸에 알맞은 말은? This bag ___ to my mother. :: belongs | is belonged | is belonging | was belonged :: belong to는 수동태로 쓰지 않습니다.
+@c by 이하를 생략해도 자연스러운 문장은? :: Stars can be seen at night by people. | This poem was written by Yun Dongju. | The vase was broken by my cat. | The house was designed by a famous architect. :: by people처럼 일반인이면 생략합니다.
+@c 빈칸에 차례로 알맞은 말은? The telephone ___ by Bell in 1876, and it ___ all over the world today. :: was invented - is used | invented - uses | was invented - uses | is invented - was used :: 과거와 현재의 수동태입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? Many trees [planted] in the park last spring. :: were planted | was planted | have planted | 고칠 필요 없음 :: 나무가 심어진 것이고 복수, 과거입니다.
+@c 어법상 틀린 부분은? The castle (A)[was built] in 1500. It (B)[has been visited] by many people. Some parts (C)[are repairing] now, so they (D)[can't be seen]. :: (C) | (A) | (B) | (D) :: 수리되고 있는 중이므로 are being repaired입니다.
+=3
+@w 수동태로 바꿔 쓰세요. My dad washes the car. :: The car is washed by my dad. :: 현재 수동태
+@w 수동태로 바꿔 쓰세요. Shakespeare wrote Hamlet. :: Hamlet was written by Shakespeare. :: 과거 수동태
+@w 수동태로 바꿔 쓰세요. We can solve the problem. :: The problem can be solved by us. / The problem can be solved. :: 조동사 + be + p.p.
+@w 능동태로 바꿔 쓰세요. The dinner was cooked by him. :: He cooked the dinner. :: by 뒤의 목적격을 주격으로
+@w 틀린 부분을 고쳐 다시 쓰세요. The rabbit was disappeared. :: The rabbit disappeared. :: disappear는 자동사
+@w 괄호 안의 동사를 두 단어로 쓰세요. This temple (build) 500 years ago. :: was built :: 과거 수동태
+@o 이 기계는 어떻게 사용되니? :: How is this machine used? :: 의문사 + be + 주어 + p.p.
+@o 그 나무는 바람에 쓰러졌다. :: The tree was knocked down by the wind. :: 과거 수동태
+@o 새 도서관이 내년에 지어질 것이다. :: A new library will be built next year. / Next year a new library will be built. :: 미래 수동태
+@o 그의 소설은 많은 언어로 번역되어 왔다. :: His novel has been translated into many languages. :: 완료 수동태

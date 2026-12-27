@@ -1,0 +1,60 @@
+#U 39|현재완료|4
+#G 과거의 일이 지금과 이어질 때 have + p.p.를 쓸 수 있다.
+## 현재완료는 '과거와 현재를 잇는 다리'
+우리말에는 없는 시제입니다. 과거에 일어난 일이 **지금까지 영향을 줄 때** 씁니다.
+|시제|문장|지금은?|
+|과거|I lost my key.|찾았는지 모름|
+|현재완료|I have lost my key.|지금도 열쇠가 없음|
+## 형태: have/has + 과거분사(p.p.)
+|종류|형태|예문|
+|긍정|have/has + p.p.|She has eaten lunch.|
+|부정|have/has not + p.p.|I haven't seen it.|
+|의문|Have/Has + 주어 + p.p.?|Have you been to Jeju?|
+## 네 가지 뜻
+|용법|해석|함께 쓰는 말|예문|
+|완료|막 ~했다|just, already, yet|I have just arrived.|
+|경험|~한 적이 있다|ever, never, before, once|I have never seen snow.|
+|계속|(지금까지) ~해 왔다|for + 기간, since + 시점|I have lived here for ten years.|
+|결과|~해 버렸다 (그래서 지금 …)|lose, go, leave 등|He has gone to Paris.|
+## been to와 gone to
+* She has been to London. = 그녀는 런던에 가 본 적이 있다. (경험, 지금은 돌아옴)
+* She has gone to London. = 그녀는 런던에 가 버렸다. (결과, 지금 여기 없음)
+주어가 I나 you일 때는 have gone to를 보통 쓰지 않습니다.
+## for와 since
+* for three days = 사흘 동안 (기간의 길이)
+* since Monday = 월요일부터 (시작된 시점)
+! 현재완료는 **명확한 과거 시점**과 함께 쓸 수 없습니다: yesterday, ago, last week, in 2010, when으로 묻는 의문문. I have met him yesterday.(X) → I met him yesterday.(O)
+~ 과거가 지금과 이어지면 have p.p., 과거 시점이 찍히면 과거형.
+=1
+@c 빈칸에 알맞은 말은? I ___ finished my homework. :: have | has | am | did :: 주어가 I이므로 have + p.p.입니다.
+@c 빈칸에 알맞은 말은? She has ___ to Japan twice. :: been | be | was | being :: have been to '~에 가 본 적이 있다'
+@c 빈칸에 알맞은 말은? They have lived here ___ 2015. :: since | for | during | ago :: 시작된 시점이므로 since입니다.
+@c 빈칸에 알맞은 말은? I have known him ___ five years. :: for | since | from | ago :: 기간의 길이이므로 for입니다.
+@c 빈칸에 알맞은 말은? ___ you ever eaten Indian food? :: Have | Did | Are | Has :: 경험을 묻는 현재완료 의문문입니다.
+@c 빈칸에 알맞은 말은? He has never ___ a whale. :: seen | saw | see | seeing :: have + 과거분사
+@c do의 과거분사는? :: done | did | do | does :: do - did - done
+@c 현재완료와 함께 쓸 수 없는 말은? :: yesterday | since Monday | for a week | already :: 명확한 과거 시점은 과거형과 씁니다.
+@c 대답으로 알맞은 것은? Have you finished it? :: Yes, I have. | Yes, I did it have. | Yes, I am. | Yes, I finished have. :: have로 물으면 have로 답합니다.
+@c 빈칸에 알맞은 말은? I haven't cleaned my room ___. :: yet | already | just | ago :: 부정문에서 '아직'은 yet입니다.
+=2
+@c 밑줄 친 현재완료의 용법이 나머지와 다른 것은? :: I [have studied] English for six years. | [Have] you ever [been] to Busan? | She [has] never [tried] kimchi. | I [have met] her once. :: 계속 용법입니다. 나머지는 경험입니다.
+@c 보기와 용법이 같은 것은? <보기> I have just finished lunch. :: He has already left. | I have been to Spain. | She has been ill since Friday. | We have known each other for years. :: just, already와 함께 쓰는 완료 용법입니다.
+@c 어법상 틀린 문장은? :: I have bought this bag last week. | I bought this bag last week. | I have had this bag for a week. | I have already bought this bag. :: last week는 과거 시점이므로 과거형 bought를 씁니다.
+@c 문장의 뜻이 바른 것은? My sister has gone to Canada. :: 언니는 캐나다로 떠나 지금 여기 없다. | 언니는 캐나다에 다녀온 적이 있다. | 언니는 캐나다에 갈 예정이다. | 언니는 캐나다에 가고 싶어 한다. :: have gone to는 결과를 나타냅니다.
+@c 두 문장을 한 문장으로 바르게 나타낸 것은? I began to live here in 2018. I still live here. :: I have lived here since 2018. | I have lived here for 2018. | I lived here since 2018. | I have lived here in 2018. :: 시작 시점 + since, 계속은 현재완료입니다.
+@c 어법상 바른 문장은? :: When did you meet him? | When have you met him? | When have you meet him? | When did you met him? :: when은 특정 시점을 물으므로 현재완료와 쓰지 않습니다.
+@c 빈칸에 차례로 알맞은 말은? I ___ to Paris in 2019, and I ___ there since. :: went - haven't been | have gone - didn't go | have been - wasn't | went - didn't been :: in 2019는 과거형, since는 현재완료와 씁니다.
+@c 빈칸에 알맞은 말은? How long ___ you had this phone? :: have | did | do | are :: 기간을 묻는 계속 용법입니다.
+@c 문장 '나는 지갑을 잃어버렸다. (그래서 지금 없다)'를 바르게 쓴 것은? :: I have lost my wallet. | I lose my wallet. | I was lost my wallet. | I had to lose my wallet. :: 결과 용법의 현재완료입니다.
+@c 어법상 틀린 부분은? A: (A)[Have you ever been] to Jeju? B: Yes, I (B)[have been] there two years ago. I (C)[loved] it. A: I (D)[have never been] there. :: (B) | (A) | (C) | (D) :: two years ago가 있으므로 과거형 was/went를 씁니다.
+=3
+@w 괄호 안의 동사를 두 단어로 쓰세요. She (write) three books so far. :: has written :: 3인칭 단수이므로 has + p.p.
+@w 부정문으로 바꿔 쓰세요. I have eaten breakfast. :: I have not eaten breakfast. :: have 뒤에 not
+@w 의문문으로 바꿔 쓰세요. He has arrived. :: Has he arrived? :: Has를 앞으로
+@w for 또는 since를 쓰세요. It has rained ___ last night. :: since :: 시작 시점
+@w 틀린 부분을 고쳐 다시 쓰세요. I have saw the movie before. :: I have seen the movie before. :: see - saw - seen
+@w 한 문장으로 완성하세요. He became sick last Monday. He is still sick. = He ___ sick since last Monday. :: has been :: 계속 용법, be의 p.p.는 been
+@o 나는 전에 그런 이야기를 들어 본 적이 없다. :: I have never heard such a story before. :: 경험 용법
+@o 그들은 10년 동안 친구로 지내 왔다. :: They have been friends for ten years. :: 계속 용법
+@o 너는 벌써 저녁을 먹었니? :: Have you eaten dinner yet? :: 의문문의 yet은 '벌써'
+@o 그 기차는 방금 역을 떠났다. :: The train has just left the station. :: 완료 용법

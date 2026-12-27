@@ -1,0 +1,62 @@
+#U 49|가정법 과거와 과거완료|5
+#G 현재 사실의 반대와 과거 사실의 반대를 가정할 수 있다.
+## 조건문과 가정법의 차이
+|종류|느낌|예문|
+|조건문|일어날 수 있는 일|If it **rains**, I **will** stay home. (비가 오면)|
+|가정법|사실이 아닌 상상|If I **were** a bird, I **could** fly. (내가 새라면)|
+가정법에서는 상상이라는 표시로 시제를 **한 칸 뒤로** 보냅니다.
+## 가정법 과거: 현재 사실의 반대
+**If + 주어 + 과거형, 주어 + would/could/might + 동사원형**
+* If I had time, I would help you. = 시간이 있다면 너를 도울 텐데.
+- 실제: As I **don't have** time, I **won't** help you.
+be동사는 주어와 관계없이 **were**를 씁니다. (구어에서는 was도 씁니다)
+* If he were here, he would know the answer. = 그가 여기 있다면 답을 알 텐데.
+## 가정법 과거완료: 과거 사실의 반대
+**If + 주어 + had p.p., 주어 + would/could/might + have p.p.**
+* If I had had time, I would have helped you. = 시간이 있었다면 너를 도왔을 텐데.
+- 실제: As I **didn't have** time, I **didn't** help you.
+## 한눈에 비교
+|종류|if절|주절|반대되는 사실|
+|가정법 과거|과거형|would + 동사원형|현재|
+|가정법 과거완료|had p.p.|would have p.p.|과거|
+## 직설법으로 바꾸는 요령
+- if를 as(때문에)나 so로 바꾸고
+- 긍정은 부정으로, 부정은 긍정으로
+- 시제는 한 칸 앞으로 (과거 → 현재, 과거완료 → 과거)
+* If I knew her number, I could call her. = 그녀의 번호를 안다면 전화할 수 있을 텐데. (= As I don't know her number, I can't call her.)
+! 이름은 '가정법 과거'지만 해석은 **현재**입니다. 이름이 아니라 뜻을 기억하세요.
+! if절에 would를 쓰지 않습니다. If I would have money(X)
+~ 현재의 반대는 '과거 + would 원형', 과거의 반대는 'had p.p. + would have p.p.'
+=1
+@c 빈칸에 알맞은 말은? If I ___ rich, I would travel the world. :: were | am | be | had been being :: 현재 사실의 반대이므로 were입니다.
+@c 빈칸에 알맞은 말은? If I had a car, I ___ drive you home. :: would | will | am | had :: 가정법 과거의 주절은 would + 동사원형입니다.
+@c 빈칸에 알맞은 말은? If I ___ a bird, I could fly to you. :: were | am | will be | have been :: 불가능한 상상이므로 가정법입니다.
+@c 다음 문장의 뜻은? If I knew the answer, I would tell you. :: 답을 안다면 말해 줄 텐데. (모른다) | 답을 알아서 말해 줬다. | 답을 알았다면 말해 줬을 텐데. | 답을 알게 되면 말해 줄게. :: 현재 답을 모른다는 뜻입니다.
+@c 가정법 과거완료의 if절 형태는? :: had + p.p. | 과거형 | have + p.p. | 현재형 :: If + 주어 + had p.p.
+@c 빈칸에 알맞은 말은? If you had come, you would ___ met her. :: have | had | has | having :: 주절은 would have p.p.입니다.
+@c 빈칸에 알맞은 말은? If he ___ harder, he would have passed the test. :: had studied | studied | studies | has studied :: 주절이 would have p.p.이므로 had p.p.입니다.
+@c 가정법 과거가 나타내는 것은? :: 현재 사실의 반대 | 과거 사실 | 미래의 계획 | 과거 사실의 반대 :: 이름과 달리 현재 사실의 반대를 나타냅니다.
+@c 빈칸에 알맞은 말은? What would you do if you ___ a million dollars? :: had | have | will have | having :: 가정법 과거의 if절입니다.
+@c 다음 중 단순 조건문은? :: If it is sunny tomorrow, we will go out. | If I were you, I would go. | If I had wings, I could fly. | If he had known, he would have come. :: 일어날 가능성이 있는 일입니다.
+=2
+@c 직설법으로 바르게 바꾼 것은? If I had enough money, I could buy it. :: As I don't have enough money, I can't buy it. | As I didn't have enough money, I couldn't buy it. | As I have enough money, I can buy it. | As I don't have enough money, I could buy it. :: 가정법 과거 → 현재 시제, 긍정 → 부정
+@c 직설법으로 바르게 바꾼 것은? If she had left earlier, she would have caught the train. :: As she didn't leave earlier, she didn't catch the train. | As she doesn't leave earlier, she doesn't catch the train. | As she left earlier, she caught the train. | As she hasn't left earlier, she won't catch the train. :: 가정법 과거완료 → 과거 시제, 긍정 → 부정
+@c 어법상 틀린 문장은? :: If I would be you, I wouldn't do that. | If I were you, I wouldn't do that. | If I had been there, I would have seen it. | If it rains, take an umbrella. :: if절에는 would를 쓰지 않습니다.
+@c 빈칸에 차례로 알맞은 말은? If he ___ taller, he ___ be a good basketball player. :: were - could | is - could | were - can | had been - will :: 가정법 과거: 과거형 + could 동사원형
+@c 어법상 바른 문장은? :: If we had taken a taxi, we would not have been late. | If we took a taxi, we would not have be late. | If we had taken a taxi, we will not be late. | If we have taken a taxi, we would not have been late. :: had p.p. + would not have p.p.
+@c 상황에 알맞은 문장은? (어제 늦잠을 자서 버스를 놓친 것을 후회) :: If I had gotten up earlier, I would have caught the bus. | If I got up earlier, I would catch the bus. | If I get up earlier, I will catch the bus. | If I had gotten up earlier, I will catch the bus. :: 과거 사실의 반대이므로 가정법 과거완료입니다.
+@c 다음 문장에서 알 수 있는 사실은? If it had not rained, we would have played soccer. :: 비가 와서 축구를 하지 못했다. | 비가 오지 않아 축구를 했다. | 비가 왔지만 축구를 했다. | 비가 오면 축구를 하지 않을 것이다. :: 과거 사실의 반대를 가정했습니다.
+@c 밑줄 친 부분을 바르게 고친 것은? If I [have] a time machine, I would go back to 1990. :: had | will have | had had | 고칠 필요 없음 :: 주절이 would + 동사원형이므로 가정법 과거입니다.
+@c 빈칸에 알맞은 말은? If I had known you were sick, I ___ you. :: would have visited | would visit | will visit | visited :: had known과 짝을 이루는 would have p.p.입니다.
+@c 어법상 틀린 부분은? If I (A)[were] you, I (B)[would tell] the truth. If you (C)[have told] the truth yesterday, she (D)[wouldn't have been] angry. :: (C) | (A) | (B) | (D) :: yesterday로 보아 과거 사실의 반대이므로 had told입니다.
+=3
+@w 괄호 안의 동사를 알맞게 쓰세요. If I (live) near the sea, I would swim every day. :: lived :: 가정법 과거
+@w 괄호 안의 동사를 두 단어로 쓰세요. If you (tell) me, I would have helped you. :: had told :: 가정법 과거완료
+@w 가정법으로 바꿔 완성하세요. As I am not tall, I can't reach it. = If I ___ tall, I could reach it. :: were / was :: 현재 사실의 반대
+@w 가정법으로 바꿔 완성하세요. As he was careless, he made a mistake. = If he had not been careless, he ___ a mistake. :: would not have made :: 과거 사실의 반대
+@w 직설법으로 바꿔 완성하세요. If I had a pen, I could write it down. = As I ___ a pen, I can't write it down. :: do not have :: 가정법 과거 → 현재 부정
+@w 틀린 부분을 고쳐 다시 쓰세요. If I were a fish, I will live in the sea. :: If I were a fish, I would live in the sea. :: 가정법 과거의 주절은 would
+@o 내가 너라면 그 제안을 받아들일 텐데. :: If I were you, I would accept the offer. / I would accept the offer if I were you. :: 가정법 과거
+@o 네가 서둘렀다면 기차를 놓치지 않았을 텐데. :: If you had hurried, you would not have missed the train. / You would not have missed the train if you had hurried. :: 가정법 과거완료
+@o 그가 여기 산다면 우리는 매일 만날 수 있을 텐데. :: If he lived here, we could meet every day. / We could meet every day if he lived here. :: 가정법 과거
+@o 만약 네가 투명 인간이라면 무엇을 하겠니? :: What would you do if you were invisible? / If you were invisible what would you do? :: 가정법 과거 의문문

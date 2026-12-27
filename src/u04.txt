@@ -1,0 +1,54 @@
+#U 4|be동사 현재형|1
+#G 주어에 맞춰 am, are, is를 골라 쓰고 뜻을 구별할 수 있다.
+## be동사의 두 가지 뜻
+be동사는 **'~이다'**와 **'(~에) 있다'** 두 가지로 해석합니다. 뒤에 무엇이 오는지 보면 알 수 있습니다.
+|뒤에 오는 말|뜻|예문|
+|명사, 형용사|~이다, ~하다|I am a student. / I am happy.|
+|장소를 나타내는 말|~에 있다|I am at home.|
+## 주어에 따라 달라지는 모양
+|주어|be동사|줄임말|
+|I|am|I'm|
+|you, we, they, 복수명사|are|you're, we're, they're|
+|he, she, it, 단수명사|is|he's, she's, it's|
+* My sister is in the kitchen. = 내 여동생은 부엌에 있다.
+* The boys are tall. = 그 소년들은 키가 크다.
+* Tom and I are friends. = Tom과 나는 친구이다. (두 명이므로 are)
+## be동사가 꼭 필요한 이유
+우리말 '예쁘다'는 혼자 서술어가 되지만, 영어의 pretty(예쁜)는 형용사라서 혼자서는 동사 역할을 못 합니다. 그래서 be동사가 도와줍니다.
+* The flower is pretty. = 그 꽃은 예쁘다.
+! I'm like you.는 '나는 너를 좋아해'가 아닙니다. 일반동사가 있는 문장에 be동사를 함께 넣지 마세요. '좋아해'는 I like you.입니다.
+! 주어가 길 때는 핵심 명사를 찾으세요. The books on the desk **are** new.에서 주어의 핵심은 desk가 아니라 books입니다.
+~ I am, 여럿과 you는 are, 나머지 하나는 is.
+=1
+@c 빈칸에 알맞은 말은? I ___ a middle school student. :: am | is | are | be :: 주어가 I이면 am을 씁니다.
+@c 빈칸에 알맞은 말은? She ___ my English teacher. :: is | am | are | be :: 3인칭 단수 주어에는 is를 씁니다.
+@c 빈칸에 알맞은 말은? They ___ in the classroom. :: are | is | am | be :: 복수 주어에는 are를 씁니다.
+@c 빈칸에 알맞은 말은? You ___ very kind. :: are | is | am | be :: you에는 한 명이든 여러 명이든 are를 씁니다.
+@c 빈칸에 알맞은 말은? My father ___ a firefighter. :: is | are | am | be :: My father는 한 명이므로 is입니다.
+@c 빈칸에 알맞은 말은? Jane and Mike ___ from Canada. :: are | is | am | be :: 두 사람이므로 are입니다.
+@c They are의 줄임말은? :: they're | their | there | theyr'e :: are의 a를 빼고 아포스트로피를 넣어 they're로 씁니다.
+@c '그것은 상자 안에 있다'를 바르게 쓴 것은? :: It is in the box. | It in the box. | It are in the box. | It is box. :: be동사 + 장소는 '~에 있다'라는 뜻입니다.
+@c 다음 문장의 뜻은? The keys are on the table. :: 열쇠들이 탁자 위에 있다. | 열쇠들은 탁자이다. | 열쇠는 탁자 옆에 있다. | 탁자가 열쇠 위에 있다. :: be동사 뒤에 장소가 왔으므로 '있다'로 해석합니다.
+@c 주어와 be동사의 짝이 틀린 것은? :: we - is | he - is | I - am | you - are :: we에는 are를 씁니다.
+=2
+@c 밑줄 친 be동사의 뜻이 나머지와 다른 것은? :: He [is] in his room. | He [is] a pilot. | He [is] tall. | He [is] my cousin. :: 장소가 뒤에 왔으므로 '있다'라는 뜻입니다. 나머지는 '~이다'입니다.
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? :: You ___ my best friend. | My cat ___ black. | The movie ___ fun. | Mr. Kim ___ busy. :: you에는 are, 나머지는 모두 단수 주어이므로 is가 들어갑니다.
+@c 어법상 틀린 문장은? :: The children is happy. | My feet are cold. | It is Monday. | We are ready. :: children은 child의 복수형이므로 are를 써야 합니다.
+@c 빈칸에 알맞은 주어는? ___ are good at soccer. :: My brothers | My brother | He | Jinho :: are와 어울리는 복수 주어를 고릅니다.
+@c 빈칸에 들어갈 수 없는 것은? ___ is in the garden. :: The dogs | The dog | She | My uncle :: The dogs는 복수이므로 are를 씁니다.
+@c 어법상 바른 문장은? :: I like music. | I am like music. | I is a singer. | I happy now. :: 일반동사 like가 있으므로 be동사를 넣지 않습니다.
+@c 빈칸에 알맞은 말은? The pictures on the wall ___ beautiful. :: are | is | am | be :: 주어의 핵심은 wall이 아니라 복수명사 pictures입니다.
+@c 빈칸에 차례로 알맞은 말은? I ___ 14 years old, and my sister ___ 10. :: am - is | is - am | am - are | are - is :: I에는 am, my sister에는 is를 씁니다.
+@c 줄임말이 잘못된 것은? :: I am → Im | He is → He's | We are → We're | You are → You're :: I am의 줄임말은 I'm으로, 아포스트로피가 꼭 필요합니다.
+@c 밑줄 친 부분을 바르게 고친 것은? My sister and I [am] in the same school. :: are | is | be | 고칠 필요 없음 :: 주어는 My sister and I, 즉 we이므로 are입니다.
+=3
+@w 빈칸에 알맞은 be동사를 쓰세요. The baby ___ hungry. :: is :: The baby는 단수입니다.
+@w 빈칸에 알맞은 be동사를 쓰세요. These cookies ___ delicious. :: are :: These cookies는 복수입니다.
+@w 주어를 We로 바꿔 문장을 다시 쓰세요. I am in the library. :: We are in the library. :: we에는 are를 씁니다.
+@w 틀린 부분을 고쳐 문장을 다시 쓰세요. My parents is doctors. :: My parents are doctors. :: parents는 두 사람, 복수입니다.
+@w 틀린 부분을 고쳐 문장을 다시 쓰세요. The weather nice today. :: The weather is nice today. :: nice는 형용사이므로 be동사가 필요합니다.
+@w 두 단어로 풀어 쓰세요. '그는 바쁘다' He's busy. → ___ busy. :: He is :: 여기서 He's는 He is의 줄임말입니다.
+@o 나의 가장 친한 친구는 미국 출신이다. :: My best friend is from America. :: be from은 '~ 출신이다'라는 뜻입니다.
+@o 네 전화기는 가방 안에 있다. :: Your phone is in the bag. :: be동사 + 장소 = '~에 있다'
+@o 그 학생들은 매우 똑똑하다. :: The students are very smart. :: 복수 주어 + are + 부사 + 형용사
+@o 나는 수학을 잘한다. :: I am good at math. :: be good at은 '~을 잘하다'라는 뜻입니다.

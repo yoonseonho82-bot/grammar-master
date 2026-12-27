@@ -1,0 +1,62 @@
+#U 29|등위접속사와 상관접속사|3
+#G 같은 성격의 말을 접속사로 잇고 동사의 수를 맞출 수 있다.
+## 등위접속사: 대등하게 잇기
+|접속사|뜻|예문|
+|and|그리고|I like soccer and baseball.|
+|but|그러나|It is small but heavy.|
+|or|또는|Tea or coffee?|
+|so|그래서 (뒤에 결과)|I was tired, so I went to bed.|
+등위접속사는 앞뒤에 **같은 모양**을 연결합니다. (병렬 구조)
+* She likes singing and dancing. = 그녀는 노래하는 것과 춤추는 것을 좋아한다. (singing and to dance는 틀림)
+## 상관접속사: 짝으로 쓰는 접속사
+|표현|뜻|주어일 때 동사|
+|both A and B|A와 B 둘 다|항상 복수|
+|either A or B|A나 B 둘 중 하나|B에 맞춤|
+|neither A nor B|A도 B도 아닌|B에 맞춤|
+|not only A but also B|A뿐만 아니라 B도|B에 맞춤|
+|B as well as A|A뿐만 아니라 B도|**B(앞)**에 맞춤|
+|not A but B|A가 아니라 B|B에 맞춤|
+* Both Tom and Amy are smart. = Tom과 Amy 둘 다 똑똑하다.
+* Either you or he has to go. = 너와 그 둘 중 한 명이 가야 한다.
+* Not only the students but also the teacher was surprised. = 학생들뿐 아니라 선생님도 놀랐다.
+* The teacher as well as the students was surprised. = 학생들뿐 아니라 선생님도 놀랐다.
+## 동의 표현: So do I / Neither do I
+|상황|표현|예문|
+|긍정에 동의 '나도 그래'|So + 동사 + 주어|I like it. - So do I.|
+|부정에 동의 '나도 안 그래'|Neither + 동사 + 주어|I can't swim. - Neither can I.|
+! 동사 수일치 요령: **both는 무조건 복수**, 나머지는 **동사에 가까운 쪽(B)**. as well as만 앞쪽입니다.
+! not only A but also B에서 also는 생략할 수 있지만 not only는 생략할 수 없습니다.
+~ 짝을 외우고, 앞뒤 모양을 맞추고, 동사는 B에.
+=1
+@c 빈칸에 알맞은 말은? I like math ___ science. (둘 다 좋아함) :: and | but | so | nor :: 비슷한 내용을 잇는 and입니다.
+@c 빈칸에 알맞은 말은? She is rich, ___ she isn't happy. :: but | so | or | and so :: 반대되는 내용은 but입니다.
+@c 빈칸에 알맞은 말은? It was raining, ___ I took an umbrella. :: so | but | or | because :: 뒤에 결과가 오므로 so입니다.
+@c 빈칸에 알맞은 말은? Both Mina ___ Sora are my friends. :: and | or | nor | but :: both A and B
+@c 빈칸에 알맞은 말은? You can have either juice ___ milk. :: or | and | nor | but :: either A or B
+@c 빈칸에 알맞은 말은? He speaks neither English ___ French. :: nor | or | and | but :: neither A nor B
+@c 빈칸에 알맞은 말은? She is not only smart ___ also kind. :: but | and | or | so :: not only A but also B
+@c 빈칸에 알맞은 말은? Both my mom and my dad ___ teachers. :: are | is | was | has :: both A and B는 복수입니다.
+@c 빈칸에 알맞은 말은? I enjoy swimming and ___. :: hiking | hike | to hike | hiked :: and 앞뒤의 모양을 맞춥니다.
+@c 다음 표현의 뜻은? neither A nor B :: A도 B도 아닌 | A와 B 둘 다 | A나 B 중 하나 | A뿐만 아니라 B도 :: neither에 이미 부정의 뜻이 있습니다.
+=2
+@c 어법상 틀린 문장은? :: Either you or she have to stay. | Both of us like pizza. | Neither he nor I am hungry. | Not only I but also he is busy. :: B인 she에 맞춰 has to입니다.
+@c 빈칸에 알맞은 말은? Not only my sisters but also my brother ___ tall. :: is | are | were | be :: B인 my brother에 맞춰 단수입니다.
+@c 빈칸에 알맞은 말은? The players as well as the coach ___ happy. :: were | was | is | be :: B as well as A는 앞의 B(The players)에 맞춥니다.
+@c 대화의 빈칸에 알맞은 말은? A: I'm tired. B: ___ :: So am I. | So do I. | Neither am I. | So I am too do. :: be동사 긍정문에 대한 동의입니다.
+@c 대화의 빈칸에 알맞은 말은? A: I don't eat meat. B: ___ :: Neither do I. | So do I. | Neither am I. | Neither I do. :: 일반동사 부정문에 대한 동의입니다.
+@c 두 문장의 뜻이 같도록 할 때 빈칸에 알맞은 말은? He can play both the piano and the guitar. = He can play ___ the piano but also the guitar. :: not only | not | either | neither :: not only A but also B
+@c 어법상 바른 문장은? :: She wants to eat and to sleep. | She wants to eat and sleeping. | She wants eating and to sleep. | She wants to eat and slept. :: to부정사끼리 연결합니다.
+@c 빈칸에 알맞은 말은? He is not a singer ___ an actor. '가수가 아니라 배우이다' :: but | and | nor | so :: not A but B 'A가 아니라 B'
+@c 문장의 뜻이 바른 것은? Neither of them knows the truth. :: 그들 둘 다 진실을 모른다. | 그들 중 하나만 진실을 안다. | 그들 둘 다 진실을 안다. | 그들 중 하나만 진실을 모른다. :: neither of는 '둘 다 ~아닌'입니다.
+@c 어법상 틀린 부분은? My uncle is not only (A)[a chef] but also (B)[a writer]. He cooks (C)[quickly] and (D)[neat]. :: (D) | (A) | (B) | (C) :: 부사 quickly와 짝을 맞춰 neatly입니다.
+=3
+@w 괄호 안의 동사를 현재형으로 알맞게 쓰세요. Neither Tom nor his friends (know) the answer. :: know :: B인 his friends에 맞춰 복수입니다.
+@w 괄호 안의 동사를 현재형으로 알맞게 쓰세요. My father as well as I (like) fishing. :: likes :: 앞의 My father에 맞춥니다.
+@w 한 단어로 알맞게 쓰세요. ___ you or I am wrong. '너와 나 중 하나는 틀렸다.' :: Either :: either A or B
+@w 틀린 부분을 고쳐 다시 쓰세요. Both Jane and Kate is from Canada. :: Both Jane and Kate are from Canada. :: both A and B는 복수
+@w 틀린 부분을 고쳐 다시 쓰세요. He likes reading books and listen to music. :: He likes reading books and listening to music. :: 동명사끼리 연결합니다.
+@w as well as를 사용해 바꿔 쓰세요. She speaks not only English but also Chinese. :: She speaks Chinese as well as English. :: not only A but also B = B as well as A
+@o 그는 부유하지도 유명하지도 않다. :: He is neither rich nor famous. / He is neither famous nor rich. :: neither A nor B
+@o 너는 버스나 지하철 중 하나를 탈 수 있다. :: You can take either a bus or the subway. / You can take either the subway or a bus. :: either A or B
+@o 그 영화는 재미있을 뿐만 아니라 감동적이다. :: The movie is not only funny but also touching. :: 형용사끼리 연결합니다.
+@o 내 여동생과 나는 둘 다 고양이를 좋아한다. :: Both my sister and I like cats. / Both I and my sister like cats. :: both A and B + 복수동사

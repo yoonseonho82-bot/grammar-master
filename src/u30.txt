@@ -1,0 +1,59 @@
+#U 30|부사절을 이끄는 접속사|3
+#G 시간·이유·조건·양보의 접속사로 두 문장을 이을 수 있다.
+## 절과 부사절
+**절**은 '주어 + 동사'가 들어 있는 덩어리입니다. **부사절**은 주절에 시간·이유·조건 등을 덧붙이는 절로, 앞에 와도 되고 뒤에 와도 됩니다. 앞에 오면 쉼표를 찍습니다.
+* When I got home, my mom was cooking. = 내가 집에 왔을 때 엄마는 요리하고 계셨다.
+* My mom was cooking when I got home. = 내가 집에 왔을 때 엄마는 요리하고 계셨다.
+## 접속사의 종류
+|뜻|접속사|예문|
+|시간|when ~할 때, while ~하는 동안, before, after, until ~할 때까지, as soon as ~하자마자, since ~한 이래로|Wash your hands before you eat.|
+|이유|because, since, as ~ 때문에|Since it was late, we went home.|
+|조건|if 만약 ~라면, unless 만약 ~하지 않는다면|If you are tired, take a rest.|
+|양보|though, although, even though 비록 ~이지만|Though he is young, he is wise.|
+|결과·목적|so + 형용사/부사 + that 너무 ~해서 …하다 / so that ~ can ~하기 위해서|I was so tired that I fell asleep.|
+## 시간·조건의 부사절에서는 현재가 미래를 대신한다
+뜻이 미래여도 when, before, if 등이 이끄는 부사절에서는 **will을 쓰지 않습니다**.
+* If it rains tomorrow, we will stay home. = 내일 비가 오면 우리는 집에 있을 것이다. (will rain은 틀림)
+* I'll call you when I arrive. = 도착하면 전화할게.
+## unless = if ~ not
+* Unless you hurry, you will be late. = 서두르지 않으면 늦을 것이다. (= If you don't hurry)
+## because와 because of
+|표현|뒤에 오는 말|예|
+|because|주어 + 동사|because it rained|
+|because of|명사(구)|because of the rain|
+! unless에는 이미 not이 들어 있으므로 not을 또 쓰지 않습니다.
+! 한 문장에 though와 but, because와 so를 함께 쓰지 않습니다.
+~ 시간·조건 부사절은 미래라도 현재형.
+=1
+@c 빈칸에 알맞은 말은? ___ I was young, I lived in Daegu. :: When | If | Unless | So :: '~할 때'이므로 When입니다.
+@c 빈칸에 알맞은 말은? I stayed home ___ I was sick. :: because | though | so | unless :: 이유를 나타내는 because입니다.
+@c 빈칸에 알맞은 말은? ___ you need help, call me. :: If | Though | Before | So :: '만약 ~라면'이므로 If입니다.
+@c 빈칸에 알맞은 말은? Brush your teeth ___ you go to bed. :: before | after that | though | unless :: '자러 가기 전에'이므로 before입니다.
+@c 빈칸에 알맞은 말은? ___ he is rich, he isn't happy. :: Though | Because | If only | So :: '비록 ~이지만'이므로 Though입니다.
+@c 빈칸에 알맞은 말은? If it ___ tomorrow, we won't go hiking. :: rains | will rain | rained | rain :: 조건의 부사절에서는 현재형이 미래를 대신합니다.
+@c unless와 뜻이 같은 것은? :: if ~ not | if ~ only | as soon as | even if :: unless = if ~ not
+@c 빈칸에 알맞은 말은? The game was canceled ___ the snow. :: because of | because | though | so :: 뒤에 명사만 있으므로 because of입니다.
+@c 빈칸에 알맞은 말은? I was ___ tired that I couldn't walk. :: so | too | very | such :: so + 형용사 + that '너무 ~해서 …하다'
+@c 빈칸에 알맞은 말은? ___ I was cooking, he was cleaning the room. :: While | Unless | Because of | Until :: '~하는 동안'이므로 While입니다.
+=2
+@c 어법상 틀린 문장은? :: I'll call you when I will get home. | I'll call you when I get home. | If you are late, we will go first. | Wait here until I come back. :: 시간의 부사절에서는 현재형을 씁니다.
+@c 밑줄 친 since의 뜻이 나머지와 다른 것은? :: I have known him [since] we were ten. | [Since] I was hungry, I ate a lot. | We can't go out [since] it's raining. | [Since] you're busy, I'll help you. :: '~한 이래로'입니다. 나머지는 '~ 때문에'입니다.
+@c 밑줄 친 while의 뜻이 '반면에'인 것은? :: I like tea, [while] my sister likes coffee. | He fell asleep [while] he was reading. | Don't talk [while] you are eating. | [While] I was out, he called. :: 두 사람의 차이를 대조하고 있습니다.
+@c 두 문장의 뜻이 같은 것은? :: Unless you leave now, you'll miss it. = If you don't leave now, you'll miss it. | Unless you leave now, you'll miss it. = If you leave now, you'll miss it. | Unless you don't leave now, you'll miss it. = If you don't leave now, you'll miss it. | Though you leave now, you'll miss it. = Because you leave now, you'll miss it. :: unless = if ~ not
+@c 어법상 틀린 문장은? :: Though she was tired, but she kept working. | Though she was tired, she kept working. | She was tired, but she kept working. | She kept working though she was tired. :: though와 but을 함께 쓰지 않습니다.
+@c 밑줄 친 when의 쓰임이 나머지와 다른 것은? :: I don't know [when] he left. | [When] I saw her, she was smiling. | I was happy [when] I got the letter. | [When] it is hot, I swim. :: '언제 ~인지'라는 간접의문문입니다. 나머지는 '~할 때'입니다.
+@c 빈칸에 차례로 알맞은 말은? We were late ___ the traffic, and the teacher was angry ___ we didn't call. :: because of - because | because - because of | because - because | because of - because of :: 명사 앞에는 because of, 주어 + 동사 앞에는 because입니다.
+@c 빈칸에 알맞은 말은? Speak loudly ___ everyone can hear you. :: so that | because of | unless | though :: so that ~ can '~할 수 있도록'
+@c 어법상 바른 문장은? :: He was so kind that everyone liked him. | He was so kindly that everyone liked him. | He was very kind that everyone liked him. | He was so kind which everyone liked him. :: so + 형용사 + that + 주어 + 동사
+@c 어법상 틀린 부분은? (A)[As soon as] I (B)[will get] home, I (C)[will take] a shower (D)[because] I'm sweaty. :: (B) | (A) | (C) | (D) :: as soon as가 이끄는 시간의 부사절이므로 get입니다.
+=3
+@w 괄호 안의 동사를 알맞게 쓰세요. I will start dinner after Dad (come) home. :: comes :: 시간의 부사절은 현재형으로 미래를 나타냅니다.
+@w Unless를 사용해 완성하세요. If you don't wear a coat, you will be cold. = ___ a coat, you will be cold. :: Unless you wear :: unless에 not이 포함되어 있습니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Because of he was sick, he didn't come. :: Because he was sick, he didn't come. :: 뒤에 주어 + 동사가 있으므로 because
+@w 틀린 부분을 고쳐 다시 쓰세요. If she will call me, I will go. :: If she calls me, I will go. :: 조건의 부사절은 현재형
+@w so ~ that을 사용해 완성하세요. The box was very heavy, so I couldn't lift it. = The box was ___ I couldn't lift it. :: so heavy that :: so + 형용사 + that
+@w 빈칸에 알맞은 접속사를 두 단어로 쓰세요. '비록 비가 왔지만 우리는 축구를 했다.' ___ it rained, we played soccer. :: Even though :: even though는 though보다 강한 양보입니다.
+@o 나는 숙제를 끝낸 후에 텔레비전을 봤다. :: I watched TV after I finished my homework. / After I finished my homework I watched TV. :: after + 주어 + 동사
+@o 그 영화는 너무 슬퍼서 나는 울었다. :: The movie was so sad that I cried. :: so + 형용사 + that
+@o 나는 시험에 합격하기 위해서 열심히 공부했다. :: I studied hard so that I could pass the exam. :: so that + 주어 + could
+@o 그는 나를 보자마자 도망쳤다. :: He ran away as soon as he saw me. / As soon as he saw me he ran away. :: as soon as '~하자마자'

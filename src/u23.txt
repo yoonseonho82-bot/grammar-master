@@ -1,0 +1,58 @@
+#U 23|문장의 형식 ③ 5형식|3
+#G 목적어와 목적격보어의 관계를 보고 알맞은 보어의 형태를 고를 수 있다.
+## 5형식: 주어 + 동사 + 목적어 + 목적격보어
+**목적격보어**는 목적어를 설명하는 말입니다. '목적어 = 목적격보어' 또는 '목적어가 ~하다'의 관계가 있습니다.
+* We call him Bear. = 우리는 그를 곰이라고 부른다. (him = Bear)
+* The news made me sad. = 그 소식은 나를 슬프게 했다. (me가 sad한 상태)
+## 동사가 보어의 모양을 정한다
+|동사|목적격보어|예문|
+|call, name, elect, make|명사|They named the dog Max.|
+|make, keep, find, leave|형용사|Keep your hands clean.|
+|want, ask, tell, allow, advise, expect, enable, encourage|**to부정사**|I want you to come.|
+|사역동사 make, have, let|**동사원형**|She made me clean the room.|
+|지각동사 see, watch, hear, feel|**동사원형 또는 -ing**|I saw him run / running.|
+|help|동사원형 또는 to부정사|He helped me (to) carry it.|
+|get(~하게 하다)|to부정사|I got him to fix it.|
+## 사역동사: 시키다, 하게 하다
+make(강제로) > have(부탁·지시로) > let(허락해서)
+* My mom let me go to the concert. = 엄마는 내가 콘서트에 가게 해 주셨다.
+## 목적어가 '당하는' 관계면 과거분사(p.p.)
+목적어가 스스로 하면 원형, 남에게 **당하면 p.p.**를 씁니다.
+* I had my hair cut. = 나는 머리를 잘랐다. (머리가 잘림)
+* She heard her name called. = 그녀는 자기 이름이 불리는 것을 들었다.
+! 우리말 '~하게'에 속아 부사를 쓰지 마세요. make me **happy**(O), make me happily(X)
+! 4형식과 5형식 구별: She made him a cake.(him ≠ a cake, 4형식) / She made him a star.(him = a star, 5형식)
+~ 사역·지각은 원형, want·ask·tell은 to, 당하면 p.p.
+=1
+@c 빈칸에 알맞은 말은? The movie made me ___. :: sad | sadly | sadness | to sad :: make + 목적어 + 형용사입니다.
+@c 빈칸에 알맞은 말은? I want you ___ me. :: to help | help | helping | helped :: want + 목적어 + to부정사
+@c 빈칸에 알맞은 말은? My teacher made us ___ the poem. :: memorize | to memorize | memorized | memorizing :: 사역동사 make + 목적어 + 동사원형
+@c 빈칸에 알맞은 말은? I heard someone ___ my name. :: call | to call | calls | called to :: 지각동사 hear + 목적어 + 동사원형
+@c 빈칸에 알맞은 말은? She told me ___ quiet. :: to be | be | being | am :: tell + 목적어 + to부정사
+@c 빈칸에 알맞은 말은? They call their cat ___. :: Cherry | as Cherry's | to Cherry | cherryly :: call + 목적어 + 명사
+@c 다음 문장에서 목적격보어는? This blanket keeps me warm. :: warm | me | keeps | This blanket :: warm이 목적어 me의 상태를 설명합니다.
+@c 다음 중 5형식 문장은? :: He made his mother happy. | He made a chair. | He made me lunch. | He was happy. :: his mother가 happy한 상태입니다.
+@c 다음 중 사역동사가 아닌 것은? :: want | make | have | let :: want는 to부정사를 목적격보어로 씁니다.
+@c 빈칸에 알맞은 말은? Let me ___ myself. :: introduce | to introduce | introducing | introduced :: let + 목적어 + 동사원형
+=2
+@c 어법상 틀린 문장은? :: He asked me help him. | He helped me to move. | I saw a bird flying. | She let me use it. :: ask + 목적어 + to부정사이므로 to help입니다.
+@c 문장의 형식이 나머지와 다른 것은? :: My dad made me a kite. | The song made him famous. | We elected her president. | I found the book easy. :: me ≠ a kite이므로 4형식입니다. 나머지는 5형식입니다.
+@c 빈칸에 알맞지 않은 것은? I ___ her to join the club. :: made | asked | wanted | advised :: made 뒤에는 to 없이 동사원형이 옵니다.
+@c 빈칸에 알맞은 말은? I had my computer ___ yesterday. :: repaired | repair | to repair | repairing :: 컴퓨터가 '수리되는' 것이므로 과거분사입니다.
+@c 빈칸에 알맞은 말은? I found the test ___. :: easy | easily | ease | to easily :: find + 목적어 + 형용사 '~가 …하다는 것을 알게 되다'
+@c 어법상 바른 문장은? :: She got her son to wash the car. | She got her son wash the car. | She had her son to wash the car. | She made her son to wash the car. :: get은 to부정사, have와 make는 동사원형을 씁니다.
+@c 빈칸에 차례로 알맞은 말은? I saw the boy ___ the street. My mom told him ___ careful. :: crossing - to be | to cross - be | crossed - being | cross - be :: 지각동사는 원형/-ing, tell은 to부정사입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? This machine enables us [work] faster. :: to work | working | worked | 고칠 필요 없음 :: enable + 목적어 + to부정사
+@c 밑줄 친 부분이 어법상 틀린 것은? :: Coffee keeps me [awakely]. | He left the door [open]. | We consider him [honest]. | She painted the wall [blue]. :: keep + 목적어 + 형용사이므로 awake입니다.
+@c 어법상 틀린 부분은? My parents (A)[let] me (B)[to travel] alone. They (C)[wanted] me (D)[to learn] many things. :: (B) | (A) | (C) | (D) :: let + 목적어 + 동사원형이므로 travel입니다.
+=3
+@w 괄호 안의 동사를 알맞게 쓰세요. The doctor advised him (exercise) more. :: to exercise :: advise + 목적어 + to부정사
+@w 괄호 안의 동사를 알맞게 쓰세요. She had the tree (cut) down by the gardener. :: cut :: 나무가 잘리는 것이므로 과거분사 cut입니다. cut은 원형과 모양이 같습니다.
+@w 괄호 안의 동사를 두 단어로 쓰세요. We expect you (win) the race. :: to win :: expect + 목적어 + to부정사
+@w 틀린 부분을 고쳐 다시 쓰세요. The sad story made me to cry. :: The sad story made me cry. :: make + 목적어 + 동사원형
+@w 틀린 부분을 고쳐 다시 쓰세요. You should keep your room cleanly. :: You should keep your room clean. :: keep + 목적어 + 형용사
+@w 틀린 부분을 고쳐 다시 쓰세요. I heard my name call. :: I heard my name called. :: 이름이 '불리는' 것이므로 과거분사입니다.
+@o 우리는 그가 정직하다는 것을 알게 되었다. :: We found him honest. :: find + 목적어 + 형용사
+@o 그녀는 내가 그녀의 컴퓨터를 쓰게 해 주었다. :: She let me use her computer. :: let + 목적어 + 동사원형
+@o 나는 땅이 흔들리는 것을 느꼈다. :: I felt the ground shaking. :: 지각동사 feel + 목적어 + -ing
+@o 선생님은 우리에게 떠들지 말라고 말씀하셨다. :: The teacher told us not to make noise. :: to부정사의 부정은 not을 to 앞에

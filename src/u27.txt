@@ -1,0 +1,61 @@
+#U 27|명령문, 제안문, 감탄문|3
+#G 시키기, 제안하기, 감탄하기 문장을 만들 수 있다.
+## 명령문: 동사원형으로 시작
+듣는 사람 you가 뻔하므로 주어를 생략하고 **동사원형**으로 시작합니다.
+|종류|형태|예문|
+|긍정|동사원형 ~|Open the window. / Be quiet.|
+|부정|Don't + 동사원형 ~|Don't run. / Don't be late.|
+|강한 부정|Never + 동사원형 ~|Never give up.|
+형용사는 혼자 명령문이 될 수 없으므로 **Be**를 붙입니다. Quiet, please.는 대화에서만 쓰는 줄임말입니다.
+## 명령문 + and / or
+* Study hard, and you will pass. = 열심히 공부해라, 그러면 합격할 것이다. (= If you study hard, you will pass.)
+* Hurry up, or you will be late. = 서둘러라, 그렇지 않으면 늦을 것이다. (= If you don't hurry up, you will be late. = Unless you hurry up, ...)
+## 제안문
+|표현|예문|
+|Let's + 동사원형|Let's play tennis. / Let's not go.|
+|Shall we + 동사원형?|Shall we dance?|
+|Why don't we + 동사원형?|Why don't we take a break?|
+|How(What) about + -ing?|How about eating out?|
+Why don't **you** ~?는 '너 ~하는 게 어때?'라고 상대에게 권하는 말입니다.
+## 감탄문
+|종류|어순|예문|
+|What 감탄문|What + (a/an) + 형용사 + 명사 + (주어 + 동사)!|What a pretty dress it is!|
+|How 감탄문|How + 형용사/부사 + (주어 + 동사)!|How pretty the dress is!|
+* What nice shoes these are! = 이것은 정말 멋진 신발이구나! (복수명사 앞에는 a가 없음)
+* How fast he runs! = 그는 정말 빨리 달리는구나!
+! 구별법: 뒤에서 '주어 + 동사'를 가린 다음 **명사가 남으면 What, 형용사·부사만 남으면 How**입니다.
+! Let's의 부정은 Let's not입니다. Don't let's나 Let's don't를 쓰지 마세요.
+~ 명령은 동사원형, 감탄은 명사가 있으면 What, 없으면 How.
+=1
+@c 빈칸에 알맞은 말은? ___ the door, please. :: Close | Closes | Closed | To close :: 명령문은 동사원형으로 시작합니다.
+@c 빈칸에 알맞은 말은? ___ kind to others. :: Be | Are | Do | Is :: 형용사 kind 앞에 be동사의 원형 Be가 필요합니다.
+@c 빈칸에 알맞은 말은? ___ touch the painting. :: Don't | Not | Doesn't | Isn't :: 부정 명령문은 Don't + 동사원형입니다.
+@c 빈칸에 알맞은 말은? Let's ___ to the beach. :: go | going | to go | went :: Let's + 동사원형
+@c 빈칸에 알맞은 말은? ___ a beautiful day it is! :: What | How | Who | Why :: a beautiful day라는 명사가 있으므로 What입니다.
+@c 빈칸에 알맞은 말은? ___ tall the tower is! :: How | What | What a | Who :: 형용사 tall만 있으므로 How입니다.
+@c '늦지 마라'를 바르게 쓴 것은? :: Don't be late. | Don't late. | Not be late. | Be not late don't. :: Don't + be + 형용사
+@c 빈칸에 알맞은 말은? How about ___ a movie? :: watching | watch | to watch | watched :: about은 전치사이므로 동명사가 옵니다.
+@c 빈칸에 알맞은 말은? Get up now, ___ you will miss the bus. :: or | and | but | so :: '그렇지 않으면'은 or입니다.
+@c Let's go.의 부정은? :: Let's not go. | Let's don't go. | Not let's go. | Let's go not. :: Let's not + 동사원형
+=2
+@c 어법상 틀린 문장은? :: What a nice cars they are! | What a nice car it is! | What nice cars they are! | How nice the cars are! :: 복수명사 cars 앞에는 a를 쓰지 않습니다.
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? :: ___ brave the boy is! | ___ a brave boy he is! | ___ great music this is! | ___ big eyes you have! :: 형용사 brave만 있으므로 How, 나머지는 명사가 있으므로 What입니다.
+@c 두 문장의 뜻이 같은 것은? :: Hurry up, or you'll be late. = If you don't hurry up, you'll be late. | Hurry up, and you'll be late. = If you don't hurry up, you'll be late. | Hurry up, or you'll be late. = If you hurry up, you'll be late. | Hurry up, and you'll catch it. = Unless you hurry up, you'll catch it. :: 명령문 + or = If ~ not
+@c 감탄문으로 바르게 바꾼 것은? It is a very funny story. :: What a funny story it is! | How a funny story it is! | What funny a story it is! | What a funny story is it! :: What + a + 형용사 + 명사 + 주어 + 동사
+@c 감탄문으로 바르게 바꾼 것은? She dances very beautifully. :: How beautifully she dances! | What beautifully she dances! | How beautiful she dances! | How beautifully does she dance! :: 부사만 있으므로 How + 부사 + 주어 + 동사
+@c 의미가 나머지와 다른 것은? :: Why did you play chess? | Let's play chess. | Shall we play chess? | How about playing chess? :: 이유를 묻는 의문문입니다. 나머지는 제안입니다.
+@c 어법상 바른 문장은? :: Never tell a lie. | Never to tell a lie. | Never telling a lie. | Never don't tell a lie. :: Never + 동사원형
+@c 어법상 틀린 문장은? :: Be not afraid don't of the dog. | Don't be afraid of the dog. | Be careful. | Don't forget to call me. :: 부정 명령문은 Don't be ~입니다.
+@c 빈칸에 차례로 알맞은 말은? Take this medicine, ___ you will feel better. Don't skip it, ___ you will be sick again. :: and - or | or - and | and - and | or - or :: 좋은 결과는 and '그러면', 나쁜 결과는 or '그렇지 않으면'입니다.
+@c 제안에 대한 대답으로 어색한 것은? A: Shall we go swimming? :: Yes, I went there. | That sounds great. | Sorry, I can't. | Sure, let's go. :: 제안에 대해 과거의 일로 답하면 어색합니다.
+=3
+@w 명령문으로 바꿔 쓰세요. You are honest. :: Be honest. :: are → Be
+@w 부정 명령문으로 바꿔 쓰세요. You use your phone in class. :: Don't use your phone in class. :: Don't + 동사원형
+@w 빈칸에 알맞은 말을 두 단어로 쓰세요. '저것은 정말 큰 피자구나!' ___ big pizza that is! :: What a :: What + a + 형용사 + 명사
+@w How로 시작하는 감탄문으로 바꿔 쓰세요. The baby is very cute. :: How cute the baby is! :: How + 형용사 + 주어 + 동사
+@w 같은 뜻이 되도록 명령문으로 완성하세요. If you turn left, you will see the bank. = ___ left, and you will see the bank. :: Turn :: 명령문 + and
+@w 틀린 부분을 고쳐 다시 쓰세요. How about go hiking? :: How about going hiking? :: about + 동명사
+@o 다시는 같은 실수를 하지 마라. :: Never make the same mistake again. :: Never + 동사원형
+@o 그것은 정말 흥미로운 책이구나! :: What an interesting book it is! :: interesting 앞이므로 an
+@o 우리 잠깐 쉬는 게 어때? :: Why don't we take a break? :: Why don't we + 동사원형
+@o 오늘 밤에는 외출하지 말자. :: Let's not go out tonight. :: Let's not + 동사원형

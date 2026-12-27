@@ -1,0 +1,4 @@
+// 아이콘 그리기: node site-src/icon.js (선생님 그림을 app.js에서 가져온다)
+const{chromium}=require('playwright'),fs=require('fs');const t=/TEACHER=`(.+?)`;/.exec(fs.readFileSync(__dirname+'/../app/app.js','utf8'))[1];
+(async()=>{const b=await chromium.launch();for(const[n,s,r,k]of[['icon-192',192,.2,.8],['icon-512',512,.2,.8],['maskable-512',512,0,.62],['apple-180',180,0,.74]]){const p=await b.newPage({viewport:{width:s,height:s}});
+await p.setContent(`<style>body{margin:0}div{width:${s}px;height:${s}px;border-radius:${s*r}px;background:#1d43d8;display:grid;place-items:center}svg{height:${s*k}px;width:${s*k*.75}px}.mou{transform-box:fill-box;transform-origin:center;transform:scaleY(.6)}</style><div>${t}</div>`);await p.screenshot({path:`${__dirname}/icons/${n}.png`,omitBackground:true})}await b.close()})()

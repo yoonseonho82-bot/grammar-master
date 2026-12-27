@@ -1,0 +1,101 @@
+#U 43|관계대명사 ① 주격·목적격·소유격|5
+#G 두 문장을 관계대명사로 이어 명사를 꾸밀 수 있다.
+## 설명을 붙여 주는 말
+친구에게 '나 어떤 애를 알아'라고 하면 친구는 '어떤 애?' 하고 묻습니다. 그때 '**춤을 잘 추는** 애'라고 설명을 붙입니다. 영어에서 이런 설명을 명사에 이어 주는 말이 **관계대명사**입니다.
+* I know a girl. + She dances well. = 나는 소녀를 안다. + 그녀는 춤을 잘 춘다.
+* I know a girl **who** dances well. = 나는 춤을 잘 추는 소녀를 안다.
+두 문장을 하나로 만드는 순서는 이렇습니다.
+- **같은 사람**을 찾습니다. a girl과 She가 같은 사람입니다.
+- 뒤 문장의 She를 지우고 그 자리에 **who**를 씁니다.
+- who부터 끝까지를 a girl **바로 뒤**에 붙입니다.
+우리말은 설명이 명사 앞에 오지만, 영어는 **명사를 먼저** 말하고 설명을 뒤에 붙입니다.
+|우리말|영어|
+|**춤을 잘 추는** 소녀|a girl **who dances well**|
+이때 설명을 받는 앞의 명사(a girl)를 **선행사**라고 합니다. '앞에 가는 말'이라는 뜻입니다.
+& who는 **풀**입니다. 두 문장을 붙여 주고, '그 사람'이라는 뜻도 있습니다. 그래서 She를 또 쓰지 않습니다.
+& 읽다가 who를 만나면 '**그런데 그 사람은**' 하고 이어 읽으세요. '나는 소녀를 안다. 그런데 그 사람은 춤을 잘 춘다.'
+? I have a friend. He lives in Busan. → I have a friend (he / who) lives in Busan. >> who :: He를 지우고 who를 씁니다.
+? the boy who won the game에서 선행사는? >> the boy :: who 앞에서 설명을 받는 명사입니다.
+## 사람은 who, 나머지는 which
+선행사가 **사람**이면 who, **물건이나 동물**이면 which를 씁니다. **that**은 둘 다에 쓸 수 있습니다.
+* I have a dog which runs fast. = 나는 빨리 달리는 개가 있다. (개는 사람이 아님)
+* This is a book which has many pictures. = 이것은 그림이 많은 책이다.
+* I like the song that you sang. = 나는 네가 부른 노래가 좋다.
+& that은 사람에게도 물건에게도 맞는 **만능 열쇠**입니다. 다만 뒤에 나올 whose 자리에는 쓸 수 없습니다.
+? a teacher (who / which) loves music >> who :: 선생님은 사람입니다.
+? a bird (who / which) can talk >> which :: 새는 사람이 아닙니다.
+## who, whom, whose 고르기
+사람을 설명하는 말은 세 가지입니다. 어느 것을 쓸지는 **바로 뒤**를 보면 압니다. 뒤에서 빠진 자리를 찾으세요.
+|바로 뒤에 오는 말|빠진 자리|쓰는 말|이름|
+|동사|'누가'|who|주격|
+|주어 + 동사|'누구를'|who**m** (또는 who)|목적격|
+|명사|'누구의'|who**se**|소유격|
+* The man **who lives** next door is a doctor. = 옆집에 사는 남자는 의사이다. (뒤에 동사 lives)
+* The man **whom I met** was kind. = 내가 만난 남자는 친절했다. (뒤에 I met, 누구를 만났는지 빠짐)
+* The man **whose car** is red is my uncle. = 차가 빨간 남자는 우리 삼촌이다. (뒤에 명사 car, 그 남자의 차)
+목적격 whom은 말할 때 who로도 많이 씁니다. 선행사가 물건이면 주격과 목적격은 모두 which이고, 소유격은 물건에도 whose를 씁니다.
+|원래 말|관계대명사|뜻|
+|he|who|그가|
+|hi**m**|who**m**|그를|
+|hi**s**|who**s**e|그의|
+& hi**m**과 who**m**은 **m** 짝꿍, hi**s**와 who**s**e는 **s** 짝꿍입니다. '그를' 자리면 whom, '그의' 자리면 whose를 쓰세요.
+? the woman (who / whose) teaches us >> who :: 바로 뒤에 동사 teaches가 있습니다.
+? the woman (whom / whose) we like >> whom :: 뒤에 '우리가 좋아한다'가 있고 '누구를'이 빠졌습니다.
+? the woman (whom / whose) son is a singer >> whose :: 뒤에 명사 son이 있습니다. '그녀의 아들'입니다.
+## 뒤의 동사는 선행사에 맞추기
+who 바로 뒤의 동사에 -s를 붙일지는 **who 앞의 명사**를 보고 정합니다. 6단원에서 배운 규칙 그대로입니다.
+* I have a friend who **speaks** French. = 나는 프랑스어를 하는 친구가 한 명 있다. (한 명이므로 speaks)
+* I have friends who **speak** French. = 나는 프랑스어를 하는 친구들이 있다. (여럿이므로 speak)
+? the girls who (sing / sings) on the stage >> sing :: 앞의 명사 the girls가 여럿입니다.
+## 빼도 되는 관계대명사
+**목적격은 빼도 됩니다.** 뒤에 '누가 한다'가 남아 있어서 뜻이 통하기 때문입니다.
+* The book which I read was fun. = 내가 읽은 책은 재미있었다.
+* The book I read was fun. = 내가 읽은 책은 재미있었다. (which를 뺌)
+**주격은 혼자 뺄 수 없습니다.** 그러나 뒤에 be동사가 있으면 '**who + be동사**'를 함께 뺄 수 있습니다.
+* The girl who is singing is Mina. = 노래하고 있는 소녀는 미나이다.
+* The girl singing is Mina. = 노래하고 있는 소녀는 미나이다. (who is를 뺌)
+& 명사 뒤에 갑자기 '**누가 한다**'가 나오면 그 사이에 which나 whom이 숨어 있는 것입니다.
+? 빼도 되는 것은? (the bag which I bought / the man who helped me) >> the bag which I bought :: 뒤에 '내가 샀다'가 있으므로 목적격입니다.
+## 자주 틀리는 것
+! **같은 말을 두 번 쓰지 마세요.** the book which I bought **it**(X) which가 이미 '그것'입니다. the book which I bought(O)
+! **사람이라고 모두 who는 아닙니다.** 뒤에 명사가 바로 붙으면 whose입니다. the boy who bag is blue(X) the boy **whose** bag is blue(O)
+? This is the pen which I (lost / lost it). >> lost :: which가 '그것'이므로 it을 또 쓰지 않습니다.
+## 한눈에 정리
+|선행사|주격|목적격|소유격|
+|사람|who|who(m)|whose|
+|사물, 동물|which|which|whose|
+|둘 다|that|that|없음|
+~ 동사가 오면 주격, 주어+동사가 오면 목적격, 명사가 오면 소유격.
+=1
+@c 빈칸에 알맞은 말은? I have a friend ___ lives in London. :: who | which | whose | whom :: 선행사가 사람이고 뒤에 동사가 오므로 주격 who입니다.
+@c 빈칸에 알맞은 말은? This is the book ___ I bought yesterday. :: which | who | whose | what :: 선행사가 사물이고 bought의 목적어가 없으므로 목적격 which입니다.
+@c 빈칸에 알맞은 말은? I met a boy ___ father is a pilot. :: whose | who | whom | which :: 뒤에 명사 father가 바로 오므로 소유격입니다.
+@c 다음 문장의 선행사는? The cake that she made was delicious. :: The cake | she | that | delicious :: that 앞의 명사 The cake가 선행사입니다.
+@c 빈칸에 알맞은 말은? The boys who ___ over there are my brothers. :: are | is | was | be :: 선행사 The boys가 복수입니다.
+@c 사람과 사물 모두에 쓸 수 있는 관계대명사는? :: that | who | which | whom :: that은 선행사의 종류를 가리지 않습니다.
+@c 빈칸에 알맞은 말은? She has a dog which ___ very smart. :: is | are | were | be :: 선행사 a dog가 단수입니다.
+@c 생략할 수 있는 관계대명사는? :: the song [which] I like | the man [who] helped me | the girl [whose] hair is long | the dog [that] barks :: 목적격 관계대명사는 생략할 수 있습니다.
+@c 두 문장을 바르게 연결한 것은? I know a man. He speaks five languages. :: I know a man who speaks five languages. | I know a man who he speaks five languages. | I know a man which speaks five languages. | I know a man speaks who five languages. :: He를 who로 바꾸고 다시 쓰지 않습니다.
+@c 빈칸에 알맞은 말은? The people ___ we met were kind. :: whom | whose | which | what :: 선행사가 사람이고 met의 목적어가 없으므로 목적격입니다.
+=2
+@c 밑줄 친 부분을 생략할 수 없는 것은? :: The man [who] called me is my uncle. | The movie [that] I saw was sad. | The girl [who is] sitting there is Amy. | The bag [which] she carries is heavy. :: 주격 관계대명사는 혼자 생략할 수 없습니다.
+@c 어법상 틀린 문장은? :: This is the pen which I lost it. | This is the pen which I lost. | This is the pen I lost. | This is the pen that I lost. :: 관계대명사가 목적어 역할을 하므로 it을 쓰지 않습니다.
+@c 밑줄 친 who의 쓰임이 나머지와 다른 것은? :: I don't know [who] he is. | The girl [who] is singing is my sister. | He is the doctor [who] saved me. | People [who] exercise are healthy. :: 간접의문문의 의문사 '누구인지'입니다. 나머지는 관계대명사입니다.
+@c 어법상 바른 문장은? :: The books which are on the desk are mine. | The books which is on the desk are mine. | The books which are on the desk is mine. | The books who are on the desk are mine. :: 두 동사 모두 The books에 맞춥니다.
+@c 빈칸에 차례로 알맞은 말은? She is the singer ___ I like most. The song ___ made her famous is "Star." :: whom - which | which - who | whose - that | whom - whose :: 목적격 whom, 사물 선행사의 주격 which입니다.
+@c 두 문장을 바르게 연결한 것은? I have a cat. Its eyes are blue. :: I have a cat whose eyes are blue. | I have a cat which eyes are blue. | I have a cat whose its eyes are blue. | I have a cat that eyes are blue. :: Its를 whose로 바꿉니다.
+@c 밑줄 친 that의 쓰임이 나머지와 다른 것은? :: I think [that] he is right. | This is the car [that] he drives. | She is the girl [that] won the prize. | The food [that] I ate was spicy. :: 명사절을 이끄는 접속사입니다. 나머지는 관계대명사입니다.
+@c 어법상 바른 문장은? :: The woman you saw is my teacher. | The woman you saw her is my teacher. | The woman whom you saw she is my teacher. | The woman which you saw is my teacher. :: 목적격 관계대명사가 생략된 문장입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? I like people who [is] honest. :: are | was | be | 고칠 필요 없음 :: 선행사 people이 복수입니다.
+@c 어법상 틀린 부분은? The house (A)[that he built] is near the river. People (B)[who live] there love it. It has a garden (C)[which is] full of roses and a tree (D)[which leaves] are red. :: (D) | (A) | (B) | (C) :: 뒤에 명사 leaves가 오므로 소유격 whose입니다.
+=3
+@w 빈칸에 알맞은 관계대명사를 쓰세요. The bus ___ goes to the airport is blue. :: which / that :: 사물 선행사의 주격
+@w 빈칸에 알맞은 관계대명사를 쓰세요. He is a writer ___ books are loved by children. :: whose :: 뒤에 명사 books가 바로 옵니다.
+@w 관계대명사 who를 사용해 한 문장으로 쓰세요. I thanked the man. He helped me. :: I thanked the man who helped me. :: He → who
+@w 관계대명사 which를 사용해 한 문장으로 쓰세요. The bag is new. I bought it. :: The bag which I bought is new. :: 선행사 The bag 바로 뒤에 관계대명사절을 넣습니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The girl who live next door is kind. :: The girl who lives next door is kind. :: 선행사 The girl이 단수
+@w 틀린 부분을 고쳐 다시 쓰세요. The man who I met him was a doctor. :: The man who I met was a doctor. / The man whom I met was a doctor. / The man I met was a doctor. / The man that I met was a doctor. :: him을 중복해서 쓰지 않습니다.
+@o 나는 머리가 긴 소녀를 보았다. :: I saw a girl whose hair was long. :: 소유격 관계대명사
+@o 네가 추천한 식당은 훌륭했다. :: The restaurant which you recommended was great. :: 목적격 관계대명사
+@o 거짓말하는 사람들은 친구를 잃는다. :: People who tell lies lose their friends. :: 주격 관계대명사, 선행사 복수
+@o 이것은 삼촌이 그린 그림이다. :: This is the picture that my uncle painted. :: 목적격 관계대명사 that

@@ -1,0 +1,66 @@
+#U 42|수동태 심화|4
+#G 4·5형식 수동태, by 이외의 전치사, 동사구 수동태를 쓸 수 있다.
+## 4형식의 수동태
+목적어가 둘이므로 수동태도 두 가지입니다.
+* She gave me a book. = 그녀가 나에게 책을 주었다.
+* I was given a book by her. = 나는 그녀에게서 책을 받았다. (간접목적어가 주어)
+* A book was given to me by her. = 책이 그녀에 의해 나에게 주어졌다. (직접목적어가 주어, 전치사 필요)
+make, buy, cook, write 등은 **직접목적어만** 주어로 씁니다.
+* A cake was made for me by Mom. = 엄마가 나를 위해 케이크를 만들어 주셨다. (I was made a cake는 틀림)
+## 5형식의 수동태
+목적격보어는 그대로 남습니다.
+|능동|수동|
+|They call him Jack.|He is called Jack.|
+|They asked me to wait.|I was asked to wait.|
+|I saw him cross the street.|He was seen **to cross** the street.|
+|She made me clean it.|I was made **to clean** it.|
+지각동사·사역동사 make의 **동사원형은 수동태에서 to부정사로** 바뀝니다. -ing는 그대로 둡니다.
+## by 말고 다른 전치사를 쓰는 표현
+|표현|뜻|표현|뜻|
+|be interested in|~에 관심이 있다|be covered with|~로 덮여 있다|
+|be filled with|~로 가득 차다|be satisfied with|~에 만족하다|
+|be known for|~로 유명하다|be known to|~에게 알려지다|
+|be known as|~로서 알려지다|be surprised at|~에 놀라다|
+|be made of|~로 만들어지다 (재료가 보임)|be made from|~로 만들어지다 (재료가 변함)|
+|be worried about|~을 걱정하다|be pleased with|~에 기뻐하다|
+## 동사구의 수동태
+동사구는 한 덩어리로 움직입니다.
+* The dog was taken care of by Jane. = 그 개는 Jane이 돌보았다. (of를 빠뜨리지 않음)
+## that절의 수동태
+* People say that he is rich. = 사람들은 그가 부자라고 말한다.
+- = It is said that he is rich. = He is said to be rich.
+! 4형식 수동태는 p.p. 뒤에 목적어가 남을 수 있습니다. I was given **a book**. 목적어가 보인다고 무조건 능동이 아닙니다.
+~ make·지각동사의 원형 보어는 수동태에서 to가 살아난다.
+=1
+@c 빈칸에 알맞은 말은? The mountain is covered ___ snow. :: with | by of | at | to :: be covered with '~로 덮여 있다'
+@c 빈칸에 알맞은 말은? I am interested ___ science. :: in | by | at | with :: be interested in
+@c 빈칸에 알맞은 말은? The box is filled ___ toys. :: with | of | in | at :: be filled with '~로 가득 차다'
+@c 빈칸에 알맞은 말은? A letter was sent ___ me by Tom. :: to | for | of | with :: send의 직접목적어 수동태에는 to가 필요합니다.
+@c 빈칸에 알맞은 말은? This desk is made ___ wood. (재료가 그대로 보임) :: of | from | in | by :: 재료가 보이면 of입니다.
+@c 빈칸에 알맞은 말은? Cheese is made ___ milk. (성질이 변함) :: from | of | with to | at :: 재료의 성질이 변하면 from입니다.
+@c 수동태로 바르게 바꾼 것은? They call the dog Max. :: The dog is called Max. | Max is called the dog. | The dog called Max. | The dog is called to Max. :: 목적격보어 Max는 그대로 남습니다.
+@c 빈칸에 알맞은 말은? He was made ___ the floor. :: to clean | clean | cleaning | cleaned :: 사역동사 make의 수동태에서는 to부정사를 씁니다.
+@c 빈칸에 알맞은 말은? The city is known ___ its beautiful beaches. '~로 유명하다' :: for | to | as | by :: be known for '~로 유명하다'
+@c 빈칸에 알맞은 말은? I ___ given a gold ring by my mom. :: was | did | have | has :: 간접목적어를 주어로 한 수동태입니다.
+=2
+@c 어법상 틀린 문장은? :: She was seen enter the shop. | She was seen to enter the shop. | She was seen entering the shop. | I saw her enter the shop. :: 지각동사의 수동태에서 동사원형은 to부정사로 바뀝니다.
+@c 수동태로 바르게 바꾼 것은? My brother took care of the cats. :: The cats were taken care of by my brother. | The cats were taken care by my brother. | The cats were took care of by my brother. | The cats were taken care by of my brother. :: 동사구의 of를 빠뜨리지 않습니다.
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? :: He is worried ___ the test. | The hall was filled ___ people. | I'm satisfied ___ the result. | She was pleased ___ the gift. :: be worried about이고 나머지는 with입니다.
+@c 두 문장의 뜻이 같도록 할 때 빈칸에 알맞은 말은? It is said that she is a genius. = She is said ___ a genius. :: to be | being | that is | be :: be said to + 동사원형
+@c 어법상 틀린 문장은? :: I was bought a watch by my dad. | A watch was bought for me by my dad. | My dad bought me a watch. | My dad bought a watch for me. :: buy는 간접목적어(사람)를 주어로 수동태를 만들지 않습니다.
+@c 어법상 바른 문장은? :: We were told to be quiet. | We told to be quiet by him. | We were told be quiet. | We were told being quiet. :: tell + 목적어 + to부정사의 수동태입니다.
+@c 빈칸에 차례로 알맞은 말은? He is known ___ a painter, and his works are known ___ everyone. :: as - to | to - as | for - as | as - for :: as '~로서', to '~에게'
+@c 밑줄 친 부분을 바르게 고친 것은? He was [laughed by] his friends. :: laughed at by | laughing at by | laughed at | 고칠 필요 없음 :: laugh at '~을 비웃다'의 at이 필요합니다.
+@c 문장 전환이 잘못된 것은? :: He made me wait. → I was made wait. | She told me a lie. → I was told a lie by her. | They believe that he is alive. → It is believed that he is alive. | We elected him captain. → He was elected captain. :: I was made to wait가 맞습니다.
+@c 어법상 틀린 부분은? I (A)[was given] a chance to visit Egypt. I was surprised (B)[at] the pyramids. They (C)[are made of] huge stones and are known (D)[as] everyone in the world. :: (D) | (A) | (B) | (C) :: '모든 사람에게 알려져 있다'이므로 to입니다.
+=3
+@w me를 주어로 바꿔 I로 시작하는 수동태를 쓰세요. He taught me English. :: I was taught English by him. :: 간접목적어를 주어로
+@w The boy를 주어로 수동태를 쓰세요. I heard the boy sing. :: The boy was heard to sing by me. / The boy was heard to sing. :: 동사원형 → to부정사
+@w 빈칸에 알맞은 전치사를 쓰세요. A sandwich was made ___ me by my sister. :: for :: make의 수동태는 for
+@w 틀린 부분을 고쳐 다시 쓰세요. I was asked help them. :: I was asked to help them. :: ask + 목적어 + to부정사의 수동태
+@w 틀린 부분을 고쳐 다시 쓰세요. The old man was looked after her. '그 노인은 그녀의 보살핌을 받았다.' :: The old man was looked after by her. :: look after를 한 덩어리로 두고 by를 씁니다.
+@w It으로 시작하는 문장으로 바꿔 쓰세요. People believe that the earth is round. = ___ that the earth is round. :: It is believed :: that절의 수동태
+@o 나는 그 결과에 만족한다. :: I am satisfied with the result. :: be satisfied with
+@o 그 파티는 다음 주까지 연기되었다. :: The party was put off until next week. :: 동사구 put off의 수동태
+@o 우리는 여기서 기다리라는 말을 들었다. :: We were told to wait here. :: tell의 수동태
+@o 그는 세계에서 가장 부유한 사람이라고 말해진다. :: He is said to be the richest man in the world. :: be said to

@@ -1,0 +1,59 @@
+#U 36|현재분사와 과거분사|4
+#G '하는' 관계면 -ing, '되는' 관계면 p.p.를 고를 수 있다.
+## 분사: 동사로 만든 형용사
+|종류|모양|의미|예|
+|현재분사|-ing|능동·진행 '~하는, ~하고 있는'|a falling leaf (떨어지고 있는 잎)|
+|과거분사|p.p.(-ed 등)|수동·완료 '~된, ~해 버린'|a fallen leaf (떨어진 잎)|
+* The broken window is mine. = 그 깨진 창문은 내 것이다. (창문이 깨진 것이므로 p.p.)
+* I know the girl dancing on the stage. = 무대에서 춤추고 있는 소녀를 안다. (소녀가 추는 것이므로 -ing)
+## 분사의 자리
+- 분사 혼자면 명사 **앞**: a **sleeping** dog
+- 뒤에 딸린 말이 있으면 명사 **뒤**: a dog **sleeping on the sofa**
+- 보어 자리: She sat **reading** a book. / I had my bag **stolen**.
+* The book written by him sold well. = 그가 쓴 책은 잘 팔렸다. (= The book which was written by him)
+## 감정을 나타내는 분사
+감정을 **일으키면 -ing**, 감정을 **느끼면 p.p.**입니다.
+|동사|-ing (감정을 주는)|p.p. (감정을 느끼는)|
+|excite|exciting 흥미진진한|excited 신난|
+|bore|boring 지루하게 하는|bored 지루해하는|
+|surprise|surprising 놀라운|surprised 놀란|
+|interest|interesting 흥미로운|interested 흥미를 느끼는|
+|disappoint|disappointing 실망스러운|disappointed 실망한|
+|tire|tiring 피곤하게 하는|tired 피곤한|
+* The game was exciting, and we were excited. = 경기는 흥미진진했고 우리는 신이 났다.
+! '사람이면 -ed, 사물이면 -ing'로 외우면 틀립니다. He is a **boring** man.(그는 지루하게 하는 사람이다)도 가능합니다. 감정을 주는지 느끼는지로 판단하세요.
+! fall, happen, appear, exist 같은 자동사의 p.p.에는 '당하는' 뜻이 없습니다. fallen leaves는 '다 떨어진' 완료의 뜻입니다. an **existing** problem
+~ 꾸밈받는 명사가 '하면' -ing, '당하면' p.p.
+=1
+@c 빈칸에 알맞은 말은? Look at the ___ sun. '떠오르는 태양' :: rising | risen | rise | rose :: 태양이 스스로 떠오르므로 현재분사입니다.
+@c 빈칸에 알맞은 말은? He found his ___ bike. '도난당한 자전거' :: stolen | stealing | steal | stole :: 자전거가 훔쳐진 것이므로 과거분사입니다.
+@c 빈칸에 알맞은 말은? The movie was very ___. :: boring | bored | bore | bores :: 영화가 지루함을 주므로 -ing입니다.
+@c 빈칸에 알맞은 말은? I was ___ at the news. :: surprised | surprising | surprise | surprises :: 내가 놀라움을 느꼈으므로 p.p.입니다.
+@c 빈칸에 알맞은 말은? The girl ___ a red hat is my sister. :: wearing | worn | wears | wear :: 소녀가 모자를 쓰고 있으므로 능동입니다.
+@c 빈칸에 알맞은 말은? This is a photo ___ by my dad. :: taken | taking | took | takes :: 사진이 찍힌 것이므로 과거분사입니다.
+@c '삶은 달걀'을 바르게 쓴 것은? :: a boiled egg | a boiling egg | a boil egg | an egg boiling by :: 달걀이 삶아진 것이므로 과거분사입니다.
+@c '짖는 개'를 바르게 쓴 것은? :: a barking dog | a barked dog | a bark dog | a dog barked at by :: 개가 짖는 것이므로 현재분사입니다.
+@c 빈칸에 알맞은 말은? I'm ___ in history. :: interested | interesting | interest | interests :: 내가 흥미를 느끼므로 p.p.입니다.
+@c 과거분사가 바르지 않은 것은? :: write - wrote | break - broken | speak - spoken | see - seen :: write의 과거분사는 written입니다.
+=2
+@c 어법상 틀린 문장은? :: The people inviting to the party had fun. (초대받은 사람들) | The people invited to the party had fun. | The people dancing at the party had fun. | The party was exciting. :: 사람들이 초대받은 것이므로 invited입니다.
+@c 어법상 바른 문장은? :: The language spoken in Brazil is Portuguese. | The language speaking in Brazil is Portuguese. | The language spoke in Brazil is Portuguese. | The language is spoken in Brazil is Portuguese. :: 언어가 '말해지는' 것이므로 spoken입니다.
+@c 빈칸에 차례로 알맞은 말은? The result was ___, so everyone was ___. :: disappointing - disappointed | disappointed - disappointing | disappointing - disappointing | disappointed - disappointed :: 결과는 실망을 주고, 사람들은 실망을 느낍니다.
+@c 밑줄 친 -ing의 쓰임이 나머지와 다른 것은? :: a [waiting] room | a [smiling] face | the [singing] birds | the [falling] snow :: '기다리기 위한 방'이라는 동명사입니다. 나머지는 '~하고 있는'이라는 현재분사입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? The man [stood] by the door is a guard. :: standing | stands | is standing | 고칠 필요 없음 :: 동사는 is이므로 앞의 명사를 꾸미는 현재분사가 필요합니다.
+@c 빈칸에 알맞은 말은? I had my picture ___. :: taken | take | taking | to take :: 사진이 찍히는 관계이므로 과거분사입니다.
+@c 어법상 틀린 문장은? :: She is boring with her job. (지루함을 느낀다는 뜻) | Her job is boring. | She is bored with her job. | It was a tiring day. :: 그녀가 지루함을 느끼므로 bored입니다.
+@c 다음을 분사로 바르게 줄인 것은? the car which was made in Korea :: the car made in Korea | the car making in Korea | the car was made in Korea | the car makes in Korea :: '관계대명사 + be동사'를 생략하면 과거분사가 남습니다.
+@c 빈칸에 알맞은 말은? The ___ guests waited quietly. '피곤해 하는 손님들' :: tired | tiring | tire | tires :: 손님들이 피곤함을 느끼므로 p.p.입니다.
+@c 어법상 틀린 부분은? I read an (A)[interesting] story (B)[writing] by a young boy. I was (C)[moved] by the (D)[touching] ending. :: (B) | (A) | (C) | (D) :: 이야기가 쓰인 것이므로 written입니다.
+=3
+@w 괄호 안의 동사를 알맞게 쓰세요. The boy (play) the drums is my cousin. :: playing :: 소년이 연주하는 능동 관계
+@w 괄호 안의 동사를 알맞게 쓰세요. We ate the pizza (deliver) an hour ago. :: delivered :: 피자가 배달된 수동 관계
+@w 괄호 안의 동사를 알맞게 쓰세요. The magic show was (amaze). :: amazing :: 쇼가 놀라움을 줍니다.
+@w 괄호 안의 동사를 알맞게 쓰세요. The children looked (excite) about the trip. :: excited :: 아이들이 신남을 느낍니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. There were many leaves covering with snow. :: There were many leaves covered with snow. :: 잎이 눈에 덮인 것이므로 과거분사
+@w 분사를 사용해 한 문장으로 연결하세요. The woman is my aunt. She is talking to Tom. = The woman ___ is my aunt. :: talking to Tom :: 뒤에 딸린 말이 있으므로 명사 뒤에서 꾸밉니다.
+@o 나는 중국에서 만들어진 장난감을 샀다. :: I bought a toy made in China. :: 명사 + 과거분사
+@o 벤치에 앉아 있는 남자는 나의 삼촌이다. :: The man sitting on the bench is my uncle. :: 명사 + 현재분사
+@o 우리는 그 놀라운 소식에 충격을 받았다. :: We were shocked at the surprising news. :: 느끼면 p.p., 주면 -ing
+@o 그는 부러진 다리로 걸을 수 없었다. :: He couldn't walk with his broken leg. :: 다리가 부러진 것이므로 broken
