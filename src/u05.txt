@@ -1,70 +1,27 @@
 #U 5|be동사 부정문과 의문문|1
 #G be동사 문장을 '아니다'와 '~이니?'로 바꾸고 바르게 대답할 수 있다.
-## 되짚기
-1강에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
-? I와 함께 쓰는 be동사는? >> am :: 나만 am입니다.
-? Tom and Jane (is / are) kind. >> are :: 두 사람이므로 are입니다.
-? The cat is on the sofa.에서 is의 뜻은? >> 있다 :: 소파 위는 장소입니다.
-? he is를 줄이면? >> he's :: i를 빼고 그 자리에 '를 찍습니다.
-? 틀린 문장은? (I am like dogs. / I like dogs.) >> I am like dogs. :: '좋아하다'라는 엔진이 있으니 am은 필요 없습니다.
-## 먼저 보기: 엔진만 만지면 됩니다
-%beq|She is my sister에서 is 뒤에 not을 붙이면 부정문, is를 맨 앞으로 보내면 의문문
-be동사 문장은 바꾸기가 쉽습니다. '아니다'는 **엔진 뒤에 not**을 달고, '~이니?'는 **엔진을 맨 앞으로** 보냅니다. 새로 배울 단어는 not 하나뿐입니다.
 ## 부정문: be동사 뒤에 not
+'~이 아니다', '~에 없다'는 be동사 **바로 뒤에 not**을 붙입니다.
 |긍정|부정|줄임말|
 |I am|I am not|I'm not|
-|you, we, they are|are not|you aren't 또는 you're not|
-|he, she, it is|is not|he isn't 또는 he's not|
+|you / we / they are|are not|aren't 또는 you're not|
+|he / she / it is|is not|isn't 또는 he's not|
 * I am not tired. = 나는 피곤하지 않다.
-* She isn't a nurse. = 그녀는 간호사가 아니다.
-* They aren't at school. = 그들은 학교에 없다. (장소이므로 '없다')
-줄이는 방법은 두 가지입니다. **be동사와 not**을 줄이거나(he **isn't**), **주어와 be동사**를 줄입니다(**he's** not). 한 번에 둘 다 줄일 수는 없습니다.
-? We (are not / not are) busy. >> are not :: not은 엔진 뒤에 답니다.
-? The soup is hot.을 부정문으로 바꾸면? >> The soup is not hot. :: isn't로 줄여도 됩니다.
+* They aren't at school. = 그들은 학교에 없다.
 ## 의문문: be동사를 맨 앞으로
-주어와 be동사의 **자리를 바꾸고** 물음표를 붙입니다. 읽을 때는 끝을 올립니다.
+주어와 be동사의 **자리를 바꾸고** 물음표를 붙입니다.
 * She is your sister. = 그녀는 네 여동생이다.
 * Is she your sister? = 그녀는 네 여동생이니?
-* Are the shoes new? = 그 신발은 새것이니?
-주어가 길면 괄호로 묶은 다음, be동사만 앞으로 보냅니다. The man (at the door) is your uncle.에서 is를 맨 앞으로 옮기면 됩니다.
-* Is the man at the door your uncle? = 문 앞에 있는 남자분은 네 삼촌이니?
-& **물어볼 때는 엔진이 앞장섭니다.** 기관사(주어)는 바로 뒤에 섭니다.
-? You are ready.를 의문문으로 바꾸면? >> Are you ready? :: Are가 앞으로 가고, 첫 글자를 대문자로 씁니다.
-? Tom and Amy are at home.을 의문문으로 바꾸면? >> Are Tom and Amy at home? :: Tom and Amy가 통째로 주어입니다.
 ## 대답하기
 |질문|긍정|부정|
 |Are you ...?|Yes, I am.|No, I'm not.|
 |Is he ...?|Yes, he is.|No, he isn't.|
 |Are they ...?|Yes, they are.|No, they aren't.|
 - 대답의 주어는 **대명사**로 바꿉니다. Is Tom busy? → Yes, **he** is.
-- '너'를 물었으면 '나'로, '너희'를 물었으면 '우리'로 답합니다. Are you twins(쌍둥이)? → Yes, **we** are.
-- this와 that은 it으로, these와 those는 they로 받습니다. Is this your bag? → Yes, **it** is.
-? Are your friends kind? Yes, ___. >> they are :: 친구들 → 그들
-? Are you and Minho brothers? No, ___. >> we aren't :: '너와 민호'를 물었으므로 '우리'로 답합니다.
-## 자주 틀리는 것
-! **am not은 줄이지 않습니다.** amn't(X)라는 말은 쓰지 않습니다. 앞의 I am을 줄여 **I'm not**이라고 합니다.
-! **Yes로 짧게 답할 때는 줄이지 않습니다.** Yes, I'm.(X) → Yes, I **am**.(O) 문장 끝에 오는 엔진은 힘주어 읽기 때문입니다. No, I'm not.은 끝에 not이 있으므로 줄여도 됩니다.
-! **be동사 문장에 do를 부르지 마세요.** **Do** you hungry?(X) → **Are** you hungry?(O) be동사는 혼자서도 물어볼 수 있습니다. do는 다음에 배울 일반동사의 도우미입니다.
-? Are you tired?에 바른 대답은? (Yes, I'm. / Yes, I am.) >> Yes, I am. :: Yes 뒤에서는 줄이지 않습니다.
-? (Do / Are) you sleepy? >> Are :: sleepy는 '졸린'이라는 형용사이므로 be동사 문장입니다.
-## 시험에는 이렇게 나옵니다
-|시험에서 묻는 말|푸는 방법|
-|대화가 **어색한 것**은?|질문의 주어를 대명사로 바꾸고, 대답의 주어와 같은지 보기|
-|**줄여 쓴 것이 틀린 것**은?|amn't, 그리고 Yes 뒤의 줄임말 찾기|
-|**의문문으로 바꿔 쓰시오.**|be동사에 동그라미 → 맨 앞으로 → 대문자와 물음표 확인|
-? 어색한 대화는? (Is Amy tall? - Yes, she is. / Are Amy and Ben tall? - Yes, she is.) >> Are Amy and Ben tall? - Yes, she is. :: 두 사람을 물었으므로 Yes, they are.가 맞습니다.
-? The bags are heavy.를 의문문으로 바꾸면? >> Are the bags heavy? :: 맨 앞으로 간 Are는 대문자로, The는 소문자로 바꿉니다.
-## 끊어 읽기
-/ The bus stop / is not / far / from here. = 버스 정류장은 / ~이 아니다 / 먼 / 여기에서 = 버스 정류장은 여기에서 멀지 않다.
-/ Are / your friends / still / in the gym? = 있니 / 네 친구들은 / 아직도 / 체육관에 = 네 친구들은 아직도 체육관에 있니?
-/ The boy / in the red cap / isn't / my brother. = 그 소년은 / 빨간 모자를 쓴 / ~이 아니다 / 내 남동생 = 빨간 모자를 쓴 그 소년은 내 남동생이 아니다.
-## 한눈에 정리
-|하고 싶은 말|만드는 법|예|
-|아니다, 없다|be동사 뒤에 not|He **is not** busy.|
-|~이니?, 있니?|be동사를 맨 앞으로|**Is** he busy?|
-|응|Yes, 대명사 + be동사 (줄이지 않음)|Yes, he **is**.|
-|아니|No, 대명사 + be동사 + not|No, he **isn't**.|
-~ 아니면 엔진 뒤에 not, 물어보면 엔진을 맨 앞으로.
+- 질문의 you는 대답에서 I(너) 또는 we(너희)로 바뀝니다.
+! am not은 amn't로 줄이지 않습니다. I'm not만 가능합니다.
+! 긍정의 짧은 대답은 줄이지 않습니다. Yes, I'm.(X) → Yes, I am.(O)
+~ 부정은 be + not, 질문은 be를 앞으로.
 =1
 @c 빈칸에 알맞은 말은? I ___ a doctor. I'm a nurse. :: am not | not am | isn't | aren't :: be동사 am 뒤에 not을 씁니다.
 @c 빈칸에 알맞은 말은? He ___ in his office now. He's at home. :: isn't | aren't | not is | am not :: 3인칭 단수이므로 is not = isn't입니다.
@@ -98,9 +55,3 @@ be동사 문장은 바꾸기가 쉽습니다. '아니다'는 **엔진 뒤에 not
 @o 너희 선생님은 친절하시니? :: Is your teacher kind? :: Is + 주어 + 형용사?
 @o 나는 지금 집에 있지 않다. :: I am not at home now. / I am not now at home. :: be동사 + not + 장소
 @o 그들은 같은 반이니? :: Are they in the same class? :: Are + 주어 + 장소?
-=4
-@w 대화의 빈칸에 알맞은 말을 두세 단어로 쓰세요.\nA: Are your sisters in high school?\nB: No, ___. They are in middle school. :: they aren't / they are not / they're not :: 자매들이므로 they로 받습니다. No로 답했으니 not이 필요합니다.
-@w 의문문으로 바꿔 쓰세요.\nThe boy next to the window is your classmate. :: Is the boy next to the window your classmate? :: 창문 옆에 있는 소년이 통째로 주어입니다. is만 맨 앞으로 보냅니다.
-@w 조건에 맞게 영어로 쓰세요. '이 가방들은 비싸지 않다.'\n조건: 줄임말을 하나 넣어 네 단어로 쓰고, these와 expensive를 쓸 것 :: These bags aren't expensive. :: 가방들은 여럿이므로 are not, 네 단어로 쓰려면 aren't로 줄입니다.
-@c 대화가 자연스러운 것끼리 묶은 것은?\nⓐ A: Is your teacher kind? B: Yes, he is.\nⓑ A: Are you and Ben twins? B: Yes, I am.\nⓒ A: Are these your socks? B: No, they aren't.\nⓓ A: Is that a hotel? B: Yes, that's. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓑ는 둘을 물었으므로 Yes, we are.이고, ⓓ는 that을 it으로 받아 Yes, it is.라고 답합니다.
-@c 어법상 틀린 문장은 모두 몇 개인가요?\nⓐ I amn't late.\nⓑ Is your shoes new?\nⓒ She's not at home.\nⓓ Are the book interesting? :: 3개 | 1개 | 2개 | 4개 :: ⓐ는 I'm not late., ⓑ는 신발이 여럿이므로 Are your shoes new?, ⓓ는 책이 한 권이므로 Is the book interesting?이 맞습니다.

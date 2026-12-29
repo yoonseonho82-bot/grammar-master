@@ -1,0 +1,131 @@
+#U 3|be동사: 현재, 부정, 의문
+#G 주어에 맞게 am, are, is를 쓰고, "아니다"와 "~이니?"로 바꾸고, 바르게 대답할 수 있다.
+## 되짚기
+앞 단원에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? 명사를 꾸미는 말의 품사는? >> 형용사 :: a kind girl처럼 명사가 어떤지 알려 줍니다.
+? happy의 뜻은? (행복하다 / 행복한) >> 행복한 :: 형용사는 엔진이 아니므로 동사가 따로 있어야 합니다.
+? in, on, under처럼 명사 앞에 놓는 말의 품사는? >> 전치사 :: 전치사 + 명사가 한 덩어리로 다닙니다.
+? You look (sad / sadly). >> sad :: 너 = 슬픈 상태, 보어 칸이므로 형용사입니다.
+? The room is clean.에서 엔진은? >> is :: clean은 '깨끗한'이라는 형용사입니다.
+## 먼저 보기: 엔진 하나에 모양이 셋
+%be3|be동사의 세 모양. I에는 am, you와 여럿에는 are, he, she, it처럼 나머지 하나에는 is
+영어에서 가장 많이 쓰는 엔진이 **be동사**입니다. 엔진은 하나인데 기관사(주어)가 누구냐에 따라 **am, are, is**로 모양이 바뀝니다. 모양만 다르고 뜻은 같습니다. 원래 모양이 **be**라서 be동사라고 부릅니다.
+## 주어에 따라 달라지는 모양
+|주어|be동사|줄임말|
+|I 나|am|I'm|
+|you 너, 너희|are|you're|
+|he 그, she 그녀, it 그것|is|he's, she's, it's|
+|we 우리, they 그들, 그것들|are|we're, they're|
+이름이나 명사가 주어이면 수를 세어 보세요. **한 명, 하나면 is, 둘 이상이면 are**입니다.
+* I am a student. = 나는 학생이다.
+* You are my friend. = 너는 내 친구이다.
+* My sister is tall. = 내 여동생은 키가 크다. (한 명 → is)
+* The boys are tall. = 그 소년들은 키가 크다. (여럿 → are)
+* Tom and I are friends. = 톰과 나는 친구이다. (둘 → are)
+& **나만 am, 하나는 is, 여럿은 are.** 그리고 you는 혼자여도 are입니다.
+줄임말의 **'** 표시는 글자를 뺐다는 뜻입니다. I am에서 a를 빼고 그 자리에 '를 찍으면 I'm이 됩니다.
+? My father (is / are) a cook. >> is :: 아버지는 한 명입니다.
+? Sora and Minho (is / are) busy. >> are :: 둘이므로 are입니다.
+? You (is / are) late. >> are :: you는 한 명이어도 are입니다.
+## be동사의 두 가지 뜻
+%beplace|왼쪽은 고양이 = 귀여운, The cat is cute, ~이다. 오른쪽은 상자 안에 있는 고양이, The cat is in the box, ~에 있다
+|be동사 뒤에 오는 말|뜻|예|
+|명사, 형용사|~이다, ~하다|a singer 가수, hungry 배고픈|
+|장소를 나타내는 말|(~에) 있다|in the kitchen 부엌에|
+* My brother is a singer. = 우리 형은 가수이다. (형 = 가수)
+* I am hungry. = 나는 배고프다. (나 = 배고픈)
+* My sister is in the kitchen. = 내 여동생은 부엌에 있다. (부엌은 장소)
+* My shoes are under the bed. = 내 신발은 침대 아래에 있다. (침대 아래는 장소)
+& be동사 뒤가 **장소면 '있다'**, 장소가 아니면 '이다'. 장소 앞에는 보통 in, on, at, under 같은 전치사가 붙어 있습니다.
+? Mom is at work.에서 is의 뜻은? (이다 / 있다) >> 있다 :: at work는 '직장에'라는 장소입니다.
+? The box is heavy.에서 is의 뜻은? (~하다 / 있다) >> ~하다 :: 상자 = 무거운 상태, '무겁다'입니다.
+## be동사가 꼭 필요한 이유
+우리말 '예쁘다'는 혼자서 문장을 끝낼 수 있습니다. 그런데 영어의 pretty는 '예쁘다'가 아니라 '**예쁜**'이라는 형용사입니다. 엔진이 아니므로 be동사가 와서 문장을 달리게 해 줍니다. '예쁜 + 이다 = 예쁘다'입니다.
+* The flower is pretty. = 그 꽃은 예쁘다.
+* It is cold today. = 오늘은 춥다.
+? '나는 피곤하다'는? (I tired. / I am tired.) >> I am tired. :: tired는 '피곤한'이라는 형용사입니다.
+## 부정문: be동사 뒤에 not
+be동사 문장은 바꾸기가 쉽습니다. '아니다'는 **엔진 뒤에 not**을 달고, '~이니?'는 **엔진을 맨 앞으로** 보냅니다.
+%beq|She is my sister에서 is 뒤에 not을 붙이면 부정문, is를 맨 앞으로 보내면 의문문
+|긍정|부정|줄임말|
+|I am|I am not|I'm not|
+|you, we, they are|are not|you aren't 또는 you're not|
+|he, she, it is|is not|he isn't 또는 he's not|
+* I am not tired. = 나는 피곤하지 않다.
+* She isn't a nurse. = 그녀는 간호사가 아니다.
+* They aren't at school. = 그들은 학교에 없다. (장소이므로 '없다')
+줄이는 방법은 두 가지입니다. **be동사와 not**을 줄이거나(he **isn't**), **주어와 be동사**를 줄입니다(**he's** not). 한 번에 둘 다 줄일 수는 없습니다.
+? We (are not / not are) busy. >> are not :: not은 엔진 뒤에 답니다.
+? The soup is hot.을 부정문으로 바꾸면? >> The soup is not hot. :: isn't로 줄여도 됩니다.
+## 의문문: be동사를 맨 앞으로
+주어와 be동사의 **자리를 바꾸고** 물음표를 붙입니다. 읽을 때는 끝을 올립니다.
+* She is your sister. = 그녀는 네 여동생이다.
+* Is she your sister? = 그녀는 네 여동생이니?
+* Are the shoes new? = 그 신발은 새것이니?
+주어가 길면 괄호로 묶은 다음, be동사만 앞으로 보냅니다. The man (at the door) is your uncle.에서 is를 맨 앞으로 옮기면 됩니다.
+* Is the man at the door your uncle? = 문 앞에 있는 남자분은 네 삼촌이니?
+& **물어볼 때는 엔진이 앞장섭니다.** 기관사(주어)는 바로 뒤에 섭니다.
+? You are ready.를 의문문으로 바꾸면? >> Are you ready? :: Are가 앞으로 가고, 첫 글자를 대문자로 씁니다.
+? Tom and Amy are at home.을 의문문으로 바꾸면? >> Are Tom and Amy at home? :: Tom and Amy가 통째로 주어입니다.
+## 대답하기
+|질문|긍정|부정|
+|Are you ...?|Yes, I am.|No, I'm not.|
+|Is he ...?|Yes, he is.|No, he isn't.|
+|Are they ...?|Yes, they are.|No, they aren't.|
+- 대답의 주어는 **대명사**로 바꿉니다. Is Tom busy? → Yes, **he** is.
+- '너'를 물었으면 '나'로, '너희'를 물었으면 '우리'로 답합니다. Are you twins(쌍둥이)? → Yes, **we** are.
+- this와 that은 it으로, these와 those는 they로 받습니다. Is this your bag? → Yes, **it** is.
+? Are your friends kind? Yes, ___. >> they are :: 친구들 → 그들
+? Are you and Minho brothers? No, ___. >> we aren't :: '너와 민호'를 물었으므로 '우리'로 답합니다.
+## 자주 틀리는 것
+! **am, is를 '~은, ~는'으로 외우지 마세요.** 그러면 '나는 너를 좋아해'를 I **am like** you.(X)로 쓰게 됩니다. '나는'은 I에서 이미 끝났습니다. 엔진 like가 있으니 be동사는 필요 없습니다. I **like** you.(O)
+! **주어가 길면 괄호로 묶으세요.** The books (on the desk) **are** new. 바로 앞의 desk가 아니라 the books에 맞춥니다.
+! **you're와 your는 소리가 비슷해도 다른 말입니다.** 풀어서 읽어 보세요. You're kind.는 You are kind.(너는 친절하다)로 말이 됩니다. your는 '너의'입니다. **it's**(it is)와 **its**(그것의)도 같습니다.
+! **am not은 줄이지 않습니다.** amn't(X)라는 말은 쓰지 않습니다. 앞의 I am을 줄여 **I'm not**이라고 합니다.
+! **Yes로 짧게 답할 때는 줄이지 않습니다.** Yes, I'm.(X) → Yes, I **am**.(O) 문장 끝에 오는 엔진은 힘주어 읽기 때문입니다. No, I'm not.은 끝에 not이 있으므로 줄여도 됩니다.
+! **be동사 문장에 do를 부르지 마세요.** **Do** you hungry?(X) → **Are** you hungry?(O) be동사는 혼자서도 물어볼 수 있습니다. do는 다음에 배울 일반동사의 도우미입니다.
+? The girl with two cats (is / are) my cousin. >> is :: with two cats를 묶으면 the girl 한 명입니다.
+? (Your / You're) very smart. >> You're :: '너는 ~이다'이므로 You are의 줄임말입니다.
+? Are you tired?에 바른 대답은? (Yes, I'm. / Yes, I am.) >> Yes, I am. :: Yes 뒤에서는 줄이지 않습니다.
+? (Do / Are) you sleepy? >> Are :: sleepy는 '졸린'이라는 형용사이므로 be동사 문장입니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|밑줄 친 be동사의 **의미가 다른 것**은?|바로 뒤를 보기. 장소면 '있다', 아니면 '이다'|
+|빈칸에 들어갈 말이 **나머지와 다른 것**은?|빈칸마다 am, are, is를 직접 써 보기|
+|**어법상 틀린** 문장은?|긴 주어는 괄호로 묶기. 그다음 be동사와 일반동사가 함께 있는지 보기|
+|대화가 **어색한 것**은?|질문의 주어를 대명사로 바꾸고, 대답의 주어와 같은지 보기|
+|**줄여 쓴 것이 틀린 것**은?|amn't, 그리고 Yes 뒤의 줄임말 찾기|
+|**의문문으로 바꿔 쓰시오.**|be동사에 동그라미 → 맨 앞으로 → 대문자와 물음표 확인|
+? is의 뜻이 다른 하나는? (She is sick. / She is at school. / She is a nurse.) >> She is at school. :: 학교는 장소이므로 '있다'입니다. 나머지는 '이다'입니다.
+? 빈칸에 들어갈 말이 다른 하나는? (My dog ___ big. / Your eyes ___ big. / The house ___ big.) >> Your eyes ___ big. :: 눈은 두 개이므로 are, 나머지는 is입니다.
+? 어색한 대화는? (Is Amy tall? - Yes, she is. / Are Amy and Ben tall? - Yes, she is.) >> Are Amy and Ben tall? - Yes, she is. :: 두 사람을 물었으므로 Yes, they are.가 맞습니다.
+? The bags are heavy.를 의문문으로 바꾸면? >> Are the bags heavy? :: 맨 앞으로 간 Are는 대문자로, The는 소문자로 바꿉니다.
+## 끊어 읽기
+/ My best friend / is / from Canada. = 내 가장 친한 친구는 / ~이다 / 캐나다 출신 = 내 가장 친한 친구는 캐나다 출신이다.
+/ The cups / on the table / are / very old. = 그 컵들은 / 탁자 위에 있는 / ~하다 / 매우 오래된 = 탁자 위에 있는 컵들은 매우 오래되었다.
+/ The bus stop / is not / far / from here. = 버스 정류장은 / ~이 아니다 / 먼 / 여기에서 = 버스 정류장은 여기에서 멀지 않다.
+/ Are / your friends / still / in the gym? = 있니 / 네 친구들은 / 아직도 / 체육관에 = 네 친구들은 아직도 체육관에 있니?
+/ The boy / in the red cap / isn't / my brother. = 그 소년은 / 빨간 모자를 쓴 / ~이 아니다 / 내 남동생 = 빨간 모자를 쓴 그 소년은 내 남동생이 아니다.
+## 한눈에 정리
+|주어|be동사|예|
+|I|am|I **am** happy.|
+|he, she, it, 한 명·하나|is|He **is** at home.|
+|you, we, they, 둘 이상|are|They **are** students.|
+위 표로 모양을 고른 다음, 아래 표로 문장을 바꿉니다.
+|하고 싶은 말|만드는 법|예|
+|아니다, 없다|be동사 뒤에 not|He **is not** busy.|
+|~이니?, 있니?|be동사를 맨 앞으로|**Is** he busy?|
+|응|Yes, 대명사 + be동사 (줄이지 않음)|Yes, he **is**.|
+|아니|No, 대명사 + be동사 + not|No, he **isn't**.|
+~ 나만 am, 하나는 is, 여럿은 are. 아니면 뒤에 not, 물으면 맨 앞으로.
+=4
+@w 어법상 틀린 단어를 하나 고쳐 문장 전체를 다시 쓰세요.\nThe pictures in this old book is very beautiful. :: The pictures in this old book are very beautiful. :: in this old book을 괄호로 묶으면 주어의 핵심은 여럿인 The pictures입니다. book에 속지 마세요.
+@w 조건에 맞게 영어로 쓰세요. '우리 부모님은 지금 부엌에 계신다.'\n조건: 일곱 단어로 쓰고, parents와 now를 쓸 것 :: My parents are in the kitchen now. / Now my parents are in the kitchen. :: 부모님은 두 분이므로 are, '~에 있다'는 be동사 + 장소입니다.
+@w 다음 글에서 어법상 틀린 문장을 찾아 바르게 고쳐 쓰세요.\nThis is my friend Yuna. She is very kind. Yuna and I is in the same club. :: Yuna and I are in the same club. :: Yuna와 나, 둘이므로 are입니다. 바로 앞의 I만 보고 am으로 고쳐도 틀립니다.
+@c 밑줄 친 be동사가 '있다'라는 뜻으로 쓰인 것끼리 묶은 것은?\nⓐ My bag [is] on the chair.\nⓑ The movie [is] boring.\nⓒ Jinho [is] at the bus stop.\nⓓ Today [is] my birthday. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓐ의 의자 위, ⓒ의 버스 정류장은 장소입니다. ⓑ는 영화 = 지루한, ⓓ는 오늘 = 내 생일이므로 '이다'입니다.
+@c 빈칸에 are가 들어가는 것끼리 묶은 것은?\nⓐ The man with two bags ___ my uncle.\nⓑ You ___ a good singer.\nⓒ The flowers in the garden ___ red.\nⓓ My favorite subject ___ English. :: ⓑ, ⓒ | ⓐ, ⓒ | ⓐ, ⓓ | ⓑ, ⓓ :: ⓑ의 you는 한 명이어도 are, ⓒ는 꽃이 여럿이므로 are입니다. ⓐ는 남자 한 명, ⓓ는 과목 하나이므로 is입니다.
+@w 대화의 빈칸에 알맞은 말을 두세 단어로 쓰세요.\nA: Are your sisters in high school?\nB: No, ___. They are in middle school. :: they aren't / they are not / they're not :: 자매들이므로 they로 받습니다. No로 답했으니 not이 필요합니다.
+@w 의문문으로 바꿔 쓰세요.\nThe boy next to the window is your classmate. :: Is the boy next to the window your classmate? :: 창문 옆에 있는 소년이 통째로 주어입니다. is만 맨 앞으로 보냅니다.
+@w 조건에 맞게 영어로 쓰세요. '이 가방들은 비싸지 않다.'\n조건: 줄임말을 하나 넣어 네 단어로 쓰고, these와 expensive를 쓸 것 :: These bags aren't expensive. :: 가방들은 여럿이므로 are not, 네 단어로 쓰려면 aren't로 줄입니다.
+@c 대화가 자연스러운 것끼리 묶은 것은?\nⓐ A: Is your teacher kind? B: Yes, he is.\nⓑ A: Are you and Ben twins? B: Yes, I am.\nⓒ A: Are these your socks? B: No, they aren't.\nⓓ A: Is that a hotel? B: Yes, that's. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓑ는 둘을 물었으므로 Yes, we are.이고, ⓓ는 that을 it으로 받아 Yes, it is.라고 답합니다.
+@c 어법상 틀린 문장은 모두 몇 개인가요?\nⓐ I amn't late.\nⓑ Is your shoes new?\nⓒ She's not at home.\nⓓ Are the book interesting? :: 3개 | 1개 | 2개 | 4개 :: ⓐ는 I'm not late., ⓑ는 신발이 여럿이므로 Are your shoes new?, ⓓ는 책이 한 권이므로 Is the book interesting?이 맞습니다.

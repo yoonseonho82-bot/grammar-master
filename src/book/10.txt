@@ -1,0 +1,90 @@
+#U 10|진행형
+#G 'be + -ing'로 지금 하고 있는 일과 그때 하고 있던 일을 말할 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? He didn't (came / come) to the party. >> come :: did 뒤에는 동사원형입니다.
+? (Did / Were) you at home? >> Were :: 뒤에 장소만 있고 일반동사가 없습니다.
+? '나는 날마다 걸어서 학교에 간다'는 현재형? 과거형? >> 현재형 :: 늘 하는 습관입니다.
+? stop의 과거형은? >> stopped :: 짧은 모음 하나와 자음 하나로 끝나 p를 한 번 더 씁니다.
+? You are happy.를 의문문으로 바꾸면? >> Are you happy? :: be동사를 맨 앞으로 보냅니다.
+## 먼저 보기: 지금 카메라로 찍는다면
+%prog|왼쪽은 습관 I run every day, 오른쪽은 지금 달리는 중 I am running now|pan
+%+ s | 📅 | I *run* every day. | 늘 하는 일 → 현재형
+%+ v | 🎥 🏃 | I *am running* now. | 지금 하는 중 → 진행형
+지금 카메라로 찍었을 때 화면에 나오는 움직임이면 진행형입니다. 우리말의 '~하고 있다, ~하는 중이다'입니다.
+## 만드는 법: be + -ing
+-ing가 붙은 말은 더는 엔진이 아닙니다. '**~하고 있는**'이라는 뜻의 형용사 같은 말입니다. 그래서 엔진 **be동사**가 꼭 있어야 합니다. 언제인지도 be동사가 알려 줍니다.
+|때|모양|예|
+|지금 ~하고 있다|am, is, are + -ing|I **am** read**ing**.|
+|그때 ~하고 있었다|was, were + -ing|I **was** read**ing**.|
+* She is drinking water. = 그녀는 물을 마시고 있다.
+* The kids are playing outside. = 아이들이 밖에서 놀고 있다.
+* We were watching TV at eight. = 우리는 여덟 시에 텔레비전을 보고 있었다.
+& **be는 몸통, -ing는 날개.** 둘이 함께 있어야 납니다. 하나라도 빠지면 틀린 문장입니다.
+? He (sleeping / is sleeping) now. >> is sleeping :: 엔진 be동사가 필요합니다.
+? They (are / were) cooking when I came. >> were :: 내가 온 것은 지난 일이므로 '그때 ~하고 있었다'입니다.
+## -ing 붙이는 법
+|동사의 끝|붙이는 법|예|
+|대부분|-ing|playing, studying|
+|소리 없는 -e|e를 빼고 -ing|mak**e** → making, writ**e** → writing|
+|-ie|ie를 y로 바꾸고 -ing|l**ie** → l**y**ing, d**ie** → d**y**ing, t**ie** → t**y**ing|
+|짧은 모음 하나 + 자음 하나|끝 자음을 한 번 더 쓰고 -ing|run**n**ing, swim**m**ing, sit**t**ing|
+study는 y를 바꾸지 않고 그대로 **studying**입니다. -s나 -ed를 붙일 때와 다릅니다.
+? write에 -ing를 붙이면? >> writing :: e를 뺍니다. t를 두 번 쓰지 않습니다.
+? sit에 -ing를 붙이면? >> sitting :: 짧은 모음 하나 + 자음 하나이므로 t를 한 번 더 씁니다.
+## 부정문과 의문문
+엔진이 be동사이므로 **be동사 문장과 똑같이** 바꿉니다. do를 부르지 않습니다.
+* She isn't sleeping. = 그녀는 자고 있지 않다.
+* Are you listening to me? - Yes, I am. = 내 말 듣고 있니? - 응.
+* What were you doing at nine? = 너는 아홉 시에 무엇을 하고 있었니?
+? (Are / Do) you studying? >> Are :: 진행형의 엔진은 be동사입니다.
+? He is eating.을 부정문으로 바꾸면? >> He is not eating. :: isn't로 줄여도 됩니다.
+## 현재형과 진행형 가려 쓰기
+|현재형|현재진행형|
+|늘 하는 일, 습관|지금 하고 있는 일|
+|every day, always, on Sundays|now, right now, Look!, Listen!|
+* I walk to school. = 나는 평소에 걸어서 학교에 다닌다.
+* I am walking to school. = 나는 지금 학교에 걸어가고 있다.
+현재진행형은 **이미 정해 둔 가까운 약속**도 나타냅니다. 이때는 '~할 거야'로 해석합니다.
+* I'm meeting Tom tomorrow. = 나는 내일 톰을 만날 거야.
+? Look! The bird (flies / is flying). >> is flying :: Look!은 지금 벌어지는 일을 가리킵니다.
+? She (goes / is going) to church every Sunday. >> goes :: 일요일마다 하는 습관입니다.
+## 진행형으로 쓰지 않는 동사
+**카메라에 찍히지 않는 동사**는 진행형으로 쓰지 않습니다. 마음과 상태는 움직임이 아니기 때문입니다.
+|무리|동사|
+|마음, 생각|know, like, love, want, need, believe|
+|가지고 있음|have 가지고 있다, belong ~의 것이다|
+* I know the answer. = 나는 답을 알고 있다. (am knowing은 틀림)
+have가 '**먹다, 시간을 보내다**'라는 뜻이면 움직임이므로 쓸 수 있습니다.
+* I am having lunch. = 나는 점심을 먹고 있다.
+& 우리말로 '알고 있다, 가지고 있다'라고 해서 속기 쉽습니다. **카메라에 찍히나?** 하고 물어보세요.
+? I (want / am wanting) some juice. >> want :: 원하는 마음은 카메라에 찍히지 않습니다.
+? We (have / are having) a good time now. >> are having :: 시간을 '보내다'라는 뜻이면 진행형으로 쓸 수 있습니다.
+## 자주 틀리는 것
+! **be동사를 빼먹지 마세요.** I reading a book.(X) → I **am** reading a book.(O)
+! **-ing를 빼먹지 마세요.** She is cook dinner.(X) → She is cook**ing** dinner.(O)
+! **'차가 있다'는 진행형이 아닙니다.** I am having a car.(X) → I **have** a car.(O)
+? 바른 문장은? (My dad is wash the car. / My dad is washing the car.) >> My dad is washing the car. :: be 뒤에는 -ing가 필요합니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|-ing 모양이 **잘못된 것**은?|e 빼기, 자음 하나 더, ie → y 확인하기|
+|밑줄 친 부분을 진행형으로 **바꿀 수 없는 것**은?|카메라에 찍히지 않는 동사 찾기|
+|그림을 보고 **지금 하는 일**을 쓰시오.|주어 수에 맞는 be부터 쓰고 -ing 붙이기|
+? 진행형으로 바꿀 수 없는 것은? (He has a dog. / He has dinner.) >> He has a dog. :: '가지고 있다'는 상태입니다.
+? 잘못된 것은? (die - dying / run - runing) >> run - runing :: running이 맞습니다.
+## 끊어 읽기
+/ The man / in the kitchen / is making / pasta. = 그 남자는 / 부엌에 있는 / 만들고 있다 / 파스타를 = 부엌에 있는 남자는 파스타를 만들고 있다.
+/ My friends / were waiting / for me / at the bus stop. = 내 친구들은 / 기다리고 있었다 / 나를 / 버스 정류장에서 = 내 친구들은 버스 정류장에서 나를 기다리고 있었다.
+/ What / are / those children / looking at? = 무엇을 / ~있니 / 저 아이들은 / 보고 = 저 아이들은 무엇을 보고 있니?
+## 한눈에 정리
+|하고 싶은 말|모양|함께 오는 말|
+|늘 한다|현재형|every day, always|
+|지금 하고 있다|am, is, are + -ing|now, Look!|
+|그때 하고 있었다|was, were + -ing|then, at nine last night|
+~ 진행형 = be + -ing. 카메라에 찍히는 움직임만.
+=4
+@w 주어진 말을 넣어 진행형 문장으로 바꿔 쓰세요.\nJina writes a letter. (now) :: Jina is writing a letter now. :: 지금 하는 일이므로 is + -ing, write는 e를 빼고 writing입니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nWhat did you doing at ten last night? :: What were you doing at ten last night? :: doing이 있으므로 엔진은 be동사, 지난밤이므로 were입니다.
+@w 조건에 맞게 영어로 쓰세요. '그 소녀들은 지금 수영하고 있지 않다.'\n조건: 줄임말을 쓰고, 여섯 단어 이내로 쓸 것 :: The girls aren't swimming now. / The girls aren't swimming right now. / The girls are not swimming now. :: 소녀들은 여럿이므로 aren't, swim은 m을 한 번 더 써서 swimming입니다.
+@c 밑줄 친 현재진행형이 가까운 미래를 나타내는 것은? :: We [are leaving] for Busan tomorrow morning. | Be quiet. The baby [is sleeping]. | Look! It [is snowing]. | I [am looking] for my glasses now. :: tomorrow morning은 앞으로의 일입니다. 정해 둔 계획을 진행형으로 말했습니다.
+@c 어법상 바른 것끼리 묶은 것은?\nⓐ I'm knowing his name.\nⓑ She is tying her shoes.\nⓒ They were having dinner at seven.\nⓓ He is having two brothers. :: ⓑ, ⓒ | ⓐ, ⓑ | ⓐ, ⓓ | ⓒ, ⓓ :: ⓐ의 know와 ⓓ의 '형제가 있다'는 상태이므로 진행형으로 쓰지 않습니다. ⓒ의 have는 '먹다'입니다.

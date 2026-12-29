@@ -1,0 +1,117 @@
+#U 12|조동사: can, may, must, should
+#G 할 수 있다, 해도 된다, 해야 한다, 하는 게 좋다, ~임에 틀림없다를 골라 말할 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? She will (comes / come) soon. >> come :: will 뒤에는 동사원형입니다.
+? will not을 줄이면? >> won't :: 모양이 많이 바뀝니다.
+? We (is / are) going to leave. >> are :: be동사는 주어에 맞춥니다.
+? It will (cold / be cold) tomorrow. >> be cold :: cold는 형용사이므로 be가 필요합니다.
+? I'm going to the bank.의 뜻은? (은행에 가는 중 / 은행을 할 예정) >> 은행에 가는 중 :: to 뒤에 장소가 왔습니다.
+## 먼저 보기: 엔진에 붙이는 양념
+%modal|I swim에 can, may, must, should를 붙이면 뜻이 달라진다|rows
+%+ 수영할 수 있다 | I:s can:c swim.:v
+%+ 수영할지도 모른다 | I:s may:c swim.:v
+%+ 수영해야 한다 | I:s must:c swim.:v
+%+ 수영하는 게 좋다 | I:s should:c swim.:v
+동사 앞에서 '할 수 있다, 해야 한다' 같은 **뜻을 더해 주는 도우미**를 **조동사**라고 합니다. 앞에서 배운 will도 조동사입니다.
+## 조동사의 규칙은 모두 같습니다
+|규칙|바른 예|틀린 예|
+|누가 와도 모양이 그대로|He **can** swim.|He cans swim.|
+|뒤에는 동사원형|She can **swim**.|She can swims.|
+|not은 바로 뒤에|I can**not** go. (= can't)|I don't can go.|
+|물을 때는 맨 앞으로|**Can** you go?|Do you can go?|
+|나란히 두 개는 안 됨|will **be able to**|will can|
+? My brother (can plays / can play) the violin. >> can play :: 조동사 뒤에는 동사원형입니다.
+? You will (can / be able to) see it. >> be able to :: will과 can을 나란히 쓸 수 없습니다.
+## can: 할 수 있다, 해도 된다
+|뜻|예|바꿔 쓰면|
+|~할 수 있다 (능력)|I can speak Chinese.|am able to speak|
+|~해도 된다 (허락)|You can use my pen.|may use|
+|~해 줄래? (부탁)|Can you open the door?|**Could** you ~? 더 공손함|
+|~일 리 없다 (**can't**)|It can't be true.||
+* I can ride a bike. = 나는 자전거를 탈 수 있다.
+* He could read at the age of four. = 그는 네 살 때 글을 읽을 수 있었다. (could는 can의 과거)
+* You will be able to pass the test. = 너는 시험에 합격할 수 있을 것이다.
+? Can I sit here?의 뜻은? (앉을 수 있니 / 앉아도 되니) >> 앉아도 되니 :: 허락을 구하는 말입니다.
+? She is able to drive.를 can으로 바꾸면? >> She can drive. :: is able to = can입니다.
+## may: 해도 된다, 할지도 모른다
+|뜻|예|
+|~해도 된다 (허락)|May I sit here? / You may go now.|
+|~할지도 모른다 (추측)|She may be sick. / It may rain.|
+* You may not enter the room. = 방에 들어가면 안 된다. (허락하지 않음)
+* He may not come today. = 그는 오늘 안 올지도 모른다. (추측)
+? It may snow tonight.의 뜻은? (눈이 와도 된다 / 눈이 올지도 모른다) >> 눈이 올지도 모른다 :: 날씨는 허락할 수 없으니 추측입니다.
+## must, have to, should: 해야 한다
+|표현|뜻|세기|
+|must|~해야 한다|가장 셈|
+|have to, has to|~해야 한다|사정이 그래서 해야 함|
+|had better|~하는 게 좋을 거야|센 충고, 안 하면 곤란함|
+|should|~하는 것이 좋다|부드러운 충고|
+* You must wear a seat belt. = 안전벨트를 매야 한다.
+* She has to finish this today. = 그녀는 오늘 이것을 끝내야 한다.
+* You should see a doctor. = 병원에 가 보는 게 좋겠어.
+* You'd better take an umbrella. = 우산을 가져가는 게 좋을 거야.
+must에는 과거 모양이 없습니다. 그래서 과거와 미래에는 have to를 빌려 씁니다.
+* I had to wait for an hour. = 나는 한 시간을 기다려야 했다.
+* You will have to choose one. = 너는 하나를 골라야 할 것이다.
+have to는 일반동사처럼 **do**를 불러 바꿉니다. **Do** I have to go? He **doesn't** have to go.
+? He (have to / has to) get up early. >> has to :: he이므로 has입니다.
+? 어제 일을 해야 했다면? I (must / had to) work yesterday. >> had to :: must의 과거는 had to를 빌려 씁니다.
+## 부정하면 뜻이 갈라집니다
+긍정일 때는 비슷하던 must와 have to가 **부정에서는 완전히 달라집니다.** 시험에 가장 자주 나옵니다.
+%mustnot|must not은 하면 안 된다, don't have to는 안 해도 된다|pan
+%+ v | 🚫 | You *must not* run. | 하면 안 된다 (금지)
+%+ o | 😌 | You *don't have to* run. | 안 해도 된다 (자유)
+|표현|뜻|
+|must not|~하면 **안 된다**|
+|don't have to = don't need to = need not|~할 **필요가 없다**|
+|should not|~하지 않는 게 좋다|
+|had better **not**|~하지 않는 게 좋을 거야|
+* You must not run here. = 여기서 뛰면 안 된다.
+* You don't have to run. We have time. = 뛰지 않아도 돼. 시간이 있어.
+* You need not worry. = 너는 걱정할 필요가 없다.
+* You shouldn't skip breakfast. = 아침을 거르지 않는 게 좋다.
+& **must not은 빨간불**(절대 안 됨), **don't have to는 자유 시간**(해도 되고 안 해도 됨).
+? 내일은 쉬는 날이야. You (must not / don't have to) go to school. >> don't have to :: 가면 안 되는 것이 아니라 갈 필요가 없습니다.
+? You (must not / don't have to) touch the hot pan. >> must not :: 위험하니 금지입니다.
+## 얼마나 확실할까
+%sure|틀림없이 must be, 아마 may be, 그럴 리 없다 can't be|pan
+%+ s | 😎 | He *must be* tired. | ~임에 틀림없다
+%+ c | 🤔 | He *may be* tired. | ~일지도 모른다
+%+ v | 🙅 | He *can't be* tired. | ~일 리 없다
+* He must be tired. He worked all night. = 그는 피곤한 것이 틀림없다. 밤새 일했다.
+* That can't be Tom. He is in Japan. = 저 사람이 톰일 리 없다. 그는 일본에 있다.
+'~임에 틀림없다'의 반대는 must not이 아니라 **can't be**입니다.
+? She has five dogs. She (must / can't) love animals. >> must :: 개가 다섯 마리이니 틀림없이 좋아합니다.
+## 자주 틀리는 것
+! **had better는 과거가 아닙니다.** 뒤에 동사원형이 오고, not은 better 뒤에 옵니다. You had better **not go**.(O) You had not better go.(X)
+! **may be와 maybe는 다릅니다.** may be는 두 단어로 '~일지도 모른다', maybe는 한 단어로 '아마도'입니다. **Maybe** she is sick. = She **may be** sick.
+! **can과 be able to를 함께 쓰지 마세요.** I can able to swim.(X) → I **am able to** swim.(O)
+! **조동사 뒤 형용사 앞에는 be.** You must quiet.(X) → You must **be** quiet.(O)
+? You had better (go not / not go) out. >> not go :: better 뒤에 not + 동사원형입니다.
+? (May be / Maybe) he is right. >> Maybe :: 뒤에 주어와 동사가 따로 있으므로 한 단어 '아마도'입니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|밑줄 친 must의 **의미가 다른 것**은?|'해야 한다'로 해석하기. 안 되면 '틀림없다'|
+|두 문장의 **뜻이 같지 않은 것**은?|must not과 don't have to를 같다고 한 것 찾기|
+|표지판을 보고 문장을 쓰시오.|금지 표시면 must not + 동사원형|
+? must의 뜻이 다른 하나는? (You must study. / She must be hungry. / We must go now.) >> She must be hungry. :: '배고픈 것이 틀림없다'입니다. 나머지는 '해야 한다'입니다.
+? must not과 뜻이 가까운 것은? (may not / don't have to) >> may not :: '~해도 된다'가 아니라는 말이므로 '하면 안 된다'입니다.
+## 끊어 읽기
+/ You / don't have to finish / all the work / today. = 너는 / 끝낼 필요가 없다 / 모든 일을 / 오늘 = 너는 오늘 그 일을 모두 끝낼 필요가 없다.
+/ Students / must not use / their phones / during the test. = 학생들은 / 쓰면 안 된다 / 전화기를 / 시험 동안에 = 학생들은 시험 동안 전화기를 쓰면 안 된다.
+/ The boy / next to Mina / may be / her cousin. = 그 소년은 / 미나 옆에 있는 / ~일지도 모른다 / 그녀의 사촌 = 미나 옆에 있는 소년은 미나의 사촌일지도 모른다.
+## 한눈에 정리
+|조동사|뜻|부정하면|
+|can|할 수 있다, 해도 된다|can't 할 수 없다, ~일 리 없다|
+|may|해도 된다, 할지도 모른다|may not 하면 안 된다, 안 할지도 모른다|
+|must|해야 한다, 틀림없다|must not **하면 안 된다**|
+|have to|해야 한다|don't have to **안 해도 된다**|
+|should|하는 게 좋다|shouldn't 안 하는 게 좋다|
+~ 조동사 + 동사원형. must not은 금지, don't have to는 자유.
+=4
+@w 두 문장이 같은 뜻이 되도록 don't have to를 써서 바꿔 쓰세요.\nYou need not bring your lunch. :: You don't have to bring your lunch. / You do not have to bring your lunch. :: need not = don't have to, '~할 필요가 없다'입니다.
+@w 주어진 말을 넣어 문장 전체를 다시 쓰세요.\nI must clean my room. (yesterday) :: I had to clean my room yesterday. / Yesterday I had to clean my room. :: must에는 과거 모양이 없으므로 had to를 씁니다.
+@w 조건에 맞게 영어로 쓰세요. '너는 밤에 커피를 마시지 않는 게 좋겠어.'\n조건: should를 쓰고 줄임말을 쓸 것 :: You shouldn't drink coffee at night. :: should not을 shouldn't로 줄이고 동사원형을 씁니다.
+@c 밑줄 친 조동사의 뜻이 같은 것끼리 묶은 것은?\nⓐ You [must] follow the rules.\nⓑ Her bag is here. She [must] be in the building.\nⓒ This [must] be a mistake.\nⓓ We [must] protect the earth. :: ⓑ, ⓒ | ⓐ, ⓑ | ⓐ, ⓒ | ⓒ, ⓓ :: ⓑ와 ⓒ는 '~임에 틀림없다', ⓐ와 ⓓ는 '~해야 한다'입니다.
+@c 대화의 빈칸에 알맞은 것은?\nA: Do I have to wear a tie to the party?\nB: No, you ___. You can wear anything you like. :: don't have to | must not | can't | had better not :: '무엇이든 입어도 된다'고 했으므로 '맬 필요가 없다'입니다. must not은 '매면 안 된다'는 금지입니다.

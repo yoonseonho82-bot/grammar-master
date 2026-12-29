@@ -1,0 +1,94 @@
+#U 1|문장의 뼈대: 주어와 동사
+#G 영어 문장에서 동사와 주어를 찾고, 어디까지가 뼈대이고 무엇이 덧붙인 말인지 가려낼 수 있다.
+## 먼저 보기: 문장은 기차입니다
+%train|문장 기차. 맨 앞은 기관사 칸(주어) My brother, 그다음은 엔진 칸(동사) plays, 짐칸(목적어) the guitar, 마지막은 떼어 낼 수 있는 칸(수식어) every day
+영어 문장은 칸마다 할 일이 정해진 기차와 같습니다.
+- **기관사 칸**: 누가 움직이는지 알려 줍니다. 이름은 **주어**입니다.
+- **엔진 칸**: 기차를 달리게 합니다. 이름은 **동사**입니다. 엔진이 없으면 기차가 서 있듯이, 동사가 없으면 문장이 되지 않습니다.
+- **뒤에 붙는 칸**: 짐을 싣는 칸도 있고, 떼어 내도 되는 칸도 있습니다.
+## 영어는 자리가 뜻을 정합니다
+우리말은 '나는 사과를 먹는다'를 '사과를 나는 먹는다'로 바꿔도 뜻이 같습니다. '**는, 를**' 같은 꼬리표가 붙어 있기 때문입니다. 영어에는 이런 꼬리표가 없습니다. 칸의 **자리**가 뜻을 정합니다.
+* Tom likes Amy. = 톰은 에이미를 좋아한다.
+* Amy likes Tom. = 에이미는 톰을 좋아한다.
+단어 세 개가 똑같은데, 자리가 바뀌니 좋아하는 사람이 바뀌었습니다.
+또 우리말은 '먹는다'가 맨 끝에 오지만, 영어는 '**누가**' 바로 다음에 '**한다**'가 옵니다.
+|누가|한다|무엇을|
+|I 나는|eat 먹는다|apples. 사과를|
+|Mina 미나는|likes 좋아한다|dogs. 개를|
+* I eat apples. = 나는 사과를 먹는다.
+& 영어로 말하기 전에 '**누가 한다!**'부터 외치세요. '나는 먹는다! 무엇을? 사과를.' 이 순서가 영어 순서입니다.
+? '나는 음악을 좋아한다'는? (I like music. / I music like.) >> I like music. :: '누가 + 한다'가 먼저 옵니다.
+## 엔진부터 찾고, 기관사를 찾으세요
+'**~한다, ~이다**'에 해당하는 말이 **동사**, '**누가, 무엇이**'에 해당하는 말이 **주어**입니다. 찾을 때는 동사가 먼저입니다. 동사를 찾은 다음 그 앞에 대고 '**누가?**' 하고 물으면 주어가 나옵니다.
+* Birds **sing**. = 새들이 노래한다. (노래한다. 누가? 새들이)
+* My sister **plays** the piano. = 내 여동생은 피아노를 친다. (친다. 누가? 내 여동생이)
+주어는 한 단어가 아닐 때가 많습니다. 꾸미는 말까지 모두 기관사 칸에 함께 탑니다.
+* The boy in the park **is** Tom. = 공원에 있는 그 소년은 톰이다. (주어는 The boy in the park)
+& **엔진은 하나!** 문장 하나에 동사는 하나입니다. 이 한마디가 수능 어법 문제까지 통합니다. (동사를 더 쓰려면 and 같은 이음말이 있어야 합니다.)
+? The little dog runs fast.에서 동사는? >> runs :: '달린다'라는 움직임입니다.
+? 같은 문장에서 주어는? >> The little dog :: 누가 달리나요? 그 작은 개입니다.
+## 짐을 싣는 칸, 목적어와 보어
+동사 뒤에는 뜻을 채워 주는 말이 자주 옵니다. '**무엇을, 누구를**'에 해당하면 **목적어**, 주어가 **무엇인지, 어떤지** 설명하면 **보어**입니다. 보어는 '보충하는 말'이라는 뜻입니다.
+* Mina likes **dogs**. = 미나는 개를 좋아한다. (무엇을? 개를. 목적어)
+* My dog is **cute**. = 우리 개는 귀엽다. (개가 어떤데? 귀여운. 보어)
+둘이 헷갈리면 주어와 견주어 보세요.
+%equal|왼쪽은 She is a doctor. 그녀와 의사가 같은 사람이라 등호가 되고 보어. 오른쪽은 She knows a doctor. 그녀와 의사가 다른 사람이라 등호가 안 되고 목적어
+* She is **a doctor**. = 그녀는 의사이다. (그녀 = 의사, 보어)
+* She knows **a doctor**. = 그녀는 의사를 한 명 안다. (그녀 ≠ 의사, 목적어)
+& 주어와 그 말 사이에 **등호(=)**를 넣어 보세요. 말이 되면 보어, 안 되면 목적어입니다.
+? He is my uncle.에서 my uncle은? (목적어 / 보어) >> 보어 :: 그 = 내 삼촌이 됩니다.
+? He helps my uncle.에서 my uncle은? (목적어 / 보어) >> 목적어 :: 그와 삼촌은 다른 사람입니다.
+## 떼어 내도 되는 칸, 수식어
+**언제, 어디서, 어떻게**를 덧붙이는 말이 **수식어**입니다. 맨 뒤 칸을 떼어 내도 기차가 달리듯이, 수식어를 빼도 문장이 됩니다.
+* I eat apples **every day**. = 나는 매일 사과를 먹는다. (언제)
+* Mina sings **in her room**. = 미나는 자기 방에서 노래한다. (어디서)
+주어, 동사, 목적어, 보어, 수식어를 모두 합쳐 **문장 성분**이라고 합니다. 칸의 이름이라고 생각하면 됩니다.
+? We play soccer after lunch.에서 떼어 내도 되는 말은? >> after lunch :: '점심을 먹고 나서'라는 시간을 덧붙인 말입니다.
+## 긴 문장에서 동사 찾기
+문장이 길어지면 주어와 동사가 멀리 떨어집니다. 시험은 바로 이 틈을 노립니다. **괄호**를 쓰면 쉽습니다.
+|차례|할 일|예|
+|1|in, on, at, with, of 같은 짧은 말부터 그 뒤의 이름까지 괄호로 묶기|The girl (with long hair) knows my name.|
+|2|남은 말에서 '~한다, ~이다' 찾기|The girl **knows** my name.|
+|3|'누가?' 하고 묻기|누가 알지? **The girl** with long hair|
+* The girl with long hair **knows** my name. = 머리가 긴 그 소녀는 내 이름을 안다. (동사 knows)
+* The books on the desk **are** mine. = 책상 위에 있는 그 책들은 내 것이다. (동사 are)
+? The man at the door has a big bag.에서 괄호로 묶을 말은? >> at the door :: at부터 이름 the door까지입니다.
+? 같은 문장에서 동사는? >> has :: 괄호를 빼면 The man has a big bag.이 남습니다.
+## 문장을 쓰는 규칙
+- 문장의 **첫 글자**는 대문자로 씁니다.
+- 끝에는 마침표(**.**)를 찍습니다. 묻는 문장에는 물음표(**?**)를 씁니다.
+- **I**(나)와 사람, 나라, 요일, 달(월)의 이름은 문장 중간에서도 대문자로 시작합니다. Tom, Korea, Sunday, May
+? 바르게 쓴 것은? (My name is tom. / My name is Tom.) >> My name is Tom. :: 사람 이름은 대문자로 시작합니다.
+## 자주 틀리는 것
+%twoengine|I am love pizza. am과 love, 엔진이 두 개라 틀린 문장
+! **엔진을 두 개 달지 마세요.** '나는 피자를 좋아해'를 I **am like** pizza.(X)로 쓰는 실수가 아주 많습니다. am과 '좋아한다'는 뜻의 동사 like를 함께 달 수 없습니다. 영어를 쓰는 사람에게는 '나는 피자 같아'라는 엉뚱한 말로 들립니다. I **like** pizza.(O)
+! **엔진을 빼먹지 마세요.** '배고파'는 Hungry.(X)가 아니라 I **am** hungry.(O)입니다. 우리말에 없어도 주어와 동사를 넣어야 합니다.
+%noengine|the cute dog in the park. 엔진 칸이 비어 있어 문장이 아님
+! **길다고 모두 문장은 아닙니다.** the cute dog in the park는 '공원에 있는 귀여운 개'에서 끝났습니다. The cute dog in the park **is** mine.이어야 문장입니다.
+? 문장인 것은? (The girl with a red bag. / The girl has a red bag.) >> The girl has a red bag. :: 동사 has가 있습니다.
+? '그들은 매일 축구를 한다'는? (They are play soccer every day. / They play soccer every day.) >> They play soccer every day. :: are와 play는 둘 다 동사라 함께 쓸 수 없습니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|밑줄 친 부분의 쓰임이 **나머지와 다른 것**은?|넷 다 등호(=)를 넣어 보기. 하나만 되거나 하나만 안 됩니다.|
+|**어법상 틀린** 문장은?|동사를 세기. 0개이거나, 이음말 없이 2개면 틀린 문장입니다.|
+|우리말과 같은 뜻이 되도록 **배열**하시오.|'누가 한다'를 먼저 놓고, 언제·어디서는 뒤로 보내기.|
+? '내 친구는 도서관에서 책을 읽는다'를 바르게 배열하면? (books / my friend / in the library / reads) >> My friend reads books in the library. :: 누가 한다(My friend reads) → 무엇을(books) → 어디서(in the library) 순서입니다.
+## 끊어 읽기
+영어를 거꾸로 돌아와 해석하면 느립니다. 칸마다 끊어서 앞에서부터 차례로 읽으세요.
+/ My brother / plays / the guitar / every day. = 내 형은 / 친다 / 기타를 / 매일 = 내 형은 매일 기타를 친다.
+/ The boy / in the park / is / my friend. = 그 소년은 / 공원에 있는 / ~이다 / 내 친구 = 공원에 있는 그 소년은 내 친구이다.
+/ The girl / with long hair / knows / my name. = 그 소녀는 / 머리가 긴 / 안다 / 내 이름을 = 머리가 긴 그 소녀는 내 이름을 안다.
+## 한눈에 정리
+|문장 성분|기차에서는|뜻|찾는 법|
+|동사|엔진 칸|~한다, ~이다|가장 먼저 찾기. 하나뿐|
+|주어|기관사 칸|누가, 무엇이|동사에 대고 '누가?'|
+|목적어|짐칸|무엇을, 누구를|주어 ≠ 그 말|
+|보어|짐칸|무엇이다, 어떠하다|주어 = 그 말|
+|수식어|떼어 내는 칸|언제, 어디서, 어떻게|빼도 문장이 됨|
+~ 엔진(동사)은 하나! 동사를 먼저 찾고 '누가?' 하고 묻는다.
+=4
+@w 조건에 맞게 영어로 쓰세요. '내 남동생은 방과 후에 기타를 친다.'\n조건: My brother로 시작하고, plays와 after school을 쓸 것 :: My brother plays the guitar after school. / My brother plays guitar after school. :: 누가(My brother) + 한다(plays) + 무엇을(the guitar) + 언제(after school) 순서입니다.
+@w 다음은 동사가 없어 문장이 아닙니다. 한 단어를 넣어 '큰 가방을 든 그 소년은 내 친구이다'라는 문장으로 쓰세요.\nThe boy with a big bag my friend. :: The boy with a big bag is my friend. :: with a big bag을 괄호로 묶으면 The boy와 my friend만 남습니다. 둘을 잇는 동사 is가 필요합니다.
+@w 두 문장에서 a teacher의 문장 성분을 차례대로 쓰세요. (예: 주어, 동사)\n(1) My aunt is a teacher. (2) My aunt needs a teacher. :: 보어, 목적어 / (1) 보어 (2) 목적어 :: (1) 이모 = 선생님이므로 보어입니다. (2) 이모 ≠ 선생님이므로 목적어입니다.
+@c 다음 문장의 동사는?\nThe small white dog in front of the big house near the park looks hungry. :: looks | front | house | near :: in front of the big house와 near the park를 괄호로 묶으면 The small white dog looks hungry.가 남습니다.
+@c 문장인 것끼리 바르게 묶은 것은?\nⓐ The tall man at the door.\nⓑ My dog sleeps under the bed.\nⓒ Is very cold today.\nⓓ The flowers in the garden are beautiful. :: ⓑ, ⓓ | ⓐ, ⓑ | ⓑ, ⓒ | ⓒ, ⓓ :: ⓐ에는 동사가 없고, ⓒ에는 주어가 없습니다(It is very cold today.). ⓑ는 sleeps, ⓓ는 are가 동사입니다.

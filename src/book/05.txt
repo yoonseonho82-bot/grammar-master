@@ -1,0 +1,96 @@
+#U 5|일반동사 부정과 의문: be와 do 가려 쓰기
+#G do와 does로 일반동사 문장을 부정하고 질문하며, be동사 문장과 가려 쓸 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? My sister (sing / sings) well. >> sings :: my sister는 she로 바꿀 수 있으므로 s를 붙입니다.
+? study를 he에 맞추면? >> studies :: y 앞이 자음 d이므로 y를 i로 바꾸고 -es입니다.
+? have를 she에 맞추면? >> has :: 혼자만 모양이 다릅니다.
+? She is busy.를 의문문으로 바꾸면? >> Is she busy? :: be동사는 맨 앞으로 나갑니다.
+? The boys in the gym (play / plays) basketball. >> play :: in the gym을 묶으면 주어는 The boys, 여럿입니다.
+## 먼저 보기: 일반동사는 도우미를 부릅니다
+%dohelp|They like milk. 부정문은 like 앞에 do not, 의문문은 맨 앞에 Do|rows
+%+ 그들은 우유를 좋아한다. | They:s like:v milk.:o
+%+ 안 좋아한다 | They:s do_not:c like:v milk.:o
+%+ 좋아하니? | Do:c they:s like:v milk?:o
+be동사는 힘이 세서 혼자 not을 달고, 혼자 맨 앞으로 나갔습니다. **일반동사는 그렇게 못 합니다.** 그래서 도우미 **do**를 부릅니다. 이때 do는 '하다'라는 뜻이 아니라, 아무 뜻 없이 돕기만 하는 말입니다.
+## 부정문: don't와 doesn't
+|주어|부정문|줄임말|
+|I, you, we, they, 여럿|do not + 동사원형|don't|
+|he, she, it, 한 명·하나|does not + 동사원형|doesn't|
+**동사원형**은 -s나 -es를 붙이지 않은 원래 모양입니다.
+* I don't like carrots. = 나는 당근을 좋아하지 않는다.
+* She doesn't eat meat. = 그녀는 고기를 먹지 않는다.
+* My parents don't drink coffee. = 우리 부모님은 커피를 마시지 않으신다.
+? We (don't / doesn't) know him. >> don't :: we는 여럿입니다.
+? The store (don't / doesn't) open on Sundays. >> doesn't :: 가게 하나이므로 it과 같습니다.
+## does가 s를 가져갑니다
+s 스티커는 한 장뿐입니다. does가 이미 -es를 붙이고 있으니 뒤의 동사는 스티커를 떼고 **원래 모양**으로 돌아갑니다.
+* He plays tennis. = 그는 테니스를 친다.
+* He doesn't play tennis. = 그는 테니스를 치지 않는다. (plays → play)
+* Tom has a bike. = 톰은 자전거가 있다.
+* Tom doesn't have a bike. = 톰은 자전거가 없다. (has → have)
+& **does가 나오면 뒤의 동사는 옷을 벗습니다.** s도, es도, has도 모두 원형으로 돌아갑니다.
+? She doesn't (go / goes) to bed early. >> go :: does가 s를 가져갔습니다.
+? My dog (has) long ears.를 부정문으로 바꾸면? >> My dog doesn't have long ears. :: has는 have로 돌아갑니다.
+## 의문문: Do와 Does를 맨 앞에
+|주어|의문문|
+|I, you, we, they, 여럿|**Do** + 주어 + 동사원형 ~?|
+|he, she, it, 한 명·하나|**Does** + 주어 + 동사원형 ~?|
+* Do you need help? = 너는 도움이 필요하니?
+* Does he play tennis? = 그는 테니스를 치니?
+* Does your school have a pool? = 너희 학교에는 수영장이 있니?
+? You speak Chinese.를 의문문으로 바꾸면? >> Do you speak Chinese? :: Do를 맨 앞에 놓습니다.
+? Sora walks to school.을 의문문으로 바꾸면? >> Does Sora walk to school? :: Does가 s를 가져가므로 walk입니다.
+## 대답하기
+**do로 물으면 do로, does로 물으면 does로** 답합니다. 질문의 첫 단어를 그대로 쓰면 됩니다.
+|질문|긍정|부정|
+|Do you ...?|Yes, I do.|No, I don't.|
+|Does she ...?|Yes, she does.|No, she doesn't.|
+* Do you like math? - Yes, I do. = 너는 수학을 좋아하니? - 응, 좋아해.
+* Does Sora have a pet? - No, she doesn't. = 소라는 반려동물이 있니? - 아니, 없어.
+? Do your friends live here? No, ___. >> they don't :: 친구들 → 그들, do로 물었으니 don't로 답합니다.
+## be와 do, 무엇을 쓸까
+한 문장에 엔진은 하나입니다. 문장에 **일반동사가 있으면 do**, 일반동사가 없으면 **be**를 씁니다.
+|우리말|엔진 찾기|질문|
+|너는 배고프니?|hungry는 형용사, 엔진 없음 → be|**Are** you hungry?|
+|너는 점심을 먹니?|eat이 엔진 → do|**Do** you eat lunch?|
+|그는 의사니?|a doctor는 명사, 엔진 없음 → be|**Is** he a doctor?|
+|그는 여기서 일하니?|work가 엔진 → does|**Does** he work here?|
+? (Are / Do) you tired? >> Are :: tired는 '피곤한'이라는 형용사입니다.
+? (Is / Does) your brother like comics? >> Does :: like라는 일반동사가 있습니다.
+## do의 세 얼굴
+|하는 일|예|뜻|
+|도우미|**Do** you know him?|뜻 없이 돕기만 함|
+|일반동사|I **do** my homework.|하다|
+|둘이 함께|I **don't do** my homework at night.|앞은 도우미, 뒤는 '하다'|
+* She does the dishes after dinner. = 그녀는 저녁 식사 후에 설거지를 한다. (일반동사)
+? He doesn't do his homework.에서 '하다'라는 뜻의 단어는? (doesn't / do) >> do :: doesn't는 도우미입니다.
+## 자주 틀리는 것
+! **He doesn't has(X) → He doesn't have(O).** 내신에 가장 자주 나오는 함정입니다. doesn't나 Does를 보면 뒤의 동사부터 확인하세요.
+! **be와 do를 섞지 마세요.** Are you like it?(X) → Do you like it?(O), I'm not like it.(X) → I don't like it.(O)
+! **'하다'를 부정할 때 do를 하나만 쓰지 마세요.** I don't my homework.(X) → I don't **do** my homework.(O)
+? 바른 문장은? (She doesn't likes fish. / She doesn't like fish.) >> She doesn't like fish. :: does가 s를 가져갔습니다.
+? They (aren't / don't) go to the same school. >> don't :: go라는 일반동사가 있습니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|빈칸에 들어갈 말이 **나머지와 다른 것**은?|엔진을 찾아 be인지 do인지 정하고, 주어의 수를 보기|
+|밑줄 친 do의 **쓰임이 다른 것**은?|'하다'로 해석되면 일반동사, 뜻이 없으면 도우미|
+|**부정문, 의문문으로** 바꿔 쓰시오.|does를 넣었으면 뒤의 동사에서 s 떼기|
+? 빈칸에 들어갈 말이 다른 하나는? (___ you like it? / ___ you ready? / ___ you live here?) >> ___ you ready? :: ready는 형용사이므로 Are, 나머지는 Do입니다.
+? Jinho studies at night.를 의문문으로 바꾸면? >> Does Jinho study at night? :: studies의 원래 모양은 study입니다.
+## 끊어 읽기
+/ My little brother / doesn't eat / vegetables. = 내 남동생은 / 먹지 않는다 / 채소를 = 내 남동생은 채소를 먹지 않는다.
+/ Do / the students / in your class / wear / uniforms? = ~하니 / 학생들은 / 너희 반 / 입다 / 교복을 = 너희 반 학생들은 교복을 입니?
+/ The shop / on the corner / doesn't sell / milk. = 그 가게는 / 모퉁이에 있는 / 팔지 않는다 / 우유를 = 모퉁이에 있는 가게는 우유를 팔지 않는다.
+## 한눈에 정리
+|문장|be동사가 엔진|일반동사가 엔진|
+|부정문|be + not|don't / doesn't + 동사원형|
+|의문문|Be동사 + 주어 ~?|Do / Does + 주어 + 동사원형 ~?|
+|대답|Yes, he **is**.|Yes, he **does**.|
+~ 일반동사는 도우미 do를 부르고, does 뒤의 동사는 원형.
+=4
+@w 의문문으로 바꿔 쓰세요.\nYour uncle teaches science at a high school. :: Does your uncle teach science at a high school? :: 한 명이므로 Does, does가 -es를 가져가므로 teach입니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nMy sister doesn't has breakfast on weekends. :: My sister doesn't have breakfast on weekends. / My sister does not have breakfast on weekends. :: doesn't 뒤에는 동사원형 have를 씁니다.
+@w 조건에 맞게 영어로 쓰세요. '그는 토요일마다 숙제를 하지 않는다.'\n조건: 줄임말을 쓰고, homework와 on Saturdays를 쓸 것 :: He doesn't do his homework on Saturdays. / On Saturdays he doesn't do his homework. / He doesn't do homework on Saturdays. :: 앞의 does는 도우미, 뒤의 do는 '하다'입니다. 둘 다 필요합니다.
+@c 밑줄 친 do의 쓰임이 같은 것끼리 묶은 것은?\nⓐ [Do] you like spicy food?\nⓑ We [do] our best every day.\nⓒ They [do] not live in Busan.\nⓓ I [do] the laundry on Sundays. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓒ | ⓒ, ⓓ :: ⓐ와 ⓒ는 뜻 없이 돕는 도우미이고, ⓑ와 ⓓ는 '하다'라는 일반동사입니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\n(A)[Is / Does] your mom at home? (B)[Are / Do] you and Tom in the same club? (C)[Is / Does] this bus go to City Hall? :: Is - Are - Does | Does - Are - Is | Is - Do - Does | Does - Do - Is :: (A)와 (B)는 뒤에 장소만 있고 일반동사가 없으므로 be동사, (C)는 go가 있으므로 Does입니다.

@@ -1,0 +1,111 @@
+#U 6|명사와 관사
+#G 명사를 셀 수 있는지 가려 a, an, the와 -s를 알맞게 붙일 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? He (don't / doesn't) like coffee. >> doesn't :: he에는 does를 씁니다.
+? Does she (have / has) a car? >> have :: Does가 s를 가져갑니다.
+? (Are / Do) you sleepy? >> Are :: sleepy는 형용사이므로 be동사 문장입니다.
+? watch를 she에 맞추면? >> watches :: 치 소리로 끝나므로 -es입니다.
+? 사람, 물건, 장소의 이름을 나타내는 품사는? >> 명사 :: 주어 칸과 목적어 칸에 앉습니다.
+## 먼저 보기: 명사는 맨몸으로 다니지 않습니다
+%noun3|사과 하나는 an apple, 사과 셋은 apples, 물은 셀 수 없어서 water|pan
+%+ s | 🍎 | *an* apple | 하나면 a, an
+%+ o | 🍎🍎🍎 | apple*s* | 여럿이면 -s
+%+ c | 💧 | water | 못 세면 그대로
+우리말은 '사과 있어'라고만 해도 됩니다. 영어는 **하나인지 여럿인지**를 꼭 밝힙니다. 셀 수 있는 명사는 앞에 a를 붙이거나 뒤에 -s를 붙여야 합니다. I have apple.(X)은 맨몸이라 틀린 문장입니다.
+## 여럿이면 -s
+|명사의 끝|붙이는 법|예|
+|대부분|-s|books, dogs|
+|-s, -x, -ch, -sh|-es|buses, boxes, watches, dishes|
+|자음 + o|대개 -es|potatoes, tomatoes (예외: photos, pianos)|
+|자음 + y|y를 i로 바꾸고 -es|bab**ies**, cit**ies**|
+|모음 + y|-s|boys, days|
+|-f, -fe|대개 -ves|lea**ves**, kni**ves** (예외: roofs)|
+* I have two dogs and three cats. = 나는 개 두 마리와 고양이 세 마리가 있다.
+& 동사에 -s를 붙일 때와 **방법이 거의 같습니다.** 스, 쉬, 치로 끝나면 -es, y는 앞 글자를 봅니다.
+? box를 여럿으로 바꾸면? >> boxes :: 스 소리로 끝나므로 -es입니다.
+? city(도시)를 여럿으로 바꾸면? >> cities :: y 앞의 t가 자음이므로 y를 i로 바꿉니다.
+## 제멋대로 바뀌는 명사
+|바뀌는 모양|예|
+|가운데 소리가 바뀜|man → men, woman → women, foot → feet, tooth → teeth, mouse → mice|
+|뒤에 -en이 붙음|child → child**ren**, ox → ox**en**|
+|그대로|fish, sheep, deer|
+* The children have small feet. = 그 아이들은 발이 작다.
+& **oo가 ee로.** foot은 feet, tooth는 teeth. 발도 이도 둘 이상이면 눈이 동그래집니다. 떼 지어 다니는 **양, 사슴, 물고기**는 하나든 여럿이든 모양이 같습니다.
+? Two (man / men) are at the door. >> men :: 두 명이므로 men입니다.
+? 틀린 것은? (three sheeps / three children) >> three sheeps :: sheep은 여럿이어도 sheep입니다.
+## 셀 수 없는 명사
+|왜 못 셀까|예|
+|모양이 정해지지 않은 것|water, milk, bread, rice, paper, money|
+|만질 수 없는 것|love, advice 충고, information 정보, homework 숙제, news 소식|
+|세상에 하나뿐인 이름|Korea, Tom|
+셀 수 없는 명사에는 **a도 -s도 붙이지 않고, 하나로 생각해서 is**를 씁니다. 양을 말하고 싶으면 **그릇이나 조각**을 셉니다. 이때 -s는 그릇 쪽에 붙습니다.
+|단위|함께 쓰는 명사|
+|a cup of / a glass of|coffee, tea / water, milk|
+|a piece of|cake, paper, advice, information, furniture 가구|
+|a loaf of 한 덩이 / a slice of 한 조각|bread / bread, pizza, cheese|
+|a pair of 한 켤레, 한 벌|shoes, glasses 안경, pants|
+* The milk is cold. = 그 우유는 차갑다.
+* I drink two glasses of milk a day. = 나는 하루에 우유 두 잔을 마신다. (glass에 -es)
+* She gives me a piece of advice. = 그녀는 나에게 충고 한마디를 해 준다.
+& **물은 못 세지만 컵은 셉니다.** two water**s**(X) → two **cups** of water(O)
+? three (cup of coffees / cups of coffee) >> cups of coffee :: 세는 것은 컵입니다.
+? The information (is / are) useful. >> is :: 셀 수 없는 명사는 하나로 생각합니다.
+## 관사 a와 an: 아무거나 하나
+명사 앞에 붙는 a, an, the를 **관사**라고 합니다. **a와 an**은 '여럿 가운데 아무거나 하나'라는 뜻입니다. 바로 뒤에 오는 말의 **첫소리**가 '아, 에, 이, 오, 우'로 시작하면 an을 씁니다. 글자가 아니라 **소리**로 정합니다.
+|a|an|
+|a book, a dog|an apple, an umbrella|
+|a **u**niversity, a **u**niform (유로 시작)|an **h**our, an **h**onest boy (h가 소리 나지 않음)|
+|a **o**ne-way street (워로 시작)|an **M**P3 file (엠으로 시작)|
+* She has an orange and a banana. = 그녀는 오렌지 하나와 바나나 하나가 있다.
+? I wear (a / an) uniform. >> a :: '유'로 시작합니다. 글자 u에 속지 마세요.
+? We need (a / an) hour. >> an :: h가 소리 나지 않아 '아워'로 시작합니다.
+? an old book과 a old book 가운데 바른 것은? >> an old book :: 바로 뒤에 오는 old의 첫소리를 봅니다.
+## 관사 the: 바로 그것
+**the**는 말하는 사람도 듣는 사람도 **무엇인지 아는 것**에 붙입니다.
+* I have a dog. The dog is big. = 나는 개가 한 마리 있다. 그 개는 크다. (처음은 a, 다시 말할 때는 the)
+|the를 쓰는 때|예|
+|앞에서 말했거나 서로 아는 것|Close **the** door.|
+|하나뿐인 것|**the** sun, **the** moon, **the** earth|
+|뒤에서 꾸며 정해진 것|**the** book on the desk|
+|악기를 연주할 때|play **the** piano|
+|순서, 가장 ~한 것|**the** first day, **the** tallest boy|
+& **a는 처음 만난 사이, the는 아는 사이.** 처음 말하면 a, 두 번째부터는 the입니다.
+? I see a cat. (A / The) cat is black. >> The :: 앞에서 말한 바로 그 고양이입니다.
+## 관사를 쓰지 않는 때
+|관사가 없는 말|예|
+|운동, 식사|play soccer, have lunch|
+|과목, 언어|study math, speak English|
+|by + 교통수단|by bus, by car (걸어서는 on foot)|
+|그 장소에 본래 목적으로 갈 때|go to school 공부하러, go to bed 자러|
+* She goes to church on Sundays. = 그녀는 일요일마다 예배를 보러 교회에 간다.
+? We play (soccer / the soccer) after school. >> soccer :: 운동 앞에는 관사를 쓰지 않습니다.
+## 자주 틀리는 것
+! **information, advice, homework, furniture, news는 셀 수 없습니다.** 우리말로는 셀 것 같아서 자주 틀립니다. homework**s**(X), **an** advice(X)
+! **play the piano와 play soccer를 짝으로 외우세요.** 악기에는 the, 운동에는 없음입니다.
+! **a에는 '~마다'라는 뜻도 있습니다.** once **a** week는 일주일에 한 번, two glasses **a** day는 하루에 두 잔입니다.
+? I have a lot of (homework / homeworks). >> homework :: 숙제는 셀 수 없습니다.
+? He plays (guitar / the guitar) in a band. >> the guitar :: 악기 앞에는 the를 씁니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|여럿을 나타내는 모양이 **잘못된 것**은?|끝소리 → y 앞 글자 → 제멋대로 명사 순서로 보기|
+|빈칸에 들어갈 관사가 **나머지와 다른 것**은?|소리 내어 읽어 보고 첫소리로 정하기|
+|**어법상 틀린** 문장은?|명사마다 '셀 수 있나? 맨몸인가?' 묻기|
+? 빈칸에 들어갈 말이 다른 하나는? (___ egg / ___ hour / ___ university) >> ___ university :: university는 a, 나머지는 an입니다.
+? 어법상 바른 문장은? (I need two breads. / I need two slices of bread.) >> I need two slices of bread. :: 빵은 못 세고 조각을 셉니다.
+## 끊어 읽기
+/ The three women / at the table / are / my aunts. = 그 세 여자분은 / 탁자에 앉은 / ~이다 / 내 이모들 = 탁자에 앉은 세 분은 우리 이모들이다.
+/ My dad / drinks / a cup of coffee / every morning. = 우리 아빠는 / 마신다 / 커피 한 잔을 / 매일 아침 = 우리 아빠는 매일 아침 커피 한 잔을 드신다.
+/ The information / on this page / is / very useful. = 그 정보는 / 이 쪽에 있는 / ~하다 / 매우 쓸모 있는 = 이 쪽에 있는 정보는 매우 쓸모 있다.
+## 한눈에 정리
+|명사|하나|여럿|
+|셀 수 있음|a / an + 명사|명사 + -s|
+|셀 수 없음|그대로 (a 없음)|a cup of처럼 그릇을 세기|
+|서로 아는 것|the + 명사|the + 명사|
+~ 셀 수 있으면 a나 -s, 못 세면 둘 다 금지. 처음은 a, 아는 것은 the.
+=4
+@w 어법상 틀린 곳을 두 군데 고쳐 문장 전체를 다시 쓰세요.\nThe childs have a lot of homeworks today. :: The children have a lot of homework today. :: child의 여럿은 children, homework는 셀 수 없으므로 -s를 붙이지 않습니다.
+@w 조건에 맞게 영어로 쓰세요. '나는 하루에 물 여섯 잔을 마신다.'\n조건: glass와 day를 쓰되 필요하면 모양을 바꿀 것 :: I drink six glasses of water a day. / I drink six glasses of water every day. :: 물은 셀 수 없으므로 잔을 셉니다. a day는 '하루에'입니다.
+@w 빈칸에 a, an, the 가운데 알맞은 것을 차례대로 쓰세요. (예: a, the, an)\nI have ___ umbrella and ___ hat. ___ umbrella is yellow. :: an, a, the :: umbrella는 '어'로 시작하므로 an, hat은 h가 소리 나므로 a, 다시 말한 우산은 the입니다.
+@c 어법상 바른 것끼리 묶은 것은?\nⓐ My feet are cold.\nⓑ This news are true.\nⓒ She plays violin well.\nⓓ He is an honest man. :: ⓐ, ⓓ | ⓐ, ⓑ | ⓑ, ⓒ | ⓒ, ⓓ :: ⓑ의 news는 -s로 끝나도 셀 수 없는 명사라 is, ⓒ는 악기이므로 the violin입니다.
+@c 밑줄 친 a의 뜻이 나머지와 다른 것은? :: I swim three times [a] week. | She has [a] sister. | There is [a] pen in the box. | He is [a] cook. :: '일주일에 세 번'의 a는 '~마다'라는 뜻입니다. 나머지는 '하나의'입니다.

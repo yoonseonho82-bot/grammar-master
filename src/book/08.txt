@@ -1,0 +1,96 @@
+#U 8|과거형: be동사와 일반동사
+#G 지난 일을 was, were와 동사의 과거형으로 말할 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? I와 it에 쓰는 be동사를 차례로 말하면? >> am, is :: 나만 am, 하나는 is입니다.
+? There (is / are) two books. >> are :: 뒤에 오는 책이 두 권입니다.
+? This is (she / her) room. >> her :: 명사 room 앞이므로 소유격입니다.
+? He (go / goes) to school by bus. >> goes :: he이므로 -es를 붙입니다.
+? It is sunny.에서 It의 뜻은? >> 뜻이 없음 :: 날씨를 말할 때 주어 자리를 채우는 말입니다.
+## 먼저 보기: 영어는 동사만 보면 언제인지 압니다
+%past|어제는 I played soccer, 날마다는 I play soccer|time
+%+ 점 | 20 | I play*ed* soccer yesterday.
+%+ 줄 | 48 | 74 | I play soccer every day. | 아래
+우리말은 '했다'의 **-았/었-**이 지난 일을 알려 줍니다. 영어는 **동사의 모양**을 바꿉니다. play가 play**ed**가 되면 이미 끝난 일입니다.
+## be동사의 과거형: was와 were
+현재에는 셋이던 모양이 과거에는 **둘**로 줄어듭니다.
+|현재|과거|주어|
+|am, is|**was**|I, he, she, it, 한 명·하나|
+|are|**were**|you, we, they, 여럿|
+* I was tired yesterday. = 나는 어제 피곤했다.
+* The movie was great. = 그 영화는 훌륭했다.
+* We were at the beach last Sunday. = 우리는 지난 일요일에 해변에 있었다.
+* There were many people at the park. = 공원에 사람이 많이 있었다.
+& **am과 is는 was로 합체, are는 were로.** are와 were는 끝이 re로 닮았습니다.
+? My shoes (was / were) dirty. >> were :: 신발은 여럿입니다.
+? It (was / were) cold last night. >> was :: is의 과거형입니다.
+## 일반동사의 과거형: -ed 붙이기
+과거형은 주어가 누구든 **모양이 하나**입니다. he, she, it이라고 s를 붙이지 않습니다.
+|동사의 끝|붙이는 법|예|
+|대부분|-ed|play → played, watch → watched|
+|-e로 끝남|-d|live → lived, like → liked|
+|자음 + y|y를 i로 바꾸고 -ed|stud**y** → stud**ied**, cr**y** → cr**ied**|
+|모음 + y|-ed|enjoy → enjoyed, stay → stayed|
+|짧은 모음 하나 + 자음 하나|끝 자음을 한 번 더 쓰고 -ed|sto**p** → sto**pped**, pla**n** → pla**nned**|
+* She watched a movie last night. = 그녀는 어젯밤에 영화를 보았다.
+* He studied English yesterday. = 그는 어제 영어를 공부했다.
+* The bus stopped here. = 그 버스는 여기에 멈췄다.
+& **stop은 짧게 끊어 읽으니까 p를 하나 더** 붙여 단단히 막습니다. 두 소리마디인 visit과 open은 뒤에 힘이 없으므로 visited, opened로 그냥 씁니다.
+? carry(나르다)의 과거형은? >> carried :: y 앞이 자음 r이므로 y를 i로 바꿉니다.
+? She (stoped / stopped) the car. >> stopped :: 짧은 모음 하나와 자음 하나로 끝납니다.
+## 제멋대로 바뀌는 동사
+자주 쓰는 동사일수록 제멋대로 바뀝니다. 닮은 것끼리 묶어 외우세요.
+|무리|동사|
+|모양이 그대로|put → put, cut → cut, read → read (읽는 소리는 '레드')|
+|가운데 글자 바뀜|come → came, run → ran, sit → sat, write → wrote, get → got|
+|-ought, -aught|buy → bought, think → thought, bring → brought, teach → taught, catch → caught|
+|-ew|know → knew, grow → grew, fly → flew|
+|끝이 -t, -d|send → sent, sleep → slept, lose → lost, make → made, say → said|
+|아주 다른 모양|go → **went**, have → **had**, do → **did**, eat → **ate**, see → **saw**|
+* I went to Jeju last summer. = 나는 지난여름에 제주에 갔다.
+* We had dinner at seven. = 우리는 일곱 시에 저녁을 먹었다.
+* She bought a new bag. = 그녀는 새 가방을 샀다.
+* He read the book yesterday. = 그는 어제 그 책을 읽었다. (읽는 소리는 '레드')
+& 하루에 다섯 개씩, **소리 내어** 고 웬트, 해브 해드, 이트 에이트, 씨 쏘. 책 뒤의 불규칙동사 표에 모두 모아 두었습니다.
+? see의 과거형은? >> saw :: seed는 '씨앗'이라는 다른 말입니다.
+? They (goed / went) home. >> went :: go는 went로 바뀝니다.
+## 과거를 알려 주는 말
+|말|뜻|
+|yesterday|어제|
+|last night, last week, last year|어젯밤, 지난주, 작년|
+|two days **ago**, an hour **ago**|이틀 전에, 한 시간 전에|
+|in 2020, then|2020년에, 그때|
+* I met him three days ago. = 나는 사흘 전에 그를 만났다.
+이런 말이 보이면 동사를 과거형으로 씁니다. 한글이 만들어진 일 같은 **역사 속 사실**도 과거형입니다.
+* King Sejong made Hangeul in 1443. = 세종대왕은 1443년에 한글을 만들었다.
+? I (visit / visited) my aunt last week. >> visited :: last week는 지난 일입니다.
+## 자주 틀리는 것
+! **과거형에는 s가 없습니다.** He play**eds**(X), She **wents**(X). 누가 했든 played, went입니다.
+! **was와 과거형을 함께 쓰지 마세요.** I **was went** home.(X) → I **went** home.(O) 엔진은 하나입니다. '갔다'를 '~었다'로 나누어 was를 넣는 실수가 많습니다.
+! **read는 모양으로 알 수 없습니다.** He read a book.에서 he인데 s가 없으면 과거형입니다.
+! **find의 과거는 found, fall의 과거는 fell, feel의 과거는 felt**입니다. 서로 바꿔 쓰기 쉽습니다.
+? 바른 문장은? (We were played tennis. / We played tennis.) >> We played tennis. :: 엔진은 played 하나입니다.
+? Sora (reads / read) the news yesterday. >> read :: 어제 일이므로 과거형 read입니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|과거형이 **잘못 짝지어진 것**은?|y, 자음 하나 더, 제멋대로 동사 순서로 확인하기|
+|빈칸에 들어갈 수 **없는 말**은? (I met him ___.)|과거형 동사에는 tomorrow, now, every day를 쓰지 못함|
+|현재 문장을 **과거로** 바꿔 쓰시오.|he, she의 s부터 떼고 과거형으로 바꾸기|
+? I met him ___.에 들어갈 수 없는 말은? (yesterday / tomorrow / last week) >> tomorrow :: met은 지난 일입니다.
+? He goes to the gym.을 yesterday를 넣어 바꾸면? >> He went to the gym yesterday. :: goes가 went로 바뀝니다.
+## 끊어 읽기
+/ My family / went / to the sea / last summer. = 우리 가족은 / 갔다 / 바다에 / 지난여름에 = 우리 가족은 지난여름에 바다에 갔다.
+/ The girl / next to me / was / very quiet. = 그 소녀는 / 내 옆에 있던 / ~했다 / 매우 조용한 = 내 옆에 있던 소녀는 매우 조용했다.
+/ He / found / his old photos / in the box. = 그는 / 찾았다 / 자기의 옛날 사진들을 / 상자 안에서 = 그는 상자 안에서 자기의 옛날 사진들을 찾았다.
+## 한눈에 정리
+|동사|과거형|주어에 따라|
+|am, is|was|한 명·하나, I|
+|are|were|you, 여럿|
+|일반동사|-ed 또는 제멋대로|누구든 똑같음|
+~ am과 is는 was, are는 were. 일반동사 과거형은 누가 해도 한 모양.
+=4
+@w 주어진 말을 넣어 과거 문장으로 다시 쓰세요.\nMy mom buys vegetables and makes soup. (yesterday) :: My mom bought vegetables and made soup yesterday. / Yesterday my mom bought vegetables and made soup. :: and로 이어진 두 동사를 모두 과거형으로 바꿉니다. buy → bought, make → made.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nWe were enjoyed the party last night. :: We enjoyed the party last night. :: enjoyed가 엔진이므로 were를 뺍니다.
+@w 조건에 맞게 영어로 쓰세요. '한 시간 전에 부엌에 쥐 두 마리가 있었다.'\n조건: There로 시작하고, mouse와 ago를 쓰되 필요하면 모양을 바꿀 것 :: There were two mice in the kitchen an hour ago. / There were two mice in the kitchen one hour ago. :: 두 마리이므로 mice와 were, '한 시간 전에'는 an hour ago입니다.
+@c 과거의 일을 나타내는 문장끼리 묶은 것은?\nⓐ Tom read this book.\nⓑ Tom reads this book.\nⓒ She put the key on the table.\nⓓ They put the bags here every day. :: ⓐ, ⓒ | ⓐ, ⓓ | ⓑ, ⓒ | ⓑ, ⓓ :: ⓐ와 ⓒ는 한 명인데 동사에 s가 없으므로 과거형입니다. ⓓ는 every day가 있어 현재의 습관입니다.
+@c 다음 글의 (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nLast Saturday I (A)[go / went] camping with my family. The stars (B)[was / were] beautiful. We (C)[sleep / slept] in a tent. :: went - were - slept | went - was - slept | go - were - sleep | went - were - sleep :: 지난 토요일 일이므로 모두 과거형입니다. 별은 여럿이므로 were입니다.

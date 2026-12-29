@@ -1,0 +1,88 @@
+#U 11|미래: will, be going to
+#G 앞으로 할 일을 will과 be going to로 말하고, 상황에 맞게 골라 쓸 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? She (reading / is reading) now. >> is reading :: 진행형에는 be동사가 꼭 필요합니다.
+? make에 -ing를 붙이면? >> making :: e를 빼고 붙입니다.
+? 진행형으로 쓰지 않는 동사는? (know / run) >> know :: 아는 것은 카메라에 찍히지 않습니다.
+? Did he (find / found) it? >> find :: did 뒤에는 동사원형입니다.
+? have를 he에 맞추면? >> has :: 혼자만 다른 모양입니다.
+## 먼저 보기: 미래는 도우미가 맡습니다
+%future|어제는 과거형, 내일은 will이나 be going to|time
+%+ 점 | 18 | I *called* you.
+%+ 점 | 88 | I *will call* you.
+과거는 동사의 모양을 바꿨습니다(call → called). 그런데 미래에는 따로 바뀌는 모양이 없습니다. 동사 앞에 도우미 **will**이나 **be going to**를 세웁니다.
+## will + 동사원형
+|종류|만드는 법|예|
+|긍정|will + 동사원형|I **will** help you. (= I**'ll**)|
+|부정|will not + 동사원형|It **won't** take long.|
+|의문|Will + 주어 + 동사원형 ~?|**Will** you come?|
+* I will call you tonight. = 오늘 밤에 너에게 전화할게.
+* It won't take long. = 오래 걸리지 않을 것이다.
+* Will he be here soon? - Yes, he will. = 그는 곧 여기 올까? - 응, 올 거야.
+will은 주어가 he여도 모양이 그대로이고, 뒤에는 늘 **동사원형**이 옵니다. is, am, are의 원형은 **be**입니다.
+? He will (go / goes) with us. >> go :: will 뒤에는 동사원형입니다.
+? It will (is / be) sunny tomorrow. >> be :: is의 원형은 be입니다.
+? will not을 줄이면? >> won't :: willn't라는 말은 없습니다.
+## be going to + 동사원형
+|종류|예|
+|긍정|She **is going to** study in Canada.|
+|부정|She **isn't going to** study in Canada.|
+|의문|**Is** she **going to** study in Canada?|
+* She is going to study in Canada. = 그녀는 캐나다에서 공부할 예정이다.
+* We aren't going to buy a car. = 우리는 차를 사지 않을 예정이다.
+* Are you going to join us? - Yes, I am. = 너는 우리와 함께할 거니? - 응.
+be동사가 엔진이므로 부정과 의문은 **be동사 문장과 똑같이** 바꿉니다.
+? They (is / are) going to move. >> are :: be동사는 주어에 맞춥니다.
+? He is going to (cooks / cook). >> cook :: to 뒤에는 동사원형입니다.
+## 무엇이 다를까
+%willgoing|방금 정한 일은 will, 이미 정해 둔 계획은 be going to|pan
+%+ c | 📞 | I*'ll* get it. | 방금 정함 → will
+%+ s | 🗓️ | I*'m going to* visit Jeju. | 정해 둔 계획 → be going to
+|will|be going to|
+|**방금** 마음먹은 일, 약속|**이미** 정해 둔 계획|
+|그럴 것 같다는 생각|눈앞의 증거로 보아 곧 일어날 일|
+* The phone is ringing. I'll get it. = 전화가 울리네. 내가 받을게. (방금 정함)
+* I'm going to visit my aunt this weekend. = 이번 주말에 이모 댁에 갈 예정이다. (이미 정함)
+* Look at the clouds! It's going to rain. = 저 구름 봐! 비가 오겠어. (눈앞의 증거)
+& **달력에 적혀 있으면 be going to**, 방금 떠올랐으면 will. 단순한 미래에는 둘 다 쓸 수 있습니다.
+? A: I'm cold. B: I (will / am going to) close the window. >> will :: 말을 듣고 방금 정했습니다.
+## be going to의 두 얼굴
+to 뒤에 **동사가 오면 '~할 예정'**, **장소가 오면 '~에 가는 중'**입니다.
+* I'm going to buy a cap. = 나는 모자를 살 예정이다.
+* I'm going to the store. = 나는 가게에 가는 중이다.
+? She is going to the airport.의 뜻은? (공항에 갈 예정 / 공항에 가는 중) >> 공항에 가는 중 :: to 뒤에 장소가 왔습니다.
+## 미래를 알려 주는 말
+|말|뜻|
+|tomorrow, tonight|내일, 오늘 밤|
+|next week, next year|다음 주, 내년|
+|soon, later|곧, 나중에|
+|**in** ten minutes|10분 뒤에|
+? See you (last / next) Friday. >> next :: 앞으로 올 금요일입니다.
+## 자주 틀리는 것
+! **will 뒤에 s를 붙이지 마세요.** He will **goes**(X), He **wills** go(X) → He will **go**(O)
+! **둘을 섞지 마세요.** I will going to(X), I am going visit(X) → I**'m going to** visit(O)
+! **will 다음 be를 빠뜨리지 마세요.** I will late.(X) → I will **be** late.(O) late는 형용사라 엔진이 필요합니다.
+? 바른 문장은? (She will busy. / She will be busy.) >> She will be busy. :: busy는 형용사이므로 be가 필요합니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|be going to의 **쓰임이 다른 것**은?|to 뒤가 동사인지 장소인지 보기|
+|빈칸에 들어갈 말로 알맞지 **않은 것**은? (I will meet him ___.)|yesterday, last week처럼 지난 때 찾기|
+|will 문장을 be going to로 **바꿔 쓰시오.**|주어에 맞는 be → going to → 동사원형|
+? 쓰임이 다른 하나는? (I'm going to read. / I'm going to the park. / I'm going to sleep.) >> I'm going to the park. :: 장소가 왔으므로 '가는 중'입니다.
+? We will play chess.를 be going to로 바꾸면? >> We are going to play chess. :: we이므로 are입니다.
+## 끊어 읽기
+/ My cousin / is going to visit / us / next month. = 내 사촌은 / 방문할 예정이다 / 우리를 / 다음 달에 = 내 사촌은 다음 달에 우리 집에 올 예정이다.
+/ The store / near the station / will open / in an hour. = 그 가게는 / 역 근처에 있는 / 열 것이다 / 한 시간 뒤에 = 역 근처 가게는 한 시간 뒤에 문을 열 것이다.
+/ We / won't be / late / for the concert. = 우리는 / ~이지 않을 것이다 / 늦은 / 공연에 = 우리는 공연에 늦지 않을 것이다.
+## 한눈에 정리
+|쓰는 말|언제|모양|
+|will|방금 정한 일, 약속, 생각|will + 동사원형|
+|be going to|정해 둔 계획, 눈앞의 증거|주어에 맞는 be + going to + 동사원형|
+~ 어느 쪽이든 끝에는 동사원형. be를 빼먹지 않기.
+=4
+@w will을 be going to로 바꿔 문장 전체를 다시 쓰세요.\nMy sister won't eat meat. :: My sister is not going to eat meat. / My sister isn't going to eat meat. :: won't는 will not입니다. be동사 뒤에 not을 붙입니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe next train will is very crowded. :: The next train will be very crowded. :: will 뒤에는 동사원형을 씁니다. is의 원형은 be입니다.
+@w 조건에 맞게 영어로 쓰세요. '너는 내일 무엇을 할 예정이니?'\n조건: be going to를 쓰고 일곱 단어로 쓸 것 :: What are you going to do tomorrow? :: 의문사 What 뒤에 be동사, 주어 순서로 놓고 '하다' do를 씁니다.
+@c 대화의 빈칸에 알맞은 말을 고르세요.\nA: Do you have any plans for Saturday?\nB: Yes, I do. I ___ my grandparents. I already bought the train ticket. :: am going to visit | will visiting | am going visit | visited :: 표를 벌써 샀으니 이미 정해 둔 계획입니다.
+@c 밑줄 친 부분이 '~할 예정이다'라는 뜻인 것끼리 묶은 것은?\nⓐ We [are going to] have a party.\nⓑ They [are going to] the museum.\nⓒ [Is] he [going to] call her?\nⓓ I [am going to] my room. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓐ와 ⓒ는 to 뒤에 동사원형이 있습니다. ⓑ와 ⓓ는 장소가 있어 '가는 중'입니다.
