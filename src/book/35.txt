@@ -63,6 +63,8 @@ twice는 보통 as ~ as하고만 씁니다. 절반은 **half as ~ as**입니다.
 |as ~ as possible (as ~ as + 주어 + can)|가능한 한 ~하게|Come **as soon as possible**.|
 |no longer, not ~ any longer|더 이상 ~않다|He is **no longer** a child.|
 |prefer A **to** B|B보다 A를 더 좋아하다|I **prefer** tea **to** coffee.|
+|A rather than B|B라기보다 A, B보다는 A|He is a writer **rather than** a singer.|
+|the same (명사) as ~|~와 같은 …|I was born in **the same** year **as** Tom.|
 * Come as soon as you can. = 가능한 한 빨리 와.
 ? I prefer walking (than / to) running. >> to :: prefer는 than이 아니라 to를 씁니다.
 ? Speak as slowly as (can / possible). >> possible :: can을 쓰려면 as you can입니다.

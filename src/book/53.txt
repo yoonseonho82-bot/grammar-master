@@ -19,7 +19,7 @@ if 하나로 뭉뚱그리던 조건을 이제 잘게 나눕니다. 수능 지문
 |if|만약 ~하면|가장 넓게 쓰임|
 |**unless**|~하지 않는 한 (= if ~ not)|'단 하나의 예외'|
 |**as long as**, so long as|~하기만 하면, ~하는 한|약속하는 느낌|
-|**provided (that)**, providing|~라는 조건으로|계약서처럼 딱딱함|
+|**provided (that)**, providing, on condition that|~라는 조건으로|계약서처럼 딱딱함|
 |**once**|일단 ~하면|한 번 하고 나면|
 |**in case**|~할 경우에 대비해|미리 준비|
 |suppose, supposing (that)|만약 ~라면|상상해 보자|

@@ -15,7 +15,7 @@
 @c 빈칸에 알맞은 말은? This is ___ cheaper than that one. :: much | very | more | most :: 비교급은 much로 강조합니다. #20
 @c 어법상 바른 문장은? :: Do you know where she lives? | Do you know where does she live? | Do you know where she live? | Do you know where lives she? :: 간접의문문은 의문사 + 주어 + 동사입니다. #33
 @c 빈칸에 알맞은 말은? If it ___ tomorrow, we will cancel the trip. :: snows | will snow | snowed | snowing :: 조건의 부사절에서는 현재형이 미래를 나타냅니다. #19
-@c 빈칸에 알맞은 말은? I have a lot of work ___ today. :: to do | do | doing it to | done it :: work를 꾸미는 형용사적 용법의 to부정사입니다. #24
+@c 빈칸에 알맞은 말은? I have a lot of work ___ today. :: to do | do | does | did :: work를 꾸미는 형용사적 용법의 to부정사입니다. #24
 @c 빈칸에 알맞은 말은? She avoided ___ my question. :: answering | to answer | answer | answered :: avoid는 동명사를 씁니다. #34
 @c 빈칸에 알맞은 말은? The man ___ in the accident was taken to the hospital. :: injured | injuring | injure | injures :: 남자가 부상을 '당한' 것이므로 과거분사입니다. #31
 @c 어법상 바른 문장은? :: I have lived in Daejeon since 2019. | I have lived in Daejeon for 2019. | I lived in Daejeon since 2019. | I have live in Daejeon since 2019. :: 시작 시점은 since, 계속은 현재완료입니다. #28
@@ -23,7 +23,7 @@
 @c 빈칸에 알맞은 말은? The woman ___ car was stolen called the police. :: whose | who | which | whom :: 뒤에 명사 car가 바로 옵니다. #22
 @c 빈칸에 알맞은 말은? ___ surprised me most was his voice. :: What | That | Which | Whose :: 선행사가 없고 surprised의 주어가 없습니다. #41
 @c 빈칸에 알맞은 말은? This is the office ___ my father works. :: where | which | what | whom :: 뒤가 완전한 문장입니다. #42
-@c 빈칸에 알맞은 말은? If I ___ you, I would take the job. :: were | am | had been being | will be :: 가정법 과거입니다. #48
+@c 빈칸에 알맞은 말은? If I ___ you, I would take the job. :: were | am | have been | will be :: 가정법 과거입니다. #48
 @c 다음 문장으로 알 수 있는 사실은? You should have told me earlier. :: 너는 나에게 더 일찍 말하지 않았다. | 너는 나에게 일찍 말했다. | 너는 나에게 말할 것이다. | 너는 나에게 말하지 않아도 된다. :: should have p.p.는 하지 않은 일에 대한 유감입니다. #50
 @c 빈칸에 알맞은 말은? The results of the experiment ___ surprising. :: were | was | is | being :: 핵심 명사는 results입니다. #54
 @c 빈칸에 알맞은 말은? The price of rice is higher than ___ of wheat. :: that | those | it | one :: 단수명사 the price를 대신합니다. #66

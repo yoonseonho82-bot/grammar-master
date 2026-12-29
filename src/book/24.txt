@@ -31,6 +31,7 @@
 |~하다니 (판단의 근거)|He must be a fool **to say** so.|그렇게 말하다니 바보임에 틀림없다|
 |~하기에 (형용사 꾸밈)|This water is safe **to drink**.|마시기에 안전하다|
 |(자라서) ~이 되다 (결과)|He grew up **to be** a doctor.|자라서 의사가 되었다|
+|결국 ~하고 말다 (결과)|He ran, only **to miss** the bus.|달렸지만 결국 버스를 놓쳤다|
 * I'm happy to see you. = 너를 만나서 기뻐.
 * I was surprised to hear the news. = 나는 그 소식을 듣고 놀랐다.
 * This water is safe to drink. = 이 물은 마시기에 안전하다.

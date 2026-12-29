@@ -30,6 +30,8 @@
 * She has eaten lunch. = 그녀는 점심을 먹었다. (그래서 지금 배고프지 않다)
 * I haven't seen the movie. = 나는 그 영화를 본 적이 없다.
 * Have you finished your homework? - Yes, I have. = 숙제 끝냈니? - 응, 끝냈어.
+There is와 There are의 현재완료는 **There has been**, **There have been**입니다.
+* There have been many changes. = 많은 변화가 있었다.
 & 여기서 have는 **조동사 노릇**을 합니다. 그래서 do를 부르지 않고 have가 앞으로 나가고, have 뒤에 not이 붙습니다.
 ? He (have / has) left. >> has :: 주어가 he입니다.
 ? (Do / Have) you met her? >> Have :: 뒤에 p.p. met이 있으므로 엔진은 have입니다.

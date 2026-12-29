@@ -46,9 +46,12 @@
 * Little did I know the truth. = 나는 진실을 전혀 알지 못했다. (일반동사는 did를 빌림)
 * Only then did he realize it. = 그제야 그는 그것을 깨달았다.
 * Not until noon did she wake up. = 정오가 되어서야 그녀는 깼다.
+* No sooner had I sat down than the phone rang. = 앉자마자 전화가 울렸다.
+**no sooner ~ than**과 **hardly ~ when**은 '~하자마자 …했다'입니다. 앞에는 had p.p., 뒤에는 과거형을 씁니다.
 & **'아니다'가 앞장서면 질문처럼 줄을 선다.** only도 '~밖에 없다'라서 부정어 편입니다.
 ? Never (I have / have I) been so happy. >> have I :: 의문문 순서입니다.
 ? Hardly (did he speak / he spoke) at the party. >> did he speak :: 일반동사는 did를 빌립니다.
+? No sooner had he left (when / than) it rained. >> than :: no sooner는 than과, hardly는 when과 짝입니다.
 ? Only in summer (this flower blooms / does this flower bloom). >> does this flower bloom :: Only + 때가 앞에 왔습니다.
 ## 뒤집기 2: 장소가 앞에 오면
 이때는 do를 부르지 않고 **동사 + 주어**로 바로 뒤집습니다. 주어가 대명사이면 뒤집지 않습니다.

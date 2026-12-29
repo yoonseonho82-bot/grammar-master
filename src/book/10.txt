@@ -57,6 +57,8 @@ study는 y를 바꾸지 않고 그대로 **studying**입니다. -s나 -ed를 붙
 * I know the answer. = 나는 답을 알고 있다. (am knowing은 틀림)
 have가 '**먹다, 시간을 보내다**'라는 뜻이면 움직임이므로 쓸 수 있습니다.
 * I am having lunch. = 나는 점심을 먹고 있다.
+be동사도 보통은 진행형으로 쓰지 않습니다. 다만 **평소와 달리 지금만** 그렇게 굴고 있으면 **being**을 넣습니다.
+* He is being rude. = 그는 지금 무례하게 굴고 있다. (He is rude.는 원래 무례한 사람)
 & 우리말로 '알고 있다, 가지고 있다'라고 해서 속기 쉽습니다. **카메라에 찍히나?** 하고 물어보세요.
 ? I (want / am wanting) some juice. >> want :: 원하는 마음은 카메라에 찍히지 않습니다.
 ? We (have / are having) a good time now. >> are having :: 시간을 '보내다'라는 뜻이면 진행형으로 쓸 수 있습니다.

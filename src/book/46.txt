@@ -55,6 +55,8 @@ know, like, have(가지다)처럼 상태를 나타내는 동사는 -ing를 쓰�
 ## 앞으로의 어느 때까지: will have p.p.
 기준을 앞날에 찍으면 **will have p.p.**입니다. 'by + 때'와 잘 어울립니다.
 * I will have finished it by tomorrow. = 나는 내일까지는 그것을 끝내 놓을 것이다.
+당하는 쪽이면 **will have been p.p.**입니다.
+* The bridge will have been built by next year. = 다리는 내년까지는 다 지어져 있을 것이다.
 ? By next month, she (will have / has) saved enough money. >> will have :: 다음 달이라는 앞날이 기준입니다.
 ## 때 한눈에 보기
 |때|기본|하는 중|~까지 이어짐|

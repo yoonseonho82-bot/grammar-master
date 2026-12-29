@@ -52,6 +52,8 @@ Why don't **you** ~?는 '너 ~하는 게 어때?' 하고 **상대에게** 권하
 * What a pretty dress it is! = 그것은 정말 예쁜 드레스구나!
 * What nice shoes these are! = 이것은 정말 멋진 신발이구나! (여럿이므로 a가 없음)
 * How fast he runs! = 그는 정말 빨리 달리는구나!
+주어와 동사를 빼고 **How sweet!**, **What a player!**처럼 짧게도 말합니다.
+* What a player! = 정말 대단한 선수구나!
 & 끝에 있는 **주어 + 동사를 손으로 가리세요.** 남은 말에 **명사가 있으면 What, 없으면 How**입니다.
 ? (What / How) a big house it is! >> What :: it is를 가리면 a big house, 명사가 남습니다.
 ? (What / How) beautiful the sky is! >> How :: the sky is를 가리면 beautiful, 형용사만 남습니다.
@@ -62,6 +64,7 @@ Why don't **you** ~?는 '너 ~하는 게 어때?' 하고 **상대에게** 권하
 - 꼬리의 부정은 **줄임말**, 주어는 **대명사**
 |앞 문장|꼬리|예|
 |be동사|be동사|Tom is kind, **isn't he**?|
+|There is, There are|be동사 + **there**|There is a bank here, **isn't there**?|
 |일반동사|do, does, did|You like tea, **don't you**?|
 |조동사|조동사|She can't swim, **can she**?|
 |명령문|will you?|Open the door, **will you**?|

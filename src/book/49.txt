@@ -74,6 +74,8 @@ if를 빼면 그 표시로 **were, had, should가 주어 앞으로** 나옵니�
 ## It's time: 벌써 했어야 할 때
 **It's time + 주어 + 과거형**은 '(진작) ~했어야 할 때'라는 재촉입니다. 뜻은 지금입니다.
 * It's time you went to bed. = 네가 잠자리에 들 시간이다.
+**would rather + 주어 + 과거형**도 바람을 말합니다. '~하면 좋겠는데'라는 뜻입니다.
+* I'd rather you came tomorrow. = 네가 내일 오면 좋겠는데.
 ? It's time we (leave / left). >> left :: 과거형을 씁니다. for us to leave로도 쓸 수 있습니다.
 ## 자주 틀리는 것
 ! **if 쪽에 would have p.p.를 쓰지 마세요.** If I **would have known**(X) → If I **had known**(O)

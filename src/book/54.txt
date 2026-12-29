@@ -46,6 +46,7 @@
 %numof|the number of는 수가 주인공, a number of는 차들이 주인공|pan
 %+ s | 🔢 | *the* number of cars *is* | 차의 수 (하나)
 %+ o | 🚗🚙🚕 | *a* number of cars *are* | 많은 차들 (여럿)
+family, team, audience는 **한 덩어리**로 보면 단수, **한 사람 한 사람**을 떠올리면 복수로도 씁니다. My family **is** big. / My family **are** all tall.
 & **the number는 숫자 하나**, **a number of는 many**. 'the는 단수, a는 복수'라고 거꾸로 외우면 기억에 남습니다.
 ? The number of students (is / are) decreasing. >> is :: 줄어드는 것은 '수'입니다.
 ? A number of students (is / are) absent. >> are :: 많은 학생들입니다.

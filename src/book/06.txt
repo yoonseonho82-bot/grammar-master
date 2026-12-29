@@ -80,6 +80,15 @@
 |그 장소에 본래 목적으로 갈 때|go to school 공부하러, go to bed 자러|
 * She goes to church on Sundays. = 그녀는 일요일마다 예배를 보러 교회에 간다.
 ? We play (soccer / the soccer) after school. >> soccer :: 운동 앞에는 관사를 쓰지 않습니다.
+## 한 종류를 통째로 말할 때
+'사자는 용감하다'처럼 **그 종류 전체**를 말할 때는 세 가지 모양을 쓸 수 있습니다.
+|모양|예|
+|관사 없이 여럿|**Lions** are brave.|
+|a, an + 하나|**A lion** is brave.|
+|the + 하나|**The lion** is brave.|
+이 가운데 **관사 없이 여럿**을 가장 많이 씁니다. 셀 수 없는 명사도 관사 없이 씁니다.
+* Water is important for life. = 물은 생명에 중요하다.
+? '고양이는 우유를 좋아한다'라고 고양이 전체를 말하려면? (Cats / The cats) like milk. >> Cats :: The cats는 서로 아는 바로 그 고양이들입니다.
 ## 자주 틀리는 것
 ! **information, advice, homework, furniture, news는 셀 수 없습니다.** 우리말로는 셀 것 같아서 자주 틀립니다. homework**s**(X), **an** advice(X)
 ! **play the piano와 play soccer를 짝으로 외우세요.** 악기에는 the, 운동에는 없음입니다.
@@ -141,4 +150,4 @@
 @w 조건에 맞게 영어로 쓰세요. '나는 하루에 물 여섯 잔을 마신다.'\n조건: glass와 day를 쓰되 필요하면 모양을 바꿀 것 :: I drink six glasses of water a day. / I drink six glasses of water every day. :: 물은 셀 수 없으므로 잔을 셉니다. a day는 '하루에'입니다.
 @w 빈칸에 a, an, the 가운데 알맞은 것을 차례대로 쓰세요. (예: a, the, an)\nI have ___ umbrella and ___ hat. ___ umbrella is yellow. :: an, a, the :: umbrella는 '어'로 시작하므로 an, hat은 h가 소리 나므로 a, 다시 말한 우산은 the입니다.
 @c 어법상 바른 것끼리 묶은 것은?\nⓐ My feet are cold.\nⓑ This news are true.\nⓒ She plays violin well.\nⓓ He is an honest man. :: ⓐ, ⓓ | ⓐ, ⓑ | ⓑ, ⓒ | ⓒ, ⓓ :: ⓑ의 news는 -s로 끝나도 셀 수 없는 명사라 is, ⓒ는 악기이므로 the violin입니다.
-@c 밑줄 친 a의 뜻이 나머지와 다른 것은? :: I swim three times [a] week. | She has [a] sister. | There is [a] pen in the box. | He is [a] cook. :: '일주일에 세 번'의 a는 '~마다'라는 뜻입니다. 나머지는 '하나의'입니다.
+@c 밑줄 친 말이 그 종류 전체를 나타내는 것은? :: [Dolphins] are smart animals. | [A dolphin] is near our boat. | [The dolphin] in this picture is cute. | Two [dolphins] swim around us. :: 관사 없이 여럿으로 써서 돌고래라는 동물 전체를 말합니다. 나머지는 어떤 한 마리, 바로 그 돌고래, 두 마리입니다.

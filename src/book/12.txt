@@ -57,6 +57,7 @@ must에는 과거 모양이 없습니다. 그래서 과거와 미래에는 have 
 * I had to wait for an hour. = 나는 한 시간을 기다려야 했다.
 * You will have to choose one. = 너는 하나를 골라야 할 것이다.
 have to는 일반동사처럼 **do**를 불러 바꿉니다. **Do** I have to go? He **doesn't** have to go.
+말할 때는 have to 대신 **have got to**도 씁니다. I've got to go. = I have to go.
 ? He (have to / has to) get up early. >> has to :: he이므로 has입니다.
 ? You (should / ought) to say sorry. >> ought :: 뒤에 to가 있으므로 ought to입니다.
 ? 어제 일을 해야 했다면? I (must / had to) work yesterday. >> had to :: must의 과거는 had to를 빌려 씁니다.
@@ -85,6 +86,8 @@ have to는 일반동사처럼 **do**를 불러 바꿉니다. **Do** I have to go
 * He must be tired. He worked all night. = 그는 피곤한 것이 틀림없다. 밤새 일했다.
 * That can't be Tom. He is in Japan. = 저 사람이 톰일 리 없다. 그는 일본에 있다.
 '~임에 틀림없다'의 반대는 must not이 아니라 **can't be**입니다.
+should와 ought to는 그럴 만한 까닭이 있을 때 '**~일 것이다**'라는 짐작도 나타냅니다.
+* They should be home by now. = 그들은 지금쯤 집에 있을 것이다.
 ? She has five dogs. She (must / can't) love animals. >> must :: 개가 다섯 마리이니 틀림없이 좋아합니다.
 ## 자주 틀리는 것
 ! **had better는 과거가 아닙니다.** 뒤에 동사원형이 오고, not은 better 뒤에 옵니다. You had better **not go**.(O) You had not better go.(X)

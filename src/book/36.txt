@@ -52,8 +52,9 @@ others와 the others는 이미 여럿을 나타내는 **대명사**라 뒤에 �
 |each|각각|단수: **Each** of us **has** a dream.|
 |both|둘 다|복수: **Both** of them **are** kind.|
 |either / neither|둘 가운데 하나 / 둘 다 아닌|단수: **Neither** of them **is** true.|
+|none|(셋 이상에서) 하나도 ~ 않다|단수, 복수 모두: **None** of them **are** here.|
 |each other, one another|서로|They help **each other**.|
-all, every, both에 not을 붙이면 '**모두가 ~한 것은 아니다**'입니다. 하나도 없다는 뜻이 아닙니다.
+all, every, both에 not을 붙이면 '**모두가 ~한 것은 아니다**'입니다. 하나도 없다는 뜻이 아닙니다. '하나도 ~ 않다'는 **none**이나 **neither**로 말합니다.
 * Not every bird can fly. = 모든 새가 날 수 있는 것은 아니다. (나는 새도 있고 못 나는 새도 있음)
 ? Each of the rooms (have / has) a TV. >> has :: each는 단수입니다.
 ? Not all students like math.의 뜻은? (모두 싫어한다 / 모두가 좋아하는 것은 아니다) >> 모두가 좋아하는 것은 아니다 :: 좋아하는 학생도 있습니다.

@@ -60,6 +60,9 @@ or가 '또는'이 아니라 '**곧, 다시 말해**'일 때는 앞에 쉼표가 
 |in fact|사실|
 |I think, I believe, it seems|내 생각에, ~인 듯|
 |if any|있다 해도|
+|unfortunately, personally|안타깝게도, 개인적으로는|
+|to be sure|확실히|
+|to my surprise, to our regret|놀랍게도, 유감스럽게도|
 연결어가 가운데 끼어 있어도 뜻은 **문장 맨 앞**에 있는 것처럼 읽습니다. This plan, **however**, has a problem. → **그러나** 이 계획에는 문제가 있다.
 ? Cats, for example, sleep about 15 hours a day.를 읽을 때 먼저 읽을 말은? >> 예를 들어 :: 앞으로 옮겨 읽습니다.
 ## 끼어든 말과 수 일치

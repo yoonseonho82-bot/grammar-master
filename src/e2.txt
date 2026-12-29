@@ -15,7 +15,7 @@
 @c 빈칸에 알맞은 말은? Neither my parents nor my brother ___ meat. :: eats | eat | are eating | have eaten :: 동사는 가까운 my brother에 맞춥니다. #19
 @c 대화의 빈칸에 알맞은 말은? A: I can't believe it. B: ___ :: Neither can I. | So can I. | Neither do I. | So do I. :: 조동사 부정문에 대한 동의입니다. #19
 @c 빈칸에 차례로 알맞은 말은? I was tired, ___ I went to bed early. ___ I was in bed, I heard a strange noise. :: so - When | but - Because | so - If | because - When :: 피곤해서 일찍 잤으므로 so, 침대에 누워 있을 때이므로 When입니다. #19
-@c 어법상 바른 문장은? :: It is one of the oldest temples in Korea. | It is one of the oldest temple in Korea. | It is one of oldest temples in Korea. | It is one of the older temples of all in Korea most. :: one of the + 최상급 뒤에는 여럿을 나타내는 명사가 옵니다. #20
+@c 어법상 바른 문장은? :: It is one of the oldest temples in Korea. | It is one of the oldest temple in Korea. | It is one of oldest temples in Korea. | It is one of the most oldest temples in Korea. :: one of the + 최상급 뒤에는 여럿을 나타내는 명사가 옵니다. #20
 @c 어법상 틀린 문장은? :: My room is more bigger than yours. | My room is much bigger than yours. | My room is as big as yours. | My room is the biggest in the house. :: bigger가 이미 비교급이므로 more를 겹쳐 쓰지 않습니다. much는 비교급을 강조합니다. #20
 @c 감탄문으로 바르게 바꾼 것은? They are very cute puppies. :: What cute puppies they are! | What a cute puppies they are! | How cute puppies they are! | What cute puppies are they! :: puppies가 여럿이므로 a 없이 What + 형용사 + 명사 + 주어 + 동사로 씁니다. #21
 @c 두 문장의 뜻이 같도록 할 때 빈칸에 알맞은 말은? Wear a coat, or you will catch a cold. = ___ you wear a coat, you will catch a cold. :: Unless | If | Though | Because :: 명령문 뒤의 or는 '그렇지 않으면'이므로 Unless로 바꿀 수 있습니다. #21

@@ -100,6 +100,8 @@ every, each는 하나로 세지만 their로 받는 것도 요즘은 바른 말�
 |be동사|be동사|
 |조동사 (can), 완료 have|그 조동사, have|
 * He runs faster than I do. = 그는 나보다 빨리 달린다.
+'동사 + 뒤의 말' 전체를 한꺼번에 받을 때는 **do so**를 씁니다.
+* She told me to sit down, and I did so. = 그녀가 앉으라고 해서 나는 그렇게 했다.
 ? She sings better than I (am / do). >> do :: 앞이 일반동사 sings입니다.
 ? The river is cleaner than it (did / was) ten years ago. >> was :: 앞이 is입니다.
 ? He worked harder than he had ever (did / done) before. >> done :: had 뒤이므로 p.p.입니다.

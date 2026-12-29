@@ -1,6 +1,6 @@
 #E m4|모의고사 4회: 3권 고등 준비|39~55단원에서 나오는 내신형 시험입니다.|35
 
-@c 분사구문으로 바르게 바꾼 것은? As she didn't want to wake him, she walked quietly. :: Not wanting to wake him, she walked quietly. | Wanting not to wake him, she walked quietly do. | Didn't wanting to wake him, she walked quietly. | Not wanted to wake him, she walked quietly. :: 접속사와 같은 주어를 지우고 -ing로 바꿉니다. not은 분사 바로 앞에 둡니다. #39
+@c 분사구문으로 바르게 바꾼 것은? As she didn't want to wake him, she walked quietly. :: Not wanting to wake him, she walked quietly. | Not to wanting wake him, she walked quietly. | Didn't wanting to wake him, she walked quietly. | Not wanted to wake him, she walked quietly. :: 접속사와 같은 주어를 지우고 -ing로 바꿉니다. not은 분사 바로 앞에 둡니다. #39
 @c 어법상 틀린 문장은? :: Leaving alone, the puppy barked. (혼자 남겨져서) | Left alone, the puppy barked. | Feeling lonely, the puppy barked. | Seeing me, the puppy barked. :: 강아지가 남겨진 것이므로 Left입니다. #40
 @c 빈칸에 알맞은 말은? With night ___ on, they hurried home. '밤이 다가오면서' :: coming | came | come | to come :: 밤이 스스로 다가오는 능동 관계입니다. #40
 @c 빈칸에 what이 들어갈 수 있는 것은? :: Show me ___ you have in your hand. | Show me the thing ___ you have. | Everything ___ he said was right. | I know ___ he is honest. :: 선행사가 없고 have의 목적어가 없습니다. #41
@@ -13,7 +13,7 @@
 @c 밑줄 친 that의 쓰임이 나머지와 다른 것은? :: The hope [that] she will return keeps him alive. | The song [that] she sang was moving. | The cake [that] she made is gone. | The man [that] she loves is kind. :: 뒤가 완전한 동격의 접속사입니다. #45
 @c 어법상 바른 문장은? :: They insisted that he pay the bill. | They insisted that he paying the bill. | They insisted him to pay the bill. | They insisted that he to pay the bill. :: '~해야 한다'는 주장이므로 that 뒤에 should가 숨고 동사원형만 남습니다. #45
 @c 빈칸에 알맞은 말은? He couldn't enter because he ___ his ID card at home. :: had left | has left | leaves | will leave :: 들어가지 못한 것보다 먼저 일어난 일입니다. #46
-@c 빈칸에 차례로 알맞은 말은? The streets were filled ___ people, and I was worried ___ my little brother. :: with - about | by of - at | in - with | about - with :: be filled with는 '~로 가득 차다', be worried about은 '~을 걱정하다'입니다. #47
+@c 빈칸에 차례로 알맞은 말은? The streets were filled ___ people, and I was worried ___ my little brother. :: with - about | by - at | in - with | about - with :: be filled with는 '~로 가득 차다', be worried about은 '~을 걱정하다'입니다. #47
 @c 직설법으로 바르게 바꾼 것은? If I were not sick, I could go with you. :: As I am sick, I can't go with you. | As I was sick, I couldn't go with you. | As I am not sick, I can go with you. | As I am sick, I can go with you. :: 가정법 과거 → 현재, 긍정과 부정을 바꿉니다. #48
 @c 빈칸에 알맞은 말은? If he had not hurt his leg last month, he ___ in the game now. :: would be playing | would have played | had played | will play :: now가 있으므로 혼합가정법입니다. #49
 @c 상황에 알맞은 말은? (그녀가 문을 열어 주지 않는다. 불도 꺼져 있다.) :: She must have gone out. | She should have gone out. | She can't have gone out. | She need not have gone out. :: 근거가 있는 과거의 강한 추측입니다. #50

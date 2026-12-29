@@ -18,6 +18,8 @@
 * He ran so fast that nobody could catch him. = 그는 아주 빨리 달려서 아무도 그를 잡을 수 없었다.
 가운데에 명사가 오면 so 대신 **such**를 씁니다. **such + a + 형용사 + 명사 + that**
 * It was such a hot day that we went swimming. = 아주 더운 날이어서 우리는 수영하러 갔다.
+so 뒤에서는 순서가 바뀝니다. such **a hot** day = so **hot a** day. **how, too, as**도 so와 같은 순서입니다.
+* How good a dancer is she? = 그녀는 얼마나 잘 추는 춤꾼이니?
 & so와 that을 만나면 화살표를 그리세요. **so 까닭 → that 결과.**
 ? The box was (so / such) heavy that I couldn't lift it. >> so :: 뒤에 형용사만 있습니다.
 ? She is (so / such) a kind girl that everyone likes her. >> such :: 뒤에 명사 girl이 있습니다.

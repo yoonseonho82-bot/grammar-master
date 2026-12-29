@@ -6,7 +6,7 @@
 @c 대화의 빈칸에 알맞은 말은? A: Are you and your sister twins? B: ___ I'm two years older. :: No, we aren't. | No, I'm not. | No, they aren't. | Yes, we are. :: '너와 네 여동생'은 '우리'로 답합니다. #3
 @c 빈칸에 들어갈 동사의 형태가 나머지와 다른 것은? (동사 wash) :: My sisters ___ the car. | My sister ___ the car. | He ___ his face. | The machine ___ clothes. :: 복수 주어에는 wash, 나머지는 washes입니다. #4
 @c 어법상 틀린 문장은? :: Does your cat sleeps a lot? | Do your cats sleep a lot? | My cat doesn't sleep much. | My cats sleep a lot. :: Does 뒤에는 동사원형 sleep입니다. #5
-@c 어법상 바른 것은? :: two pieces of cake | two piece of cakes | two pieces of cakes are a | two cakes piece :: 단위 piece를 복수로 쓰고 cake는 그대로 둡니다. #6
+@c 어법상 바른 것은? :: two pieces of cake | two piece of cakes | two pieces of cakes | two cake pieces of :: 단위 piece를 복수로 쓰고 cake는 그대로 둡니다. #6
 @c 빈칸에 관사가 필요 없는 것은? :: I have ___ breakfast at seven. | She plays ___ cello. | Look at ___ moon. | He is ___ honest boy. :: 식사 이름 앞에는 관사를 쓰지 않습니다. #6
 @c 빈칸에 차례로 알맞은 말은? Tom and ___ are cousins. ___ mothers are sisters. :: I - Our | me - Our | I - Us | me - We :: 주어 자리는 I, 명사 mothers 앞은 소유격 Our입니다. #7
 @c 밑줄 친 It의 쓰임이 나머지와 다른 것은? :: [It] is my brother's jacket. | [It] is Saturday today. | [It] was foggy this morning. | [It] is ten to nine. :: '그것'이라는 대명사이고 나머지는 비인칭 주어입니다. #7
