@@ -1,0 +1,100 @@
+#U 24|to부정사: ~하기 위해, ~할
+#G to부정사로 목적과 까닭을 말하고 명사를 뒤에서 꾸밀 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? I hope (seeing / to see) you. >> to see :: 앞으로 할 일이므로 화살표 to입니다.
+? the picture (I took / I took it) >> I took :: 목적어를 또 쓰지 않습니다.
+? '시원한 것'은? (cold something / something cold) >> something cold :: -thing은 뒤에서 꾸밉니다.
+? It is easy to cook rice.에서 진짜 주어는? >> to cook rice :: It은 가짜 주어입니다.
+? the chair I sat (on / 없음) >> on :: 원래 문장이 sat on the chair입니다.
+## 먼저 보기: 같은 to read, 세 가지 일
+%to3|I want to read는 읽기를, a book to read는 읽을 책, went to the library to read는 읽기 위해|pan
+%+ s | 📦 | I want *to read*. | 읽기를 (이름)
+%+ c | 📖 | a book *to read* | 읽을 책 (꾸밈)
+%+ o | 🏃📚 | I came *to read*. | 읽기 위해 (목적)
+17단원에서는 to부정사가 짐칸에 앉아 '~하는 것'이 되었습니다. to부정사는 두 가지 일을 더 합니다. 명사 뒤에서 '**~할**' 하고 꾸미고, 문장에 덧붙어 '**~하기 위해**'라고 까닭을 알려 줍니다.
+## ~하기 위해: 목적
+%topurpose|I went to the store to buy milk를 끊어 읽는 그림|rows
+%+ 떼어도 문장이 됨 | I:s went:v to_the_store:m to_buy_milk.:m
+**떼어도 문장이 되면** 덧붙인 말입니다. '왜?' 하고 물으면 답이 됩니다.
+* I went to the store to buy milk. = 나는 우유를 사러 가게에 갔다.
+* She studies hard to be a doctor. = 그녀는 의사가 되기 위해 열심히 공부한다.
+목적이라는 것을 더 뚜렷하게 하려면 **in order to**나 **so as to**를 씁니다. '~하지 않기 위해'는 to 앞에 not을 넣습니다. in order **not to**
+* She studied hard in order to pass the test. = 그녀는 시험에 합격하기 위해 열심히 공부했다.
+& **왜 갔어? 사려고!** to 앞에서 '왜?' 하고 물어 답이 되면 '~하기 위해'입니다.
+? He got up early (to catch / catch) the train. >> to catch :: 엔진은 got up 하나입니다. '타기 위해'에는 to를 씌웁니다.
+? I opened the window to get some fresh air.의 to get은? (얻기 위해 / 얻는 것) >> 얻기 위해 :: '왜 열었어?'의 답입니다.
+## 감정의 까닭과 그 밖의 뜻
+**감정을 나타내는 말 뒤**의 to부정사는 '~해서'라는 까닭입니다.
+|뜻|예|해석|
+|~해서 (감정의 까닭)|I'm happy **to see** you.|너를 봐서 기쁘다|
+|~하다니 (판단의 근거)|He must be a fool **to say** so.|그렇게 말하다니 바보임에 틀림없다|
+|~하기에 (형용사 꾸밈)|This water is safe **to drink**.|마시기에 안전하다|
+|(자라서) ~이 되다 (결과)|He grew up **to be** a doctor.|자라서 의사가 되었다|
+* I'm happy to see you. = 너를 만나서 기뻐.
+* I was surprised to hear the news. = 나는 그 소식을 듣고 놀랐다.
+* This water is safe to drink. = 이 물은 마시기에 안전하다.
+? She was sad to leave her friends.의 뜻은? (떠나기 위해 슬펐다 / 떠나서 슬펐다) >> 떠나서 슬펐다 :: 슬픈 감정의 까닭입니다.
+? This book is easy to read.의 뜻은? (읽기에 쉽다 / 읽기 위해 쉽다) >> 읽기에 쉽다 :: 형용사 easy를 꾸밉니다.
+## ~할, ~하는: 명사를 뒤에서 꾸미기
+to부정사는 **명사 바로 뒤**에 붙어 '~할'이라고 꾸밉니다.
+* I have a lot of homework to do. = 나는 해야 할 숙제가 많다.
+* Give me something to drink. = 마실 것을 주세요.
+-thing에 형용사까지 붙으면 **-thing + 형용사 + to부정사** 순서입니다.
+* I want something cold to drink. = 시원한 마실 것을 원한다.
+& **씽 형 투.** something, 형용사, to 순서를 노래처럼 외우세요.
+? I need a friend (help / to help) me. >> to help :: '도와줄 친구'입니다.
+? 순서가 바른 것은? (something to eat hot / something hot to eat) >> something hot to eat :: 씽 형 투입니다.
+## 전치사를 남기기
+꾸밈을 받는 명사를 to부정사 뒤에 넣어 보세요. 전치사가 필요하면 **끝에 남깁니다.**
+|표현|원래 관계|
+|a chair to sit **on**|sit on a chair|
+|a house to live **in**|live in a house|
+|a pen to write **with**|write with a pen|
+|a friend to talk **to**(with)|talk to a friend|
+* I need a chair to sit on. = 나는 앉을 의자가 필요하다.
+* She has no friends to talk to. = 그녀에게는 이야기할 친구가 없다.
+? Do you have a pen to write (with / on)? >> with :: 펜을 가지고 씁니다.
+? I need some paper to write (with / on). >> on :: 종이 위에 씁니다.
+## 세 가지 일 가려내기
+|해석|이름|찾는 법|
+|~하는 것, ~하기|명사처럼 (명사적 용법)|주어, 목적어, 보어 칸에 앉음|
+|~할, ~하는|형용사처럼 (형용사적 용법)|바로 앞의 명사를 꾸밈|
+|~하기 위해, ~해서|부사처럼 (부사적 용법)|떼어도 문장이 됨|
+? I have no time to waste.의 to waste는? (명사처럼 / 형용사처럼 / 부사처럼) >> 형용사처럼 :: '낭비할 시간', 앞의 time을 꾸밉니다.
+? We met to talk about the plan.의 to talk은? >> 부사처럼 :: We met.만으로 문장이 되고 '이야기하기 위해'입니다.
+## be to: 예정과 의무
+be동사 바로 뒤의 to부정사가 '~하는 것'으로 해석되지 않으면 **예정(~할 것이다), 의무(~해야 한다)** 등을 나타내는 말일 수 있습니다. 신문이나 규칙처럼 딱딱한 글에 나옵니다.
+* The president is to visit Japan next week. = 대통령은 다음 주에 일본을 방문할 예정이다.
+* You are to be back by ten. = 너는 열 시까지 돌아와야 한다.
+? The meeting is to start at two.의 뜻은? (시작하는 것이다 / 시작할 예정이다) >> 시작할 예정이다 :: 회의 = 시작하는 것은 말이 되지 않습니다.
+## 자주 틀리는 것
+! **'~하기 위해'를 for로 쓰지 마세요.** I came here **for study**.(X) → I came here **to study**.(O)
+! **전치사를 빼먹지 마세요.** a house to live(X) → a house to live **in**(O)
+! **목적어를 되풀이하지 마세요.** a book to read **it**(X) → a book to read(O)
+? I went to the park (for run / to run). >> to run :: '달리기 위해'입니다.
+? They are looking for a hotel to (stay / stay at). >> stay at :: 원래 stay at a hotel입니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|밑줄 친 to부정사의 **쓰임이 같은 것**은?|~하는 것, ~할, ~하기 위해 가운데 하나로 해석하기|
+|빈칸에 알맞은 **전치사**는? (a pen to write ___)|명사를 to부정사 뒤로 돌려보내기|
+|in order to를 써서 **바꿔 쓰시오.**|'~하기 위해'인 to 앞에 in order 넣기|
+? 쓰임이 다른 하나는? (I went out to play. / I want to play. / I came to play.) >> I want to play. :: '놀기를'이라는 목적어입니다. 나머지는 '놀기 위해'입니다.
+? '~할'로 해석되는 것은? (a place to visit / decide to visit) >> a place to visit :: 앞의 명사 place를 꾸밉니다.
+## 끊어 읽기
+/ My brother / saves / money / to buy / a new bike. = 우리 형은 / 모은다 / 돈을 / 사기 위해 / 새 자전거를 = 우리 형은 새 자전거를 사려고 돈을 모은다.
+/ There are / many interesting places / to visit / in Gyeongju. = 있다 / 재미있는 곳이 많이 / 방문할 / 경주에는 = 경주에는 가 볼 만한 재미있는 곳이 많다.
+/ We / were / very happy / to win / the first game. = 우리는 / ~했다 / 매우 기쁜 / 이겨서 / 첫 경기를 = 우리는 첫 경기를 이겨서 매우 기뻤다.
+## 한눈에 정리
+|해석|자리|예|
+|~하는 것|주어, 목적어, 보어 칸|I want **to read**.|
+|~할|명사 바로 뒤|a book **to read**|
+|~하기 위해|덧붙인 말|I came **to read**.|
+|~해서|감정을 나타내는 말 뒤|I'm glad **to read** it.|
+~ '왜?'의 답이면 ~하기 위해, 명사 바로 뒤면 ~할. 전치사는 끝에 남긴다.
+=4
+@w in order to를 써서 한 문장으로 쓰세요.\nI turned on the light. I wanted to find my phone. :: I turned on the light in order to find my phone. :: '전화기를 찾기 위해'가 불을 켠 까닭입니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe children need a yard to play. :: The children need a yard to play in. :: 원래 play in a yard이므로 전치사 in을 남깁니다.
+@w 조건에 맞게 영어로 쓰세요. '너에게 말할 중요한 것이 있어.'\n조건: I have로 시작하고 something, important, tell을 쓸 것 :: I have something important to tell you. :: something + 형용사 + to부정사 순서입니다.
+@c 밑줄 친 to부정사의 쓰임이 [보기]와 같은 것은?\n[보기] He bought some flowers [to give] to his mother. :: She sat down [to take] a rest. | I have some work [to finish]. | My plan is [to travel] alone. | They decided [to move] to Daejeon. :: 보기와 이 문장은 '~하기 위해'입니다. 나머지는 차례로 ~할, ~하는 것, ~하기를입니다.
+@c 어법상 바른 것끼리 묶은 것은?\nⓐ I need a spoon to eat with.\nⓑ She was glad to finds her ring.\nⓒ He practiced every day not to lose the game.\nⓓ Do you have warm anything to wear? :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓑ는 to find, ⓓ는 anything warm to wear가 맞습니다.

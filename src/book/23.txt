@@ -1,0 +1,127 @@
+#U 23|관계대명사 2: 목적어 자리, 생략
+#G 목적어 노릇을 하는 관계대명사를 쓰고, 언제 빼도 되는지 말할 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? a dog (who / which) barks >> which :: 개는 사람이 아닙니다.
+? friends who (live / lives) here >> live :: 앞의 friends가 여럿입니다.
+? the boy (who / whose) sister is a singer >> whose :: 바로 뒤에 명사 sister가 있습니다.
+? 관계대명사 바로 뒤에 동사가 오면? (주격 / 목적격) >> 주격 :: 주어 노릇을 합니다.
+? I know (him / he). >> him :: 목적어 칸입니다.
+## 먼저 보기: 짐칸에서 떼어 온 풀
+%relobj|I read the book에서 the book을 앞으로 보내고 뒤에 which I read를 붙인다|rows
+%+ 원래 문장 | I:s read:v the_book.:o
+%+ 책을 앞으로 | the_book:o which:c I:s read:v
+%+ 큰 문장에 넣기 | The_book:s which_I_read:m was:v fun.:c
+앞 단원의 who는 **주어**를 지우고 들어간 풀이었습니다. 이번에는 **목적어**를 지우고 들어갑니다. 그래서 풀 바로 뒤에 '**누가 한다**'가 그대로 남습니다. '**내가 읽은** 책', '**네가 만난** 사람'처럼 말하고 싶을 때 씁니다.
+## 목적격 관계대명사 만들기
+* The book was fun. = 그 책은 재미있었다.
+* I read it. = 나는 그것을 읽었다.
+* The book which I read was fun. = 내가 읽은 책은 재미있었다.
+만드는 순서는 이렇습니다.
+- **같은 말**을 찾습니다. The book과 it이 같습니다.
+- 뒤 문장의 it을 지우고 **which**로 바꿉니다.
+- which를 **뒤 문장의 맨 앞**으로 옮긴 다음, The book 바로 뒤에 붙입니다.
+|선행사|쓰는 말|예|
+|사람|who**m**, who, that|the man **whom** I met|
+|사물, 동물|which, that|the bag **which** she bought|
+* The man whom I met was kind. = 내가 만난 남자는 친절했다.
+* This is the bag that she bought. = 이것은 그녀가 산 가방이다.
+말할 때는 whom 대신 who나 that을 많이 씁니다.
+? the movie (which / who) we saw >> which :: 영화는 사람이 아닙니다.
+? the girl (whom / whose) I like >> whom :: 뒤에 '내가 좋아한다'가 있고 '누구를'이 빠졌습니다.
+## 주격과 목적격 가려내기
+**바로 뒤만** 보면 됩니다.
+|바로 뒤|빠진 것|이름|예|
+|**동사**|주어|주격|the man who **helped** me|
+|**주어 + 동사**|목적어|목적격|the man who **I helped**|
+* The man who helped me was kind. = 나를 도와준 남자는 친절했다.
+* The man who I helped was kind. = 내가 도와준 남자는 친절했다.
+두 문장은 순서만 조금 다른데 **도와준 사람이 바뀝니다.**
+& **동사가 바로 오면 주격, 사람이 끼어들면 목적격.**
+? the dog which chased me의 which는? (주격 / 목적격) >> 주격 :: 바로 뒤에 동사 chased가 있습니다.
+? the dog which I chased의 which는? (주격 / 목적격) >> 목적격 :: 바로 뒤에 주어 I가 있습니다.
+? '내가 부른 친구'는? (a friend who called me / a friend who I called) >> a friend who I called :: 부른 사람이 나입니다.
+## 목적격은 빼도 됩니다
+목적격 관계대명사는 **빼도 됩니다.** 뒤에 '누가 한다'가 남아서 뜻이 통하기 때문입니다. 실제로는 빼고 쓰는 일이 더 많습니다.
+%omit|The song which you sang과 The song you sang|rows
+%+ 다 쓰기 | The_song:s which:c you_sang:m was:v great.:c
+%+ 빼고 쓰기 | The_song:s you_sang:m was:v great.:c
+* The song you sang was great. = 네가 부른 노래는 훌륭했다.
+* I lost the pen you gave me. = 네가 준 펜을 잃어버렸다.
+|종류|빼도 되나|예|
+|목적격|된다|the book **(which)** I read|
+|주격|혼자는 안 된다|the man **who** helped me|
+|주격 + be동사|함께 뺄 수 있다|the boy **(who is)** running|
+|소유격 whose|안 된다|the boy **whose** bag is red|
+& **명사 뒤에 갑자기 '누가 한다'가 나오면** 그 사이에 which나 whom이 숨어 있습니다. 그 자리에 빗금(/)을 그으세요. The song / you sang / was great.
+? 빼도 되는 것은? (the cake that Mom made / the cake that tastes good) >> the cake that Mom made :: 뒤에 '엄마가 만들었다'가 있습니다.
+? The people I met yesterday were nice.에서 The people과 I 사이에 숨은 말은? >> whom :: 뒤에 '내가 만났다'가 있으므로 목적격입니다. who나 that도 됩니다.
+## 전치사가 남는 문장
+원래 문장에 전치사가 있었으면 **끝에 그대로 남깁니다.** 빠뜨리기 쉽습니다.
+* This is the house which I live in. = 이것은 내가 사는 집이다. (I live **in** the house.)
+* The girl you talked to is my sister. = 네가 이야기한 소녀는 내 여동생이다. (You talked **to** the girl.)
+? the chair (which I sat / which I sat on) >> which I sat on :: 원래 문장이 I sat on the chair.입니다.
+? the music I listened (to / 없음) >> to :: listen to가 한 덩어리입니다.
+## 자주 틀리는 것
+! **목적어를 또 쓰지 마세요.** the book which I bought **it**(X) which가 이미 '그것을'입니다. the book which I bought(O)
+! **큰 줄기의 엔진을 찾으세요.** The shoes I bought yesterday **is** too small.(X) 묶으면 The shoes (I bought yesterday)이므로 **are**입니다.
+! **whom 뒤에 동사가 바로 오면 틀립니다.** the man **whom** lives here(X) → the man **who** lives here(O)
+? This is the photo that I (took / took it). >> took :: that이 이미 '그것을'입니다.
+? The cookies my dad made (was / were) delicious. >> were :: 묶으면 The cookies가 남습니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|밑줄 친 관계대명사 가운데 **생략할 수 있는 것**은?|바로 뒤에 주어 + 동사가 있는 것 고르기|
+|**생략된 곳**을 찾으시오.|명사 뒤에 '누가 한다'가 바로 나오는 곳 찾기|
+|밑줄 친 that의 **쓰임이 다른 것**은?|앞 명사를 꾸미면 관계대명사, '~라는 것'이면 접속사|
+? 생략할 수 있는 것은? (the girl who sings / the girl who we met) >> the girl who we met :: 뒤에 we met이 있으므로 목적격입니다.
+? which가 숨은 곳은? The cap (①) you are wearing (②) looks good. >> ① :: 명사 The cap 뒤에 you are wearing이 바로 나옵니다.
+? that이 관계대명사인 것은? (I think that he is right. / This is the key that I lost.) >> This is the key that I lost. :: the key를 꾸밉니다. 앞의 that은 '~라고'라는 접속사입니다.
+## 끊어 읽기
+/ The movie / we watched / last night / was / a little sad. = 그 영화는 / 우리가 본 / 어젯밤에 / ~했다 / 조금 슬픈 = 우리가 어젯밤에 본 영화는 조금 슬펐다.
+/ She / still has / the letter / I wrote / in 2020. = 그녀는 / 아직 가지고 있다 / 그 편지를 / 내가 쓴 / 2020년에 = 그녀는 내가 2020년에 쓴 편지를 아직 가지고 있다.
+/ The boy / whom you saw / at the gym / is / my cousin. = 그 소년은 / 네가 본 / 체육관에서 / ~이다 / 내 사촌 = 네가 체육관에서 본 소년은 내 사촌이다.
+## 한눈에 정리
+|바로 뒤|이름|빼도 되나|
+|동사|주격 who, which, that|안 됨 (be동사와 함께는 됨)|
+|주어 + 동사|목적격 whom, who, which, that|**됨**|
+|명사|소유격 whose|안 됨|
+~ 뒤에 '누가 한다'가 있으면 목적격, 목적격은 빼도 된다. 대신 목적어를 또 쓰지 않기.
+=1
+@c 빈칸에 알맞은 말은? The cake ___ my sister made was delicious. :: which | who | whose | whom :: 케이크는 사람이 아니므로 which입니다.
+@c 빈칸에 알맞은 말은? The singer ___ I like best is coming to Korea. :: whom | which | whose | what :: 가수는 사람이고 '내가 좋아한다'의 목적어 자리이므로 whom입니다.
+@c 밑줄 친 말을 대신할 수 있는 것은? The bike [which] I ride is old. :: that | who | whose | whom :: that은 사람에게도 사물에게도 쓸 수 있습니다.
+@c 빈칸에 알맞은 말은? The people ___ we met were friendly. :: that | which | whose | what :: 사람이고 목적어 자리이므로 whom, who, that을 쓸 수 있습니다.
+@c 두 문장을 바르게 이은 것은? This is the hat. I lost it. :: This is the hat which I lost. | This is the hat which I lost it. | This is the hat who I lost. | This is the hat I lost it. :: it을 지우고 which를 씁니다.
+@c 밑줄 친 관계대명사의 종류는? The boy [who] I met is Tom. :: 목적격 | 주격 | 소유격 | 관계대명사가 아님 :: 바로 뒤에 주어 I가 있으므로 목적격입니다.
+@c 관계대명사가 생략된 자리는? The ( ① ) shoes ( ② ) you ( ③ ) bought ( ④ ) are nice. :: ② | ① | ③ | ④ :: 명사 shoes 뒤에 '네가 샀다'가 바로 나옵니다.
+@c 다음의 뜻은? the friend I called :: 내가 전화한 친구 | 나에게 전화한 친구 | 내가 부르는 노래 | 친구가 전화한 나 :: '내가 전화했다'가 친구를 꾸밉니다.
+@c 빈칸에 알맞은 말은? This is the room which I sleep ___. :: in | at it | it | there :: 원래 문장이 I sleep in the room.입니다.
+@c 관계대명사를 생략할 수 있는 것은? :: the bag that I want | the bag that is new | the boy who runs fast | the man whose car is red :: 뒤에 '내가 원한다'가 있는 목적격입니다.
+=2
+@c 밑줄 친 부분을 생략할 수 없는 것은? :: Look at the bird [which] is singing. | The bread [that] she baked was soft. | The boy [whom] you met is my brother. | I like the shirt [which] you are wearing. :: which 뒤에 바로 동사가 오는 주격이므로 혼자 뺄 수 없습니다.
+@c 어법상 틀린 문장은? :: The game which we played it was fun. | The game we played was fun. | The game that we played was fun. | The game which we played was fun. :: which가 목적어이므로 it을 또 쓰지 않습니다.
+@c 어법상 바른 문장은? :: The books I borrowed are interesting. | The books I borrowed is interesting. | The books I borrowed them are interesting. | The books whom I borrowed are interesting. :: 주어 The books가 여럿이므로 are입니다.
+@c 밑줄 친 who의 종류가 나머지와 다른 것은? :: He is the actor [who] I saw at the airport. | She is the nurse [who] helped my mom. | I know a man [who] speaks five languages. | The boy [who] sits there is Ben. :: 뒤에 I saw가 있는 목적격입니다. 나머지는 뒤에 동사가 오는 주격입니다.
+@c 밑줄 친 that의 쓰임이 나머지와 다른 것은? :: I know [that] she is honest. | The story [that] he told us was true. | Here is the key [that] you wanted. | The pizza [that] we ordered is cold. :: '~라는 것을'이라는 접속사입니다. 나머지는 앞의 명사를 꾸밉니다.
+@c 빈칸에 공통으로 알맞은 말은? The man ___ lives next door is a pilot. / The computer ___ I use is slow. :: that | who | which | whom :: 사람과 사물 모두에 쓸 수 있는 것은 that입니다.
+@c 어법상 틀린 문장은? :: She is the girl whom sings well. | She is the girl whom I told you about. | She is the girl who sings well. | She is the girl that I like. :: whom 뒤에는 주어 + 동사가 와야 합니다. 바로 뒤가 동사이므로 who입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? The song which I [am listening] is beautiful. :: am listening to | am listening it | listen it | 고칠 필요 없음 :: listen to의 to를 빠뜨리지 않습니다.
+@c 문장의 뜻이 나머지와 다른 것은? :: The boy who hit Tom is Ben. | The boy whom Tom hit is Ben. | The boy Tom hit is Ben. | The boy that Tom hit is Ben. :: 첫 문장은 '톰을 때린 소년', 나머지는 '톰이 때린 소년'입니다.
+@c 관계대명사가 생략된 문장은? :: The man I sat next to was very tall. | The man next to me was very tall. | The man who was tall sat down. | The tall man sat next to me. :: The man과 I 사이에 whom이 숨어 있습니다.
+=3
+@w 관계대명사 which를 써서 한 문장으로 쓰세요. The sandwich was good. I ate it. :: The sandwich which I ate was good. :: it을 지우고 which를 The sandwich 뒤에 붙입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The jacket that I bought it is warm. :: The jacket that I bought is warm. :: that이 목적어이므로 it을 뺍니다.
+@w 관계대명사를 빼고 다시 쓰세요. The teacher whom we respect is leaving. :: The teacher we respect is leaving. :: 목적격 관계대명사는 뺄 수 있습니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The flowers she planted is growing fast. :: The flowers she planted are growing fast. :: 주어의 핵심은 The flowers입니다.
+@w 빈칸에 알맞은 전치사를 쓰세요. Is this the bus you are waiting ___? :: for :: wait for가 '~을 기다리다'입니다.
+@w 관계대명사 whom을 써서 한 문장으로 쓰세요. The boy is my classmate. You saw him. :: The boy whom you saw is my classmate. :: him을 지우고 whom을 The boy 뒤에 붙입니다.
+@o 이것은 내가 가장 좋아하는 노래이다. :: This is the song that I like most. :: the song + that I like most
+@o 네가 찍은 사진은 아름답다. :: The picture you took is beautiful. :: The picture 뒤에 which가 숨어 있습니다.
+@o 우리가 만난 사람들은 매우 친절했다. :: The people we met were very kind. :: 주어의 핵심 The people이 여럿이므로 were입니다.
+@o 나는 그가 추천한 책을 읽고 있다. :: I am reading the book he recommended. :: the book 뒤에 '그가 추천했다'를 붙입니다.
+=4
+@w 관계대명사를 쓰지 않고 한 문장으로 쓰세요.\nThe tent was too small. We slept in it. :: The tent we slept in was too small. :: The tent 뒤에 we slept in을 붙입니다. 전치사 in은 남기고 it은 지웁니다.
+@w 조건에 맞게 영어로 쓰세요. '엄마가 나에게 사 준 신발은 매우 편하다.'\n조건: The shoes로 시작하고 관계대명사 없이 아홉 단어로 쓸 것. buy, comfortable을 쓰되 필요하면 모양을 바꿀 것 :: The shoes my mom bought me are very comfortable. / The shoes Mom bought for me are very comfortable. :: '엄마가 나에게 사 주었다'를 The shoes 뒤에 붙입니다. 신발은 여럿이므로 are입니다.
+@w 다음 글에서 어법상 틀린 문장을 찾아 바르게 고쳐 쓰세요.\nI visited the museum you told me about. It was great. The paintings that I saw them there were amazing. :: The paintings that I saw there were amazing. :: that이 saw의 목적어이므로 them을 뺍니다.
+@c 밑줄 친 부분을 생략할 수 있는 것끼리 묶은 것은?\nⓐ The man [who is] talking to Ms. Lee is my dad.\nⓑ The store [which] sells old books is closed.\nⓒ The language [that] they speak is Spanish.\nⓓ I have a friend [whose] father is a cook. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓐ는 주격 + be동사, ⓒ는 목적격이므로 뺄 수 있습니다. ⓑ는 주격, ⓓ는 소유격입니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nThe game (A)[we played / we played it] yesterday was exciting. The team (B)[who / which] won has a new player. The player everyone cheered for (C)[was / were] only fifteen. :: we played - which - was | we played - who - were | we played it - which - was | we played it - who - were :: (A) 숨은 which가 목적어, (B) 팀은 사람 한 명이 아니라 무리이므로 which, (C) 주어의 핵심은 The player 한 명입니다.

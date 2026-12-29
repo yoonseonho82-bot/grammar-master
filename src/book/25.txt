@@ -1,0 +1,96 @@
+#U 25|want 사람 to: 목적어 뒤에 to
+#G 목적어 뒤에 목적어를 설명하는 말을 붙여 '~가 …하기를 원하다'를 쓸 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? something (to drink cold / cold to drink) >> cold to drink :: 씽 형 투입니다.
+? I came here (for see / to see) you. >> to see :: '보기 위해'입니다.
+? She gave me a pen.에서 목적어는 몇 개? >> 두 개 :: me와 a pen입니다.
+? You look (happy / happily). >> happy :: 너 = 행복한 상태입니다.
+? He told (I / me) a story. >> me :: 목적어 칸입니다.
+## 먼저 보기: 누가 가는 걸까?
+%wantto|I want to go는 내가 가고, I want you to go는 네가 간다|rows
+%+ 내가 간다 | I:s want:v to_go.:o
+%+ 네가 간다 | I:s want:v you:o to_go.:c
+want와 to go 사이에 **you** 한 단어가 들어갔을 뿐인데, 가는 사람이 바뀌었습니다. 목적어 뒤에 붙은 말이 **목적어를 설명**하기 때문입니다.
+## 목적어를 설명하는 칸
+지금까지 배운 보어는 **주어**를 설명했습니다. 이번 보어는 **목적어**를 설명합니다. 그래서 **목적격보어**라고 부르고, 이런 문장을 **5형식**이라고 합니다.
+|관계|예|확인하기|
+|목적어 = 명사|We call him **Bear**.|그 = 곰|
+|목적어 = 형용사|The news made me **sad**.|나 = 슬픈|
+|목적어가 ~하다|I want you **to come**.|네가 오다|
+* We call him Bear. = 우리는 그를 곰이라고 부른다.
+* The news made me sad. = 그 소식은 나를 슬프게 했다.
+* I want you to come. = 나는 네가 오기를 원한다.
+? My friends call me Jin.에서 목적어를 설명하는 말은? >> Jin :: 나 = 진입니다.
+## 명사나 형용사가 오는 동사
+|동사|뒤에 오는 말|예|
+|call 부르다, name 이름 짓다, elect 뽑다, make 만들다|목적어 + **명사**|They named the dog **Max**.|
+|make ~하게 만들다, keep 유지하다, find 알게 되다, leave 두다|목적어 + **형용사**|Keep your hands **clean**.|
+* They named the dog Max. = 그들은 그 개를 맥스라고 이름 지었다.
+* Keep your hands clean. = 손을 깨끗하게 유지해라.
+* I found the book interesting. = 나는 그 책이 재미있다는 것을 알게 되었다.
+우리말로는 '깨끗**하게**, 행복**하게**'지만 부사를 쓰면 안 됩니다. **목적어 = 어떤 상태**이므로 형용사입니다.
+& 목적어와 그 뒤의 말 사이에 **is를 넣어** 보세요. Your hands **are** clean. 말이 되면 형용사가 맞습니다.
+? The song makes me (happy / happily). >> happy :: I am happy가 됩니다.
+? Leave the door (open / openly). >> open :: 문 = 열린 상태입니다.
+? They elected (Mina class president / class president Mina). >> Mina class president :: 목적어 다음에 설명하는 말입니다.
+## 목적어 + to부정사
+목적어가 **어떤 일을 하기를** 바라거나 시킬 때, 목적어 뒤에 **to부정사**를 붙입니다.
+|무리|동사|
+|바라다|want 원하다, expect 기대하다, would like ~하면 좋겠다|
+|말로 시키다|ask 부탁하다, tell 말하다, order 명령하다, advise 충고하다|
+|하게 해 주다|allow 허락하다, enable 할 수 있게 하다, encourage 격려하다|
+* My mom wants me to study more. = 엄마는 내가 더 공부하기를 원하신다.
+* He asked me to help him. = 그는 나에게 도와 달라고 부탁했다.
+* The doctor told her to rest. = 의사는 그녀에게 쉬라고 말했다.
+* The teacher allowed us to go home. = 선생님은 우리가 집에 가도록 허락하셨다.
+'~하지 말라고'는 to 앞에 **not**을 넣습니다.
+* She told me not to be late. = 그녀는 나에게 늦지 말라고 말했다.
+& 부탁도, 충고도, 허락도 듣고 나서 **앞으로** 할 일입니다. 화살표(→) **to**가 붙는 까닭입니다.
+? I asked him (close / to close) the door. >> to close :: ask + 사람 + to부정사입니다.
+? Dad told me (don't / not to) run. >> not to :: '뛰지 말라고'입니다.
+? I want (that you / you to) call me. >> you to :: want 뒤에는 that 문장이 오지 않습니다.
+## 다음 단원에서 배울 짝 미리 보기
+시키는 동사 가운데 **make, have, let**과 느끼는 동사 **see, hear, feel**은 to를 싫어합니다. 목적어 뒤에 **동사원형**이 옵니다.
+|동사|목적어 뒤|예|
+|make, have, let|동사원형|She made me **clean** the room.|
+|see, watch, hear, feel|동사원형 또는 -ing|I saw him **run** / **running**.|
+|help|동사원형 또는 to부정사|He helped me **(to) carry** it.|
+|get (~하게 하다)|to부정사|I got him **to fix** it.|
+목적어가 그 일을 **당하면 p.p.**(과거분사)를 씁니다. 머리카락은 스스로 자르지 못하고 **잘리지요**.
+* My mom let me go to the concert. = 엄마는 내가 콘서트에 가게 해 주셨다.
+* I had my hair cut. = 나는 머리를 잘랐다. (머리카락이 잘림)
+* She heard her name called. = 그녀는 자기 이름이 불리는 것을 들었다.
+? She made me (to wash / wash) the dishes. >> wash :: make 뒤에는 동사원형입니다.
+? I got my brother (to help / help) me. >> to help :: get은 to를 좋아합니다.
+? I heard someone (call / called) my name. >> call :: 누군가가 스스로 부릅니다.
+## 자주 틀리는 것
+! **목적격보어 자리에 부사를 쓰지 마세요.** make me **happily**(X) → make me **happy**(O)
+! **want 뒤에 that을 쓰지 마세요.** I want **that you go**.(X) → I want **you to go**.(O)
+! **4형식과 5형식을 가려내세요.** She made **him a cake**.(그 ≠ 케이크, 만들어 주었다)와 She made **him a star**.(그 = 스타, 스타로 만들었다)는 다릅니다.
+? They made him captain.의 뜻은? (그에게 주장을 만들어 주었다 / 그를 주장으로 만들었다) >> 그를 주장으로 만들었다 :: 그 = 주장입니다.
+? I expect him (win / to win) the race. >> to win :: expect + 사람 + to부정사입니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|빈칸에 들어갈 수 **없는 동사**는? (She ___ me to go.)|to를 싫어하는 make, let, have, see 찾기|
+|문장의 **형식이 다른 것**은?|목적어 뒤의 말에 등호 넣어 보기|
+|대화를 보고 **한 문장으로** 쓰시오.|명령문의 동사에 to를 씌워 tell, ask 뒤에 붙이기|
+? She ___ me to go.에 들어갈 수 없는 것은? (told / let / asked) >> let :: let은 동사원형을 씁니다.
+? Mom said to me, "Clean your room."을 한 문장으로 쓰면? Mom told me ___ my room. >> to clean :: 명령문의 동사에 to를 씌웁니다.
+## 끊어 읽기
+/ Our coach / wants / us / to practice / every day. = 우리 감독님은 / 원하신다 / 우리가 / 연습하기를 / 매일 = 우리 감독님은 우리가 매일 연습하기를 원하신다.
+/ The sign / tells / people / not to feed / the birds. = 그 표지판은 / 말한다 / 사람들에게 / 먹이를 주지 말라고 / 새들에게 = 그 표지판은 새들에게 먹이를 주지 말라고 알려 준다.
+/ This jacket / will keep / you / warm / all day. = 이 재킷은 / 유지해 줄 것이다 / 너를 / 따뜻하게 / 하루 종일 = 이 재킷은 너를 하루 종일 따뜻하게 해 줄 것이다.
+## 한눈에 정리
+|동사|목적어 뒤|예|
+|call, name, elect|명사|call him **Bear**|
+|make, keep, find, leave|형용사|keep it **clean**|
+|want, ask, tell, allow, expect|to부정사|want you **to come**|
+|make, have, let / see, hear|동사원형|let me **go**|
+~ 목적어 = 상태면 형용사, 목적어가 할 일이면 to부정사. 목적어 뒤에 is를 넣어 확인한다.
+=4
+@w 대화를 보고 빈칸을 채워 한 문장으로 쓰세요.\nTeacher: Turn off your phones.\n→ The teacher told us ___. :: The teacher told us to turn off our phones. / to turn off our phones :: 명령문의 동사에 to를 씌우고, 우리가 들은 말이므로 your는 our로 바뀝니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nHer parents don't allow her stay out late. :: Her parents don't allow her to stay out late. / Her parents do not allow her to stay out late. :: allow + 사람 + to부정사입니다.
+@w 조건에 맞게 영어로 쓰세요. '나는 네가 그것을 잊지 않기를 바란다.'\n조건: want, forget을 쓰고 not을 to 앞에 놓을 것 :: I want you not to forget it. / I want you not to forget that. :: want + 목적어 + not to + 동사원형 순서입니다.
+@c 밑줄 친 부분이 목적어를 설명하는 말인 것끼리 묶은 것은?\nⓐ The movie made her [famous].\nⓑ He sent me [a postcard].\nⓒ We found the test [difficult].\nⓓ My aunt bought me [a watch]. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓐ 그녀 = 유명한, ⓒ 시험 = 어려운입니다. ⓑ와 ⓓ는 나 ≠ 엽서, 나 ≠ 시계이므로 두 번째 목적어입니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nMy sister asked me (A)[walk / to walk] her dog. I found it (B)[easy / easily]. The dog made me (C)[laugh / to laugh] many times. :: to walk - easy - laugh | to walk - easily - laugh | walk - easy - to laugh | to walk - easy - to laugh :: (A) ask + 사람 + to부정사, (B) 그것 = 쉬운, (C) make + 사람 + 동사원형입니다.

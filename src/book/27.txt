@@ -1,0 +1,126 @@
+#U 27|가주어 it, 가목적어 it
+#G 긴 주어와 긴 목적어를 뒤로 보내고 그 자리에 it을 놓을 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? He made me (wait / to wait). >> wait :: make 뒤에는 동사원형입니다.
+? It is raining.의 It은? (그것 / 뜻 없음) >> 뜻 없음 :: 날씨를 말할 때 자리를 채웁니다.
+? To swim every day (is / are) good. >> is :: '수영하는 것' 하나가 주어입니다.
+? I found the book (easy / easily). >> easy :: 책 = 쉬운 상태입니다.
+? I think (that / what) he is honest. >> that :: '~라고'라는 접속사입니다.
+## 먼저 보기: 머리가 무거우면 넘어집니다
+%heavy|긴 주어를 뒤로 보내고 It을 앉힌다|rows
+%+ 머리가 무거움 | To_make_good_friends:s is:v hard.:c
+%+ It을 앉힘 | It:m is:v hard:c to_make_good_friends.:s
+영어는 **짧은 것을 앞에, 긴 것을 뒤에** 놓기를 좋아합니다. 주어가 길면 뒤로 보내고 빈자리에 가벼운 인형 하나를 앉힙니다. 그 인형이 **it**입니다. 인형이라서 **뜻이 없습니다.**
+## 가주어 It ~ to부정사
+|자리를 지키는 말|진짜 주어|
+|It (**가짜 주어**, 가주어)|to부정사 (**진짜 주어**, 진주어)|
+* It is important to eat breakfast. = 아침을 먹는 것은 중요하다.
+* It is hard to make good friends. = 좋은 친구를 사귀는 것은 어렵다.
+* It was fun to play with you. = 너와 노는 것은 재미있었다.
+읽을 때는 It을 만나면 '**~하다, 무엇이? 뒤에 나오겠지**' 하고 기다렸다가 to부터 붙여 읽습니다.
+& It is + 형용사 + to를 **잇츠 형 투**라고 외우세요. It's easy to, It's hard to, It's fun to.
+? It is dangerous (swim / to swim) here. >> to swim :: 진짜 주어는 to부정사입니다.
+? To learn a new language takes time.을 It으로 시작하면? >> It takes time to learn a new language. :: be동사가 아니어도 It을 앉힐 수 있습니다.
+## 누가 하는지 밝히기: for와 of
+to부정사가 나타내는 일을 **누가** 하는지는 to 바로 앞에 **for + 사람**으로 밝힙니다.
+* It is easy for me to swim. = 나에게는 수영하는 것이 쉽다. / 내가 수영하는 것은 쉽다.
+* It is important for children to sleep well. = 아이들이 잘 자는 것은 중요하다.
+그런데 앞의 형용사가 **사람의 성격**이면 for가 아니라 **of**를 씁니다.
+|전치사|형용사|예|
+|**for**|easy, hard, important, possible, necessary, dangerous|It is hard **for** him to wait.|
+|**of**|kind, nice, wise, foolish, rude, careless, polite|It is kind **of** you to help me.|
+* It is kind of you to help me. = 나를 도와주다니 너는 친절하구나.
+* It was foolish of him to believe it. = 그것을 믿다니 그는 어리석었다.
+& **사람 is 형용사**로 바꿔 보세요. You are kind.(말이 됨 → of) You are easy.(이상함 → for)
+? It is nice (for / of) you to say so. >> of :: You are nice.가 말이 됩니다.
+? It is necessary (for / of) us to save water. >> for :: We are necessary.는 뜻이 달라집니다.
+## 가주어 It ~ that
+진짜 주어가 **that + 주어 + 동사**일 때도 똑같이 뒤로 보냅니다.
+* It is true that he lied. = 그가 거짓말한 것은 사실이다.
+* It is strange that she didn't call. = 그녀가 전화하지 않은 것은 이상하다.
+? It is a pity ___ you can't come. (that / to) >> that :: 뒤에 주어 + 동사가 있습니다.
+? It is possible (that / to) win. >> to :: 뒤에 동사원형 win만 있습니다.
+## 가목적어 it: 짐칸에도 인형을
+목적어가 길 때도 뒤로 보냅니다. **make, find, think, believe, consider**처럼 목적어 뒤에 설명하는 말이 붙는 동사에서 일어납니다.
+%fakeobj|I found it easy to use the app|rows
+%+ ✕ 짐이 가운데 껴서 무거움 | I:s found:v to_use_the_app:o easy.:c
+%+ ○ it을 앉힘 | I:s found:v it:m easy:c to_use_the_app.:o
+* I found it easy to use the app. = 나는 그 앱을 쓰는 것이 쉽다는 것을 알았다.
+* The noise made it hard to sleep. = 그 소음은 잠자는 것을 어렵게 했다. (시끄러워서 자기 힘들었다)
+* She thinks it important to be honest. = 그녀는 정직한 것이 중요하다고 생각한다.
+짜임은 **동사 + it + 형용사 + to부정사**입니다. it을 빼먹으면 틀립니다.
+& **메이크 잇 형 투, 파인드 잇 형 투.** make it hard to, find it easy to를 통째로 입에 붙이세요.
+? I think (it / that) wrong to tell lies. >> it :: to tell lies를 대신해 짐칸에 앉힌 말입니다.
+? The snow made it difficult (drive / to drive). >> to drive :: 진짜 목적어는 to부정사입니다.
+? 빠진 말은? I found ___ boring to stay home. >> it :: 진짜 목적어가 뒤에 있으므로 it이 필요합니다.
+## it의 네 얼굴
+|하는 일|예|해석|
+|대명사|I like **it**.|그것|
+|날씨, 시간, 거리|**It** is cold.|해석 안 함|
+|가주어|**It** is fun to swim.|해석 안 함|
+|가목적어|I find **it** fun to swim.|해석 안 함|
+? It is my turn.의 It은? (대명사 / 가주어) >> 대명사 :: 뒤에 to부정사나 that이 없습니다. '이번은 내 차례'입니다.
+## 자주 틀리는 것
+! **가주어 자리에 That이나 This를 쓰지 마세요.** **That** is hard to get up early.(X) → **It** is hard to get up early.(O)
+! **가목적어 it을 빼먹지 마세요.** I found easy to use the app.(X) → I found **it** easy to use the app.(O)
+! **형용사 자리에 부사를 쓰지 마세요.** make it **easily** to(X) → make it **easy** to(O)
+? 바른 문장은? (She made possible to win. / She made it possible to win.) >> She made it possible to win. :: 짐칸에 it이 필요합니다.
+? It is (safe / safely) to drink this water. >> safe :: 마시는 것 = 안전한, 보어 칸입니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|밑줄 친 it의 **쓰임이 같은 것**은?|뒤에 to부정사, that이 있는지 보고, '그것'을 넣어 보기|
+|빈칸에 **for / of** 고르기|사람 is 형용사로 바꿔 보기|
+|수능 어법: make **it** possible to ~|it 자리에 that이나 빈칸이 오면 틀림|
+? 가주어 It은? (It is his idea. / It is his job to feed the dog.) >> It is his job to feed the dog. :: 진짜 주어는 to feed the dog입니다.
+? 빈칸에 들어갈 말이 다른 하나는? (It is rude ___ him to shout. / It is easy ___ him to win. / It was careless ___ him to lose it.) >> It is easy ___ him to win. :: easy는 for, 성격을 나타내는 rude와 careless는 of입니다.
+## 끊어 읽기
+/ It / is not easy / for my grandmother / to use / a smartphone. = (가짜 주어) / 쉽지 않다 / 우리 할머니가 / 쓰시는 것은 / 스마트폰을 = 우리 할머니가 스마트폰을 쓰시는 것은 쉽지 않다.
+/ The Internet / makes / it / easy / to find information. = 인터넷은 / 만든다 / (가짜 목적어) / 쉽게 / 정보를 찾는 것을 = 인터넷은 정보를 찾는 것을 쉽게 해 준다.
+/ It / is / surprising / that nobody knew / the answer. = (가짜 주어) / ~하다 / 놀라운 / 아무도 몰랐다는 것은 / 답을 = 아무도 답을 몰랐다는 것은 놀랍다.
+## 한눈에 정리
+|짜임|뜻|예|
+|It is + 형용사 + to부정사|~하는 것은 …하다|It is fun **to swim**.|
+|It is + 형용사 + that + 주어 + 동사|~라는 것은 …하다|It is true **that he left**.|
+|make, find, think + it + 형용사 + to부정사|~하는 것을 …하게 하다, 알다, 생각하다|I find **it** fun **to swim**.|
+|for / of + 사람|누가 하는지|성격이면 of|
+~ 긴 것은 뒤로, 빈자리에는 it. 성격이면 of, 나머지는 for.
+=1
+@c 빈칸에 알맞은 말은? ___ is important to be on time. :: It | That | This | There :: 가짜 주어 자리에는 It을 씁니다.
+@c 빈칸에 알맞은 말은? It is fun ___ board games. :: to play | play | played | plays :: 진짜 주어는 to부정사입니다.
+@c 다음 문장의 진짜 주어는? It is hard to say goodbye. :: to say goodbye | It | hard | is hard :: It은 자리를 채운 가짜 주어입니다.
+@c 빈칸에 알맞은 말은? It is easy ___ her to cook. :: for | of | to | with :: easy는 성격이 아니므로 for입니다.
+@c 빈칸에 알맞은 말은? It is kind ___ him to carry my bag. :: of | for | to | with :: He is kind.가 말이 되므로 of입니다.
+@c 빈칸에 알맞은 말은? I found ___ difficult to answer the question. :: it | that | this | him :: 뒤에 진짜 목적어 to answer가 있으므로 it을 앉힙니다.
+@c 빈칸에 알맞은 말은? It is true ___ she speaks four languages. :: that | to | for | of :: 뒤에 주어 + 동사가 있으므로 that입니다.
+@c '밤에 혼자 걷는 것은 위험하다'를 바르게 쓴 것은? :: It is dangerous to walk alone at night. | It is dangerous walk alone at night. | That is dangerous to walk alone at night. | It is dangerously to walk alone at night. :: It is + 형용사 + to부정사입니다.
+@c 다음 문장을 읽을 때 It의 해석은? It is good to see you. :: 해석하지 않는다 | 그것은 | 그것을 | 그녀는 :: 가짜 주어는 뜻이 없습니다.
+@c 빈칸에 알맞은 말은? The rain made it hard ___ the road. :: to see | see | saw | seen :: make + it + 형용사 + to부정사입니다.
+=2
+@c 밑줄 친 It의 쓰임이 나머지와 다른 것은? :: [It] is an old song. | [It] is nice to meet you. | [It] is wrong to cheat. | [It] is exciting to travel. :: '그것은 옛날 노래다'라는 대명사입니다. 나머지는 가짜 주어입니다.
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? :: It was foolish ___ you to say that. | It is possible ___ us to finish today. | It is important ___ students to read. | It is dangerous ___ kids to play here. :: foolish는 성격이므로 of, 나머지는 for입니다.
+@c 어법상 틀린 문장은? :: I think important to exercise. | I think it important to exercise. | It is important to exercise. | I think that exercise is important. :: 짐칸에 it이 빠졌습니다.
+@c 어법상 바른 문장은? :: The map made it easy to find the hotel. | The map made easy to find the hotel. | The map made it easily to find the hotel. | The map made it easy find the hotel. :: make + it + 형용사 + to부정사입니다.
+@c 밑줄 친 it과 쓰임이 같은 것은? I find [it] interesting to study history. :: He thought [it] wise to wait. | I bought [it] last week. | [It] is seven o'clock. | Is [it] far from here? :: 둘 다 뒤의 to부정사를 대신하는 가짜 목적어입니다.
+@c 두 문장의 뜻이 같도록 할 때 빈칸에 알맞은 말은? You are brave to tell the truth. = It is brave ___ you to tell the truth. :: of | for | to | that :: 사람의 성격이므로 of입니다.
+@c 빈칸에 차례로 알맞은 말은? It is strange ___ the store is closed. It was hard ___ us to find another one. :: that - for | to - for | that - of | to - of :: 뒤에 주어 + 동사가 있으면 that, 성격이 아닌 형용사 뒤는 for입니다.
+@c 어법상 틀린 문장은? :: This is not easy to get up at five. | It is not easy to get up at five. | Getting up at five is not easy. | To get up at five is not easy. :: 가짜 주어로는 It만 쓸 수 있습니다.
+@c 밑줄 친 It이 날씨, 시간, 거리를 나타내는 것은? :: [It] is getting dark outside. | [It] is important to be kind. | [It] is my favorite cup. | [It] is said that he is rich. :: 밝고 어두움을 나타내는 뜻 없는 It입니다.
+@c 문장의 해석이 바른 것은? She made it possible for me to study abroad. :: 그녀는 내가 외국에서 공부하는 것을 가능하게 해 주었다. | 그녀는 나를 위해 그것을 만들었다. | 그녀는 외국에서 공부할 수 있었다. | 그것은 그녀가 나를 공부하게 만들었다. :: it은 해석하지 않고 to study를 '공부하는 것을'로 읽습니다.
+=3
+@w It으로 시작하여 다시 쓰세요. To answer all the questions is impossible. :: It is impossible to answer all the questions. :: 긴 주어를 뒤로 보냅니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. It is hard of me to wake up early. :: It is hard for me to wake up early. :: hard는 사람의 성격이 아니므로 for입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I found it easily to make bread. :: I found it easy to make bread. :: 목적어를 설명하는 자리이므로 형용사입니다.
+@w 빈칸에 알맞은 한 단어를 쓰세요. The fog made ___ dangerous to drive. :: it :: 진짜 목적어 to drive를 대신합니다.
+@w It으로 시작하여 다시 쓰세요. That he forgot my birthday is sad. :: It is sad that he forgot my birthday. :: that절도 뒤로 보냅니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. It is polite for her to say hello first. :: It is polite of her to say hello first. :: She is polite.가 말이 되므로 of입니다.
+@o 물을 충분히 마시는 것은 중요하다. :: It is important to drink enough water. :: It is + 형용사 + to부정사
+@o 네가 그렇게 말하다니 친절하구나. :: It is kind of you to say so. :: 성격 형용사 + of + 사람
+@o 나는 그 문제를 푸는 것이 쉽다는 것을 알았다. :: I found it easy to solve the problem. :: find + it + 형용사 + to부정사
+@o 아이들이 바깥에서 노는 것은 필요하다. :: It is necessary for children to play outside. :: for + 사람이 to부정사 앞에 옵니다.
+=4
+@w 가목적어 it을 써서 같은 뜻의 문장으로 바꿔 쓰세요.\nI think that it is wrong to waste food. :: I think it wrong to waste food. :: that과 is를 빼고 think + it + 형용사 + to부정사로 씁니다.
+@w 조건에 맞게 영어로 쓰세요. '그 다리는 우리가 강을 건너는 것을 가능하게 했다.'\n조건: The bridge로 시작하고 make, it, possible, for, cross를 쓰되 필요하면 모양을 바꿀 것 :: The bridge made it possible for us to cross the river. :: make + it + 형용사 + for + 사람 + to부정사입니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nIt was careless for you to leave the door open. :: It was careless of you to leave the door open. :: You were careless.가 말이 되므로 of입니다.
+@c 밑줄 친 it의 쓰임이 같은 것끼리 묶은 것은?\nⓐ [It] is rude to talk with your mouth full.\nⓑ He found [it] on the bus.\nⓒ We believe [it] necessary to change the rule.\nⓓ [It] is clear that they need help. :: ⓐ, ⓓ | ⓐ, ⓑ | ⓑ, ⓒ | ⓒ, ⓓ :: ⓐ와 ⓓ는 가짜 주어입니다. ⓑ는 '그것을', ⓒ는 가짜 목적어입니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nIt is natural (A)[for / of] teenagers to need more sleep. However, homework makes (B)[it / that] hard to go to bed early. It is wise (C)[for / of] you to plan your time. :: for - it - of | for - that - of | of - it - for | for - it - for :: (A) natural은 성격이 아님, (B) to go를 대신하는 가짜 목적어, (C) You are wise.가 말이 되므로 of입니다.
