@@ -96,6 +96,39 @@
 |의문사 없는 질문|ask + 사람 + if + 주어 + 동사|
 |명령, 부탁|tell, ask + 사람 + (not) to부정사|
 ~ 사람, 때, 때와 곳을 바꾼다. 큰 줄기가 과거면 한 칸 아래로, 변하지 않는 사실은 그대로.
+=1
+@c 빈칸에 알맞은 말은? I knew that he ___ a good singer. :: was | is | will be | has been :: 큰 줄기가 과거 knew이므로 한 칸 내려갑니다.
+@c 빈칸에 알맞은 말은? She said she ___ help us with the project. :: would | will | can | may :: will이 한 칸 내려가면 would입니다.
+@c 빈칸에 알맞은 말은? The teacher told us that the moon ___ around the earth. :: goes | went | had gone | would go :: 변하지 않는 사실은 언제나 현재형입니다.
+@c 간접화법으로 바르게 바꾼 것은? He said, "I am hungry." :: He said that he was hungry. | He said that I am hungry. | He said that he is being hungry. | He told that he was hungry. :: I는 he로, am은 was로 바꿉니다.
+@c 간접화법의 빈칸에 알맞은 말은? She said, "I will leave tomorrow." → She said that she would leave ___. :: the next day | tomorrow | the day before | that day :: tomorrow는 the next day로 바뀝니다.
+@c 간접화법의 빈칸에 알맞은 말은? He said, "I saw the movie." → He said that he ___ the movie. :: had seen | has seen | sees | would see :: 과거형이 한 칸 내려가면 had p.p.입니다.
+@c 빈칸에 알맞은 말은? She ___ me that she was busy. :: told | said | spoke | asked to :: 바로 뒤에 사람이 오므로 told입니다.
+@c 간접화법으로 바르게 바꾼 것은? He said to me, "Where is the station?" :: He asked me where the station was. | He asked me where was the station. | He told me where is the station. | He asked me that where the station was. :: ask로 바꾸고 의문사 + 주어 + 동사 순서로 씁니다.
+@c 간접화법의 빈칸에 알맞은 말은? She said to me, "Are you ready?" → She asked me ___ I was ready. :: if | that | what | to :: 의문사가 없는 질문은 if나 whether로 옮깁니다.
+@c 간접화법으로 바르게 바꾼 것은? Mom said to me, "Wash your hands." :: Mom told me to wash my hands. | Mom told me wash my hands. | Mom said me to wash my hands. | Mom told me that wash my hands. :: 명령은 tell + 사람 + to부정사로 옮깁니다.
+=2
+@c 시제가 어색한 문장은? :: I thought that she will win. | I think that she will win. | I thought that she would win. | I think that she won. :: 큰 줄기가 thought이므로 would가 되어야 합니다.
+@c 어법상 바른 문장은? :: We learned that World War II ended in 1945. | We learned that World War II had been ending in 1945. | We learned that World War II ends in 1945. | We learned that World War II would end in 1945. :: 역사에 있었던 일은 언제나 과거형입니다.
+@c 직접화법으로 바르게 되돌린 것은? He told me that he had lost his wallet. :: He said to me, "I lost my wallet." | He said to me, "I will lose my wallet." | He said to me, "You lost your wallet." | He said to me, "He loses his wallet." :: had p.p.는 과거형이나 have p.p.였고, 말한 사람은 자기를 I라고 합니다.
+@c 간접화법으로 바꿀 때 바뀐 말이 잘못된 것은? :: yesterday → the next day | now → then | here → there | today → that day :: yesterday는 the day before로 바뀝니다.
+@c 어법상 틀린 문장은? :: He asked me what did I want. | He asked me what I wanted. | He asked me if I wanted it. | He asked me to want nothing. :: 옮긴 질문은 주어 + 동사 순서입니다.
+@c 간접화법의 빈칸에 알맞은 말은? The guard said to us, "Don't take pictures." → The guard told us ___ pictures. :: not to take | to not taking | don't take | not taking :: 하지 말라는 말은 not to로 옮깁니다.
+@c 다음 대화를 한 문장으로 바르게 쓴 것은?\nYuna: Can I use your pen?\nMinho: Sure. :: Yuna asked Minho if she could use his pen. | Yuna asked Minho if she can use your pen. | Yuna told Minho that he could use her pen. | Yuna asked Minho that she could use his pen. :: 의문사가 없으므로 if, can은 could, your는 his로 바뀝니다.
+@c 빈칸에 차례대로 알맞은 말은?\nThe doctor ___ me to drink more water. He ___ that it was good for my skin. :: advised - said | said - told | advised - told | said - advised :: 사람 + to부정사가 오면 advised, that이 바로 오면 said입니다.
+@c 어법상 틀린 문장은? :: She said me that she liked the gift. | She said to me that she liked the gift. | She told me that she liked the gift. | She said that she liked the gift. :: say 뒤에는 사람이 바로 오지 못합니다.
+@c 밑줄 친 부분을 바르게 고친 것은? I heard that Jiho [has moved] to Suwon the month before. :: had moved | moves | will move | 고칠 필요 없음 :: 들은 과거보다 앞선 일이므로 had p.p.입니다.
+=3
+@w 괄호 안의 말을 알맞은 모양으로 쓰세요. I thought it ___ rain, so I took an umbrella. (will) :: would :: thought에 맞춰 한 칸 내려갑니다.
+@w 간접화법으로 바꿔 쓰세요. She said, "I can swim." :: She said that she could swim. / She said she could swim. :: I는 she로, can은 could로 바꿉니다.
+@w 간접화법으로 바꿔 쓰세요. He said to me, "What are you doing?" :: He asked me what I was doing. :: 의문사 뒤를 주어 + 동사 순서로 되돌립니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. My brother asked that I was okay. :: My brother asked if I was okay. / My brother asked whether I was okay. :: 의문사가 없는 질문이므로 if나 whether입니다.
+@w 간접화법으로 바꿔 쓰세요. Dad said to us, "Be quiet." :: Dad told us to be quiet. :: 명령은 told + 사람 + to부정사로 옮깁니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. We learned that ice was lighter than water. (변하지 않는 사실) :: We learned that ice is lighter than water. :: 변하지 않는 사실은 현재형으로 둡니다.
+@o 그녀는 나에게 내 이름이 무엇인지 물었다. :: She asked me what my name was. :: 의문사 + 주어 + 동사 순서이고, asked에 맞춰 was입니다.
+@o 나는 그가 나를 잊었다고 생각했다. :: I thought that he had forgotten me. :: 생각한 것보다 앞선 일이므로 had p.p.입니다.
+@o 우리 코치님은 우리에게 포기하지 말라고 말씀하셨다. :: Our coach told us not to give up. :: 하지 말라는 말은 not to입니다.
+@o 그는 그다음 날 돌아오겠다고 말했다. :: He said that he would come back the next day. :: will은 would, tomorrow는 the next day로 바뀝니다.
 =4
 @w 간접화법으로 바꿔 쓰세요.\nMy friend said to me, "I have lost my key." :: My friend told me that he had lost his key. / My friend told me that she had lost her key. / My friend told me that they had lost their key. / My friend told me he had lost his key. / My friend told me she had lost her key. :: said to는 told로, I는 친구로, have lost는 had lost로 바꿉니다.
 @w 간접화법으로 바꿔 쓰세요.\nThe man said to her, "Can you speak Korean?" :: The man asked her if she could speak Korean. / The man asked her whether she could speak Korean. :: 의문사가 없으므로 if, can은 could로 내려갑니다.

@@ -84,6 +84,39 @@
 |당한다|(Being) p.p.|(Having been) p.p.|
 with + 명사 + 분사도 명사가 하면 -ing, 당하면 p.p.
 ~ 쉼표 뒤 주어에게 '했니, 당했니?' 먼저 일어났으면 Having p.p.
+=1
+@c 빈칸에 알맞은 말은? ___ in a small village, he loves nature. '작은 마을에서 길러져서' :: Raised | Raising | Raise | To raise :: 그가 길러진 것이므로 p.p.로 시작합니다.
+@c 빈칸에 알맞은 말은? ___ from a distance, the rock looks like a lion. :: Seen | Seeing | Saw | See :: 바위는 보이는 쪽입니다.
+@c 빈칸에 알맞은 말은? ___ dinner, we went out for a walk. '저녁을 다 먹고 나서' :: Having eaten | Eaten | Have eaten | Being eaten :: 산책보다 먼저 일어난 일이므로 Having p.p.입니다.
+@c 접속사를 바르게 되살린 것은? Having lost his phone, he couldn't call me. :: Because he had lost his phone | Because he loses his phone | Because his phone lost him | If he loses his phone :: 전화하지 못한 것보다 잃어버린 것이 먼저이므로 had lost입니다.
+@c 빈칸에 알맞은 말은? ___ very dark, we couldn't find the way. :: It being | Being | We being | It was :: 어두운 것과 길을 못 찾은 사람은 주어가 다르므로 It을 남깁니다.
+@c '일반적으로 말해서'라는 뜻의 표현은? :: Generally speaking | Strictly speaking | Frankly speaking | Judging from :: general이 '일반적인'입니다.
+@c 빈칸에 알맞은 말은? She was sitting with her legs ___. :: crossed | crossing | cross | to cross :: 다리는 꼬이는 것이므로 p.p.입니다.
+@c 빈칸에 알맞은 말은? He fell asleep with the TV ___. '텔레비전을 켠 채' :: on | up | onto | to :: 켜진 상태를 부사 on으로 나타냅니다.
+@c 'with tears running down her face'의 뜻은? :: 눈물이 얼굴에 흘러내리는 채로 | 눈물을 닦으면서 | 눈물이 마른 채로 | 울음을 참으면서 :: 눈물이 스스로 흘러내리므로 -ing입니다.
+@c 분사구문의 부정이 바른 것은? :: Not having slept, I was tired. | Having slept no, I was tired. | Don't having slept, I was tired. | Having slept not, I was tired. :: Not having p.p. 순서로 씁니다.
+=2
+@c 어법상 틀린 문장은? :: Writing in French, the letter was hard to read. | Written in French, the letter was hard to read. | Writing a letter, he listened to music. | He wrote the letter in French. :: 편지는 쓰인 것이므로 Written이 맞습니다.
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? (-ing 또는 p.p.) :: He stood there with his dog ___ beside him. (sit) | He listened with his eyes ___. (close) | She sat with her arms ___. (fold) | He came in with his shoes ___ with mud. (cover) :: 개는 스스로 앉으므로 sitting입니다. 나머지는 당하는 쪽이므로 closed, folded, covered입니다.
+@c 어법상 바른 문장은? :: Compared with last month, prices are lower. | Comparing with last month, prices are lower. | Compare with last month, prices are lower. | Having compared with last month, prices are lower. :: 가격은 비교되는 쪽입니다.
+@c 다음 문장에서 먼저 일어난 일은? Having watched the movie, she read the book. :: 영화를 본 일 | 책을 읽은 일 | 두 일이 동시에 일어남 | 알 수 없음 :: Having p.p.는 큰 줄기보다 앞선 일입니다.
+@c 빈칸에 차례대로 알맞은 말은?\n___ the door, he turned on the light. ___ by the noise, the cat hid. :: Opening - Scared | Opened - Scaring | Opening - Scaring | Opened - Scared :: 그는 문을 열었고(뒤에 목적어), 고양이는 놀라게 된 쪽입니다.
+@c 어법상 틀린 문장은? :: The movie being over, and we went home. | The movie being over, we went home. | The movie was over, and we went home. | When the movie was over, we went home. :: 분사구문으로 이었으므로 and는 필요 없습니다.
+@c 밑줄 친 부분의 쓰임이 나머지와 다른 것은? :: He cut the bread [with] a knife. | He read [with] the window open. | She smiled [with] her eyes shining. | She slept [with] the lights on. :: '~을 가지고'라는 도구의 뜻입니다. 나머지는 '~한 채로'라는 배경입니다.
+@c 다음 문장과 뜻이 같은 것은? There being no seats left, we stood. :: Because there were no seats left, we stood. | If there are no seats left, we stand. | Though there were seats left, we stood. | Because we stood, no seats were left. :: 자리가 없는 것이 서 있던 까닭입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? She stood on the hill with her hair [blow] in the wind. '머리카락이 바람에 날리는 채' :: blowing | blew | to blow | 고칠 필요 없음 :: with + 명사 + 분사이고, 머리카락이 날리고 있으므로 -ing입니다.
+@c 어법상 바른 문장은? :: Not having seen him for years, I didn't know him at first. | Having not see him for years, I didn't know him at first. | Not have seen him for years, I didn't know him at first. | Not being seen him for years, I didn't know him at first. :: 더 앞선 때부터의 일이고 부정이므로 Not having p.p.입니다.
+=3
+@w 괄호 안의 동사를 알맞은 분사로 쓰세요. ___ with snow, the road was dangerous. (cover) :: Covered :: 길은 눈에 덮인 쪽입니다.
+@w 분사구문으로 바꿔 쓰세요. After she had finished her homework, she watched TV. (접속사 없이) :: Having finished her homework, she watched TV. :: had p.p.는 Having p.p.로 줄입니다.
+@w 분사구문으로 바꿔 쓰세요. As it was sunny, we had lunch outside. :: It being sunny, we had lunch outside. :: 날씨의 It과 we는 주어가 다르므로 It을 남깁니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. He was lying on the bed with his eyes closing. (뜻: 눈을 감은 채) :: He was lying on the bed with his eyes closed. :: 눈은 감기는 것이므로 closed입니다.
+@w 빈칸에 알맞은 한 단어를 쓰세요. '솔직히 말해서 나는 그 계획이 마음에 들지 않는다.' ___ speaking, I don't like the plan. :: Frankly / Honestly :: frankly speaking이 '솔직히 말해서'입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Shocking by the news, she couldn't speak. :: Shocked by the news, she couldn't speak. / Being shocked by the news, she couldn't speak. :: 그녀가 충격을 받은 쪽입니다.
+@o 창문이 깨진 채 그 차는 길가에 서 있었다. :: The car stood by the road with its windows broken. :: 창문은 깨진 것이므로 with + 명사 + p.p.입니다.
+@o 열심히 연습하고 나서 그 팀은 대회에서 우승했다. :: Having practiced hard, the team won the contest. :: 우승보다 앞선 일이므로 Having p.p.입니다.
+@o 그의 얼굴로 판단하건대 그는 화가 났다. :: Judging from his face, he is angry. :: Judging from이 '~으로 판단하건대'입니다.
+@o 돌로 지어져서 그 집은 여름에 시원하다. :: Built of stone, the house is cool in summer. :: 집은 지어진 것이므로 Built로 시작합니다.
 =4
 @w 분사구문으로 바꿔 쓰세요.\nBecause it was made of glass, the vase broke easily. :: Made of glass, the vase broke easily. / Being made of glass, the vase broke easily. :: 꽃병은 만들어진 쪽이고, Being은 보통 뺍니다.
 @w 조건에 맞게 영어로 쓰세요. '그는 문을 열어 둔 채 나갔다.'\n조건: He went out으로 시작하고 with, door, open을 쓸 것 :: He went out with the door open. / He went out with his door open. :: open은 '열린'이라는 형용사이므로 그대로 씁니다. closed처럼 -ed를 붙이지 않습니다.

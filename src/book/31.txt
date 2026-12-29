@@ -81,6 +81,39 @@ excite는 '신나게 **하다**', bore는 '지루하게 **하다**'라는 동사
 |예|an exciting game|excited fans|
 분사 혼자면 명사 앞, 딸린 말이 있으면 명사 뒤에 놓습니다.
 ~ '네가 했니, 당했니?' 했으면 -ing, 당했으면 p.p.
+=1
+@c 빈칸에 알맞은 말은? Look at the ___ stars! They are so bright. :: shining | shined by | shine | shone :: 별이 직접 빛나므로 -ing입니다.
+@c 빈칸에 알맞은 말은? I found my ___ watch in the garden. '잃어버린 시계' :: lost | losing | lose | loses :: 시계는 잃어버려진 것이므로 p.p.입니다.
+@c 'a frozen lake'의 뜻은? :: 얼어붙은 호수 | 얼고 있는 호수 | 얼리는 호수 | 얼어야 할 호수 :: frozen은 freeze의 p.p.이므로 '다 언' 상태입니다.
+@c 말의 순서가 바른 것은? :: the man waiting at the gate | the waiting at the gate man | the waiting man at the gate for | waiting the man at the gate :: 분사에 딸린 말이 있으면 명사 뒤에 놓습니다.
+@c 빈칸에 알맞은 말은? The songs ___ by the choir were beautiful. :: sung | singing | sang | sing :: 노래는 불리는 것이므로 p.p. sung입니다.
+@c 빈칸에 알맞은 말은? The boy ___ a blue cap is my cousin. :: wearing | worn | wears | wore by :: 소년이 직접 쓰고 있고 뒤에 목적어 a blue cap이 있습니다.
+@c 빈칸에 알맞은 말은? The book was so ___ that I fell asleep. :: boring | bored | bore | bores :: 책이 지루함을 주므로 -ing입니다.
+@c 빈칸에 알맞은 말은? My parents were ___ with my report card. :: disappointed | disappointing | disappoint | disappoints :: 부모님이 실망을 느끼므로 p.p.입니다.
+@c 밑줄 친 분사가 보어 칸에 앉은 것은? :: The children looked [excited]. | I saw an [exciting] game. | The [excited] children ran out. | It was an [exciting] day. :: 아이들 = 신난 상태입니다. 나머지는 명사 앞에서 꾸밉니다.
+@c 빈칸에 알맞은 말은? Who is the woman ___ next to your father? :: standing | stands | stood by | stand :: '서 있는 여자'이므로 -ing가 뒤에서 꾸밉니다.
+=2
+@c 밑줄 친 -ing의 쓰임이 나머지와 다른 것은? :: a [washing] machine | a [smiling] baby | a [flying] bird | a [dancing] girl :: '세탁하기 위한' 기계이므로 동명사입니다. 나머지는 명사가 직접 하는 일입니다.
+@c 어법상 틀린 문장은? :: The car parking in front of my house is white. | The car parked in front of my house is white. | The man parking his car is my uncle. | My uncle parked his car. :: 차는 주차된 것이므로 parked입니다.
+@c 어법상 바른 문장은? :: We were shocked at the shocking news. | We were shocking at the shocked news. | We were shocked at the shocked news. | We were shocking at the shocking news. :: 우리는 충격을 느끼고(p.p.), 소식은 충격을 줍니다(-ing).
+@c 다음 문장의 진짜 엔진은? The people waiting for the bus looked cold. :: looked | waiting | waiting과 looked | cold :: waiting for the bus는 The people을 꾸미는 말입니다.
+@c 두 문장의 뜻이 같은 것은? :: The toys made in this factory are safe. / The toys which are made in this factory are safe. | The toys made in this factory are safe. / The toys make this factory safe. | The girl reading a book is Sora. / The girl is reading Sora's book. | I like the falling snow. / I like the snow which has fallen. :: 명사와 분사 사이에는 which are가 숨어 있습니다.
+@c 빈칸에 차례대로 알맞은 말은?\nThe ___ boy sat next to a ___ vase. :: crying - broken | cried - breaking | crying - breaking | cried - broken :: 소년은 직접 울고 있고, 꽃병은 깨진 것입니다.
+@c 어법상 틀린 문장은? :: There is an existed problem with the plan. | There is an existing problem with the plan. | The remaining food was given to the dog. | The fallen tree blocked the road. :: exist는 스스로 하는 동사이므로 existing을 씁니다.
+@c 문장의 뜻이 바른 것은? Mr. Yoon is a boring speaker. :: 윤 선생님은 듣는 사람을 지루하게 한다. | 윤 선생님은 지루해하고 있다. | 윤 선생님은 말하기를 지루해한다. | 윤 선생님의 청중은 신나 한다. :: 감정을 주는 쪽이면 사람이라도 -ing입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? I received a letter [writing] in French. :: written | wrote | was written | 고칠 필요 없음 :: 편지는 쓰인 것이므로 p.p.가 뒤에서 꾸밉니다.
+@c 빈칸에 알맞은 말은? I'm sorry I kept you ___ so long. :: waiting | waited | wait to | to waited :: 네가 직접 기다리므로 목적어 뒤에 -ing를 씁니다.
+=3
+@w 괄호 안의 동사를 알맞은 분사로 쓰세요. Be careful with the ___ water. (boil, '끓고 있는') :: boiling :: 물이 끓고 있는 중이므로 -ing입니다.
+@w 괄호 안의 동사를 알맞은 분사로 쓰세요. The police found the ___ paintings. (steal) :: stolen :: 그림은 도둑맞은 것이므로 p.p.입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I am very interesting in space. :: I am very interested in space. :: 내가 관심을 느끼므로 p.p.입니다.
+@w 분사를 써서 한 문장으로 쓰세요. The bridge is very long. It was built last year. (관계대명사 없이) :: The bridge built last year is very long. :: which was를 뺀 built last year를 The bridge 뒤에 붙입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The girl plays the violin on the stage is my sister. (관계대명사 없이) :: The girl playing the violin on the stage is my sister. :: 엔진은 is이므로 plays를 꾸미는 말 playing으로 바꿉니다.
+@w 괄호 안의 동사를 알맞은 분사로 쓰세요. The final scene was really ___. Everybody was moved. (surprise) :: surprising :: 장면이 놀라움을 주므로 -ing입니다.
+@o 창가에 앉아 있는 노인은 우리 할아버지이다. :: The old man sitting by the window is my grandfather. :: sitting by the window가 명사를 뒤에서 꾸밉니다.
+@o 우리는 눈으로 덮인 산을 보았다. :: We saw a mountain covered with snow. :: 산은 덮인 것이므로 covered입니다.
+@o 그 긴 회의는 피곤하게 하는 것이었다. :: The long meeting was tiring. :: 회의가 피곤함을 주므로 -ing입니다.
+@o 그 소년은 울면서 집에 왔다. :: The boy came home crying. :: 분사가 보어 칸에서 소년을 설명합니다.
 =4
 @w 분사를 써서 한 문장으로 쓰세요.\nThe boy is Minho. He is carrying a big box.\n조건: 관계대명사를 쓰지 말 것 :: The boy carrying a big box is Minho. :: 뒤에 딸린 말이 있으므로 carrying을 The boy 뒤에 붙입니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe stories telling by my grandfather were interested. (두 곳) :: The stories told by my grandfather were interesting. :: 이야기는 들려지는 것이므로 told, 재미를 주는 쪽이므로 interesting입니다.

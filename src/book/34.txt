@@ -83,6 +83,39 @@ stop to의 to부정사는 목적어가 아니라 '~하기 위해'라는 **덧붙
 |to만|want, decide, promise, refuse|앞으로 할 일(→)|
 |뜻이 달라짐|remember, forget, regret, try, stop|-ing는 한 일, to는 할 일|
 ~ 앞으로 할 일은 to, 이미 한 일과 멈추는 일은 -ing. 전치사 뒤는 무조건 -ing.
+=1
+@c 빈칸에 알맞은 말은? Would you consider ___ our team? :: joining | to join | join | joined :: consider는 뒤에 -ing만 옵니다.
+@c 빈칸에 알맞은 말은? He promised ___ me the truth. :: to tell | telling | tell | told :: 약속은 앞으로 할 일이므로 to부정사입니다.
+@c 뒤에 -ing를 쓰는 동사끼리 묶은 것은? :: keep, practice, deny | keep, plan, deny | agree, practice, hope | refuse, deny, expect :: keep, practice, deny는 하던 일이나 해 본 일과 이어집니다.
+@c 뒤에 to부정사를 쓰는 동사끼리 묶은 것은? :: refuse, manage, learn | refuse, quit, learn | finish, manage, plan | avoid, agree, wish :: refuse, manage, learn 뒤에는 앞으로 할 일이 to부정사로 옵니다.
+@c 뒤에 to부정사와 -ing가 모두 올 수 있고 뜻도 같은 동사는? :: continue | remember | stop | suggest :: like, start, begin, continue 등은 어느 쪽이 와도 뜻이 같습니다.
+@c 다음 문장의 뜻은? I remember locking the door. :: 문을 잠근 것이 기억난다. | 문을 잠가야 한다는 것이 기억난다. | 문을 잠그는 것을 잊었다. | 문을 잠그려고 애썼다. :: remember -ing는 이미 한 일을 기억하는 것입니다.
+@c 빈칸에 알맞은 말은? '우리는 사진을 찍으려고 멈췄다.' We stopped ___ a picture. :: to take | taking | take | took :: '찍기 위해' 멈춘 것이므로 to부정사입니다.
+@c 빈칸에 알맞은 말은? She is proud of ___ on the team. :: being | be | to be | is :: 전치사 of 뒤에는 무조건 -ing입니다.
+@c 다음 문장의 뜻은? My shoes need cleaning. :: 내 신발은 닦을 필요가 있다. | 내 신발은 닦이고 있다. | 나는 신발을 닦고 있다. | 내 신발은 닦을 필요가 없다. :: need -ing는 '~될 필요가 있다'입니다.
+@c 빈칸에 알맞은 말은? '기름을 좀 넣어 한번 열어 보아라.' Try ___ some oil on it. :: putting | to putting | put to | to be put :: 시험 삼아 한번 해 보는 것은 try -ing입니다.
+=2
+@c 짝지은 두 문장의 뜻이 서로 같은 것은? :: I hate to wait. / I hate waiting. | I stopped to eat. / I stopped eating. | I forgot to lock it. / I forgot locking it. | I regret to say so. / I regret saying so. :: hate는 어느 쪽이 와도 뜻이 같습니다.
+@c 어법상 틀린 문장은? :: My mom suggested to take a taxi. | My mom suggested taking a taxi. | My mom decided to take a taxi. | My mom wanted to take a taxi. :: suggest는 뒤에 to부정사를 쓰지 않습니다.
+@c 다음 문장에서 알 수 있는 것은? Dad forgot to buy eggs. :: 아빠는 달걀을 사지 않았다. | 아빠는 달걀을 샀다. | 아빠는 달걀을 산 것을 잊었다. | 아빠는 달걀을 싫어한다. :: forget to는 할 일을 잊은 것이므로 하지 않았습니다.
+@c 빈칸에 들어갈 수 없는 말은? They ___ to stay one more day. :: enjoyed | planned | agreed | wished :: enjoy 뒤에는 -ing가 옵니다.
+@c 밑줄 친 to의 쓰임이 나머지와 다른 것은? :: I'm used [to] cooking for myself. | I want [to] cook for myself. | I learned [to] cook. | I tried [to] cook dinner. :: 뒤에 -ing가 왔으므로 전치사입니다. 나머지는 to부정사입니다.
+@c 빈칸에 차례대로 알맞은 말은?\nRemember ___ this letter tomorrow. I remember ___ you about it yesterday. :: to send - telling | sending - to tell | to send - to tell | sending - telling :: 내일 할 일은 to부정사, 어제 이미 한 일은 -ing입니다.
+@c 어법상 바른 문장은? :: He denied breaking the window. | He denied to break the window. | He refused breaking the window. | He finished to fix the window. :: deny는 이미 한 일과 이어지므로 -ing를 씁니다.
+@c 다음 상황에 맞는 문장은? '나는 그에게 이메일을 보내 놓고 그 사실을 잊었다.' :: I forgot sending him an email. | I forgot to send him an email. | I remembered to send him an email. | I stopped to send him an email. :: 이미 한 일을 잊은 것이므로 forget -ing입니다.
+@c 어법상 틀린 문장은? :: She went out without to lock the door. | She went out without locking the door. | She went out to buy bread. | She was glad to go out. :: 전치사 without 뒤에는 -ing가 옵니다.
+@c 밑줄 친 부분을 바르게 고친 것은? The company refused [paying] for the damage. :: to pay | pay | paid | 고칠 필요 없음 :: refuse 뒤에는 to부정사가 옵니다.
+=3
+@w 괄호 안의 동사를 알맞은 모양으로 쓰세요. My sister practices ___ English every day. (speak) :: speaking :: practice 뒤에는 -ing입니다.
+@w 괄호 안의 동사를 알맞은 모양으로 쓰세요. (두 단어) He failed ___ the driving test. (pass) :: to pass :: fail 뒤에는 to부정사입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I hope seeing you soon. :: I hope to see you soon. :: 바라는 일은 앞으로의 일이므로 to부정사입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Please keep to try. :: Please keep trying. :: keep 뒤에는 -ing입니다.
+@w 우리말에 맞게 괄호 안의 동사를 쓰세요. '그는 열두 살에 피아노 치는 것을 그만두었다.' He stopped ___ the piano when he was twelve. (play) :: playing :: '~하는 것을 멈추다'는 stop -ing입니다.
+@w 같은 뜻이 되도록 need -ing를 써서 바꿔 쓰세요. The roof needs to be painted. :: The roof needs painting. :: need to be p.p. = need -ing입니다.
+@o 우리는 그 문제에 대해 이야기하는 것을 피했다. :: We avoided talking about the problem. :: avoid 뒤에는 -ing입니다.
+@o 내일 아침에 약 먹을 것을 기억해라. :: Remember to take your medicine tomorrow morning. :: 앞으로 할 일이므로 to부정사입니다.
+@o 그는 큰 소리로 웃기 시작했다. :: He began to laugh loudly. :: begin 뒤에 to부정사를 썼습니다.
+@o 나는 그 표를 버린 것을 후회한다. :: I regret throwing the ticket away. :: 이미 한 일을 후회하므로 -ing입니다.
 =4
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nWe should avoid to eat too much sugar. :: We should avoid eating too much sugar. :: avoid는 -ing를 좋아합니다.
 @w 우리말에 맞게 영어로 쓰세요. '나는 어제 약을 먹는 것을 잊었다.' (먹지 않았음)\n조건: forget, take, my medicine을 쓰되 필요하면 모양을 바꿀 것 :: I forgot to take my medicine yesterday. / Yesterday I forgot to take my medicine. :: 할 일을 잊은 것이므로 to부정사입니다.

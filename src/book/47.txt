@@ -105,6 +105,39 @@ People say that ~을 수동태로 바꾸는 방법은 두 가지입니다.
 |make, see + 목적어 + 원형|be made, seen + **to**부정사|
 |동사구|전치사까지 통째로|
 ~ 목적어가 둘이면 하나는 남는다. make와 see의 수동태에서는 to가 살아난다.
+=1
+@c 수동태로 바르게 바꾼 것은? My uncle gave me a watch. :: I was given a watch by my uncle. | I was given to a watch by my uncle. | A watch was given me to my uncle. | I gave a watch by my uncle. :: 사람이 주인공이면 물건이 바로 뒤에 남습니다.
+@c 빈칸에 알맞은 말은? A postcard was sent ___ my grandmother. '할머니께 보내졌다' :: to | for | of | with :: send는 건네주는 동사이므로 to입니다.
+@c 빈칸에 알맞은 말은? These cookies were made ___ us by Dad. :: for | to | of | at :: 만드는 것은 수고하는 일이므로 for입니다.
+@c 빈칸에 알맞은 말은? The boat was named ___. :: Sea Star | by Sea Star | to Sea Star | as is Sea Star :: 목적어를 설명하는 이름이 그 자리에 남습니다.
+@c 빈칸에 알맞은 말은? The students were told ___ in line. :: to stand | stand | stood | standing to :: told + 목적어 + to stand에서 to부정사가 그대로 남습니다.
+@c 빈칸에 알맞은 말은? He was made ___ his room by his mother. :: to clean | clean | cleaning | cleaned :: make의 수동태에서는 숨었던 to가 나옵니다.
+@c 빈칸에 알맞은 말은? The boy was heard ___ on the stairs. :: crying | cry | cried to | cries :: hear의 수동태 뒤에는 -ing나 to부정사가 옵니다.
+@c 빈칸에 알맞은 말은? The baby is taken care ___ by her grandfather. :: of | for | by | with :: take care of 전체가 한 덩어리입니다.
+@c 빈칸에 알맞은 말은? The box was filled ___ old toys. :: with | of | in | at :: be filled with가 '~로 가득 차다'입니다.
+@c 빈칸에 알맞은 말은? ___ that this tree is 500 years old. :: It is said | This tree is said | People is said | It says to :: 뒤에 that + 문장이 있으므로 It is said입니다.
+=2
+@c 어법상 틀린 문장은? :: She was seen enter the shop. | She was seen to enter the shop. | She was seen entering the shop. | I saw her enter the shop. :: 수동태에서는 enter 앞에 to가 나와야 합니다.
+@c 어법상 바른 문장은? :: The game was put off until Friday. | The game was put until Friday. | The game was putting off until Friday. | The game put off by until Friday. :: put off는 한 덩어리이므로 off를 빠뜨리지 않습니다.
+@c 빈칸에 들어갈 전치사가 나머지와 다른 것은? :: I'm interested ___ old coins. | The hill is covered ___ flowers. | We were satisfied ___ the food. | She was pleased ___ the gift. :: interested in이고, 나머지는 with입니다.
+@c 다음 문장과 뜻이 같은 것은? It is believed that he is honest. :: He is believed to be honest. | He is believed that he is honest. | He believes to be honest. | It is believed him to be honest. :: that절의 주어를 앞으로 보내고 동사를 to부정사로 바꿉니다.
+@c 수동태로 바르게 바꾼 것은? The teacher let us use the computer. :: We were allowed to use the computer. | We were let use the computer. | We were let to use the computer. | We were allowed use the computer. :: let은 수동태로 쓰지 않고 be allowed to로 바꿉니다.
+@c 빈칸에 차례대로 알맞은 말은?\nThis bag is made ___ leather. Paper is made ___ wood. (종이에서는 나무 모양이 보이지 않음) :: of - from | from - of | by - from | of - by :: 재료가 그대로 보이면 of, 변해서 보이지 않으면 from입니다.
+@c 어법상 틀린 문장은? :: I was bought a jacket by my mom. | A jacket was bought for me by my mom. | My mom bought me a jacket. | My mom bought a jacket for me. :: buy는 물건만 주인공으로 세웁니다. '내가 사졌다'가 되면 이상합니다.
+@c 다음 문장의 뜻이 바른 것은? He is said to have been a famous actor. :: 그는 유명한 배우였다고 한다. | 그는 유명한 배우라고 한다. | 그는 유명한 배우에게 말했다. | 그는 유명한 배우가 되겠다고 했다. :: to have p.p.이므로 앞선 일입니다.
+@c 빈칸에 차례대로 알맞은 말은?\nThe town is known ___ its beautiful beach. The singer is known ___ everyone in Korea. :: for - to | to - for | as - for | for - as :: '~로 유명하다'는 for, '~에게 알려지다'는 to입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? The old man was laughed [by the children]. :: at by the children | at the children | to by the children | 고칠 필요 없음 :: laugh at이 한 동사이므로 at을 남기고, 하는 사람 앞에 by를 씁니다.
+=3
+@w I로 시작하는 수동태로 바꿔 쓰세요. My aunt taught me Chinese. :: I was taught Chinese by my aunt. :: 사람을 주인공으로 세우고 Chinese는 뒤에 남깁니다.
+@w 빈칸에 알맞은 한 단어를 쓰세요. My friend showed me the photos. → The photos were shown ___ me by my friend. :: to :: 물건이 주인공이면 사람 앞에 전치사가 필요하고, show는 to를 씁니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. We were made wait for an hour. :: We were made to wait for an hour. :: make의 수동태에서는 to가 살아납니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The lights were turned by the guard. (뜻: 불이 꺼졌다) :: The lights were turned off by the guard. :: turn off가 한 덩어리입니다.
+@w He로 시작하는 같은 뜻의 문장으로 바꿔 쓰세요. People say that he is a great cook. :: He is said to be a great cook. :: 사람이 주어이면 is said + to부정사입니다.
+@w 빈칸에 알맞은 전치사를 쓰세요. I was surprised ___ the size of the pumpkin. :: at / by :: be surprised at이 '~에 놀라다'입니다. by도 쓸 수 있습니다.
+@o 그 상은 우리 반에 주어졌다. :: The prize was given to our class. :: 물건이 주인공이므로 사람 앞에 to입니다.
+@o 우리 고양이는 나비라고 불린다. :: Our cat is called Nabi. :: 이름이 그 자리에 남습니다.
+@o 그 개가 울타리를 뛰어넘는 것이 목격되었다. :: The dog was seen to jump over the fence. :: see의 수동태에서는 to가 나옵니다.
+@o 그 산은 눈으로 덮여 있다. :: The mountain is covered with snow. :: be covered with입니다.
 =4
 @w 주어진 말로 시작하여 수동태로 바꿔 쓰세요.\nThe coach made the players run ten laps.\n→ The players :: The players were made to run ten laps by the coach. / The players were made to run ten laps. :: make의 수동태에서는 숨었던 to가 나옵니다.
 @w 조건에 맞게 영어로 쓰세요. '이 선물은 우리 할머니를 위해 산 것이다.'\n조건: This gift로 시작하고 buy, for를 쓰되 필요하면 모양을 바꿀 것 :: This gift was bought for my grandmother. / This gift was bought for our grandmother. / This gift was bought for my grandma. :: buy의 수동태에는 for를 씁니다.

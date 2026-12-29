@@ -53,7 +53,7 @@
 ? He raised his hand, (hoping / hoped) to be chosen. >> hoping :: 고리가 없으므로 엔진을 더 쓸 수 없습니다.
 ? (Protect / To protect) your eyes, wear sunglasses. >> To protect :: 쉼표 뒤에 명령문 wear가 있으므로 '~하기 위해'입니다.
 ## 엔진으로 정했다면: 수, 때, 태
-엔진 자리라면 세 가지를 더 확인합니다. **수**(54단원), **때**(7·8·20·21·46단원), **태**(하는지 당하는지: 14·47단원)입니다.
+엔진 자리라면 세 가지를 더 확인합니다. **수**(54단원), **때**(7·8·28·29·46단원), **태**(하는지 당하는지: 30·47단원)입니다.
 ? The number of tourists (has / have) doubled. >> has :: 핵심은 The number입니다.
 ? The bridge (built / was built) in 1950. >> was built :: 엔진이 필요하고 다리는 지어진 것입니다.
 ## 문장 맨 앞의 동사
@@ -94,6 +94,39 @@
 |3 정하기|엔진 = 고리 + 1이 되려면 엔진이 필요한가?|
 |4 고르기|엔진이면 수·때·태, 준동사이면 -ing·p.p.·to|
 ~ 뜻보다 셈이 먼저. 엔진 수 = 고리 수 + 1. 쉼표는 고리가 아니다.
+=1
+@c 다음 문장의 진짜 동사는? The students sitting by the window are talking. :: are talking | sitting | sitting과 are talking | by the window :: sitting by the window는 The students를 꾸미는 말입니다.
+@c 고리가 하나일 때 문장에 필요한 엔진의 수는? :: 둘 | 하나 | 셋 | 없음 :: 엔진 수 = 고리 수 + 1입니다.
+@c 빈칸에 알맞은 말은? The dog ___ in the yard belongs to my uncle. :: sleeping | sleeps | slept | is sleeping :: 엔진 belongs가 이미 있고 고리가 없습니다.
+@c 빈칸에 알맞은 말은? The dog in the yard ___ all night. :: barked | barking | to bark | being barked :: 문장에 엔진이 하나도 없습니다.
+@c 빈칸에 알맞은 말은? People who ___ breakfast have more energy. :: eat | eating | to eat | eaten :: 고리 who가 있으므로 엔진이 하나 더 필요합니다.
+@c 밑줄 친 말이 꾸미는 p.p.인 것은? :: The cookies [baked] by Mom were gone. | Mom [baked] the cookies. | Mom has [baked] cookies. | She [baked] all day. :: '구워진'이라는 뜻으로 명사를 꾸미고, 뒤에 목적어가 없습니다.
+@c 빈칸에 알맞은 말은? ___ a good friend takes time. :: Making | Make | Makes | Made :: 엔진 takes가 있으므로 주어 자리에 준동사가 옵니다.
+@c 빈칸에 알맞은 말은? ___ the button, and the door will open. :: Press | Pressing | To press | Pressed :: and로 이어진 명령문이므로 동사원형입니다.
+@c 빈칸에 알맞은 말은? The windows ___ last week are already dirty. :: cleaned | cleaning | were cleaned | clean :: 엔진 are가 있고, 창문은 닦인 쪽입니다.
+@c 빈칸에 알맞은 말은? The road ___ last year. :: was built | built | building | being built :: 엔진이 없고 길은 지어진 것이므로 be + p.p.입니다.
+=2
+@c 밑줄 친 말이 어법상 틀린 것은? :: The boy [stood] at the door is my brother. | The boy [stood] at the door. | The boy [standing] at the door is my brother. | The boy who [stood] at the door is my brother. :: 고리 없이 stood와 is, 엔진이 둘입니다.
+@c 밑줄 친 -ed의 정체가 나머지와 다른 것은? :: The girl [invited] her friends. | The guests [invited] to the party danced. | The song [played] at the end was sad. | The car [parked] there is mine. :: 뒤에 목적어가 있는 엔진입니다. 나머지는 명사를 꾸미는 p.p.입니다.
+@c 네모 안에서 알맞은 것끼리 고른 것은?\nThe man [wearing / wears] a mask looked around and [ran / running] away. :: wearing - ran | wears - ran | wearing - running | wears - running :: 앞은 꾸미는 말, 뒤는 and로 looked와 이어진 엔진입니다.
+@c 어법상 바른 문장은? :: She has two brothers, both of whom live in Busan. | She has two brothers, both of them live in Busan. | She has two brothers, both of whom living in Busan. | She has two brothers, both of them are living in Busan. :: 쉼표는 고리가 아닙니다. 엔진이 둘이면 고리 whom이 필요합니다.
+@c 다음 문장의 고리는 몇 개인가요? The movie we watched last night made me cry because it was sad. :: 2개 | 1개 | 3개 | 없음 :: 숨은 which와 because입니다. 엔진은 watched, made, was 셋입니다.
+@c 어법상 틀린 문장은? :: What makes her special being her smile. | What makes her special is her smile. | Her smile makes her special. | She is special because of her smile. :: 고리 What이 있으므로 makes 말고도 엔진이 하나 더 필요합니다.
+@c 빈칸에 알맞은 말은? ___ the exam, she studied until midnight every day. '시험에 합격하기 위해' :: To pass | Pass | Passed | Passes :: 쉼표 뒤에 큰 줄기가 있고 목적의 뜻이므로 to부정사입니다.
+@c 네모 안에서 알맞은 것끼리 고른 것은?\nThe number of people who [work / working] at home [has / have] grown. :: work - has | working - has | work - have | working - have :: 고리 who 뒤의 엔진 work, 핵심 주어 The number에 맞춘 has입니다.
+@c 다음 문장이 틀린 까닭은? The news that the team won the game making us happy. :: 엔진이 하나 모자라서 | 엔진이 하나 남아서 | 고리가 없어서 | 주어가 여럿이어서 :: 고리 that이 있으므로 엔진이 둘이어야 하는데 won뿐입니다. making을 made로 고칩니다.
+@c 밑줄 친 부분을 바르게 고친 것은? [Compare] with other cities, Seoul has many subway lines. :: Compared | Comparing | To compare | 고칠 필요 없음 :: 큰 줄기에 엔진 has가 있고, 서울은 비교되는 쪽입니다.
+=3
+@w 괄호 안의 동사를 알맞은 모양으로 쓰세요. The woman ___ the red car is a doctor. (drive, 지금 운전하고 있음) :: driving :: 엔진 is가 있으므로 꾸미는 말이고, 여자가 직접 운전합니다.
+@w 괄호 안의 동사를 알맞은 모양으로 쓰세요. The food ___ at the party was amazing. (serve) :: served :: 음식은 차려진 쪽이므로 p.p.입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Students joined this club need a camera. (한 단어만 고칠 것) :: Students joining this club need a camera. :: 엔진 need가 있고 고리가 없으며, 뒤에 목적어가 있으므로 -ing입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The book I read last week being about space. :: The book I read last week was about space. / The book I read last week is about space. :: 숨은 고리가 있으므로 엔진이 하나 더 필요합니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Learn a language takes a long time. :: Learning a language takes a long time. / To learn a language takes a long time. :: 엔진 takes가 있으므로 주어 자리에는 준동사가 옵니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. He has many shoes, most of them are black. (them만 고칠 것) :: He has many shoes, most of which are black. :: 엔진이 둘이므로 고리 노릇을 하는 which가 필요합니다.
+@o 이 나라에서 만들어진 차들은 튼튼하다. :: Cars made in this country are strong. :: made는 꾸미는 p.p., 엔진은 are입니다.
+@o 그는 손을 흔들며 우리에게 걸어왔다. :: He walked toward us, waving his hand. :: 고리가 없으므로 엔진은 walked 하나이고 뒤는 -ing입니다.
+@o 우리가 어제 만난 여자는 유명한 작가이다. :: The woman we met yesterday is a famous writer. :: 숨은 고리가 하나, 엔진은 met과 is입니다.
+@o 건강을 지키려면 매일 걸어라. :: To stay healthy, walk every day. :: To는 목적이고 엔진은 명령문 walk입니다.
 =4
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe medicine discovering by the two doctors saved thousands of lives. :: The medicine discovered by the two doctors saved thousands of lives. :: 엔진은 saved 하나이고, 약은 발견된 것이므로 p.p.입니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nWhat many visitors like about the island being its quiet beaches. :: What many visitors like about the island is its quiet beaches. :: 고리 What이 있으므로 엔진이 둘(like, is) 필요합니다.

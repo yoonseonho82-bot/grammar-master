@@ -86,6 +86,39 @@ should have p.p.는 **I wish + had p.p.**와 통합니다. I wish I had studied 
 |may have p.p. 했을지도 모른다|could have p.p. 할 수도 있었는데|
 |can't have p.p. 했을 리 없다|shouldn't have p.p. 하지 말았어야 했는데|
 ~ must have는 짐작, should have는 후회, had to는 정말 했다.
+=1
+@c 빈칸에 알맞은 말은? The street is white. It ___ last night. :: must have snowed | must snow | should have snowed | can't have snowed :: 증거를 보고 지난 일을 확신하는 짐작입니다.
+@c 다음 문장의 뜻은? He may have taken the wrong bus. :: 그는 버스를 잘못 탔을지도 모른다. | 그는 버스를 잘못 타면 안 된다. | 그는 버스를 잘못 탔을 리가 없다. | 그는 버스를 잘못 탈 것이다. :: may have p.p.는 '~했을지도 모른다'입니다.
+@c 빈칸에 알맞은 말은? She ___ have written this. She can't even hold a pen yet. :: can't | must | should | may well :: 펜도 못 쥐는 아이이므로 '썼을 리가 없다'입니다.
+@c 다음 문장에서 실제로 일어난 일은? You should have told me the truth. :: 너는 사실을 말하지 않았다. | 너는 사실을 말했다. | 너는 사실을 말하고 있다. | 알 수 없다. :: should have p.p.는 하지 않은 일의 아쉬움입니다.
+@c 다음 문장에서 실제로 일어난 일은? I shouldn't have stayed up late. :: 늦게까지 깨어 있었다. | 늦게까지 깨어 있지 않았다. | 일찍 잠들었다. | 알 수 없다. :: 부정이면 실제로는 한 일입니다.
+@c '~할 필요가 없었는데 했다'라는 뜻의 문장은? :: You needn't have cooked dinner. | You couldn't have cooked dinner. | You should have cooked dinner. | You must have cooked dinner. :: need not have p.p.가 '~할 필요가 없었는데'입니다.
+@c 다음 문장의 뜻은? We could have won the game. :: 우리는 경기에서 이길 수도 있었는데. | 우리는 경기에서 이겼다. | 우리는 경기에서 이길 수 있다. | 우리는 경기에서 이겼음에 틀림없다. :: 할 수도 있었지만 하지 않은 일입니다.
+@c 빈칸에 알맞은 말은? I would rather read a book than ___ TV. :: watch | watching | to watch | watched :: would rather A than B에서 A와 B 모두 동사원형입니다.
+@c 다음 문장의 뜻은? You cannot be too kind to others. :: 다른 사람에게 아무리 친절해도 지나치지 않다. | 다른 사람에게 너무 친절하면 안 된다. | 다른 사람에게 친절할 수 없다. | 다른 사람에게 친절할 필요가 없다. :: cannot ~ too는 '아무리 ~해도 지나치지 않다'입니다.
+@c 빈칸에 알맞은 말은? The bus is gone. We ___ take a taxi. '택시를 타는 편이 낫다' :: may as well | may well | cannot | would rather than :: may as well + 원형이 '~하는 편이 낫다'입니다.
+=2
+@c 어법상 틀린 문장은? :: They must has forgotten the meeting. | They must have forgotten the meeting. | They may have forgotten the meeting. | They have forgotten the meeting. :: 조동사 뒤에는 원형 have입니다.
+@c 빈칸에 차례대로 알맞은 말은?\nI failed the test. I ___ have studied more. Jiho got a perfect score. He ___ have studied a lot. :: should - must | must - should | can't - must | should - can't :: 앞은 후회, 뒤는 점수를 보고 하는 짐작입니다.
+@c 실제로 그 일을 한 문장은? :: I had to clean the kitchen. | I should have cleaned the kitchen. | I could have cleaned the kitchen. | I wish I had cleaned the kitchen. :: had to는 정말로 한 일입니다. 나머지는 하지 않은 일입니다.
+@c 다음 문장과 뜻이 같은 것은? I'm sure she wasn't angry. :: She can't have been angry. | She must have been angry. | She may have been angry. | She shouldn't have been angry. :: '화났을 리가 없다'는 강한 부정의 짐작입니다.
+@c 다음 문장과 뜻이 같은 것은? I regret not buying the shoes. :: I should have bought the shoes. | I must have bought the shoes. | I shouldn't have bought the shoes. | I needn't have bought the shoes. :: 사지 않은 것을 후회하므로 should have p.p.입니다.
+@c 대화의 빈칸에 알맞은 말은?\nA: Jun didn't answer the phone.\nB: He ___ asleep. He usually goes to bed at ten, and it was midnight. :: must have been | should have been | can't have been | need not have been :: 자정이었다는 까닭이 있으므로 확신하는 짐작입니다.
+@c 밑줄 친 must의 뜻이 나머지와 다른 것은? :: You [must] wash your hands first. | He [must] have been a soldier. | She [must] be his sister. | It [must] have been cold there. :: '~해야 한다'입니다. 나머지는 '틀림없다'라는 짐작입니다.
+@c 다음 문장의 뜻이 바른 것은? She may well be tired. :: 그녀가 피곤한 것도 당연하다. | 그녀는 피곤한 편이 낫다. | 그녀는 잘 피곤해한다. | 그녀는 피곤했을 리 없다. :: may well은 '~하는 것도 당연하다'입니다.
+@c 어법상 바른 문장은? :: He might have left his bag on the train. | He might left his bag on the train. | He might have leave his bag on the train. | He might had left his bag on the train. :: 조동사 뒤에 have + p.p.를 씁니다.
+@c 밑줄 친 부분을 바르게 고친 것은? The baby is crying. She [must have been] hungry now. :: must be | should be have | can't have been | 고칠 필요 없음 :: 지금의 일을 짐작하므로 must + 동사원형입니다.
+=3
+@w must를 써서 같은 뜻의 문장으로 바꿔 쓰세요. I'm sure that he left the door open. :: He must have left the door open. :: 지난 일을 확신하므로 must have p.p.입니다.
+@w 괄호 안의 동사를 써서 빈칸을 완성하세요. (세 단어) I'm so full. I ___ that last piece of cake. (eat, 후회) :: shouldn't have eaten :: 먹은 것을 후회하므로 shouldn't have p.p.입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. She should have wear a helmet. :: She should have worn a helmet. :: have 뒤에는 p.p. worn입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. You had better to see a doctor. :: You had better see a doctor. :: had better 뒤에는 동사원형입니다.
+@w may를 써서 같은 뜻의 문장으로 바꿔 쓰세요. Perhaps they missed the train. :: They may have missed the train. :: '~했을지도 모른다'는 may have p.p.입니다.
+@w 빈칸에 알맞은 말을 두 단어로 쓰세요. '나는 거짓말을 하느니 차라리 말하지 않겠다.' I ___ ___ say nothing than tell a lie. :: would rather :: would rather A than B입니다.
+@o 우리는 더 일찍 출발했어야 했는데. :: We should have started earlier. :: 하지 않은 일의 아쉬움입니다.
+@o 그가 그 창문을 깼을 리가 없다. :: He can't have broken the window. :: can't have p.p.는 강하게 아니라고 짐작하는 말입니다.
+@o 너는 나를 기다릴 필요가 없었는데. :: You needn't have waited for me. :: 실제로는 기다렸습니다.
+@o 그 노인은 젊었을 때 잘생겼음에 틀림없다. :: The old man must have been handsome when he was young. :: 지난 일을 확신하는 짐작입니다.
 =4
 @w should를 써서 같은 뜻의 문장으로 바꿔 쓰세요.\nI'm sorry that I didn't listen to my mom. :: I should have listened to my mom. :: 하지 않아서 아쉬운 일은 should have p.p.입니다.
 @w 조건에 맞게 영어로 쓰세요. '그들은 길을 잃었음에 틀림없다.'\n조건: get lost를 쓰되 필요하면 모양을 바꿀 것 :: They must have gotten lost. / They must have got lost. :: 확신하는 지난 일의 짐작이므로 must have p.p.입니다.

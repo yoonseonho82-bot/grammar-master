@@ -128,6 +128,39 @@ every, each는 하나로 세지만 their로 받는 것도 요즘은 바른 말�
 |it / them, that / those|가리키는 말의 수|
 |do / be / have|앞의 동사 종류|
 ~ 명사 아니면 보어, 나머지는 부사. 대신하는 말은 앞에서 짝을 찾아 수와 종류를 맞춘다.
+=1
+@c 부사가 들어갈 자리는? :: 동사를 꾸미는 자리 | 명사를 꾸미는 자리 | 주어를 설명하는 보어 자리 | 목적어를 설명하는 자리 :: 명사와 보어 자리는 형용사, 나머지는 부사입니다.
+@c 빈칸에 알맞은 말은? The milk smells ___. :: strange | strangely | strangeness | stranger than :: smell 뒤 보어 자리이므로 형용사입니다.
+@c 빈칸에 알맞은 말은? The new law made people ___. :: angry | angrily | anger | to angry :: 사람들 = 화난 상태이므로 형용사입니다.
+@c 빈칸에 알맞은 말은? He spoke ___ slowly that I got bored. :: so | such | very much | too much :: 뒤에 부사만 있으므로 so입니다.
+@c 빈칸에 알맞은 말은? a ___ decorated room '아름답게 꾸며진 방' :: beautifully | beautiful | beauty | more beautiful :: 분사 decorated를 꾸미는 것은 부사입니다.
+@c 빈칸에 알맞은 말은? It rained so much that I could ___ see the road. :: hardly | hard | harder | hardness :: '거의 볼 수 없었다'이므로 hardly입니다.
+@c 빈칸에 알맞은 말은? The cat washed ___ on the sofa. (고양이가 자기 몸을) :: itself | it | them | herself :: 동작을 하는 쪽과 받는 쪽이 같습니다.
+@c 빈칸에 알맞은 말은? I have two pens. One is blue, and ___ is black. :: the other | another | others | the others :: 둘 가운데 나머지 하나입니다.
+@c 빈칸에 알맞은 말은? My brother eats more than I ___. :: do | am | have | did it :: 앞의 eats가 일반동사이므로 do입니다.
+@c 빈칸에 알맞은 말은? The handles of this cup are bigger than ___ of that cup. :: those | that | it | them :: 앞의 handles가 여럿이므로 those입니다.
+=2
+@c 어법상 틀린 문장은? :: The flowers in the garden look beautifully. | The flowers in the garden look beautiful. | The garden is beautifully designed. | She looked at the flowers happily. :: look 뒤 보어 자리에는 형용사가 옵니다.
+@c 네모 안에서 알맞은 것끼리 고른 것은?\nI found the key [easy / easily]. I found the game [easy / easily]. '열쇠를 쉽게 찾았고, 게임이 쉽다고 느꼈다' :: easily - easy | easy - easily | easily - easily | easy - easy :: 앞은 동사를 꾸미고, 뒤는 목적어를 설명합니다.
+@c 밑줄 친 말이 어법상 바른 것은? :: She worked [hard] all week. | He came home [lately] last night. | The kite flew [highly]. | It is [near] ten o'clock. :: '열심히'는 hard입니다. 나머지는 late, high, nearly가 맞습니다.
+@c 어법상 틀린 문장은? :: Almost people like chocolate. | Almost all people like chocolate. | Most people like chocolate. | Most of the people here like chocolate. :: almost는 부사라서 people을 바로 꾸미지 못합니다.
+@c 네모 안에서 알맞은 것끼리 고른 것은?\nHe asked me to help [him / himself]. He looked at [him / himself] in the mirror. (거울을 본 사람과 비친 사람이 같음) :: him - himself | himself - him | him - him | himself - himself :: 돕는 사람은 나이므로 him, 거울에 비친 사람은 자신이므로 himself입니다.
+@c 네모 안에서 알맞은 것끼리 고른 것은?\nShe is taller than I [am / do]. She runs faster than I [am / do]. :: am - do | do - am | am - am | do - do :: 앞의 동사가 is이면 be동사, runs이면 do로 받습니다.
+@c 어법상 바른 문장은? :: It was such a cold day that the lake froze. | It was so a cold day that the lake froze. | It was such cold that the lake froze. | It was a so cold day that the lake froze. :: 뒤에 a + 형용사 + 명사가 있으면 such입니다.
+@c 다음 문장에서 them이 가리키는 것은? The farmers grow tomatoes and sell them at the market. :: tomatoes | The farmers | the market | 농부와 시장 :: 파는 것은 토마토입니다.
+@c 어법상 틀린 문장은? :: He is a very alone man. | He lives alone. | He is a lonely man. | He is alone in the house. :: alone은 명사 앞에 쓰지 못합니다.
+@c 밑줄 친 부분을 바르게 고친 것은? Some students walk to school, and [the other] take the bus. '몇몇은 ~, 또 다른 몇몇은 ~' :: others | another | the one | 고칠 필요 없음 :: 여럿에서 일부와 또 다른 일부는 some ~, others입니다.
+=3
+@w 괄호 안에서 알맞은 말을 골라 쓰세요. Please keep the windows (close / closed / closely). :: closed :: 창문 = 닫힌 상태이므로 형용사 노릇을 하는 closed입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The baby is sleeping peaceful. :: The baby is sleeping peacefully. :: 동사 is sleeping을 꾸미므로 부사입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. My mom told me to believe in me. (나 자신을 믿으라는 뜻) :: My mom told me to believe in myself. :: 믿는 사람도 받는 사람도 나입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. This bag is lost. I need to buy a new it. (it만 고칠 것) :: This bag is lost. I need to buy a new one. :: 바로 그 가방이 아니라 같은 종류의 하나이므로 one입니다.
+@w 빈칸에 알맞은 한 단어를 쓰세요. She didn't finish her work, but he ___. '그는 끝냈다' :: did :: 앞의 일반동사 finish를 과거로 받습니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. This is a new painted wall. :: This is a newly painted wall. :: 분사 painted를 꾸미므로 부사입니다.
+@o 그 소식은 모두를 슬프게 했다. :: The news made everyone sad. :: 목적어를 설명하는 형용사입니다.
+@o 이 책은 놀랄 만큼 재미있다. :: This book is surprisingly interesting. :: 형용사 interesting을 부사가 꾸밉니다.
+@o 쿠키를 마음껏 드세요. :: Help yourself to the cookies. :: help yourself to ~가 '~을 마음껏 드세요'입니다.
+@o 그는 나보다 수영을 더 잘한다. :: He swims better than I do. :: 일반동사 swims를 do로 받습니다.
 =4
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe new chair feels comfortably, and it looks well-designed, too. :: The new chair feels comfortable, and it looks well-designed, too. :: feel 뒤는 보어 자리이므로 형용사입니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nAlmost teenagers use their phones more than their parents are. (두 곳) :: Most teenagers use their phones more than their parents do. / Almost all teenagers use their phones more than their parents do. :: almost는 명사를 바로 꾸미지 못하고, 앞의 일반동사 use를 do로 받습니다.

@@ -16,7 +16,7 @@
 어법 문제는 다섯 개의 밑줄이 저마다 **다른 것**을 묻습니다. 그런데 밑줄 친 말의 **모양**을 보면 무엇을 묻는지 거의 정해져 있습니다. 모양을 보고 **점검표**를 떠올리면 됩니다.
 ## 밑줄 모양별 점검표
 |밑줄의 모양|물어볼 것|다시 볼 단원|
-|동사 (is, have, makes)|엔진 자리? 주어의 수? 하는지 당하는지?|54, 64, 14, 47|
+|동사 (is, have, makes)|엔진 자리? 주어의 수? 하는지 당하는지?|54, 64, 30, 47|
 |-ing, p.p.|엔진이 이미 있나? 하면 -ing, 당하면 p.p.|64, 31, 39, 40|
 |to + 원형|동사가 부르는 짝? 목적? 가주어, 가목적어?|17, 24, 32, 34|
 |동사원형|make, let, see의 짝? suggest that 뒤? 명령문?|26, 45|
@@ -102,6 +102,39 @@
 |4|근거 한 문장 말하기|
 |5|지우고 남은 것 견주기|
 ~ 모양을 보면 물을 것이 정해진다. 근거를 말할 수 있으면 답, 느낌뿐이면 아직 아니다.
+=1
+@c 밑줄이 -ing일 때 가장 먼저 물을 것은? :: 문장에 엔진이 이미 있는가 | 가리키는 말이 하나인가 | 앞에 명사가 있는가 | 형용사인가 부사인가 :: 엔진 자리인지 준동사 자리인지부터 정합니다.
+@c 밑줄이 which일 때 확인할 것은? :: 뒤 문장이 빠졌는가 | 주어와 같은 사람인가 | 앞의 동사가 무엇인가 | 때가 과거인가 :: 뒤가 빠졌으면 which, 온전하면 where나 전치사 + which입니다.
+@c 근거로 알맞지 않은 것은? :: 소리 내어 읽으니 어색해서 | 핵심 주어가 여럿이라서 | 앞에 명사가 없고 뒤가 빠져서 | 전치사 뒤라서 :: 눈으로 확인할 수 있는 것만 근거입니다.
+@c 밑줄이 has일 때 확인할 것은? :: 핵심 주어의 수 | 앞의 명사가 때인지 곳인지 | 보어 자리인지 | 둘 가운데 나머지인지 :: 동사에 밑줄이 있으면 엔진 자리인지, 주어의 수가 맞는지 봅니다.
+@c 알맞은 것은? One of the oldest trees in our village ___ cut down last week. :: was | were | have been | are :: 핵심이 One이므로 하나로 셉니다.
+@c 알맞은 것은? The boy ___ by a bee cried loudly. :: stung | stinging | stings | was stung :: 엔진 cried가 있고, 소년은 쏘인 쪽입니다. sting의 p.p.는 stung입니다.
+@c 알맞은 것은? I want to know ___ made you laugh. :: what | that | which it | whether :: 앞에 명사가 없고 made의 주어가 빠졌습니다.
+@c 알맞은 것은? The room was so ___ that I could hear my heart. :: quiet | quietly | quietness | quieting :: was 뒤 보어 자리이므로 형용사입니다.
+@c 알맞은 것은? The dentist told me to brush my teeth and ___ sweets. :: avoid | avoiding | avoided | avoids :: to가 brush와 avoid를 거느립니다.
+@c 다섯 밑줄 가운데 셋이 확실히 맞다면 할 일은? :: 남은 둘의 근거를 견준다 | 처음부터 다시 읽는다 | 가장 어려운 낱말을 고른다 | 느낌으로 하나를 고른다 :: 확실한 것은 지우고 남은 것끼리 견줍니다.
+=2
+@c 네모 안에서 알맞은 것끼리 고른 것은?\nThe birds that [live / living] on this island [has / have] no fear of people. :: live - have | living - have | live - has | living - has :: 고리 that 뒤에 엔진 live, 핵심 주어 The birds에 맞춘 have입니다.
+@c 네모 안에서 알맞은 것끼리 고른 것은?\n[Despite / Although] he was tired, he kept [working / to work]. :: Although - working | Despite - working | Although - to work | Despite - to work :: 뒤가 주어 + 동사이고, keep 뒤에는 -ing입니다.
+@c 밑줄 친 부분이 어법상 틀린 것은? :: The town [where] I visited was quiet. | The town [where] I was born is quiet. | The town [which] I visited was quiet. | The town in [which] I live is quiet. :: visited의 목적어가 빠졌으므로 which입니다.
+@c 네모 안에서 알맞은 것끼리 고른 것은?\nDolphins call each other by name. Each dolphin has [its / their] own sound, and the others copy [it / them] to call that dolphin. (수를 하나로 맞출 것) :: its - it | their - them | its - them | their - it :: Each dolphin과 sound가 모두 하나입니다.
+@c 밑줄 친 부분이 어법상 틀린 것은? :: He made us [to laugh] all day. | He got us [to laugh] all day. | He wanted us [to laugh]. | We were made [to laugh]. :: make는 목적어 뒤에 동사원형을 씁니다. 수동태에서는 to가 살아납니다.
+@c 네모 안에서 알맞은 것끼리 고른 것은?\n[Seeing / Seen] from the plane, the fields look like a quilt, [which / that] surprises many travelers. :: Seen - which | Seeing - which | Seen - that | Seeing - that :: 들판은 보이는 쪽이고, 쉼표 뒤에는 that을 쓰지 않습니다.
+@c 다음 문장의 틀린 곳과 까닭이 바른 것은? The soup which my aunt made it tasted great. :: it - which가 이미 목적어를 대신해서 | which - 사람이 아니라서 | made - 엔진이 하나 남아서 | great - 부사가 와야 해서 :: made의 목적어는 which로 옮겨 갔으므로 it을 지웁니다.
+@c 밑줄 친 부분이 어법상 바른 것은? :: The actress, [whose] first movie was a hit, is only 20. | The actress, [that] is only 20, won a prize. | The actress [which] won a prize is 20. | The actress [whom] won a prize is 20. :: 뒤에 명사 first movie가 있으므로 '그 배우의'인 whose입니다.
+@c 네모 안에서 알맞은 것끼리 고른 것은?\nCats sleep more than dogs [are / do]. They need [much / many] sleep to stay [active / actively]. :: do - much - active | are - much - active | do - many - actively | are - many - actively :: 일반동사 sleep은 do로 받고, 잠은 셀 수 없으며, stay 뒤에는 형용사입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? She suggested that he [reads] more books. :: read | reading | has read | 고칠 필요 없음 :: suggest that 뒤가 '~해야 한다'이므로 동사원형입니다.
+=3
+@w 틀린 곳 하나를 고쳐 다시 쓰세요. The kids playing in the pool is my cousins. :: The kids playing in the pool are my cousins. :: 핵심 주어가 The kids라서 여럿입니다.
+@w 틀린 곳 하나를 고쳐 다시 쓰세요. My brother enjoys cooking and to bake bread. :: My brother enjoys cooking and baking bread. :: enjoys 뒤에서 -ing끼리 나란히 이어집니다.
+@w 틀린 곳 하나를 고쳐 다시 쓰세요. The new sofa looks comfortably. :: The new sofa looks comfortable. :: look 뒤 보어 자리이므로 형용사입니다.
+@w 틀린 곳 하나를 고쳐 다시 쓰세요. This is the most exciting game what I have ever seen. :: This is the most exciting game that I have ever seen. / This is the most exciting game I have ever seen. :: 앞에 명사 game이 있으므로 what을 쓸 수 없습니다.
+@w 틀린 곳 하나를 고쳐 다시 쓰세요. The letter was wrote in blue ink. :: The letter was written in blue ink. :: be동사 뒤에는 p.p. written입니다.
+@w 빈칸에 알맞은 한 단어를 써서 근거를 완성하세요. The girl (whose / who) hair is red is Anna.에서 답이 whose인 까닭은 바로 뒤에 ___가 있기 때문이다. (hair의 품사) :: 명사 :: 뒤에 명사가 바로 붙으면 '그 소녀의'인 whose입니다.
+@o 내가 너에게 말한 식당은 문을 닫았다. :: The restaurant which I told you about has closed. :: about 뒤가 빠졌으므로 which입니다.
+@o 혼자 여행하는 것은 나를 더 강하게 만들었다. :: Traveling alone made me stronger. :: 주어는 -ing, 목적어를 설명하는 말은 형용사입니다.
+@o 그는 자기가 한 말을 후회했다. :: He regretted what he had said. :: 앞에 명사가 없고 said의 목적어가 빠졌습니다.
+@o 버려진 플라스틱의 대부분은 바다로 간다. :: Most of the plastic thrown away goes to the sea. :: most of는 of 뒤의 plastic을 보고, thrown은 꾸미는 말입니다.
 =4
 @w 어법상 틀린 부분 하나를 찾아 바르게 고쳐 문장 전체를 다시 쓰세요.\nScientists who study sharks say that these animals, fearing by many people, rarely attack humans. :: Scientists who study sharks say that these animals, feared by many people, rarely attack humans. :: 상어는 두려움을 받는 쪽이므로 p.p.입니다.
 @w 어법상 틀린 부분 하나를 찾아 바르게 고쳐 문장 전체를 다시 쓰세요.\nThe museum lets visitors touch the old machines and to try them out. :: The museum lets visitors touch the old machines and try them out. :: lets가 touch와 try를 함께 거느립니다. 모두 원형입니다.

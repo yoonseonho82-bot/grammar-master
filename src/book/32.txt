@@ -96,6 +96,39 @@ to부정사가 나타내는 일을 하는 사람을 **의미상 주어**라고 �
 |too + 형용사 + to|너무 ~해서 …할 수 없다|so ~ that + can't|
 |형용사 + enough + to|…할 만큼 충분히 ~하다|so ~ that + can|
 ~ too는 넘쳐서 못 하고, enough는 충분해서 한다. enough는 형용사 뒤.
+=1
+@c 빈칸에 알맞은 말은? The music was ___ loud that I couldn't sleep. :: so | such | too | enough :: 형용사 loud 뒤에 결과를 말하는 that이 이어지므로 so입니다.
+@c 빈칸에 알맞은 말은? It was ___ a long movie that we missed the last bus. :: such | so | too | very :: 뒤에 a + 형용사 + 명사가 있으므로 such입니다.
+@c 다음 문장의 뜻은? The water is too cold to swim in. :: 물이 너무 차가워서 수영할 수 없다. | 물이 차가워서 수영하기 좋다. | 물이 수영할 만큼 차갑다. | 물이 차갑지 않아 수영할 수 있다. :: too ~ to에는 '못 한다'가 숨어 있습니다.
+@c 빈칸에 알맞은 말은? The ladder is ___ to reach the roof. :: long enough | enough long | too long enough | enough of long :: enough는 형용사 뒤에 옵니다.
+@c 빈칸에 알맞은 말은? There are ___ for everyone to sit on. :: enough chairs | chairs too | too chairs | so chairs :: enough는 명사 앞에 옵니다.
+@c 빈칸에 알맞은 말은? This coat is too big for ___ to wear. :: me | I | my | mine :: to부정사가 나타내는 일을 하는 사람은 for + 목적격으로 밝힙니다.
+@c 다음 문장과 뜻이 같은 것은? He is too sick to go to school. :: He is so sick that he can't go to school. | He is so sick that he can go to school. | He is sick enough to go to school. | He is so sick that he doesn't like school. :: too ~ to는 so ~ that + 주어 + can't로 바꿉니다.
+@c 빈칸에 알맞은 말은? It was careless ___ him to leave the door open. :: of | for | to | with :: careless는 사람의 성격을 나타내므로 of입니다.
+@c 다음 문장의 뜻은? She seems to have been a dancer. :: 그녀는 무용수였던 것 같다. | 그녀는 무용수인 것 같다. | 그녀는 무용수가 될 것 같다. | 그녀는 무용수였던 적이 없다. :: to have p.p.는 앞선 일을 나타냅니다.
+@c '우선, 먼저'라는 뜻의 표현은? :: To begin with | To be honest | Needless to say | Strange to say :: begin이 '시작하다'입니다.
+=2
+@c 어법상 틀린 문장은? :: The bag is enough light to carry. | The bag is light enough to carry. | The bag is too heavy to carry. | The bag is so light that I can carry it. :: enough는 형용사 light 뒤에 와야 합니다.
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? (so 또는 such) :: It was ___ a good song that I sang it every day. | The song was ___ good that I sang it every day. | He sang ___ well that everyone clapped. | The room was ___ quiet that I heard the clock. :: 뒤에 a + 형용사 + 명사가 있으면 such이고, 나머지는 so입니다.
+@c 밑줄 친 so that의 뜻이 '~하도록'인 것은? :: Speak slowly [so that] I can understand you. | He spoke [so] fast [that] I couldn't understand. | It was [so] cold [that] we stayed in. | She was [so] happy [that] she danced. :: so와 that이 붙어 있으면 목적을 나타냅니다. 나머지는 '너무 ~해서 …하다'입니다.
+@c 다음 문장과 뜻이 같은 것은? The bed was so small that I couldn't sleep in it. :: The bed was too small for me to sleep in. | The bed was small enough for me to sleep in. | The bed was too small for me not to sleep in. | The bed was not too small to sleep in. :: '못 했다'이므로 too ~ to이고, 자는 사람은 for me로 밝힙니다.
+@c 어법상 바른 문장은? :: The story is so long that I can't read it in a day. | The story is so long that I can't read in a day it. | The story is too long to read it in a day. | The story is such long that I can't read it in a day. :: that 뒤는 온전한 문장이므로 목적어 it을 되살립니다. too ~ to 뒤에는 it을 쓰지 않습니다.
+@c 짝지은 두 문장의 뜻이 다른 것은? :: She is kind enough to help us. / She is so kind that she can't help us. | I was too full to eat dessert. / I was so full that I couldn't eat dessert. | He seems to be angry. / It seems that he is angry. | It's too dark to see. / It's so dark that I can't see. :: enough to는 '할 수 있다'이므로 can't와 짝이 되지 않습니다.
+@c 빈칸에 차례대로 알맞은 말은?\nIt is important ___ you to rest. It was wise ___ you to go home early. :: for - of | of - for | for - for | of - of :: important는 성격이 아니므로 for, wise는 사람의 성격이므로 of입니다.
+@c 다음 문장과 뜻이 같은 것은? It seems that he was busy yesterday. :: He seems to have been busy yesterday. | He seems to be busy yesterday. | He seemed to be busy tomorrow. | He is too busy to seem. :: 지금 보기에 어제 그랬던 것 같으므로 to have been입니다.
+@c 밑줄 친 too의 쓰임이 나머지와 다른 것은? :: I love this song, [too]. | It's [too] late to call her. | He was [too] shy to say hello. | The box is [too] small to use. :: '~도 또한'입니다. 나머지는 '너무 ~한'입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? The wall was so high that nobody [can climb] it. :: could climb | can climbed | could climbed | 고칠 필요 없음 :: 엔진 was가 과거이므로 could로 맞춥니다.
+=3
+@w so ~ that을 써서 한 문장으로 쓰세요. The puppy was very cute. I took many pictures of it. → The puppy was ___ I took many pictures of it. (세 단어) :: so cute that :: 까닭에 so, 결과 앞에 that을 씁니다.
+@w enough를 써서 바꿔 쓰세요. He is so tall that he can touch the ceiling. :: He is tall enough to touch the ceiling. :: '할 수 있다'이므로 형용사 + enough + to입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I was too nervous not to speak. (뜻: 너무 긴장해서 말할 수 없었다) :: I was too nervous to speak. :: too ~ to에는 '못 한다'가 이미 들어 있습니다.
+@w so ~ that을 써서 바꿔 쓰세요. The pizza was too hot for us to eat. :: The pizza was so hot that we couldn't eat it. / The pizza was so hot that we could not eat it. :: 과거이므로 couldn't를 쓰고 목적어 it을 되살립니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. She has enough old clothes. She is enough old to buy new ones. (둘째 문장만 고쳐 쓰기) :: She is old enough to buy new ones. :: 형용사 old 뒤에 enough를 씁니다. 첫 문장의 enough는 명사 clothes 앞이므로 바릅니다.
+@w 빈칸에 알맞은 한 단어를 쓰세요. '사실대로 말하면 나는 그것을 읽지 않았다.' To tell the ___, I didn't read it. :: truth :: to tell the truth가 '사실대로 말하면'입니다.
+@o 그 문은 너무 좁아서 지나갈 수 없었다. :: The door was too narrow to go through. :: too + 형용사 + to부정사입니다.
+@o 그는 매우 친절해서 모두가 그를 좋아한다. :: He is so kind that everyone likes him. :: so + 형용사 + that + 주어 + 동사입니다.
+@o 우리는 그 차를 살 만큼 충분한 돈이 없다. :: We don't have enough money to buy the car. :: enough는 명사 money 앞에 옵니다.
+@o 그 아이는 옷을 혼자 입을 만큼 컸다. :: The child is old enough to get dressed alone. :: 형용사 old 뒤에 enough to를 씁니다.
 =4
 @w so ~ that을 써서 같은 뜻의 문장으로 바꿔 쓰세요.\nThe box was too heavy for me to lift. :: The box was so heavy that I couldn't lift it. / The box was so heavy that I could not lift it. :: was이므로 couldn't, 목적어 it을 되살립니다.
 @w too를 써서 두 문장을 한 문장으로 쓰세요.\nMy brother is very shy. He can't sing in front of people. :: My brother is too shy to sing in front of people. :: '너무 ~해서 할 수 없다'이므로 too ~ to입니다.

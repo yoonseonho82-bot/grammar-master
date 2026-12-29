@@ -96,6 +96,39 @@
 |완료|just, already, yet|She has **just** left.|
 |결과|lose, go|He has **gone** home.|
 ~ 과거의 일이 지금까지 이어지면 have + p.p. 경·계·완·결.
+=1
+@c 다음 문장에서 알 수 있는 것은? Jina has lost her umbrella. :: 지금도 우산이 없다. | 우산을 찾았다. | 우산을 잃어버린 적이 없다. | 우산을 잃어버릴 것이다. :: 현재완료는 지난 일이 지금까지 이어진다는 뜻입니다.
+@c 빈칸에 알맞은 말은? My brother has ___ his homework. :: done | did | do | doing :: do - did - done, 세 번째 모양이 p.p.입니다.
+@c 빈칸에 알맞은 말은? We ___ in this town since 2018. :: have lived | has lived | are living | live :: 2018년부터 지금까지 이어지고 주어가 We이므로 have lived입니다.
+@c 부정문으로 바르게 바꾼 것은? She has opened the box. :: She hasn't opened the box. | She doesn't have opened the box. | She has opened not the box. | She hasn't open the box. :: has가 조동사 노릇을 하므로 바로 뒤에 not이 붙습니다.
+@c 의문문으로 바르게 바꾼 것은? They have seen a whale. :: Have they seen a whale? | Do they have seen a whale? | Have they saw a whale? | Did they have seen a whale? :: have가 주어 앞으로 나가고 p.p.는 그대로입니다.
+@c 밑줄 친 부분의 뜻은? I [have been] to Jeju three times. :: ~에 가 본 적이 있다 | ~에 가고 없다 | ~에서 살고 있다 | ~에 갈 것이다 :: have been to는 다녀온 경험을 나타냅니다.
+@c 빈칸에 알맞은 말은? I have ___ ridden a camel. '한 번도 타 본 적이 없다' :: never | ever | already | yet :: 경험이 없음을 나타내는 말은 never입니다.
+@c 빈칸에 알맞은 말은? It has rained ___ last Friday. :: since | for | ago | during :: last Friday는 비가 오기 시작한 때이므로 since입니다.
+@c 빈칸에 알맞은 말은? They have been married ___ twenty years. :: for | since | in | ago :: 20년은 길이이므로 for입니다.
+@c 밑줄 친 부분이 '벌써 ~했다'라는 완료의 뜻인 것은? :: The show [has already started]. | I [have known] him for years. | She [has never eaten] kimchi. | We [have lived] here since May. :: already와 함께 쓰여 '벌써 시작했다'입니다.
+=2
+@c 밑줄 친 현재완료의 쓰임이 나머지와 다른 것은? :: She [has taught] math for ten years. | I [have met] him once. | [Have] you ever [seen] a rainbow? | He [has never been] late. :: for ten years가 있으므로 계속입니다. 나머지는 경험입니다.
+@c 어법상 틀린 문장은? :: I have finished the book two days ago. | I finished the book two days ago. | I have finished the book. | I have just finished the book. :: two days ago는 지난 때를 콕 찍는 말이므로 과거형을 씁니다.
+@c 어법상 바른 문장은? :: He has broken his glasses. | He has broke his glasses. | He have broken his glasses. | He is broken his glasses. :: break - broke - broken이고 주어가 he이므로 has broken입니다.
+@c 대화의 빈칸에 알맞은 말은?\nA: Can I talk to your sister?\nB: Sorry, she ___ to the library. She'll be back at six. :: has gone | has been | have gone | has went :: 지금 여기에 없으므로 has gone to입니다.
+@c 밑줄 친 's가 has를 줄인 것은? :: He[']s written a letter. | He[']s a writer. | He[']s writing a letter. | He[']s good at writing. :: 뒤에 p.p. written이 있으므로 has입니다. 나머지는 is입니다.
+@c 두 문장을 바르게 합친 것은? She moved here in 2019. She still lives here. :: She has lived here since 2019. | She lived here in 2019. | She has lived here for 2019. | She has moved here in 2019. :: 시작한 때가 2019년이고 지금도 살고 있으므로 since입니다.
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? (for 또는 since) :: We have waited ___ thirty minutes. | He has been ill ___ Tuesday. | I have loved music ___ I was a child. | She has worked here ___ 2021. :: 30분은 길이이므로 for이고, 나머지는 시작한 때이므로 since입니다.
+@c 대화의 빈칸에 알맞은 말은?\nA: Have you ever tried yoga?\nB: ___ But I want to try it. :: No, I haven't. | Yes, I have. | No, I don't. | No, I didn't. :: have로 물으면 have로 답합니다. '하지만 해 보고 싶다'고 했으니 해 본 적이 없습니다.
+@c 밑줄 친 have의 쓰임이 나머지와 다른 것은? :: We [have] two dogs. | We [have] lost our dog. | We [have] just fed the dog. | We [have] never had a dog. :: '가지고 있다'라는 일반동사입니다. 나머지는 p.p.와 함께 현재완료를 만듭니다.
+@c 밑줄 친 부분을 바르게 고친 것은? How long [do you know] each other? - Since elementary school. :: have you known | have you knew | did you know | 고칠 필요 없음 :: 초등학교 때부터 지금까지 이어지므로 현재완료입니다.
+=3
+@w 괄호 안의 동사를 현재완료로 쓰세요. (두 단어) My aunt ___ us a big box of apples. (send) :: has sent :: 주어가 한 명이므로 has, send의 p.p.는 sent입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I have never ate Indian food. :: I have never eaten Indian food. / I've never eaten Indian food. :: eat - ate - eaten, 세 번째 모양을 씁니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Did you ever been to Gyeongju? :: Have you ever been to Gyeongju? :: 뒤에 p.p. been이 있으므로 Have로 묻습니다.
+@w 부정문으로 바꾸세요. (줄임말 사용) The package has arrived. :: The package hasn't arrived. :: has 뒤에 not을 붙입니다.
+@w 현재완료를 써서 한 문장으로 쓰세요. My dad left for work. He isn't here now. → My dad ___ to work. (두 단어) :: has gone :: '가고 없다'는 has gone to입니다.
+@w 빈칸에 for와 since 가운데 알맞은 것을 쓰세요. We have used this computer ___ my sister was born. :: since :: 뒤에 시작한 때를 나타내는 주어 + 동사가 왔습니다.
+@o 나는 막 저녁을 다 먹었다. :: I have just finished dinner. :: just는 have와 p.p. 사이에 놓습니다.
+@o 그녀는 일곱 살 때부터 안경을 써 왔다. :: She has worn glasses since she was seven. :: wear의 p.p.는 worn, 시작한 때 앞에 since입니다.
+@o 너는 유명한 사람을 만난 적이 있니? :: Have you ever met anyone famous? :: Have + 주어 + ever + p.p. 순서입니다.
+@o 우리는 아직 답을 찾지 못했다. :: We haven't found the answer yet. :: yet은 부정문 끝에 놓습니다.
 =4
 @w 두 문장을 현재완료를 써서 한 문장으로 쓰세요.\nI started to learn Chinese three years ago. I still learn it.\n조건: I have로 시작하고 for를 쓸 것 :: I have learned Chinese for three years. / I have learnt Chinese for three years. / I have been learning Chinese for three years. :: 3년이라는 길이이므로 for를 씁니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nMy uncle has went to Canada, so he isn't here now. :: My uncle has gone to Canada, so he isn't here now. / My uncle has gone to Canada, so he is not here now. :: has 뒤에는 p.p.가 옵니다. go - went - gone입니다.

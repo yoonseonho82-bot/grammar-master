@@ -103,6 +103,39 @@ however, therefore, moreover, then은 부사입니다. 두 문장을 잇지 못�
 |없다|빠졌다|what|
 |없다|온전하다|that, whether|
 ~ 앞에 명사가 있나, 뒤가 빠졌나. 문장 앞은 접속사, 명사 앞은 전치사.
+=1
+@c 빈칸에 알맞은 말은? ___ I was cooking, the phone rang. :: While | During | Despite | Because of :: 뒤가 주어 + 동사이므로 접속사입니다.
+@c 빈칸에 알맞은 말은? ___ the long flight, he read two books. :: During | While | Though | Because :: 뒤가 명사이므로 전치사입니다.
+@c 빈칸에 알맞은 말은? ___ his age, he runs every morning. '나이에도 불구하고' :: Despite | Though | Because | While :: 뒤가 명사 his age이므로 전치사입니다.
+@c 앞에 명사가 있고 뒤가 빠졌을 때 고를 말은? :: which | what | whether | where :: 결정표에서 '있다 - 빠졌다'는 which, who, that입니다.
+@c 앞에 명사가 없고 뒤가 빠졌을 때 고를 말은? :: what | which | that | when :: 상자를 품은 what입니다.
+@c 빈칸에 알맞은 말은? The house ___ I grew up is gone now. :: where | which | what | who :: I grew up은 온전하고 앞의 명사가 곳입니다.
+@c 빈칸에 알맞은 말은? I met a girl ___ mother is a pilot. :: whose | who | which | that :: 뒤의 명사 mother 앞에 '그 소녀의'가 필요합니다.
+@c 빈칸에 알맞은 말은? The bed in ___ I sleep is too small. :: which | that | what | where :: 전치사 뒤에는 that을 쓸 수 없습니다.
+@c 빈칸에 알맞은 말은? I wonder ___ the store is open today. :: whether | that | what | which :: 아직 모르는 일이고 뒤가 온전합니다.
+@c 두 문장을 이을 수 없는 것은? He was sick, ___ he went to school. :: however | but | yet | though :: however는 부사라서 쉼표만으로는 잇지 못합니다.
+=2
+@c 밑줄 친 that의 정체가 나머지와 다른 것은? :: The story [that] he told us was scary. | The fact [that] he is alive is amazing. | The rumor [that] she left is not true. | The news [that] we won made us dance. :: told us 뒤에 '무엇을'이 빠진 관계대명사입니다. 나머지는 뒤가 온전한 동격입니다.
+@c 네모 안에서 알맞은 것끼리 고른 것은?\nI don't believe [that / what] he said. I believe [that / what] he made a mistake. :: what - that | that - what | what - what | that - that :: said의 목적어가 빠졌으므로 what, 뒤 문장은 온전하므로 that입니다.
+@c 어법상 틀린 문장은? :: Because the bad weather, the trip was canceled. | Because of the bad weather, the trip was canceled. | Because the weather was bad, the trip was canceled. | Due to the bad weather, the trip was canceled. :: 뒤가 명사이므로 Because of입니다.
+@c 네모 안에서 알맞은 것끼리 고른 것은?\nThis is the lake [which / where] I love. It is the lake [which / where] my family goes every summer. :: which - where | where - which | which - which | where - where :: love의 목적어가 빠졌고, 'my family goes'는 온전합니다.
+@c 어법상 바른 문장은? :: Although the test was hard, she did well. | Despite the test was hard, she did well. | Although the hard test, she did well. | Despite of the hard test, she did well. :: 뒤에 주어 + 동사가 있으므로 접속사 Although입니다.
+@c 빈칸에 which가 들어갈 수 없는 것은? :: That's a case ___ a rule is broken. | That's a rule ___ is often broken. | That's a rule ___ people often break. | That's a rule ___ I don't agree with. :: 뒤가 온전하므로 where입니다. 나머지는 주어나 목적어가 빠졌습니다.
+@c 네모 안에서 알맞은 것끼리 고른 것은?\n[If / Whether] we go depends on [that / whether] it stops raining. :: Whether - whether | If - that | Whether - that | If - whether :: 주어 자리와 전치사 뒤에는 whether만 쓸 수 있습니다.
+@c 어법상 틀린 문장은? :: The hotel, that has a pool, is near the beach. | The hotel, which has a pool, is near the beach. | The hotel that has a pool is near the beach. | The hotel near the beach has a pool. :: 쉼표 뒤에는 that을 쓰지 않습니다.
+@c 네모 안에서 알맞은 것끼리 고른 것은?\n[Whatever / However] tired you are, brush your teeth. [Whatever / However] you do, don't be late. :: However - Whatever | Whatever - However | However - However | Whatever - Whatever :: 형용사가 바로 붙으면 However, do의 목적어가 빠지면 Whatever입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? The reason [which] she moved is not known. :: why | what | whose | 고칠 필요 없음 :: 앞의 명사가 까닭이고 뒤가 온전합니다.
+=3
+@w 괄호 안에서 알맞은 말을 골라 쓰세요. (Though / Despite) the rain, the children kept playing. :: Despite :: 뒤가 명사 the rain입니다.
+@w 괄호 안에서 알맞은 말을 골라 쓰세요. The museum (which / where) we visited was free. :: which :: visited의 목적어가 빠졌습니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. That I need most is your help. :: What I need most is your help. :: 앞에 명사가 없고 need의 목적어가 빠졌으므로 What입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. He fell asleep while the movie. :: He fell asleep during the movie. :: 뒤가 명사이므로 전치사 during입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The day which we met was rainy. :: The day when we met was rainy. / The day on which we met was rainy. / The day that we met was rainy. / The day we met was rainy. :: we met이 온전하고 앞의 명사가 때입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Everybody knows what sugar is bad for teeth. :: Everybody knows that sugar is bad for teeth. :: 뒤가 온전하므로 접속사 that입니다.
+@o 그가 나를 도와준 방식은 놀라웠다. :: The way in which he helped me was amazing. :: he helped me가 온전하므로 in which입니다.
+@o 소음 때문에 나는 잠을 잘 수 없었다. :: I couldn't sleep because of the noise. :: 뒤가 명사이므로 because of입니다.
+@o 네가 듣는 것을 모두 믿지는 마라. :: Don't believe everything that you hear. :: 앞에 명사 everything이 있고 hear의 목적어가 빠졌습니다.
+@o 지구가 둥글다는 사실은 잘 알려져 있다. :: The fact that the earth is round is well known. :: 뒤가 온전한 동격의 that입니다.
 =4
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe village which my grandparents still live has only ten houses. :: The village where my grandparents still live has only ten houses. / The village in which my grandparents still live has only ten houses. / The village which my grandparents still live in has only ten houses. :: live는 목적어가 필요 없어 뒤가 온전합니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nBecause the strong wind, that we did not expect, the show was canceled. (두 곳) :: Because of the strong wind, which we did not expect, the show was canceled. :: 뒤의 핵심이 명사이므로 Because of, 쉼표 뒤이므로 which입니다.

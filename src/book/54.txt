@@ -99,6 +99,39 @@ who, which, that 바로 뒤의 동사는 **앞의 명사**에 맞춥니다. **on
 |each, every, one of|a number of|all, the rest|
 |the number of|the + 형용사|분수, percent|
 ~ 꾸미는 말을 괄호로 묶고 핵심 명사에 맞춘다. 동사 바로 앞의 명사는 함정.
+=1
+@c 핵심 주어는? The windows of the old house are broken. :: The windows | the old house | of the old house | broken :: of the old house를 괄호로 묶으면 The windows가 남습니다.
+@c 빈칸에 알맞은 말은? The man with two big dogs ___ my neighbor. :: is | are | were | be :: with two big dogs를 묶으면 The man 한 명입니다.
+@c 빈칸에 알맞은 말은? The songs that he wrote ___ very popular. :: are | is | was | be :: that he wrote를 묶으면 The songs가 여럿입니다.
+@c 빈칸에 알맞은 말은? Keeping secrets ___ difficult for him. :: is | are | were | be :: '지키는 것' 하나가 주어입니다.
+@c 빈칸에 알맞은 말은? One of the lamps ___ not working. :: is | are | were | be :: one of는 언제나 하나입니다.
+@c 빈칸에 알맞은 말은? A number of people ___ waiting outside. :: are | is | was | has :: a number of는 '많은'이므로 people에 맞춥니다.
+@c 빈칸에 알맞은 말은? Most of the money ___ spent on books. :: was | were | are | have been :: most of는 of 뒤의 명사를 봅니다. money는 셀 수 없습니다.
+@c 빈칸에 알맞은 말은? Five kilometers ___ too far to walk. :: is | are | were | have :: 거리 한 덩어리는 하나로 셉니다.
+@c 빈칸에 알맞은 말은? Neither my friends nor my brother ___ the song. :: likes | like | are like | liking :: 동사에서 가까운 my brother에 맞춥니다.
+@c 빈칸에 알맞은 말은? Behind the curtain ___ three children. :: were | was | is | has :: 장소가 앞에 나왔고 주어는 뒤의 three children입니다.
+=2
+@c 어법상 틀린 문장은? :: The number of bees are getting smaller. | The number of bees is getting smaller. | A number of bees are in the garden. | Many bees are in the garden. :: the number of는 '수' 하나이므로 is입니다.
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? (is 또는 are) :: Some of the apples ___ red. | Some of the bread ___ hard. | Half of the road ___ wet. | The rest of the milk ___ in the cup. :: of 뒤가 apples 여럿이므로 are이고, 나머지는 is입니다.
+@c 어법상 바른 문장은? :: The rich are not always kind. | The rich is not always kind. | Economics are hard to learn. | The news are surprising. :: the + 형용사는 여럿으로 세고, 과목 이름과 news는 하나로 셉니다.
+@c 어법상 틀린 문장은? :: The girls dancing on the stage is my sisters. | The girls dancing on the stage are my sisters. | Dancing on the stage is fun. | The girl dancing on the stage is my sister. :: dancing on the stage를 묶으면 The girls가 여럿입니다.
+@c 빈칸에 차례대로 알맞은 말은?\nBoth the soup and the salad ___ delicious. The soup, as well as the salads, ___ free. :: are - is | is - are | are - are | is - is :: both는 여럿이고, as well as는 앞의 The soup에 맞춥니다.
+@c 빈칸에 알맞은 말은? She is one of the students who ___ to school by bike. :: come | comes | coming | is coming :: one of the 여럿 who 뒤의 동사는 보통 여럿에 맞춥니다.
+@c 어법상 틀린 문장은? :: Every boy and girl need a dream. | Every boy and girl needs a dream. | All boys and girls need a dream. | Each boy needs a dream. :: every A and B도 하나로 셉니다.
+@c 밑줄 친 동사가 바르게 쓰인 것은? :: The cost of the tickets [was] high. | The leaves of this plant [is] thin. | What they said [were] true. | Three fourths of the students [was] girls. :: 핵심은 The cost입니다. 나머지는 are, was, were가 맞습니다.
+@c 빈칸에 차례대로 알맞은 말은?\nThe police ___ looking for the car. Everyone ___ worried. :: are - is | is - are | are - are | is - is :: the police는 여럿, everyone은 하나로 셉니다.
+@c 밑줄 친 부분을 바르게 고친 것은? The desire to help others [make] our world better. :: makes | are making | have made | 고칠 필요 없음 :: to help others를 묶으면 The desire 하나입니다.
+=3
+@w 괄호 안에서 알맞은 말을 골라 쓰세요. The books on the top shelf (is / are) mine. :: are :: on the top shelf를 묶으면 The books가 여럿입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Each of the rooms have a balcony. :: Each of the rooms has a balcony. :: each of는 하나하나를 셉니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Two weeks are enough to finish the work. :: Two weeks is enough to finish the work. :: 시간 한 덩어리는 하나로 셉니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The people standing in line looks tired. :: The people standing in line look tired. :: 핵심은 The people이고 여럿입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. There is many reasons for the change. :: There are many reasons for the change. :: 주어는 뒤에 있는 many reasons입니다.
+@w 괄호 안의 동사를 현재형으로 쓰세요. Not only my parents but also my brother ___ up early. (wake) :: wakes :: not only A but also B는 B에 맞춥니다.
+@o 이 신발들의 가격은 너무 비싸다. :: The price of these shoes is too high. :: 핵심은 The price 하나입니다.
+@o 학생들의 절반은 안경을 쓴다. :: Half of the students wear glasses. :: of 뒤의 students가 여럿입니다.
+@o 내가 어제 산 신발은 편하다. :: The shoes that I bought yesterday are comfortable. :: 관계사 덩어리를 묶으면 The shoes가 여럿입니다.
+@o 강 옆에 오래된 집 한 채가 서 있다. :: Beside the river stands an old house. :: 주어 an old house가 동사 뒤에 있으므로 stands입니다.
 =4
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe houses built by the old carpenter is still strong. :: The houses built by the old carpenter are still strong. :: built by the old carpenter를 묶으면 The houses가 남습니다.
 @w 다음 글에서 어법상 틀린 문장을 찾아 바르게 고쳐 쓰세요.\nA number of birds visit this lake in winter. The number of visitors also increase then. Both the birds and the lake are beautiful. :: The number of visitors also increases then. :: 늘어나는 것은 '수' 하나입니다.

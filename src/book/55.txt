@@ -101,6 +101,39 @@
 |장소 도치|장소 + 동사 + 주어|주어를 뒤에서 찾기|
 |생략|주어 + be, 되풀이|앞에서 찾아 채우기|
 ~ It is와 that을 지워 맞춰지면 강조. 부정어가 앞장서면 의문문 순서.
+=1
+@c '내 창문을 깬 사람은 바로 민수였다'를 바르게 쓴 것은? :: It was Minsu that broke my window. | It was broke my window that Minsu. | Minsu was it that broke my window. | It was that Minsu broke my window. :: 힘줄 말을 It was와 that 사이에 끼웁니다.
+@c 밑줄 친 말을 힘준 문장은? We met [at the station]. :: It was at the station that we met. | It was we that met at the station. | It was met that we at the station. | At the station it was that we. :: at the station을 It was와 that 사이에 끼웁니다.
+@c 동사를 바르게 힘준 것은? :: I did finish my homework. | I did finished my homework. | I do finished my homework. | I finished did my homework. :: 힘주는 did 뒤에는 동사원형입니다.
+@c 빈칸에 알맞은 말은? This is the ___ place where we first met. '바로 그 장소' :: very | much | so | such :: the very + 명사가 '바로 그 ~'입니다.
+@c 빈칸에 알맞은 말은? Never ___ such a big fish. :: have I seen | I have seen | I seen have | did I seen :: 부정어가 앞에 오면 의문문 순서입니다.
+@c 빈칸에 알맞은 말은? Little ___ that he was behind me. :: did I know | I knew | did I knew | knew I :: 일반동사는 did를 빌리고 뒤에는 원형입니다.
+@c 빈칸에 알맞은 말은? Here ___. '선생님이 오신다' :: comes the teacher | does the teacher come | the teacher come | is come the teacher :: 장소나 방향이 앞에 오면 동사 + 주어로 바로 뒤집습니다.
+@c 다음 문장에서 뺄 수 있는 말은? When she was young, she lived in Mokpo. :: she was | When | she lived | in Mokpo :: when 뒤의 주어 + be동사는 뺄 수 있습니다.
+@c 밑줄 친 부분을 채우면? Come early [if possible]. :: if it is possible | if you possible | if possible is | if it possible :: 주어 + be동사 it is가 빠졌습니다.
+@c 다음 문장에서 동격인 말은? Mr. Shin, my piano teacher, is from Gwangju. :: my piano teacher | is from Gwangju | Gwangju | from :: 쉼표 사이의 말이 Mr. Shin을 다시 풀어 줍니다.
+=2
+@c 밑줄 친 It의 쓰임이 나머지와 다른 것은? :: [It] is certain that he will come. | [It] was Jane that called me. | [It] was last week that we moved. | [It] is this song that I love. :: It is와 that을 지우면 문장이 맞춰지지 않으므로 가주어입니다. 나머지는 강조입니다.
+@c 밑줄 친 do의 쓰임이 나머지와 다른 것은? :: I [do] want to go with you. | I [do] the dishes every night. | They [do] their best. | We [do] yoga on Mondays. :: 뒤에 동사원형이 있는 힘주는 do입니다. 나머지는 '하다'입니다.
+@c 어법상 틀린 문장은? :: Hardly he said a word. | Hardly did he say a word. | He hardly said a word. | He said hardly anything. :: hardly가 맨 앞에 오면 의문문 순서가 되어야 합니다.
+@c 어법상 바른 문장은? :: Down the hill ran the children. | Down the hill did the children run. | Down the hill did run the children. | Down the hill the children ran did. :: 방향을 나타내는 말이 앞에 오면 do 없이 동사 + 주어로 뒤집습니다.
+@c 원래 문장으로 바르게 되돌린 것은? Only then did she understand the joke. :: She understood the joke only then. | She only understands the joke then. | She didn't understand the joke then. | Did she only then understand the joke? :: did와 understand를 합치면 understood입니다.
+@c 빈칸에 차례대로 알맞은 말은?\nIn front of the store ___ two men. Not only ___ they tall, but they also looked strong. :: stood - were | did stand - they were | stood - they were | stand did - were :: 장소 뒤는 동사 + 주어, 부정어 뒤는 의문문 순서입니다.
+@c 빠진 말을 바르게 채운 것은? I can play the piano, and my sister can, too. :: my sister can play the piano, too | my sister can plays the piano, too | my sister does play the piano, too | my sister can be played, too :: 앞에 나온 play the piano가 되풀이되어 빠졌습니다.
+@c 다음 문장의 뜻이 바른 것은? It was not until midnight that the baby fell asleep. :: 아기는 자정이 되어서야 잠들었다. | 아기는 자정까지 잠을 잤다. | 아기는 자정이 되기 전에 잠들었다. | 아기는 자정에도 잠들지 않았다. :: not until ~은 '~이 되어서야'입니다.
+@c 어법상 틀린 문장은? :: Among the flowers were a small cat. | Among the flowers was a small cat. | Among the flowers were two small cats. | A small cat was among the flowers. :: 주어는 뒤에 있는 a small cat이므로 was입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? Not until yesterday [I heard] the news. :: did I hear | did I heard | heard I | 고칠 필요 없음 :: not until 덩어리가 앞에 오면 의문문 순서이고 did 뒤에는 원형입니다.
+=3
+@w It was ~ that을 써서 밑줄 친 말을 힘주어 다시 쓰세요. [My grandmother] planted this tree. :: It was my grandmother that planted this tree. / It was my grandmother who planted this tree. :: 힘줄 말을 It was와 that 사이에 끼웁니다.
+@w do를 써서 동사를 힘주어 다시 쓰세요. He likes his new school. :: He does like his new school. :: 주어가 he이므로 does, 뒤에는 원형 like입니다.
+@w Never로 시작하여 다시 쓰세요. She never tells lies. :: Never does she tell lies. :: 일반동사이므로 does를 빌려 의문문 순서로 씁니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Seldom we eat out. :: Seldom do we eat out. :: 부정어가 앞에 왔으므로 do를 빌려 뒤집습니다.
+@w 빠진 두 단어를 채워 다시 쓰세요. While sleeping, he had a strange dream. :: While he was sleeping, he had a strange dream. :: 큰 줄기의 주어와 때를 보고 he was를 채웁니다.
+@w Under the tree로 시작하여 다시 쓰세요. An old man sat under the tree. :: Under the tree sat an old man. :: 장소가 앞에 오면 동사 + 주어로 뒤집습니다.
+@o 내가 원하는 것은 바로 너의 시간이다. :: It is your time that I want. :: 힘줄 말 your time을 It is와 that 사이에 끼웁니다.
+@o 나는 정말 네 이름을 기억한다. :: I do remember your name. :: 힘주는 do 뒤에 동사원형입니다.
+@o 우리는 한국의 수도인 서울에 산다. :: We live in Seoul, the capital of Korea. :: 쉼표 뒤의 동격이 Seoul을 풀어 줍니다.
+@o 그는 거의 화를 내지 않는다. :: Rarely does he get angry. :: 부정어 Rarely가 앞에 왔으므로 의문문 순서입니다.
 =4
 @w Never로 시작하여 다시 쓰세요.\nI have never heard such a beautiful voice. :: Never have I heard such a beautiful voice. :: 부정어가 앞에 오면 의문문 순서입니다.
 @w It was ~ that을 써서 밑줄 친 말을 힘주어 다시 쓰세요.\nMy uncle gave me [this watch]. :: It was this watch that my uncle gave me. :: 힘줄 말을 It was와 that 사이에 끼웁니다.

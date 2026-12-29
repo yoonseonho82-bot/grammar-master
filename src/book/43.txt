@@ -88,6 +88,39 @@ some of **them**이라고 쓰면 고리가 없어 틀립니다. them을 쓰려�
 |전치사 + whom, which|뒤가 온전함. that, who 금지, 생략 금지|
 |수량 + of whom, which|'그중 ~은'. 접속사가 없을 때|
 ~ that은 쉼표 뒤와 전치사 뒤에 못 간다. 뒤가 온전하면 전치사 + which.
+=1
+@c 빈칸에 알맞은 말은? My English teacher, ___ is from Australia, loves kimchi. :: who | that | which | whom :: 사람이고 쉼표 뒤이므로 who입니다.
+@c 다음 문장을 바르게 이어 읽은 것은? I called Tom, who didn't answer. :: 나는 톰에게 전화했는데, 그는 받지 않았다. | 나는 전화를 받지 않은 톰에게 전화했다. | 전화를 받지 않은 톰이 나에게 전화했다. | 톰이 받지 않아서 나는 전화하지 않았다. :: 쉼표 뒤의 who는 '그런데 그는'으로 이어 읽습니다.
+@c 다음 문장에서 which가 가리키는 것은? He broke the rule, which surprised me. :: 그가 규칙을 어긴 것 | 규칙 | 그 | 나 :: 나를 놀라게 한 것은 앞 문장 전체입니다.
+@c 빈칸에 알맞은 말은? The girl with ___ I talked is my neighbor. :: whom | who | that | which :: 전치사 바로 뒤에는 whom입니다.
+@c 빈칸에 알맞은 말은? This is the drawer in ___ I keep my letters. :: which | that | where | what :: 전치사 뒤에는 that을 쓸 수 없고, 서랍은 사람이 아닙니다.
+@c 전치사를 앞으로 바르게 데려온 것은? the chair which he is sitting on :: the chair on which he is sitting | the chair on that he is sitting | the chair on he is sitting | the chair on which he is sitting on :: 전치사 + which로 쓰고, 끝에 또 남기지 않습니다.
+@c 빈칸에 알맞은 말은? The store ___ my sister works sells hats. :: in which | which | in that | whom :: 뒤가 '언니가 일한다'로 온전하므로 전치사 + which입니다.
+@c 빈칸에 알맞은 전치사는? The bed ___ which I sleep is old. :: in | about | for | to :: sleep in the bed를 앞으로 데려왔습니다.
+@c 빈칸에 알맞은 말은? I have two cats, both of ___ are black. :: which | them | that | what :: 접속사가 없으므로 고리 노릇을 하는 which입니다.
+@c that을 쓸 수 있는 자리는? :: The book ___ I read was sad. | The book, ___ I read, was sad. | the box in ___ I put it | Mr. Kim, ___ is my uncle, came. :: that은 쉼표 뒤와 전치사 뒤에는 갈 수 없습니다.
+=2
+@c 어법상 틀린 문장은? :: Mount Halla, that is in Jeju, is 1,947 meters high. | Mount Halla, which is in Jeju, is 1,947 meters high. | Mount Halla is in Jeju. | The mountain that I climbed is in Jeju. :: 쉼표 뒤에는 that을 쓸 수 없습니다.
+@c 다음 문장의 뜻이 바른 것은? She has a brother, who is a chef. :: 그녀의 남자 형제는 한 명이고 요리사이다. | 그녀에게는 요리사가 아닌 형제가 더 있다. | 그녀는 요리사인 형제를 찾고 있다. | 그녀의 형제들은 모두 요리사이다. :: 쉼표가 있으면 이미 정해진 한 명에 대해 덧붙인 말입니다.
+@c 빈칸에 which가 알맞은 것은? (전치사 없이) :: the topic ___ we discussed | the topic ___ we talked | the house ___ he was born | the speed ___ it moves :: discussed의 목적어가 빠졌습니다. 나머지는 뒤가 온전하므로 전치사가 함께 필요합니다.
+@c 어법상 바른 문장은? :: The bus for which I was waiting was late. | The bus for that I was waiting was late. | The bus for I was waiting was late. | The bus for which I was waiting for was late. :: 전치사 뒤에는 which를 쓰고, 빼거나 전치사를 두 번 쓰지 않습니다.
+@c 빈칸에 차례대로 알맞은 말은?\nHe has five uncles, two of ___ live in the U.S., and three of ___ live in Korea. :: whom - them | them - whom | whom - whom | them - them :: 앞에는 접속사가 없어 whom, 뒤에는 and가 있어 them입니다.
+@c 다음 두 표현의 뜻이 같은 것은? :: the town in which I live / the town where I live | the town in which I live / the town which I live | the day on which he came / the day which he came | the way in which he talks / the way how he talks :: in which는 where와 같습니다.
+@c 어법상 틀린 문장은? :: He was late again, that made his boss angry. | He was late again, which made his boss angry. | He was late again, and that made his boss angry. | His being late made his boss angry. :: 접속사 없이 앞 문장 전체를 받으려면 쉼표 + which를 씁니다.
+@c 전치사를 관계대명사 앞으로 데려오지 않는 편이 좋은 것은? :: the dog which I take care of | the pen which I write with | the friend whom I talked to | the house which I live in :: take care of는 한 덩어리라서 나누지 않는 편이 좋습니다.
+@c 빈칸에 차례대로 알맞은 말은?\nthe subject ___ which she is good / the song ___ which we danced :: at - to | in - about | for - of | on - with :: be good at, dance to를 떠올립니다.
+@c 밑줄 친 부분을 바르게 고친 것은? The students, some of [them] were absent, will take the test later. :: whom | who | that | 고칠 필요 없음 :: 접속사가 없으므로 고리 노릇을 하는 말이 필요하고, 전치사 of 뒤이므로 whom입니다.
+=3
+@w 쉼표와 관계대명사를 써서 한 문장으로 쓰세요. I met Ms. Oh, and she gave me a book. → I met Ms. Oh, ___ gave me a book. (한 단어) :: who :: and she를 who 하나로 바꿉니다.
+@w 전치사를 관계대명사 앞에 두어 바꿔 쓰세요. The man whom I work for is kind. :: The man for whom I work is kind. :: for를 whom 앞으로 데려옵니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. My car, that I bought in 2015, still runs well. :: My car, which I bought in 2015, still runs well. :: 쉼표 뒤에는 that을 쓰지 못합니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The person to who I sent the email is Mr. Seo. :: The person to whom I sent the email is Mr. Seo. :: 전치사 바로 뒤에는 whom입니다.
+@w 빈칸에 알맞은 한 단어를 쓰세요. She has a lot of books, most of ___ are novels. :: which :: 접속사가 없고 앞의 명사가 책입니다.
+@w 빈칸에 알맞은 말을 두 단어로 쓰세요. The year ___ my parents married was 2008. (전치사 + 관계대명사) :: in which :: in the year이므로 in which이고, when과 같습니다.
+@o 우리는 부산에 갔는데, 그곳은 바람이 많이 불었다. :: We went to Busan, which was very windy. :: which가 부산을 받아 was의 주어가 됩니다.
+@o 이것은 우리 할아버지가 사시던 집이다. :: This is the house in which my grandfather lived. :: 뒤가 온전하므로 in which입니다.
+@o 그녀는 네 과목을 공부하는데, 그중 하나는 미술이다. :: She studies four subjects, one of which is art. :: one of which가 '그중 하나는'입니다.
+@o 우리 누나는 상을 받았는데, 그것은 우리 모두를 기쁘게 했다. :: My sister won the prize, which made us all happy. :: which가 앞 문장 전체를 받습니다.
 =4
 @w 전치사를 관계대명사 앞에 두어 한 문장으로 쓰세요.\nThe hotel was near the beach. We stayed at the hotel. :: The hotel at which we stayed was near the beach. :: stay at the hotel의 at을 which 앞으로 데려옵니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nI have two brothers, both of them play the drums. :: I have two brothers, both of whom play the drums. / I have two brothers, and both of them play the drums. :: 두 문장을 잇는 고리가 필요하므로 whom으로 바꾸거나 and를 넣습니다.
