@@ -22,7 +22,7 @@ const sum=(a,f)=>a.reduce((s,x)=>s+f(x),0);
 const KEY='grammar-master-v1';
 let rec={}, ses=null;
 try{rec=JSON.parse(localStorage.getItem(KEY))||{};ses=JSON.parse(localStorage.getItem(KEY+'-s'))}catch{}
-const ID=/^(q([1-9]|[1-6]\d|7[0-2])|l([1-9]|[1-5]\d|60)|dx|m[1-5]|day)$/;
+const ID=/^(q([1-9]|[1-6]\d|7[0-2])|l([1-9]|[1-5]\d|60|10[1-9]|1[1-6]\d|17[0-2])|dx|m[1-5]|day)$/;
 // 문제를 새로 쓰기 전의 기록은 번호가 달라서 버린다
 for(const id in rec)if(!ID.test(id))delete rec[id];if([ses,ses?.held].some(s=>s?.list?.some(x=>!ID.test(x[0]))))ses=null;
 const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify(rec));localStorage.setItem(KEY+'-s',JSON.stringify(ses))}catch{}};
