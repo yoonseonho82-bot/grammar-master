@@ -49,7 +49,7 @@ and, but, or는 앞뒤에 **같은 모양**을 잇습니다. 명사면 명사끼
 %when|When I got home은 곁가지, my mom was cooking이 큰 줄기|rows
 %+ 앞에 붙이면 쉼표 | When_I_got_home,:m Mom:s was_cooking.:v
 %+ 뒤에 붙이면 쉼표 없음 | Mom:s was_cooking:v when_I_got_home.:m
-**주어 + 동사**가 들어 있는 덩어리를 **절**이라고 합니다. when, because, if가 붙은 절은 '~할 때, ~하기 때문에'라는 곁가지가 되어 큰 줄기 문장에 붙습니다.
+**주어 + 동사**가 들어 있는 덩어리를 **절**이라고 합니다. when, because, if가 붙은 절은 '~할 때, ~하기 때문에'라는 곁가지가 되어 큰 줄기 문장에 붙습니다. 이렇게 붙는 절을 **부사절**이라고 합니다.
 * When I got home, my mom was cooking. = 내가 집에 왔을 때 엄마는 요리하고 계셨다.
 * My mom was cooking when I got home. = 내가 집에 왔을 때 엄마는 요리하고 계셨다.
 |뜻|접속사|예|

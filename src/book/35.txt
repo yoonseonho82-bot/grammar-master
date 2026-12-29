@@ -31,7 +31,7 @@
 twice는 보통 as ~ as하고만 씁니다. 절반은 **half as ~ as**입니다.
 & **배수 - as - 원급 - as.** 숫자가 줄의 맨 앞에 섭니다.
 ? The river is (as three times long / three times as long) as this one. >> three times as long :: 배수가 맨 앞입니다.
-? '두 배'는? (two times / twice) 더 자주 쓰는 말은? >> twice :: 두 배는 twice입니다.
+? '두 배'를 말할 때 더 자주 쓰는 말은? (two times / twice) >> twice :: 두 배는 twice입니다.
 ## the 비교급, the 비교급: ~할수록 더
 %morethe|The more you practice, the better you play|rows
 %+ 할수록 | The_more:c you:s practice,:v
