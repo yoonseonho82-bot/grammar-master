@@ -1,31 +1,32 @@
-#E m1|모의고사 1회: 기초 총괄|1부와 2부(1~20단원) 범위의 내신형 시험입니다.|30
-@c 밑줄 친 단어의 품사가 나머지와 다른 것은? :: She smiled [brightly]. | It is a [friendly] dog. | He has a [lovely] voice. | The street looks [lonely]. :: brightly만 부사이고 나머지는 -ly로 끝나는 형용사입니다. #2
+#E m1|모의고사 1회: 1권 앞부분|1~14단원에서 나오는 내신형 시험입니다.|30
+
 @c 밑줄 친 부분이 보어인 것은? :: My favorite subject is [science]. | I study [science] every day. | We learn [science] at school. | She teaches [science]. :: 주어 = science 관계이므로 보어입니다. #1
-@c 빈칸에 차례로 알맞은 말은? Tom and ___ are cousins. ___ mothers are sisters. :: I - Our | me - Our | I - Us | me - We :: 주어 자리는 I, 명사 mothers 앞은 소유격 Our입니다. #3
-@c 어법상 바른 문장은? :: The books in my bag are heavy. | The books in my bag is heavy. | The book in my bags are heavy. | The books in my bag am heavy. :: 주어의 핵심 books가 복수입니다. #4
-@c 대화의 빈칸에 알맞은 말은? A: Are you and your sister twins? B: ___ I'm two years older. :: No, we aren't. | No, I'm not. | No, they aren't. | Yes, we are. :: '너와 네 여동생'은 '우리'로 답합니다. #5
-@c 빈칸에 들어갈 동사의 형태가 나머지와 다른 것은? (동사 wash) :: My sisters ___ the car. | My sister ___ the car. | He ___ his face. | The machine ___ clothes. :: 복수 주어에는 wash, 나머지는 washes입니다. #6
-@c 어법상 틀린 문장은? :: Does your cat sleeps a lot? | Do your cats sleep a lot? | My cat doesn't sleep much. | My cats sleep a lot. :: Does 뒤에는 동사원형 sleep입니다. #7
-@c 어법상 바른 것은? :: two pieces of cake | two piece of cakes | two pieces of cakes are a | two cakes piece :: 단위 piece를 복수로 쓰고 cake는 그대로 둡니다. #8
-@c 빈칸에 관사가 필요 없는 것은? :: I have ___ breakfast at seven. | She plays ___ cello. | Look at ___ moon. | He is ___ honest boy. :: 식사 이름 앞에는 관사를 쓰지 않습니다. #9
-@c 밑줄 친 It의 쓰임이 나머지와 다른 것은? :: [It] is my brother's jacket. | [It] is Saturday today. | [It] was foggy this morning. | [It] is ten to nine. :: '그것'이라는 대명사이고 나머지는 비인칭 주어입니다. #10
-@c 빈칸에 차례로 알맞은 말은? There ___ a storm last night, and many trees ___ down on the road. :: was - were | were - was | is - are | was - was :: a storm은 단수, many trees는 복수이고 과거입니다. #11
-@c 동사의 과거형이 모두 바른 것은? :: bring - brought, catch - caught | bring - brang, catch - caught | bring - brought, catch - catched | bring - bringed, catch - catched :: 둘 다 불규칙 변화 동사입니다. #12
-@c 어법상 틀린 문장은? :: Why did you went there alone? | Why did you go there alone? | Did you go there alone? | You went there alone. :: did가 있으므로 동사원형 go입니다. #13
-@c 빈칸에 알맞은 말은? When the phone rang, I ___ a shower. :: was taking | am taking | take | was take :: 과거의 한순간에 진행 중이던 일입니다. #14
-@c 다음 중 미래의 일을 말하는 문장이 아닌 것은? :: I'm going to the bank now. | I'm going to go to the bank. | I'll go to the bank tomorrow. | I'm leaving for Busan tonight. :: '지금 은행에 가는 중'이라는 현재진행입니다. #15
-@c 질문에 알맞은 것은? A: ___ B: It's 324 meters tall. :: How tall is the tower? | How long is the tower? | How old is the tower? | How far is the tower? :: 높이는 How tall로 묻습니다. #16
-@c 밑줄 친 부분과 바꿔 쓸 수 있는 것은? She [could] solve the puzzle in a minute. :: was able to | is able to | may | had to :: 과거의 능력 could = was able to #17
-@c 빈칸에 알맞은 말은? A: Must I finish it today? B: No, you ___. You can do it tomorrow. :: don't have to | must not | mustn't | have to :: 내일 해도 되므로 '불필요'입니다. #18
-@c 밑줄 친 부분을 바르게 고치지 않은 것은? :: There are [much] apples. → a little | I have [few] money. → little | He has [a little] friends. → a few | We don't have [many] time. → much :: apples는 셀 수 있으므로 many나 a lot of로 고쳐야 합니다. #19
-@c 빈도부사의 위치가 틀린 것은? :: You can see often him there. | He is often in the library. | He often goes to the library. | We should often wash our hands. :: 조동사 뒤, 일반동사 앞이므로 can often see가 맞습니다. #20
-@w 괄호 안의 단어를 알맞게 쓰세요. The (woman) in this photo are my aunts. :: women :: 동사가 are이므로 복수형입니다. #8
-@w 틀린 부분을 고쳐 다시 쓰세요. She don't has any pets. :: She doesn't have any pets. :: 3인칭 단수 부정은 doesn't + 동사원형입니다. #7
-@w 과거형 문장으로 바꿔 쓰세요. They sell old books. :: They sold old books. :: sell - sold #12
-@w 틀린 부분을 고쳐 다시 쓰세요. I'm wanting some ice cream. :: I want some ice cream. :: want는 진행형으로 쓰지 않습니다. #14
-@w 밑줄 친 부분을 묻는 의문문을 쓰세요. He went to Italy [last year]. :: When did he go to Italy? :: 시간은 When으로 묻습니다. #16
-@w 틀린 부분을 고쳐 다시 쓰세요. We musted leave early yesterday. :: We had to leave early yesterday. :: must의 과거는 had to입니다. #18
-@o 그 아이들은 지금 모래성을 만들고 있다. :: The children are building a sandcastle now. / Now the children are building a sandcastle. / The children are now building a sandcastle. :: be + -ing #14
-@o 탁자 위에 설탕이 거의 없다. :: There is little sugar on the table. :: 셀 수 없는 명사 + little #19
-@o 너희 삼촌은 언제 돌아오실 예정이니? :: When is your uncle going to come back? :: 의문사 + be + 주어 + going to #15
-@o 나는 절대 학교에 지각하지 않는다. :: I am never late for school. :: 빈도부사는 be동사 뒤 #20
+@c 밑줄 친 단어의 품사가 나머지와 다른 것은? :: She smiled [brightly]. | It is a [friendly] dog. | He has a [lovely] voice. | The street looks [lonely]. :: brightly만 부사이고 나머지는 -ly로 끝나는 형용사입니다. #2
+@c 어법상 바른 문장은? :: The books in my bag are heavy. | The books in my bag is heavy. | The book in my bags are heavy. | The books in my bag am heavy. :: 주어의 핵심 books가 복수입니다. #3
+@c 대화의 빈칸에 알맞은 말은? A: Are you and your sister twins? B: ___ I'm two years older. :: No, we aren't. | No, I'm not. | No, they aren't. | Yes, we are. :: '너와 네 여동생'은 '우리'로 답합니다. #3
+@c 빈칸에 들어갈 동사의 형태가 나머지와 다른 것은? (동사 wash) :: My sisters ___ the car. | My sister ___ the car. | He ___ his face. | The machine ___ clothes. :: 복수 주어에는 wash, 나머지는 washes입니다. #4
+@c 어법상 틀린 문장은? :: Does your cat sleeps a lot? | Do your cats sleep a lot? | My cat doesn't sleep much. | My cats sleep a lot. :: Does 뒤에는 동사원형 sleep입니다. #5
+@c 어법상 바른 것은? :: two pieces of cake | two piece of cakes | two pieces of cakes are a | two cakes piece :: 단위 piece를 복수로 쓰고 cake는 그대로 둡니다. #6
+@c 빈칸에 관사가 필요 없는 것은? :: I have ___ breakfast at seven. | She plays ___ cello. | Look at ___ moon. | He is ___ honest boy. :: 식사 이름 앞에는 관사를 쓰지 않습니다. #6
+@c 빈칸에 차례로 알맞은 말은? Tom and ___ are cousins. ___ mothers are sisters. :: I - Our | me - Our | I - Us | me - We :: 주어 자리는 I, 명사 mothers 앞은 소유격 Our입니다. #7
+@c 밑줄 친 It의 쓰임이 나머지와 다른 것은? :: [It] is my brother's jacket. | [It] is Saturday today. | [It] was foggy this morning. | [It] is ten to nine. :: '그것'이라는 대명사이고 나머지는 비인칭 주어입니다. #7
+@c 빈칸에 차례로 알맞은 말은? There ___ a storm last night, and many trees ___ down on the road. :: was - were | were - was | is - are | was - was :: a storm은 단수, many trees는 복수이고 과거입니다. #8
+@c 동사의 과거형이 모두 바른 것은? :: bring - brought, catch - caught | bring - brang, catch - caught | bring - brought, catch - catched | bring - bringed, catch - catched :: 둘 다 불규칙 변화 동사입니다. #8
+@c 어법상 틀린 문장은? :: Why did you went there alone? | Why did you go there alone? | Did you go there alone? | You went there alone. :: did가 있으므로 동사원형 go입니다. #9
+@c 빈칸에 알맞은 말은? When the phone rang, I ___ a shower. :: was taking | am taking | take | was take :: 과거의 한순간에 진행 중이던 일입니다. #10
+@c 다음 중 미래의 일을 말하는 문장이 아닌 것은? :: I'm going to the bank now. | I'm going to go to the bank. | I'll go to the bank tomorrow. | I'm leaving for Busan tonight. :: '지금 은행에 가는 중'이라는 현재진행입니다. #11
+@c 밑줄 친 부분과 바꿔 쓸 수 있는 것은? She [could] solve the puzzle in a minute. :: was able to | is able to | may | had to :: '~할 수 있었다'는 능력이므로 was able to와 바꿔 쓸 수 있습니다. #12
+@c 빈칸에 알맞은 말은? A: Must I finish it today? B: No, you ___. You can do it tomorrow. :: don't have to | must not | mustn't | have to :: 내일 해도 되므로 '불필요'입니다. #12
+@c 질문에 알맞은 것은? A: ___ B: It's 324 meters tall. :: How tall is the tower? | How long is the tower? | How old is the tower? | How far is the tower? :: 높이는 How tall로 묻습니다. #13
+@c 밑줄 친 부분을 바르게 고치지 않은 것은? :: There are [much] apples. → a little | I have [few] money. → little | He has [a little] friends. → a few | We don't have [many] time. → much :: apples는 셀 수 있으므로 many나 a lot of로 고쳐야 합니다. #14
+@c 빈도부사의 위치가 틀린 것은? :: You can see often him there. | He is often in the library. | He often goes to the library. | We should often wash our hands. :: 조동사 뒤, 일반동사 앞이므로 can often see가 맞습니다. #14
+@w 틀린 부분을 고쳐 다시 쓰세요. She don't has any pets. :: She doesn't have any pets. :: 3인칭 단수 부정은 doesn't + 동사원형입니다. #5
+@w 괄호 안의 단어를 알맞게 쓰세요. The (woman) in this photo are my aunts. :: women :: 동사가 are이므로 복수형입니다. #6
+@w 과거형 문장으로 바꿔 쓰세요. They sell old books. :: They sold old books. :: sell의 과거형은 sold입니다. #8
+@w 틀린 부분을 고쳐 다시 쓰세요. I'm wanting some ice cream. :: I want some ice cream. :: want는 진행형으로 쓰지 않습니다. #10
+@w 틀린 부분을 고쳐 다시 쓰세요. We musted leave early yesterday. :: We had to leave early yesterday. :: must의 과거는 had to입니다. #12
+@w 밑줄 친 부분을 묻는 의문문을 쓰세요. He went to Italy [last year]. :: When did he go to Italy? :: 시간은 When으로 묻습니다. #13
+@o 그 아이들은 지금 모래성을 만들고 있다. :: The children are building a sandcastle now. / Now the children are building a sandcastle. / The children are now building a sandcastle. :: 지금 하고 있는 일이므로 be + -ing입니다. 주어가 여럿이라 are를 씁니다. #10
+@o 너희 삼촌은 언제 돌아오실 예정이니? :: When is your uncle going to come back? :: 의문사가 맨 앞에 오고, be동사가 주어 앞으로 나옵니다. #11
+@o 탁자 위에 설탕이 거의 없다. :: There is little sugar on the table. :: 설탕은 셀 수 없으므로 little을 씁니다. '거의 없다'는 뜻입니다. #14
+@o 나는 절대 학교에 지각하지 않는다. :: I am never late for school. :: 빈도부사는 be동사 뒤에 둡니다. never에 이미 '아니다'가 들어 있습니다. #14

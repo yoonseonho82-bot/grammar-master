@@ -6,9 +6,9 @@ U=json.load(open('build/units.json'));X=json.load(open('build/exams.json'));A=js
 sys.path.insert(0,'.')
 from tools.cur import load,exams
 # 72단원: 본문은 build/book.json 하나씩, 문제는 그 단원의 묶음을 단계별로 모은다. u['part'] = 권
-BK,CU,MT=load();QX={e['id']:e['qs'] for e in X};QS={u['n']:u['qs'] for u in U};U=[]
-for k,c in zip(json.load(open('build/book.json')),CU): U.append({**k,'no':str(c['n']),'part':c['b']+1,'qs':sorted(sum((QS[m] for m in c['m']),[]),key=lambda q:q['l'])})
-X=[{**e,'qs':[QX[d][k] for d,k in e['l']]} for e in exams(X,MT)]
+BK,CU,MT=load();QS={u['n']:u['qs'] for u in U};U=[]
+for k,c in zip(json.load(open('build/book.json')),CU): U.append({**k,'no':str(c['n']),'part':c['b']+1,'qs':QS[c['n']]})
+X=[{**e,'qs':x['qs']} for e,x in zip(exams(X,CU),X)]
 PN=['']+[b['t'][3:] for b in BK];PD=['']+[b['d'] for b in BK];NQ=sum(len(u['qs']) for u in U)
 BW=48190; GAP=2268; CW=(BW-GAP)//2
 NS=' '.join(f'xmlns:{k}="{v}"' for k,v in dict(ha='http://www.hancom.co.kr/hwpml/2011/app',hp='http://www.hancom.co.kr/hwpml/2011/paragraph',hp10='http://www.hancom.co.kr/hwpml/2016/paragraph',hs='http://www.hancom.co.kr/hwpml/2011/section',hc='http://www.hancom.co.kr/hwpml/2011/core',hh='http://www.hancom.co.kr/hwpml/2011/head',hhs='http://www.hancom.co.kr/hwpml/2011/history',hm='http://www.hancom.co.kr/hwpml/2011/master-page',hpf='http://www.hancom.co.kr/schema/2011/hpf',dc='http://purl.org/dc/elements/1.1/',opf='http://www.idpf.org/2007/opf/',ooxmlchart='http://www.hancom.co.kr/hwpml/2016/ooxmlchart',hwpunitchar='http://www.hancom.co.kr/hwpml/2016/HwpUnitChar',epub='http://www.idpf.org/2007/ops',config='urn:oasis:names:tc:opendocument:xmlns:config:1.0').items())
@@ -289,7 +289,7 @@ def exam(b,e):
 def answers(b,qs,ref=0):
     def one(i,q):
         a=CIR[q['a']]+(''if q['o'][q['a']] in CIR or len(q['o'][q['a']])>26 else ' '+re.sub(r'\*\*|[\[\]]','',q['o'][q['a']])) if q['t']=='c' else ' / '.join(q['a'][:3])
-        e=q['e']+(f" ({MT[q['u']][0]['n']}단원)" if ref else '')
+        e=q['e']+(f" ({q['u']}단원)" if ref else '')
         return b.P([(b.c(9,1),f'{i}\t{a}  '),*b.rich(e,8.5,0,DK)],b.p_('LEFT',left=0,ind=-1950,ls=140,nxt=170,tabs=((1950,'LEFT','NONE'),)))
     return [(lambda i=i,q=q:one(i,q),0) for i,q in enumerate(qs,1)]
 bars=lambda b,t,first:[(lambda:bar(b,t,first),1)]

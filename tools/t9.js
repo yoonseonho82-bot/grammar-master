@@ -5,7 +5,7 @@ run(async(b,u)=>{const c=await b.newContext({viewport:{width:390,height:844},isM
  let bad=0;const ck=(n,v,x)=>{if(!v)bad++;console.log(v?'통과':'실패',n,v?'':x??'')};
  const T=s=>p.textContent(s),w=ms=>p.waitForTimeout(ms),shot=n=>p.screenshot({path:O+'n-'+n+'.png'});
  const home=async()=>{await p.goto(u+'#home');await p.waitForSelector('#go')};
- const ans=async ok=>{const q=await p.evaluate(()=>{const s=JSON.parse(localStorage['grammar-master-v1-s']);return s.list[s.i].concat(s.i)});const Q=(q[0][0]==='u'?U[q[0].slice(1)-1]:X.find(e=>e.id===q[0])).qs[q[1]];
+ const ans=async ok=>{const q=await p.evaluate(()=>{const s=JSON.parse(localStorage['grammar-master-v1-s']);return s.list[s.i].concat(s.i)});const Q=(q[0][0]==='q'?U[q[0].slice(1)-1]:X.find(e=>e.id===q[0])).qs[q[1]];
    await p.waitForFunction(i=>document.querySelector('.quiz')&&[...document.querySelectorAll('.qh span')].some(e=>e.textContent.startsWith(i+1+' / ')),q[2]);
    if(!ok){await p.click('#idk')}else if(Q.t==='c')await p.click(`.o button[data-i="${Q.a}"]`);else if(Q.t==='w'){await p.fill('#ans',Q.a[0]);await p.click('#chk')}
    else{const left=Q.w.map((x,i)=>i),want=Q.a[ok===2?Q.a.length-1:0].replace(/[.?!,]/g,'').toLowerCase().split(' ');for(const t of want){const i=left.findIndex(i=>i!=null&&Q.w[i].replace(/[.?!,]/g,'').toLowerCase()===t);await p.click(`[data-w="${left[i]}"]`);left[i]=null}await p.click('#chk')}

@@ -1,31 +1,32 @@
-#E m3|모의고사 3회: 준동사·완료·수동태|4부(31~42단원) 범위의 내신형 시험입니다.|35
-@c 밑줄 친 to부정사의 용법이 나머지와 다른 것은? :: She has a plan [to open] a café. | She hopes [to open] a café. | Her dream is [to open] a café. | It is not easy [to open] a café. :: a plan을 꾸미는 형용사적 용법입니다. 나머지는 명사적 용법입니다. #32
-@c 어법상 틀린 문장은? :: Please give me a chair to sit. | Please give me a chair to sit on. | I need someone to talk to. | He has a family to support. :: sit on a chair이므로 on이 필요합니다. #32
-@c 빈칸에 들어갈 말이 나머지와 다른 것은? :: It was brave ___ her to save the child. | It is natural ___ babies to cry. | It is hard ___ me to say no. | It is possible ___ us to win. :: brave는 성품이므로 of, 나머지는 for입니다. #33
-@c 두 문장의 뜻이 같도록 할 때 빈칸에 알맞은 말은? He ran too fast for me to catch. = He ran so fast that I ___. :: couldn't catch him | can't catch him | couldn't catch | could catch him :: 과거이므로 couldn't, 목적어 him을 되살립니다. #33
-@c 밑줄 친 -ing의 쓰임이 나머지와 다른 것은? :: There is a [swimming] pool. | Look at the [swimming] fish. | I saw a [swimming] dog. | The [swimming] boy waved. :: '수영하기 위한'이라는 동명사입니다. 나머지는 현재분사입니다. #34
-@c 빈칸에 차례로 알맞은 말은? He is used to ___ alone, but he used to ___ with his family. :: living - live | live - living | living - living | live - live :: be used to -ing, used to + 동사원형 #34
-@c 어법상 바른 문장은? :: I remember visiting the museum last year. | I remember to visit the museum last year. | I remember visit the museum last year. | I remember to visiting the museum last year. :: 이미 한 일은 remember -ing입니다. #35
-@c 빈칸에 알맞지 않은 것은? She ___ working late. :: refused | minded | finished | kept :: refuse는 to부정사를 씁니다. #35
-@c 빈칸에 차례로 알맞은 말은? The ___ audience clapped after the ___ performance. :: excited - amazing | exciting - amazed | excited - amazed | exciting - amazing :: 관객은 느끼고(p.p.), 공연은 줍니다(-ing). #36
-@c 밑줄 친 부분을 바르게 고친 것은? I couldn't make myself [understand] in French. '프랑스어로 내 뜻을 이해시키지 못했다' :: understood | understanding | to understand | 고칠 필요 없음 :: 내 말이 '이해되는' 관계이므로 과거분사입니다. #36
-@c 분사구문으로 바르게 바꾼 것은? As she didn't want to wake him, she walked quietly. :: Not wanting to wake him, she walked quietly. | Wanting not to wake him, she walked quietly do. | Didn't wanting to wake him, she walked quietly. | Not wanted to wake him, she walked quietly. :: not + 분사 #37
-@c 어법상 틀린 문장은? :: Leaving alone, the puppy barked. (혼자 남겨져서) | Left alone, the puppy barked. | Feeling lonely, the puppy barked. | Seeing me, the puppy barked. :: 강아지가 남겨진 것이므로 Left입니다. #38
-@c 빈칸에 알맞은 말은? With night ___ on, they hurried home. '밤이 다가오면서' :: coming | came | come | to come :: 밤이 스스로 다가오는 능동 관계입니다. #38
-@c 밑줄 친 현재완료의 용법이 보기와 같은 것은? <보기> I [have been] to Vietnam twice. :: [Have] you ever [ridden] a horse? | He [has worked] here since May. | I [have lost] my umbrella. | They [have] just [arrived]. :: 경험 용법입니다. #39
-@c 어법상 틀린 문장은? :: When have you seen the movie? | Have you seen the movie? | When did you see the movie? | I saw the movie last Friday. :: when은 특정 시점을 물으므로 과거형을 씁니다. #39
-@c 빈칸에 알맞은 말은? He couldn't enter because he ___ his ID card at home. :: had left | has left | leaves | will leave :: 들어가지 못한 것보다 먼저 일어난 일입니다. #40
-@c 빈칸에 알맞은 말은? She ___ on the phone since noon, and she is still talking. :: has been talking | had talked | talked | was talking :: 정오부터 지금까지 계속 진행 중인 동작입니다. #40
-@c 수동태로 바르게 바꾼 것은? They will hold the festival in May. :: The festival will be held in May. | The festival will held in May. | The festival will be hold in May. | The festival will been held in May. :: will be + p.p. #41
-@c 어법상 틀린 문장은? :: My dog was disappeared last night. | My dog disappeared last night. | My dog was found this morning. | My dog was hit by a bike. :: disappear는 자동사로 수동태를 만들 수 없습니다. #41
-@c 빈칸에 차례로 알맞은 말은? The streets were filled ___ people, and I was worried ___ my little brother. :: with - about | by of - at | in - with | about - with :: be filled with, be worried about #42
-@w 괄호 안의 동사를 알맞게 쓰세요. I promised (not, tell) anyone. :: not to tell :: promise + (not) to부정사 #31
-@w enough를 사용해 바꿔 쓰세요. He was so kind that he helped me. = He was ___ me. :: kind enough to help :: 형용사 + enough + to #33
-@w 괄호 안의 동사를 알맞게 쓰세요. We look forward to (visit) your country. :: visiting :: 전치사 to + 동명사 #34
-@w 분사구문으로 바꿔 완성하세요. Because he had failed twice, he was nervous. = ___ twice, he was nervous. :: Having failed :: 주절보다 앞선 일은 having p.p. #38
-@w 틀린 부분을 고쳐 다시 쓰세요. She has went to Spain, so she isn't here. :: She has gone to Spain, so she isn't here. :: go - went - gone #39
-@w 수동태로 바꿔 쓰세요. People speak Spanish in Mexico. :: Spanish is spoken in Mexico. / Spanish is spoken in Mexico by people. :: 일반인 행위자는 보통 생략합니다. #41
-@o 그는 마치지 못한 숙제가 하나 더 있다. :: He has one more unfinished homework assignment. :: unfinished는 '마쳐지지 않은'이라는 과거분사 형태의 형용사입니다. #36
-@o 이 물은 마시기에 충분히 깨끗하지 않다. :: This water is not clean enough to drink. :: 형용사 + enough + to #33
-@o 나는 그녀를 어디서 만나야 할지 잊어버렸다. :: I forgot where to meet her. :: 의문사 + to부정사 #31
-@o 우리는 밖에서 놀아도 된다는 허락을 받았다. :: We were allowed to play outside. :: allow + 목적어 + to의 수동태 #42
+#E m3|모의고사 3회: 2권 내신 잡기|22~38단원에서 나오는 내신형 시험입니다.|35
+
+@c 빈칸에 차례로 알맞은 말은? I have an aunt ___ is a pilot and a cousin ___ hobby is cooking. :: who - whose | whose - who | who - who | whom - whose :: 뒤에 동사가 오면 주격, 명사가 오면 소유격입니다. #22
+@c 밑줄 친 관계대명사를 생략할 수 있는 것은? :: The cookies [that] you baked were great. | The boy [who] won is Jiho. | A dog [which] bites is dangerous. | I like stories [that] end happily. :: 목적격 관계대명사입니다. #23
+@c 어법상 틀린 문장은? :: The teacher whom I respect him is retiring. | The teacher whom I respect is retiring. | The teacher I respect is retiring. | The teacher that I respect is retiring. :: 관계대명사가 목적어이므로 him이 필요 없습니다. #23
+@c 밑줄 친 to부정사의 용법이 나머지와 다른 것은? :: She has a plan [to open] a café. | She hopes [to open] a café. | Her dream is [to open] a café. | It is not easy [to open] a café. :: a plan을 꾸미는 형용사적 용법입니다. 나머지는 명사적 용법입니다. #24
+@c 어법상 틀린 문장은? :: Please give me a chair to sit. | Please give me a chair to sit on. | I need someone to talk to. | He has a family to support. :: sit on a chair이므로 on이 필요합니다. #24
+@c 빈칸에 차례로 알맞은 말은? I saw a man ___ a tree, and I asked him ___ careful. :: climbing - to be | to climb - be | climbed - being | climbs - to be :: 지각동사는 원형/-ing, ask는 to부정사입니다. #26
+@c 밑줄 친 동사의 쓰임이 '~에게 …을 해 주다'인 것은? :: He [made] his sister a doll. | He [made] his sister angry. | He [made] his sister clean the room. | He [made] his sister a star. :: his sister ≠ a doll인 4형식입니다. 나머지는 5형식입니다. #26
+@c 빈칸에 알맞은 말은? The noise made ___ hard to sleep. :: it | that | this | me :: 진짜 목적어 to sleep이 뒤에 있으므로 make 바로 뒤에는 가목적어 it이 옵니다. #27
+@c 밑줄 친 현재완료의 용법이 보기와 같은 것은? <보기> I [have been] to Vietnam twice. :: [Have] you ever [ridden] a horse? | He [has worked] here since May. | I [have lost] my umbrella. | They [have] just [arrived]. :: 경험 용법입니다. #28
+@c 어법상 틀린 문장은? :: When have you seen the movie? | Have you seen the movie? | When did you see the movie? | I saw the movie last Friday. :: when은 특정 시점을 물으므로 과거형을 씁니다. #28
+@c 빈칸에 알맞은 말은? She ___ on the phone since noon, and she is still talking. :: has been talking | had talked | talked | was talking :: 정오부터 지금까지 계속 진행 중인 동작입니다. #29
+@c 수동태로 바르게 바꾼 것은? They will hold the festival in May. :: The festival will be held in May. | The festival will held in May. | The festival will be hold in May. | The festival will been held in May. :: 조동사 will 뒤에는 원형이 오므로 will be + p.p.입니다. hold의 p.p.는 held입니다. #30
+@c 어법상 틀린 문장은? :: My dog was disappeared last night. | My dog disappeared last night. | My dog was found this morning. | My dog was hit by a bike. :: disappear는 자동사로 수동태를 만들 수 없습니다. #30
+@c 빈칸에 차례로 알맞은 말은? The ___ audience clapped after the ___ performance. :: excited - amazing | exciting - amazed | excited - amazed | exciting - amazing :: 관객은 감정을 느끼므로 excited, 공연은 감정을 주므로 amazing입니다. #31
+@c 두 문장의 뜻이 같도록 할 때 빈칸에 알맞은 말은? He ran too fast for me to catch. = He ran so fast that I ___. :: couldn't catch him | can't catch him | couldn't catch | could catch him :: 과거이므로 couldn't, 목적어 him을 되살립니다. #32
+@c 두 문장을 하나로 바르게 연결한 것은? Do you think? + What is in the box? :: What do you think is in the box? | Do you think what is in the box? | What do you think in the box is? | Do you think is what in the box? :: think가 있으면 의문사가 맨 앞으로 갑니다. #33
+@c 어법상 바른 문장은? :: I remember visiting the museum last year. | I remember to visit the museum last year. | I remember visit the museum last year. | I remember to visiting the museum last year. :: 이미 한 일은 remember -ing입니다. #34
+@c 표를 보고 알 수 있는 것은? (가격: 펜 1,000원, 공책 2,000원, 가방 30,000원) :: The notebook is twice as expensive as the pen. | The pen is more expensive than the notebook. | The bag is the cheapest of the three. | The notebook is as expensive as the bag. :: 2,000원은 1,000원의 두 배입니다. #35
+@c 빈칸에 차례로 알맞은 말은? I have three pens. One is red, ___ is blue, and ___ is black. :: another - the other | other - another | the other - another | another - others :: 셋일 때는 하나는 one, 또 하나는 another, 마지막 하나는 the other입니다. #36
+@c 빈칸에 알맞은 말은? This phone is old. ___, it still works very well. :: However | Therefore | For example | In addition :: 오래되었다는 말과 잘 된다는 말이 서로 반대쪽이므로 However입니다. #38
+@w 관계대명사를 사용해 한 문장으로 쓰세요. The boy is my friend. His bike was stolen. :: The boy whose bike was stolen is my friend. :: His를 whose로 바꾸고, whose bike를 함께 the boy 뒤에 붙입니다. #22
+@w 틀린 부분을 고쳐 다시 쓰세요. My parents want me being a doctor. :: My parents want me to be a doctor. :: want는 목적어 뒤에 to부정사를 데려옵니다. #25
+@w 틀린 부분을 고쳐 다시 쓰세요. She has went to Spain, so she isn't here. :: She has gone to Spain, so she isn't here. :: go의 p.p.는 gone입니다. 가고 지금 여기 없다는 뜻입니다. #28
+@w 수동태로 바꿔 쓰세요. People speak Spanish in Mexico. :: Spanish is spoken in Mexico. / Spanish is spoken in Mexico by people. :: 일반인 행위자는 보통 생략합니다. #30
+@w enough를 사용해 바꿔 쓰세요. He was so kind that he helped me. = He was ___ me. :: kind enough to help :: enough는 형용사 뒤에 오고, 그 뒤에 to부정사가 이어집니다. #32
+@w 한 문장으로 연결하세요. I wonder. + Did he pass the test? → I wonder if ___. :: he passed the test :: if 뒤는 주어 + 동사 순서이고, did가 사라지면서 pass가 passed로 돌아옵니다. #33
+@o 우리가 어제 본 영화는 실화에 바탕을 둔 것이다. :: The movie we saw yesterday is based on a true story. :: the movie와 we saw 사이에 목적격 관계대명사가 빠져 있습니다. #23
+@o 나는 그녀를 어디서 만나야 할지 잊어버렸다. :: I forgot where to meet her. :: '어디서 ~해야 할지'는 where + to부정사입니다. #33
+@o 한국에서 제주도보다 더 큰 섬은 없다. :: No island in Korea is larger than Jejudo. :: No + 명사 + 비교급 + than은 최상급과 같은 뜻입니다. #35
+@o 비가 세차게 왔지만 그들은 축구를 계속했다. :: Although it was raining hard, they kept playing soccer. / They kept playing soccer although it was raining hard. :: Although가 이끄는 절에는 주어와 동사가 있습니다. keep 뒤에는 동명사를 씁니다. #37

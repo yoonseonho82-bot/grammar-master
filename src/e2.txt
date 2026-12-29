@@ -1,35 +1,32 @@
-#E m2|모의고사 2회: 문장 확장|3부(21~30단원) 범위의 내신형 시험입니다.|30
-@c 문장의 형식이 나머지와 다른 것은? :: The leaves fell quietly. | The leaves turned yellow. | The leaves look lovely. | The leaves became dry. :: 1형식입니다. 나머지는 보어가 있는 2형식입니다. #21
-@c 빈칸에 알맞지 않은 것은? Your idea sounds ___. :: greatly | interesting | like a dream | silly :: 감각동사 뒤에는 부사를 쓰지 않습니다. #21
-@c 4형식을 3형식으로 바꿀 때 전치사가 다른 것은? :: She found me a good seat. | She told me the truth. | She lent me her notes. | She sent me a parcel. :: find는 for, 나머지는 to입니다. #22
-@c 어법상 틀린 문장은? :: He explained me the reason. | He told me the reason. | He explained the reason to me. | He gave me the reason. :: explain은 4형식으로 쓸 수 없습니다. #22
-@c 빈칸에 알맞은 말은? Dad won't let me ___ his car. :: drive | to drive | driving | driven :: let + 목적어 + 동사원형 #23
-@c 밑줄 친 동사의 쓰임이 '~에게 …을 해 주다'인 것은? :: He [made] his sister a doll. | He [made] his sister angry. | He [made] his sister clean the room. | He [made] his sister a star. :: his sister ≠ a doll인 4형식입니다. 나머지는 5형식입니다. #23
-@c 빈칸에 차례로 알맞은 말은? I saw a man ___ a tree, and I asked him ___ careful. :: climbing - to be | to climb - be | climbed - being | climbs - to be :: 지각동사는 원형/-ing, ask는 to부정사입니다. #23
-@c 표를 보고 알 수 있는 것은? (가격: 펜 1,000원, 공책 2,000원, 가방 30,000원) :: The notebook is twice as expensive as the pen. | The pen is more expensive than the notebook. | The bag is the cheapest of the three. | The notebook is as expensive as the bag. :: 2,000원은 1,000원의 두 배입니다. #25
-@c 어법상 바른 문장은? :: It is one of the oldest temples in Korea. | It is one of the oldest temple in Korea. | It is one of oldest temples in Korea. | It is one of the older temples of all in Korea most. :: one of the + 최상급 + 복수명사 #24
-@c 의미가 나머지와 다른 것은? :: Jane is as smart as the other students. | Jane is the smartest student. | Jane is smarter than any other student. | No other student is smarter than Jane. :: '다른 학생들만큼 똑똑하다'는 최상급의 뜻이 아닙니다. #25
-@c 빈칸에 알맞은 말은? The ___ you go to bed, the more tired you will be. :: later | late | latest | lately :: the 비교급, the 비교급 #25
-@c 빈칸에 들어갈 말이 나머지와 다른 것은? :: She was born ___ July 7th. | We ski ___ winter. | I finished it ___ 2021. | He arrived ___ the evening. :: 날짜 앞에는 on, 나머지는 in입니다. #26
-@c 빈칸에 차례로 알맞은 말은? I must return the book ___ Friday, so I read it ___ midnight. :: by - until | until - by | by - by | until - until :: 완료 기한은 by, 계속은 until입니다. #26
-@c 감탄문으로 바르게 바꾼 것은? They are very cute puppies. :: What cute puppies they are! | What a cute puppies they are! | How cute puppies they are! | What cute puppies are they! :: 복수명사이므로 a 없이 What + 형용사 + 명사 #27
-@c 두 문장의 뜻이 같도록 할 때 빈칸에 알맞은 말은? Wear a coat, or you will catch a cold. = ___ you wear a coat, you will catch a cold. :: Unless | If | Though | Because :: 명령문 + or = Unless #27
-@c 부가의문문이 바른 것은? :: Your brother can't cook, can he? | You ate my cake, don't you? | It's sunny, is it? | Let's order pizza, will you? :: 앞이 부정이면 긍정의 꼬리를 붙입니다. #28
-@c 두 문장을 하나로 바르게 연결한 것은? Do you think? + What is in the box? :: What do you think is in the box? | Do you think what is in the box? | What do you think in the box is? | Do you think is what in the box? :: think가 있으면 의문사가 맨 앞으로 갑니다. #28
-@c 빈칸에 알맞은 말은? Neither my parents nor my brother ___ meat. :: eats | eat | are eating | have eaten :: 동사는 가까운 my brother에 맞춥니다. #29
-@c 대화의 빈칸에 알맞은 말은? A: I can't believe it. B: ___ :: Neither can I. | So can I. | Neither do I. | So do I. :: 조동사 부정문에 대한 동의입니다. #29
-@c 밑줄 친 if의 뜻이 나머지와 다른 것은? :: I'm not sure [if] he is married. | [If] you are free, let's meet. | You can go [if] you want. | [If] it's too hard, stop. :: '~인지'의 명사절입니다. #30
-@w 틀린 부분을 고쳐 다시 쓰세요. This cake tastes like good. :: This cake tastes good. :: like 뒤에는 명사, 형용사는 바로 씁니다. #21
-@w 3형식으로 바꿔 쓰세요. Can I ask you a favor? :: Can I ask a favor of you? :: ask는 of를 씁니다. #22
-@w 틀린 부분을 고쳐 다시 쓰세요. My parents want me being a doctor. :: My parents want me to be a doctor. :: want + 목적어 + to부정사 #23
-@w 괄호 안의 단어를 알맞게 쓰세요. This is the (bad) movie I have ever seen. :: worst :: bad - worse - worst #24
-@w 한 문장으로 연결하세요. I wonder. + Did he pass the test? → I wonder if ___. :: he passed the test :: did + pass → passed #28
-@w 틀린 부분을 고쳐 다시 쓰세요. When you will finish it, call me. :: When you finish it, call me. :: 시간의 부사절은 현재형 #30
-@o 그 의자를 칠하는 데 얼마나 걸렸는지 말해 줘. :: Tell me how long it took to paint the chair. :: 의문사 + 주어 + 동사 #28
-@o 우리는 그 방이 비어 있다는 것을 알게 되었다. :: We found the room empty. :: find + 목적어 + 형용사 #23
-@o 한국에서 제주도보다 더 큰 섬은 없다. :: No island in Korea is larger than Jejudo. :: 최상급의 의미를 나타내는 비교급 #25
-@o 너무 시끄러워서 나는 잠을 잘 수 없었다. :: It was so noisy that I couldn't sleep. :: so + 형용사 + that #30
-@c 빈칸에 차례로 알맞은 말은? I hope ___ a vet someday, so I enjoy ___ books about animals. :: to be - reading | being - to read | to be - to read | be - reading :: hope 뒤에는 to부정사, enjoy 뒤에는 동명사가 옵니다. #34
-@c 밑줄 친 It의 쓰임이 나머지와 다른 것은? :: [It] is my sister's umbrella. | [It] is fun to bake cookies. | [It] is hard to say goodbye. | [It] is important to drink enough water. :: '그것'이라는 뜻의 대명사입니다. 나머지는 뒤에 오는 to부정사 대신 주어 자리에 앉은 가주어입니다. #31
-@w 틀린 부분을 고쳐 문장을 다시 쓰세요. Taking pictures are my favorite hobby. :: Taking pictures is my favorite hobby. / To take pictures is my favorite hobby. :: 주어는 '사진 찍기' 하나입니다. 동명사 주어는 단수로 봅니다. #34
-@o 우리는 내일 일찍 일어나기로 결정했다. :: We decided to get up early tomorrow. :: decide + to부정사 #31
+#E m2|모의고사 2회: 1권 뒷부분|15~21단원에서 나오는 내신형 시험입니다.|30
+
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? :: She was born ___ July 7th. | We ski ___ winter. | I finished it ___ 2021. | He arrived ___ the evening. :: 날짜 앞에는 on, 나머지는 in입니다. #15
+@c 빈칸에 차례로 알맞은 말은? I must return the book ___ Friday, so I read it ___ midnight. :: by - until | until - by | by - by | until - until :: 완료 기한은 by, 계속은 until입니다. #15
+@c 빈칸에 알맞은 말은? The bank is ___ the bakery and the post office. :: between | among | next | behind :: 둘 사이는 between A and B입니다. next는 to가 있어야 하고, among은 셋 이상일 때 씁니다. #15
+@c 문장의 형식이 나머지와 다른 것은? :: The leaves fell quietly. | The leaves turned yellow. | The leaves look lovely. | The leaves became dry. :: 1형식입니다. 나머지는 보어가 있는 2형식입니다. #16
+@c 빈칸에 알맞지 않은 것은? Your idea sounds ___. :: greatly | interesting | like a dream | silly :: 감각동사 뒤에는 부사를 쓰지 않습니다. #16
+@c 4형식을 3형식으로 바꿀 때 전치사가 다른 것은? :: She found me a good seat. | She told me the truth. | She lent me her notes. | She sent me a parcel. :: find는 for, 나머지는 to입니다. #16
+@c 어법상 틀린 문장은? :: He explained me the reason. | He told me the reason. | He explained the reason to me. | He gave me the reason. :: explain은 4형식으로 쓸 수 없습니다. #16
+@c 밑줄 친 It의 쓰임이 나머지와 다른 것은? :: [It] is my sister's umbrella. | [It] is fun to bake cookies. | [It] is hard to say goodbye. | [It] is important to drink enough water. :: '그것'이라는 뜻의 대명사입니다. 나머지는 뒤에 오는 to부정사 대신 주어 자리에 앉은 가주어입니다. #17
+@c 빈칸에 알맞은 말은? ___ is important to wash your hands before meals. :: It | This | That | What :: 진짜 주어 to wash ~가 뒤에 있으므로 앞자리는 가주어 It이 지킵니다. #17
+@c 빈칸에 차례로 알맞은 말은? I hope ___ a vet someday, so I enjoy ___ books about animals. :: to be - reading | being - to read | to be - to read | be - reading :: hope 뒤에는 to부정사, enjoy 뒤에는 동명사가 옵니다. #18
+@c 빈칸에 차례로 알맞은 말은? He is used to ___ alone, but he used to ___ with his family. :: living - live | live - living | living - living | live - live :: be used to -ing는 '~에 익숙하다', used to + 동사원형은 '~하곤 했다'입니다. #18
+@c 어법상 바른 문장은? :: We finished cleaning the classroom. | We finished to clean the classroom. | We finished clean the classroom. | We finished cleaned the classroom. :: finish는 목적어로 동명사를 씁니다. #18
+@c 빈칸에 알맞은 말은? Neither my parents nor my brother ___ meat. :: eats | eat | are eating | have eaten :: 동사는 가까운 my brother에 맞춥니다. #19
+@c 대화의 빈칸에 알맞은 말은? A: I can't believe it. B: ___ :: Neither can I. | So can I. | Neither do I. | So do I. :: 조동사 부정문에 대한 동의입니다. #19
+@c 빈칸에 차례로 알맞은 말은? I was tired, ___ I went to bed early. ___ I was in bed, I heard a strange noise. :: so - When | but - Because | so - If | because - When :: 피곤해서 일찍 잤으므로 so, 침대에 누워 있을 때이므로 When입니다. #19
+@c 어법상 바른 문장은? :: It is one of the oldest temples in Korea. | It is one of the oldest temple in Korea. | It is one of oldest temples in Korea. | It is one of the older temples of all in Korea most. :: one of the + 최상급 뒤에는 여럿을 나타내는 명사가 옵니다. #20
+@c 어법상 틀린 문장은? :: My room is more bigger than yours. | My room is much bigger than yours. | My room is as big as yours. | My room is the biggest in the house. :: bigger가 이미 비교급이므로 more를 겹쳐 쓰지 않습니다. much는 비교급을 강조합니다. #20
+@c 감탄문으로 바르게 바꾼 것은? They are very cute puppies. :: What cute puppies they are! | What a cute puppies they are! | How cute puppies they are! | What cute puppies are they! :: puppies가 여럿이므로 a 없이 What + 형용사 + 명사 + 주어 + 동사로 씁니다. #21
+@c 두 문장의 뜻이 같도록 할 때 빈칸에 알맞은 말은? Wear a coat, or you will catch a cold. = ___ you wear a coat, you will catch a cold. :: Unless | If | Though | Because :: 명령문 뒤의 or는 '그렇지 않으면'이므로 Unless로 바꿀 수 있습니다. #21
+@c 부가의문문이 바른 것은? :: Your brother can't cook, can he? | You ate my cake, don't you? | It's sunny, is it? | Let's order pizza, will you? :: 앞이 부정이면 긍정의 꼬리를 붙입니다. #21
+@w 틀린 부분을 고쳐 다시 쓰세요. This cake tastes like good. :: This cake tastes good. :: like 뒤에는 명사, 형용사는 바로 씁니다. #16
+@w 3형식으로 바꿔 쓰세요. Can I ask you a favor? :: Can I ask a favor of you? :: ask는 of를 씁니다. #16
+@w 틀린 부분을 고쳐 문장을 다시 쓰세요. Taking pictures are my favorite hobby. :: Taking pictures is my favorite hobby. / To take pictures is my favorite hobby. :: 주어는 '사진 찍기' 하나입니다. 동명사 주어는 단수로 봅니다. #18
+@w 괄호 안의 동사를 알맞게 쓰세요. Thank you for (come) to my party. :: coming :: 전치사 for 뒤에는 동명사를 씁니다. #18
+@w 틀린 부분을 고쳐 다시 쓰세요. When you will finish it, call me. :: When you finish it, call me. :: when이 붙은 곁가지에서는 앞으로의 일도 현재형으로 씁니다. #19
+@w 괄호 안의 단어를 알맞게 쓰세요. This is the (bad) movie I have ever seen. :: worst :: bad는 bad, worse, worst로 바뀝니다. the와 I have ever seen이 있으므로 최상급입니다. #20
+@o 그 고양이는 침대 밑에서 자고 있다. :: The cat is sleeping under the bed. :: 때와 곳을 나타내는 말은 뒤에 둡니다. 밑은 under입니다. #15
+@o 우리는 내일 일찍 일어나기로 결정했다. :: We decided to get up early tomorrow. :: decide는 목적어로 to부정사를 씁니다. #17
+@o 이 문제는 저것만큼 어렵지 않다. :: This question is not as hard as that one. :: not as + 원급 + as는 ~만큼 …하지 않다는 뜻입니다. #20
+@o 정말 놀라운 이야기구나! :: What an amazing story it is! :: What + a(an) + 형용사 + 명사 + 주어 + 동사 순서입니다. #21
