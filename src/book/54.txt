@@ -1,0 +1,107 @@
+#U 54|수 일치
+#G 긴 주어에서 핵심 명사를 찾아 동사의 수를 맞출 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? Unless you (hurry / don't hurry), we'll be late. >> hurry :: not이 이미 들어 있습니다.
+? Reading books (is / are) fun. >> is :: '읽는 것' 하나입니다.
+? Neither he nor I (am / is) wrong. >> am :: 가까운 I에 맞춥니다.
+? friends who (live / lives) here >> live :: 앞의 friends가 여럿입니다.
+? Every student (has / have) a desk. >> has :: every는 하나로 셉니다.
+## 먼저 보기: 괄호를 치면 보입니다
+%agree|The boxes on the table are heavy에서 on the table을 묶는다|rows
+%+ 속기 쉬움 | The_boxes:s on_the_old_table:m are:v heavy.:c
+%+ 묶고 나면 | The_boxes:s are:v heavy.:c
+시험은 주어와 동사 사이에 **긴 꾸미는 말**을 끼워 넣습니다. 그러면 동사 바로 앞의 table에 속아 is를 고르기 쉽습니다. 꾸미는 말을 **괄호로 묶으면** 진짜 짝이 보입니다.
+* The boxes on the old table are heavy. = 낡은 탁자 위의 상자들은 무겁다.
+## 괄호로 묶을 네 가지
+|꾸미는 말|예|
+|전치사 + 명사|One (**of the students**) **is** absent.|
+|to부정사|The ability (**to speak languages**) **is** useful.|
+|분사 덩어리|The people (**living in this area**) **are** kind.|
+|관계사 덩어리|The book (**that my friends recommended**) **was** good.|
+* The people living in this area are kind. = 이 지역에 사는 사람들은 친절하다.
+& **주어 다음에 전치사, to, -ing, p.p., who, which가 나오면 괄호를 열고**, 진짜 엔진 앞에서 닫으세요.
+? The key to these doors (is / are) lost. >> is :: to these doors를 묶으면 The key입니다.
+? The children playing in the snow (look / looks) happy. >> look :: The children이 여럿입니다.
+? The picture that hangs on the walls (was / were) painted by him. >> was :: The picture 하나입니다.
+## 하나로 세는 주어
+|주어|예|
+|동명사, to부정사, 명사절|Eating vegetables **is** good. / What he needs **is** love.|
+|each, every, either, neither + 하나|Every child **needs** love.|
+|each of, either of, neither of, one of + 여럿|One of my friends **lives** in Paris.|
+|**the number of** + 여럿 (~의 수)|The number of cars **is** rising.|
+|시간, 거리, 돈, 무게 한 덩어리|Ten dollars **is** enough.|
+|나라, 과목, 병 이름의 -s|Mathematics **is** my favorite subject.|
+* One of my friends lives in Paris. = 내 친구 가운데 한 명은 파리에 산다.
+* Ten dollars is enough. = 10달러면 충분하다.
+? Each of the answers (is / are) correct. >> is :: 하나하나를 셉니다.
+? Thirty minutes (is / are) too short. >> is :: 한 덩어리의 시간입니다.
+? What she said (make / makes) me happy. >> makes :: 명사절은 하나입니다.
+## 여럿으로 세는 주어
+|주어|예|
+|**a number of** + 여럿 (많은 ~)|A number of cars **are** parked here.|
+|the + 형용사 (~한 사람들)|The poor **need** help.|
+|both A and B|Both Mina and Jun **like** math.|
+|people, the police|The police **are** coming.|
+%numof|the number of는 수가 주인공, a number of는 차들이 주인공|pan
+%+ s | 🔢 | *the* number of cars *is* | 차의 수 (하나)
+%+ o | 🚗🚙🚕 | *a* number of cars *are* | 많은 차들 (여럿)
+& **the number는 숫자 하나**, **a number of는 many**. 'the는 단수, a는 복수'라고 거꾸로 외우면 기억에 남습니다.
+? The number of students (is / are) decreasing. >> is :: 줄어드는 것은 '수'입니다.
+? A number of students (is / are) absent. >> are :: 많은 학생들입니다.
+? The young (use / uses) this app a lot. >> use :: '젊은 사람들'입니다.
+## of 뒤를 보는 말
+**most, some, half, all, the rest, 분수, percent**는 '전체 가운데 얼마'입니다. 그래서 **of 뒤의 명사**가 수를 정합니다.
+* Most of the water is clean. = 물의 대부분은 깨끗하다.
+* Most of the students are smart. = 학생 대부분은 똑똑하다.
+* Two thirds of the apples were bad. = 사과의 3분의 2는 상했다.
+one of, each of는 여기에 들지 않습니다. 언제나 **하나**입니다.
+? Half of the cake (was / were) gone. >> was :: 케이크 하나의 절반입니다.
+? Some of the eggs (was / were) broken. >> were :: 달걀이 여럿입니다.
+? 80 percent of the earth's surface (is / are) water의 of 뒤 명사는? >> surface :: 그래서 is입니다.
+## 짝 접속사와 as well as
+|주어|맞추는 쪽|예|
+|either A or B, neither A nor B|가까운 B|Either you or he **has** to go.|
+|not only A but also B|B|Not only the kids but also Mom **was** tired.|
+|B as well as A, B with A|**앞의 B**|Mom, as well as the kids, **was** tired.|
+? My sister, along with her friends, (is / are) coming. >> is :: along with ~는 묶어서 뺍니다.
+## 자리가 바뀐 문장
+장소를 나타내는 말이 앞에 나오면 **주어가 동사 뒤**에 있습니다. There is, Here is도 마찬가지입니다.
+* On the hill stand two old trees. = 언덕 위에 오래된 나무 두 그루가 서 있다.
+? Under the bed (was / were) some coins. >> were :: 주어는 뒤에 있는 some coins입니다.
+? Here (is / are) your tickets. >> are :: 주어는 your tickets입니다.
+## 관계대명사 뒤의 동사
+who, which, that 바로 뒤의 동사는 **앞의 명사**에 맞춥니다. **one of the 여럿 who**에서는 보통 **여럿**에 맞춥니다.
+* He is one of the boys who play soccer. = 그는 축구를 하는 소년들 가운데 하나이다.
+? one of the songs that (make / makes) me cry >> make :: '나를 울리는 노래들' 가운데 하나입니다.
+? the only one of them who (know / knows) the answer >> knows :: 앞에 the only one이 있으면 하나입니다.
+## 자주 틀리는 것
+! **동사 바로 앞의 명사에 속지 마세요.** 시험의 함정은 거의 그 자리에 있습니다.
+! **-ing 주어는 하나, -ing가 꾸미는 말이면 앞 명사.** **Making** cookies **is** fun. / The girls **making** cookies **are** my cousins.
+! **every A and B도 하나입니다.** Every man and woman **has** a right.
+! **news는 하나입니다.** The news **is** good.
+? The news about the accidents (was / were) shocking. >> was :: news는 하나로 셉니다.
+? Growing flowers (need / needs) patience. >> needs :: '기르는 것' 하나입니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|수능 어법: 밑줄 친 **is, are, has, have**|주어 뒤에 괄호 치고 핵심 명사 찾기|
+|수가 **바르지 않은** 문장은?|each, one of, the number of부터 보기|
+|빈칸에 알맞은 동사의 모양은?|주어가 동사 뒤에 있는지도 확인하기|
+? 바르지 않은 것은? (Neither of them know me. / All of them know me.) >> Neither of them know me. :: neither of는 단수이므로 knows입니다.
+? The effects of climate change on the sea (is / are) serious. >> are :: 핵심은 The effects입니다.
+## 끊어 읽기
+/ One / of the reasons / for his success / is / hard work. = 하나는 / 까닭 가운데 / 그의 성공의 / ~이다 / 노력 = 그가 성공한 까닭 가운데 하나는 노력이다.
+/ The number / of people / who live alone / has increased / quickly. = 수가 / 사람들의 / 혼자 사는 / 늘었다 / 빠르게 = 혼자 사는 사람의 수가 빠르게 늘었다.
+/ Most / of the food / that we throw away / is / still good. = 대부분은 / 음식의 / 우리가 버리는 / ~하다 / 아직 괜찮은 = 우리가 버리는 음식의 대부분은 아직 먹을 수 있다.
+## 한눈에 정리
+|하나|여럿|of 뒤를 봄|
+|-ing, to부정사, 명사절|both A and B|most, some, half|
+|each, every, one of|a number of|all, the rest|
+|the number of|the + 형용사|분수, percent|
+~ 꾸미는 말을 괄호로 묶고 핵심 명사에 맞춘다. 동사 바로 앞의 명사는 함정.
+=4
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe houses built by the old carpenter is still strong. :: The houses built by the old carpenter are still strong. :: built by the old carpenter를 묶으면 The houses가 남습니다.
+@w 다음 글에서 어법상 틀린 문장을 찾아 바르게 고쳐 쓰세요.\nA number of birds visit this lake in winter. The number of visitors also increase then. Both the birds and the lake are beautiful. :: The number of visitors also increases then. :: 늘어나는 것은 '수' 하나입니다.
+@w 조건에 맞게 영어로 쓰세요. '내가 가진 책들 가운데 하나는 영어로 쓰여 있다.'\n조건: One으로 시작하고 I have, write, in English를 쓰되 필요하면 모양을 바꿀 것 :: One of the books I have is written in English. / One of the books that I have is written in English. / One of the books which I have is written in English. :: 핵심이 One이므로 is입니다.
+@c 어법상 틀린 문장은 모두 몇 개인가요?\nⓐ Not only the coach but also the players was angry.\nⓑ Three years is a long time to wait.\nⓒ The rest of the students has gone home.\nⓓ What we see is not always true. :: 2개 | 1개 | 3개 | 4개 :: ⓐ는 가까운 the players에 맞춰 were, ⓒ는 of 뒤의 students에 맞춰 have입니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nThe man standing between the two women (A)[is / are] a movie director. Every actor in his movies (B)[praises / praise] him. Two thirds of his films (C)[has / have] won prizes. :: is - praises - have | is - praise - has | are - praises - have | are - praise - has :: (A) 핵심은 The man, (B) every는 하나, (C) films가 여럿입니다.

@@ -1,0 +1,128 @@
+#U 52|준동사 넓히기: 의미상 주어, 완료형
+#G to부정사, 동명사, 분사 앞에 누가 하는지를 밝히고, 더 앞선 일과 당하는 뜻을 나타낼 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? She told me (not to / don't) run. >> not to :: 하지 말라는 말을 옮길 때입니다.
+? It is easy (for / of) him to swim. >> for :: easy는 성격이 아닙니다.
+? (Finishing / Having finished) the work, he left. '끝내고 나서'이면? >> Having finished :: 더 앞선 일입니다.
+? 전치사 뒤에 동사가 오면? >> -ing :: good at singing처럼 씁니다.
+? The room must (clean / be cleaned). >> be cleaned :: 방은 치워지는 것입니다.
+## 먼저 보기: 엔진이 아니어도 동사의 피가 흐른다
+%nonf|준동사도 누가, 언제, 하는지 당하는지를 가진다|pan
+%+ s | 🧍 | 누가? | 의미상 주어
+%+ c | ⏪ | 언제? | to have p.p., having p.p.
+%+ v | 🎯 | 하나, 당하나? | to be p.p., being p.p.
+to부정사, 동명사, 분사를 묶어 **준동사**라고 합니다. 엔진 자리에서 내려왔지만 원래 동사였으므로 **누가, 언제, 하는지 당하는지**를 그대로 가지고 있습니다. 이 단원은 그 세 가지를 나타내는 법을 한 번에 정리합니다.
+## 누가 하는지 밝히기
+준동사가 나타내는 일을 하는 사람을 **의미상 주어**라고 합니다. 큰 줄기의 주어와 같거나 누구나이면 쓰지 않고, **다를 때만** 밝힙니다.
+|준동사|밝히는 법|예|
+|to부정사|**for** + 목적격|I opened the door **for him** to come in.|
+|to부정사 (성격)|**of** + 목적격|It was kind **of her** to wait.|
+|동명사|**소유격** (또는 목적격)|I don't like **his(him)** singing at night.|
+|분사구문|주어를 **그대로**|**The rain** stopping, we went out.|
+* There is no need for you to worry. = 네가 걱정할 필요는 없다.
+* Do you mind my sitting here? = 제가 여기 앉아도 될까요? (앉는 사람은 나)
+* I'm proud of my son winning the prize. = 나는 아들이 상을 탄 것이 자랑스럽다. (물건이나 이름은 그대로 쓰기도 함)
+& **to 앞에는 for, -ing 앞에는 '~의'.** 성격을 칭찬하거나 나무랄 때만 of입니다.
+? I'm sure of (he / his) passing the exam. >> his :: 동명사 앞에는 소유격입니다.
+? This book is too hard (for / of) children to read. >> for :: 읽는 사람을 밝힙니다.
+? I don't mind you smoking.에서 담배를 피우는 사람은? >> you :: -ing 바로 앞의 말입니다.
+? I don't mind smoking.에서 담배를 피우는 사람은? (나 / 너) >> 나 :: 밝히지 않았으므로 주어와 같습니다.
+## 더 앞선 일: 완료형
+큰 줄기의 동사보다 **먼저** 일어난 일이면 have p.p.를 넣습니다.
+%nonfperf|seems to be rich는 지금 부자, seems to have been rich는 예전에 부자|rows
+%+ 같은 때 | He:s seems:v to_be_rich.:c
+%+ 더 앞선 때 | He:s seems:v to_have_been_rich.:c
+|종류|같은 때|더 앞선 때|
+|to부정사|to do|**to have done**|
+|동명사, 분사|doing|**having done**|
+* He seems to have been rich. = 그는 부자였던 것 같다. (= It seems that he was rich.)
+* She is proud of having won the prize. = 그녀는 상을 탄 것을 자랑스러워한다. (탄 것이 먼저)
+* I'm sorry to have kept you waiting. = 기다리게 해서 죄송합니다.
+& have p.p.는 어디에 붙든 '**그보다 먼저**'라는 시계입니다. 50단원의 조동사 뒤에서도 같았습니다.
+? He is said to (live / have lived) in Paris when he was young. >> have lived :: 지금 말하는 때보다 앞선 일입니다.
+? She denied (stealing / having stolen) it. 훔친 것이 먼저임을 뚜렷이 하면? >> having stolen :: having p.p.입니다.
+? It seems that she is tired. = She seems to ___ tired. >> be :: 같은 때이므로 원형입니다.
+? It seems that she was tired. = She seems to ___ ___ tired. >> have been :: 앞선 때입니다.
+## 당하는 뜻: 수동형
+|종류|하는 쪽|당하는 쪽|당하는 쪽 + 앞선 때|
+|to부정사|to do|**to be done**|to have been done|
+|동명사|doing|**being done**|having been done|
+* I want to be loved. = 나는 사랑받고 싶다.
+* He hates being treated like a child. = 그는 아이 취급 받는 것을 싫어한다.
+* The letter seems to have been opened. = 그 편지는 누가 뜯어본 것 같다.
+? The work has to (finish / be finished) today. >> be finished :: 일은 끝내지는 것입니다.
+? She is afraid of (laughing at / being laughed at). '비웃음당하는 것'이면? >> being laughed at :: 전치사 뒤이므로 -ing, 당하므로 being p.p.입니다.
+? I don't like (being told / telling) what to do. '지시받는 것'이면? >> being told :: 듣는 쪽입니다.
+## 부정은 바로 앞에
+to부정사, 동명사, 분사의 부정은 모두 **바로 앞에 not**입니다. 완료형이어도 마찬가지입니다.
+* He pretended not to know me. = 그는 나를 모르는 척했다.
+* I regret not having told you earlier. = 더 일찍 말하지 않은 것을 후회한다.
+? She was angry about (not being / being not) invited. >> not being :: not이 맨 앞입니다.
+## to만 남기기
+앞에 나온 동사를 되풀이하지 않으려고 **to까지만** 쓰기도 합니다. 이것을 대부정사라고 합니다.
+* You don't have to go if you don't want to. = 가고 싶지 않으면 가지 않아도 된다. (to go를 줄임)
+? A: Will you join us? B: I'd love (to / it). >> to :: to join you를 줄인 말입니다.
+## 자주 틀리는 것
+! **to부정사 앞에 주격을 쓰지 마세요.** It is hard for **he** to win(X) → for **him**(O)
+! **to have p.p.의 have는 바뀌지 않습니다.** seems to **has** been(X) → seems to **have** been(O)
+! **때를 두 번 나타내지 마세요.** He seem**ed** to be rich.(그때 부자인 것 같았다)와 He seems to **have been** rich.(지금 보니 부자였던 것 같다)는 다릅니다.
+? 바른 말은? (his being late / he being late) I'm tired of ___. >> his being late :: 동명사 앞은 소유격입니다.
+? I remember (to be / being) praised by him. 칭찬받은 기억이면? >> being :: 이미 있었던 일이므로 -ing, 받았으므로 being p.p.입니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|**It seems that**을 바꿔 쓰시오.|때를 견주기. 같으면 to be, 앞섰으면 to have been|
+|that절을 **동명사로** 바꿔 쓰시오.|주어를 소유격으로, 동사를 -ing나 having p.p.로|
+|수능 어법: **to do / to be done**|주어가 하는지 당하는지, 뒤에 목적어가 있는지|
+? I am sure that he is honest. = I am sure of ___ ___ honest. >> his being :: 주어 he는 his로, is는 being으로 바뀝니다.
+? She is proud that she was a nurse. = She is proud of ___ ___ a nurse. >> having been :: 주어가 같으므로 의미상 주어는 쓰지 않고, 앞선 일이므로 having been입니다.
+## 끊어 읽기
+/ It / is / important / for teenagers / to get / enough sleep. = (가짜 주어) / ~하다 / 중요한 / 십 대가 / 얻는 것은 / 충분한 잠을 = 십 대가 충분히 자는 것은 중요하다.
+/ The painting / is believed / to have been stolen / in 1990. = 그 그림은 / 여겨진다 / 도둑맞았다고 / 1990년에 = 그 그림은 1990년에 도둑맞은 것으로 여겨진다.
+/ My parents / are happy / about / my sister's / getting married. = 우리 부모님은 / 기뻐하신다 / ~에 대해 / 우리 언니가 / 결혼하는 것 = 우리 부모님은 언니가 결혼하는 것을 기뻐하신다.
+## 한눈에 정리
+|물어볼 것|to부정사|동명사|
+|누가?|for(of) + 목적격|소유격|
+|같은 때 / 앞선 때|to do / to have done|doing / having done|
+|당하는 쪽|to be done|being done|
+|부정|not to do|not doing|
+~ 누가(for, 소유격), 언제(have p.p.), 당하나(be p.p.). 세 가지만 묻는다.
+=1
+@c 빈칸에 알맞은 말은? It is difficult ___ me to get up early. :: for | of | to | my :: 일어나는 사람을 밝힐 때 for를 씁니다.
+@c 빈칸에 알맞은 말은? Would you mind ___ opening the window? (여는 사람은 나) :: my | I | mine | to me :: 동명사 앞에는 소유격입니다.
+@c 빈칸에 알맞은 말은? The dishes need to ___ right now. :: be washed | wash | washing | be washing :: 그릇은 씻기는 것입니다.
+@c 'to have p.p.'가 나타내는 것은? :: 큰 줄기보다 앞선 때 | 앞으로 할 일 | 지금 하고 있는 일 | 당하는 일 :: have p.p.는 '그보다 먼저'라는 표시입니다.
+@c 빈칸에 알맞은 말은? He seems ___ a cold last week. :: to have had | to have | having | had :: 지난주이므로 앞선 때입니다.
+@c 빈칸에 알맞은 말은? I hate ___ lied to. :: being | be | to being | been :: '거짓말을 듣는 것'이라는 당하는 뜻입니다.
+@c to부정사의 부정으로 알맞은 것은? :: not to go | to not going | don't to go | to go not :: not은 바로 앞에 옵니다.
+@c 빈칸에 알맞은 말은? It was careless ___ him to forget his passport. :: of | for | to | with :: 사람의 성격이므로 of입니다.
+@c 'I'm proud of my mom being a pilot.'에서 조종사는? :: 엄마 | 나 | 엄마와 나 | 알 수 없음 :: 동명사 앞의 my mom이 의미상 주어입니다.
+@c 빈칸에 알맞은 말은? A: Do you want to dance? B: Yes, I'd love ___. :: to | it | dance | to it :: to dance를 줄인 말입니다.
+=2
+@c 두 문장의 뜻이 같도록 할 때 빈칸에 알맞은 말은? It seems that he knows the answer. = He seems ___ the answer. :: to know | to have known | knowing | that knows :: 두 때가 같으므로 to + 원형입니다.
+@c 어법상 틀린 문장은? :: I'm worried about he driving alone. | I'm worried about his driving alone. | I'm worried about him driving alone. | I'm worried about driving alone. :: 동명사의 의미상 주어는 소유격이나 목적격입니다.
+@c 어법상 바른 문장은? :: She is ashamed of having told a lie. | She is ashamed of have told a lie. | She is ashamed of to have told a lie. | She is ashamed of having tell a lie. :: 전치사 뒤이고 앞선 일이므로 having p.p.입니다.
+@c 빈칸에 차례로 알맞은 말은? The baby wants to ___ , and the mother enjoys ___ it. (안다: hold) :: be held - holding | hold - being held | be held - to hold | hold - holding :: 아기는 안기는 쪽, 엄마는 안는 쪽입니다.
+@c 밑줄 친 부분의 때가 나머지와 다른 것은? :: He is said [to have been] a spy. | He is said [to be] kind. | She seems [to like] you. | They appear [to be] tired. :: 큰 줄기보다 앞선 때이고, 나머지는 같은 때입니다.
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? (for 또는 of) :: It was brave ___ her to speak up. | It is time ___ us to leave. | The box is too heavy ___ him to lift. | There is a chair ___ you to sit on. :: brave는 성격이므로 of입니다.
+@c 문장의 해석이 바른 것은? I'm sorry for not having answered your letter. :: 편지에 답장하지 않은 것을 미안해한다. | 편지에 답장해서 미안해한다. | 편지에 답장하지 않을 것이다. | 답장을 받지 못해 서운하다. :: not having p.p.는 앞서 하지 않은 일입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? This medicine must not [touch] by children. :: be touched | touching | to touch | 고칠 필요 없음 :: 약은 만져지는 것이므로 be p.p.입니다.
+@c 두 문장의 뜻이 같지 않은 것은? :: He seems to have been ill. = It seems that he is ill. | I'm sure of her winning. = I'm sure that she will win. | She is said to be rich. = It is said that she is rich. | It is easy for me to cook. = I can cook easily. :: to have been이므로 he was ill이 맞습니다.
+@c 빈칸에 알맞은 말은? The actor doesn't like ___ on the street. (사람들이 알아보는 것) :: being recognized | recognizing | to recognize | recognized :: 배우는 알아봄을 당하는 쪽입니다.
+=3
+@w 틀린 부분을 고쳐 다시 쓰세요. It is dangerous for she to go out alone. :: It is dangerous for her to go out alone. :: for 뒤에는 목적격입니다.
+@w She seems로 시작하여 다시 쓰세요. It seems that she was a famous singer. :: She seems to have been a famous singer. :: 앞선 때이므로 to have been입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The baby likes singing to by his mom. ('노래를 불러 주는 것을 듣다') :: The baby likes being sung to by his mom. :: 아기는 노래를 듣는 쪽이므로 being p.p.입니다.
+@w 빈칸에 알맞은 두 단어를 쓰세요. I am sure that she will succeed. = I am sure of ___ ___. (succeed) :: her succeeding :: 주어를 소유격으로, 동사를 -ing로 바꿉니다.
+@w not을 넣어 '~하지 않은 척했다'로 다시 쓰세요. He pretended to hear me. :: He pretended not to hear me. :: not은 to 바로 앞입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The house seems to have build long ago. :: The house seems to have been built long ago. :: 집은 지어진 것이고 앞선 일이므로 to have been built입니다.
+@o 그녀가 우리를 도와준 것은 친절했다. :: It was kind of her to help us. :: 성격 형용사 + of + 목적격
+@o 나는 그가 늦게 오는 것이 싫다. :: I don't like his coming late. :: 소유격 + 동명사
+@o 누구나 존중받기를 원한다. :: Everyone wants to be respected. :: to be p.p.
+@o 우리가 앉을 자리가 없었다. :: There was no place for us to sit. :: for + 목적격 + to부정사
+=4
+@w 같은 뜻이 되도록 The building으로 시작하여 다시 쓰세요.\nIt is said that the building was designed by a student. :: The building is said to have been designed by a student. :: 앞선 때이고 당하는 뜻이므로 to have been p.p.입니다.
+@w 조건에 맞게 영어로 쓰세요. '그는 거짓말쟁이라고 불리는 것을 견딜 수 없었다.'\n조건: couldn't stand, call, a liar를 쓰되 필요하면 모양을 바꾸고 동명사를 쓸 것 :: He couldn't stand being called a liar. / He could not stand being called a liar. :: 불리는 쪽이므로 being called입니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nI am proud of my grandfather to have been a fireman. :: I am proud of my grandfather having been a fireman. / I am proud of my grandfather's having been a fireman. :: 전치사 of 뒤이므로 to부정사가 아니라 having been입니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nIt is natural for babies (A)[cry / to cry]. They cry (B)[to feed / to be fed]. I heard that I was a quiet baby. I seem (C)[to be / to have been] an easy child. :: to cry - to be fed - to have been | to cry - to feed - to have been | cry - to be fed - to be | cry - to feed - to be :: (A) 진짜 주어, (B) 아기는 먹여지는 쪽, (C) 예전의 일이므로 앞선 때입니다.
+@c 어법상 바른 것끼리 묶은 것은?\nⓐ She objected to being treated unfairly.\nⓑ There was no reason of him to be angry.\nⓒ Not having been invited, I stayed home.\nⓓ The missing dog seems to found last night. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓑ는 for him, ⓓ는 to have been found가 맞습니다. ⓐ의 to는 전치사입니다.

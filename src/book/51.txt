@@ -1,0 +1,104 @@
+#U 51|시제 일치와 화법
+#G 앞뒤 동사의 때를 맞추고, 남의 말을 내 말로 바꿔 전할 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? I (must / should) have studied. '했어야 했는데' >> should :: 후회입니다.
+? told me (don't run / not to run) >> not to run :: '뛰지 말라고'는 not to입니다.
+? He asked me where (I lived / did I live). >> I lived :: 문장 속에서는 주어 + 동사입니다.
+? '~인지'를 나타내는 접속사는? >> if, whether :: 의문사가 없는 질문을 넣을 때 씁니다.
+? I thought he had left. 먼저 일어난 일은? >> 그가 떠난 일 :: had p.p.가 먼저입니다.
+## 먼저 보기: 말풍선을 내 입으로
+%speech|말풍선 속의 말을 내가 옮기면 I am이 he was로 바뀐다|pan
+%+ s | 👦💬 | "*I am* busy." | 그가 한 말 그대로
+%+ c | 🧑‍🦰➡️👂 | He said *he was* busy. | 내가 옮긴 말
+친구의 말을 다른 사람에게 옮길 때, 우리도 '나는 바빠'를 '**걔가** 바쁘대'라고 바꿔 말합니다. 영어는 **사람, 때, 때와 곳을 나타내는 말** 세 가지를 바꿉니다. 말 그대로 옮기면 **직접화법**, 바꿔서 옮기면 **간접화법**입니다.
+## 시제 일치: 큰 줄기가 과거면 따라 내려간다
+큰 줄기의 동사가 과거로 내려가면, 딸린 문장도 **함께 한 칸** 내려갑니다. 줄로 묶인 두 사람이 계단을 내려가는 것과 같습니다.
+%stairs|think가 thought로 내려가면 is도 was로 내려간다|rows
+%+ 지금 | I:s think:v he:s is:v honest.:c
+%+ 한 칸 아래 | I:s thought:v he:s was:v honest.:c
+|원래|한 칸 아래|
+|현재형|과거형|
+|과거형, have p.p.|had p.p.|
+|will, can, may|would, could, might|
+* I think that he is honest. = 나는 그가 정직하다고 생각한다.
+* I thought that he was honest. = 나는 그가 정직하다고 생각했다.
+* I thought that he had been sick. = 나는 그가 아팠다고 생각했다. (생각한 것보다 앞선 일)
+큰 줄기가 **현재형이면** 딸린 문장에는 어떤 때도 올 수 있습니다.
+? I knew that she (likes / liked) me. >> liked :: knew에 맞춰 한 칸 내려갑니다.
+? He said he (will / would) come. >> would :: will의 과거형입니다.
+? I think she (left / had left) yesterday. >> left :: 큰 줄기가 현재이므로 그냥 과거형입니다.
+## 따라 내려가지 않는 것
+|경우|때|예|
+|변하지 않는 사실, 속담|언제나 **현재형**|We learned that the earth **is** round.|
+|지금도 그대로인 습관이나 사실|현재형도 됨|He said that he **gets** up at six.|
+|역사에 있었던 일|언제나 **과거형**|I learned that the war **ended** in 1953.|
+* We learned that the earth is round. = 우리는 지구가 둥글다고 배웠다.
+? He told us that water (boils / boiled) at 100℃. >> boils :: 변하지 않는 사실입니다.
+? She said that King Sejong (made / had made) Hangeul in 1443. >> made :: 역사에 있었던 일은 과거형으로 씁니다.
+## 말 옮기기 1: 보통 문장
+|바꿀 것|방법|
+|전하는 동사|say → say, **say to → tell**|
+|따옴표|없애고 that으로 (뺄 수 있음)|
+|사람|옮기는 사람의 자리에서|
+|때|큰 줄기가 과거면 한 칸 아래로|
+* He said to me, "I am busy." = 그가 나에게 "나는 바빠."라고 말했다.
+* He told me that he was busy. = 그가 나에게 바쁘다고 말했다.
+때와 곳을 나타내는 말도 **지금 여기**에서 **그때 거기**로 바뀝니다.
+|직접|간접|직접|간접|
+|now|then|here|there|
+|today|that day|this|that|
+|tomorrow|the next day|yesterday|the day before|
+|ago|before|last night|the night before|
+& **사·때·곳.** 사람, 때, 때와 곳을 나타내는 말 차례로 고치세요.
+? She said, "I like you." → She said that ___ liked me. >> she :: 말한 사람은 그녀입니다.
+? He said, "I will call you tomorrow." → He said he ___ call me the next day. >> would :: will이 한 칸 내려갑니다.
+? He (said / told) me that he was tired. >> told :: 바로 뒤에 사람이 있습니다.
+## 말 옮기기 2: 질문
+전하는 동사를 **ask**로 바꾸고, 질문의 순서를 **주어 + 동사**로 되돌립니다. 물음표도 없앱니다.
+|질문|모양|예|
+|의문사 있음|ask + 의문사 + 주어 + 동사|He asked me **where I lived**.|
+|의문사 없음|ask + **if, whether** + 주어 + 동사|He asked me **if I was hungry**.|
+* He said to me, "Where do you live?" = 그가 나에게 "너는 어디 사니?"라고 말했다.
+* He asked me where I lived. = 그가 나에게 어디 사는지 물었다.
+? "Are you okay?" → She asked me ___ I was okay. >> if :: 의문사가 없습니다. whether도 됩니다.
+? "What did you buy?" → He asked me what I ___ ___. >> had bought :: 과거형이 한 칸 내려갑니다.
+## 말 옮기기 3: 명령
+**tell, ask, order, advise + 사람 + to부정사**로 바꿉니다. 하지 말라는 말은 **not to**입니다.
+* She said to me, "Sit down." = 그녀가 나에게 "앉아."라고 말했다.
+* She told me to sit down. = 그녀는 나에게 앉으라고 말했다.
+* She told me not to run. = 그녀는 나에게 뛰지 말라고 말했다. ("Don't run.")
+부탁이면 ask, 충고면 advise, 명령이면 order를 고릅니다.
+? "Don't touch it." → He told me ___ ___ touch it. >> not to :: 하지 말라는 말입니다.
+? "Please help me." → She (asked / said) me to help her. >> asked :: 부탁입니다.
+## 자주 틀리는 것
+! **say 뒤에는 사람이 바로 오지 못합니다.** He **said me** that(X) → He **told me** that(O), He **said to me** that(O)
+! **옮긴 질문은 질문의 순서가 아닙니다.** He asked me where **did I live**.(X) → where **I lived**(O)
+! **that과 if를 겹쳐 쓰지 마세요.** She asked **that if**(X)
+! **아직 지나지 않은 때는 그대로 둘 수도 있습니다.** 오늘 들은 말을 오늘 옮기면 tomorrow를 그대로 써도 됩니다. 시험에서는 바꿉니다.
+? 바른 문장은? (He said me the truth. / He told me the truth.) >> He told me the truth. :: tell + 사람입니다.
+? She asked if he (can / could) drive. >> could :: asked에 맞춰 한 칸 내려갑니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|**간접화법으로** 바꿔 쓰시오.|보통 문장, 질문, 명령 가운데 무엇인지 먼저 정하고 사·때·곳|
+|시제가 **어색한 것**은?|큰 줄기가 과거인데 딸린 문장이 현재, will인지 보기|
+|대화를 **한 문장으로** 요약하시오.|tell, ask, advise + 사람 + to부정사|
+? He said, "I bought it yesterday." → He said that he had bought it ___. >> the day before :: yesterday가 바뀝니다. the previous day도 됩니다.
+? 시제가 어색한 것은? (I heard that he will move. / I knew that ice is cold.) >> I heard that he will move. :: would가 맞습니다. 얼음이 찬 것은 변하지 않는 사실입니다.
+## 끊어 읽기
+/ The doctor / advised / my father / to stop / smoking. = 의사는 / 충고했다 / 우리 아버지께 / 멈추라고 / 담배 피우는 것을 = 의사는 우리 아버지께 담배를 끊으라고 충고했다.
+/ She / asked / me / if / I / had finished / the report. = 그녀는 / 물었다 / 나에게 / ~인지 / 내가 / 끝냈다 / 보고서를 = 그녀는 나에게 보고서를 끝냈는지 물었다.
+/ Galileo / believed / that / the earth / goes around / the sun. = 갈릴레오는 / 믿었다 / ~라고 / 지구가 / 돈다 / 태양 둘레를 = 갈릴레오는 지구가 태양 둘레를 돈다고 믿었다.
+## 한눈에 정리
+|한 말|옮기는 모양|
+|보통 문장|say that, tell + 사람 + that|
+|의문사 질문|ask + 사람 + 의문사 + 주어 + 동사|
+|의문사 없는 질문|ask + 사람 + if + 주어 + 동사|
+|명령, 부탁|tell, ask + 사람 + (not) to부정사|
+~ 사람, 때, 때와 곳을 바꾼다. 큰 줄기가 과거면 한 칸 아래로, 변하지 않는 사실은 그대로.
+=4
+@w 간접화법으로 바꿔 쓰세요.\nMy friend said to me, "I have lost my key." :: My friend told me that he had lost his key. / My friend told me that she had lost her key. / My friend told me that they had lost their key. / My friend told me he had lost his key. / My friend told me she had lost her key. :: said to는 told로, I는 친구로, have lost는 had lost로 바꿉니다.
+@w 간접화법으로 바꿔 쓰세요.\nThe man said to her, "Can you speak Korean?" :: The man asked her if she could speak Korean. / The man asked her whether she could speak Korean. :: 의문사가 없으므로 if, can은 could로 내려갑니다.
+@w 직접화법으로 바꿔 쓰세요.\nThe teacher told us not to be late the next day. :: The teacher said to us, "Don't be late tomorrow." / The teacher said to us, "Do not be late tomorrow." :: not to be는 Don't be로, the next day는 tomorrow로 되돌립니다.
+@c 간접화법으로 바르게 바꾼 것은? :: "What time is it?" he asked me. → He asked me what time it was. | "I was sick," she said. → She said that I had been sick. | "Go home," Dad said to me. → Dad said me to go home. | "Do you like it?" he asked. → He asked that I liked it. :: 차례로 she had been sick, told me to go home, asked if I liked it이 맞습니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nOur science teacher told us that light (A)[travels / traveled] faster than sound. Then he asked us (B)[if / that] we had ever seen lightning. He (C)[said / told] us to count the seconds before the thunder. :: travels - if - told | travels - that - said | traveled - if - told | traveled - that - said :: (A) 변하지 않는 사실, (B) '본 적이 있는지', (C) tell + 사람 + to부정사입니다.

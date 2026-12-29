@@ -1,0 +1,109 @@
+#U 55|강조, 도치, 생략
+#G 순서가 바뀌거나 말이 빠진 문장의 본래 모습을 찾을 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? The number of cars (is / are) rising. >> is :: '수' 하나입니다.
+? On the wall (is / are) two pictures. >> are :: 주어는 뒤에 있습니다.
+? It is true that he left.의 It은? >> 가주어 :: 진짜 주어는 that 덩어리입니다.
+? She likes it.의 의문문에서 부르는 엔진은? >> does :: 일반동사이고 주어가 she입니다.
+? He is young, so I should help him.을 분사구문으로 줄일 수 있나요? >> 없다 :: 주어가 서로 다릅니다.
+## 먼저 보기: 스포트라이트 비추기
+%spot|톰을 비추면 It was Tom that, 공원을 비추면 It was in the park that|rows
+%+ 보통 문장 | Tom:s met:v Amy:o in_the_park.:m
+%+ 톰을 비춤 | It_was:m Tom:s that:c met:v Amy_in_the_park.:o
+%+ 공원을 비춤 | It_was:m in_the_park:c that:c Tom:s met_Amy.:v
+말하고 싶은 것을 힘주려면 말로는 크게 말하면 됩니다. 글에서는 **순서를 바꾸거나 틀을 씌워서** 힘을 줍니다. 이 단원에서는 힘주기(강조), 뒤집기(도치), 빼기(생략) 세 가지를 배웁니다.
+## 힘주기 1: It is ~ that ...
+힘주고 싶은 말을 **It is(was)와 that 사이**에 끼웁니다. '**…한 것은 바로 ~이다**'라고 읽습니다.
+* It was Tom that broke the cup. = 컵을 깬 사람은 바로 톰이다.
+* It was in the park that Tom met Amy. = 톰이 에이미를 만난 곳은 바로 공원이다.
+사람이면 that 대신 who도 씁니다. **동사는 끼울 수 없습니다.**
+? 어제를 힘주면? He came yesterday. → It was ___ that he came. >> yesterday :: 힘줄 말을 가운데 끼웁니다.
+? It was my sister that ate it.의 뜻은? >> 그것을 먹은 사람은 바로 내 여동생이다. :: '바로'를 넣어 읽습니다.
+## 힘주는 문장과 가주어 문장 가려내기
+둘 다 It is ~ that이라 헷갈립니다. **It is와 that을 지워** 보세요.
+|문장|지우고 남은 것|판단|
+|It was **yesterday** that he came.|yesterday he came → 문장이 됨|강조|
+|It is **true** that he came.|true he came → 안 됨|가주어|
+& 지웠을 때 **남은 조각으로 문장이 맞춰지면 강조**입니다. 퍼즐처럼 맞춰 보세요.
+? It was this book that I read. (강조 / 가주어) >> 강조 :: I read this book이 맞춰집니다.
+? It is strange that she is late. (강조 / 가주어) >> 가주어 :: strange she is late는 맞춰지지 않습니다.
+## 힘주기 2: do, the very
+|힘줄 것|방법|예|
+|동사|do, does, did + 원형 '정말'|I **do** love you. / He **did** come.|
+|명사|the very + 명사 '바로 그'|This is **the very** book.|
+|의문사|on earth, in the world '도대체'|What **on earth** is this?|
+|부정|not ~ at all '전혀'|I do**n't** like it **at all**.|
+* He did come. = 그는 정말 왔다. (did came은 틀림)
+? She (does like / does likes) you. >> does like :: 힘주는 do 뒤에는 원형입니다.
+? '바로 그 사람'은? (the very man / the man very) >> the very man :: very가 명사 앞에 옵니다.
+## 뒤집기 1: 부정어가 앞에 오면
+**never, little, hardly, seldom, not only, not until, only ~**가 문장 맨 앞에 나오면 뒤가 **의문문 순서**가 됩니다.
+%negfront|I have never seen it이 Never have I seen it으로|rows
+%+ 보통 | I:s have:c never:m seen:v it.:o
+%+ 뒤집기 | Never:m have:c I:s seen:v it.:o
+* Never have I seen such a thing. = 나는 그런 것을 본 적이 없다.
+* Little did I know the truth. = 나는 진실을 전혀 알지 못했다. (일반동사는 did를 빌림)
+* Only then did he realize it. = 그제야 그는 그것을 깨달았다.
+* Not until noon did she wake up. = 정오가 되어서야 그녀는 깼다.
+& **'아니다'가 앞장서면 질문처럼 줄을 선다.** only도 '~밖에 없다'라서 부정어 편입니다.
+? Never (I have / have I) been so happy. >> have I :: 의문문 순서입니다.
+? Hardly (did he speak / he spoke) at the party. >> did he speak :: 일반동사는 did를 빌립니다.
+? Only in summer (this flower blooms / does this flower bloom). >> does this flower bloom :: Only + 때가 앞에 왔습니다.
+## 뒤집기 2: 장소가 앞에 오면
+이때는 do를 부르지 않고 **동사 + 주어**로 바로 뒤집습니다. 주어가 대명사이면 뒤집지 않습니다.
+* On the hill stood a castle. = 언덕 위에 성이 서 있었다.
+* Here comes the bus. = 버스가 온다.
+* Here it comes. = 그것이 온다. (대명사 it은 뒤집지 않음)
+|앞에 온 말|순서|
+|부정어, only|do, does, did, be, 조동사 + 주어 + 동사|
+|장소, 방향|동사 + 주어 (대명사는 그대로)|
+|보어 (So, Such, 형용사)|동사 + 주어|
+* So tired was he that he fell asleep. = 그는 너무 피곤해서 잠들었다.
+? In the box (was a ring / did a ring be). >> was a ring :: 장소가 앞에 오면 동사를 바로 앞세웁니다.
+? Down (came the rain / did the rain come). >> came the rain :: 방향을 나타내는 말입니다.
+## 빼기: 말하지 않아도 아는 것
+|빠지는 것|예|
+|when, if, though 뒤의 **주어 + be**|When **(I was)** young, I lived there.|
+|되풀이되는 말|She can swim, but I can't **(swim)**.|
+|목적격 관계대명사, that|the book **(which)** I read|
+* When young, I lived there. = 어렸을 때 나는 거기 살았다.
+* If possible, call me tonight. = 가능하면 오늘 밤에 전화해. (if it is possible)
+빈 곳이 보이면 **앞에서 같은 말을 찾아** 채워 넣습니다.
+? While (I was) walking, I met him.에서 뺄 수 있는 말은? >> I was :: 주어 + be동사입니다.
+? Though poor, he is happy.를 채우면? Though ___ ___ poor, he is happy. >> he is :: 큰 줄기의 주어와 때를 봅니다.
+## 끼어든 설명, 동격
+명사 바로 뒤에 **쉼표, of, that**으로 같은 것을 다시 풀어 주는 말을 동격이라고 합니다.
+* Seoul, the capital of Korea, is crowded. = 한국의 수도 서울은 붐빈다.
+? Mr. Kim, our teacher, is kind.에서 큰 줄기의 주어는? >> Mr. Kim :: 쉼표 사이는 덧붙인 설명입니다.
+## 자주 틀리는 것
+! **부정어가 앞에 있는데 주어 + 동사 순서이면 틀립니다.** Never **I have** seen(X) → Never **have I** seen(O)
+! **did 뒤에는 원형입니다.** Little did I **knew**(X) → Little did I **know**(O)
+! **장소가 앞에 올 때 do를 부르지 마세요.** On the hill **did a castle stand**.(X)
+! **뒤집힌 문장의 수 일치**는 뒤에 있는 주어에 맞춥니다. Among the trees **were** two deer.
+? Not only (she sings / does she sing) well, but she also dances. >> does she sing :: not only가 앞에 왔습니다.
+? On the table (lies / lie) some letters. >> lie :: 주어는 some letters입니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|밑줄 친 It ~ that의 **쓰임이 다른 것**은?|It is와 that을 지우고 맞춰 보기|
+|Never로 **시작하여** 다시 쓰시오.|의문문 순서로. 일반동사이면 do, does, did|
+|do의 **쓰임이 다른 것**은?|뒤에 동사원형이 있고 긍정문이면 강조|
+? do가 힘주는 말인 것은? (I do my homework. / I do like math.) >> I do like math. :: 뒤에 동사원형이 있습니다. 앞은 '하다'입니다.
+? He never smiled.를 뒤집으면? Never ___ ___ ___. >> did he smile :: smiled가 did와 smile로 나뉩니다.
+## 끊어 읽기
+/ It / was / not until 1920 / that / women / could vote / there. = (힘주기) / ~이었다 / 1920년이 되어서야 / ~한 것은 / 여성이 / 투표할 수 있었다 / 거기서 = 그곳에서는 1920년이 되어서야 여성이 투표할 수 있었다.
+/ Not only / did / she / write / the song, / but she / also sang / it. = ~뿐 아니라 / ~했다 / 그녀는 / 쓰다 / 그 노래를 / 그녀는 / 부르기도 했다 / 그것을 = 그녀는 그 노래를 썼을 뿐 아니라 부르기도 했다.
+/ Behind the old house / was / a small garden / full of roses. = 낡은 집 뒤에 / 있었다 / 작은 정원이 / 장미로 가득한 = 낡은 집 뒤에는 장미로 가득한 작은 정원이 있었다.
+## 한눈에 정리
+|방법|모양|읽는 법|
+|강조|It is ~ that, do + 원형|바로 ~이다, 정말|
+|부정어 도치|부정어 + 의문문 순서|제자리로 돌려 읽기|
+|장소 도치|장소 + 동사 + 주어|주어를 뒤에서 찾기|
+|생략|주어 + be, 되풀이|앞에서 찾아 채우기|
+~ It is와 that을 지워 맞춰지면 강조. 부정어가 앞장서면 의문문 순서.
+=4
+@w Never로 시작하여 다시 쓰세요.\nI have never heard such a beautiful voice. :: Never have I heard such a beautiful voice. :: 부정어가 앞에 오면 의문문 순서입니다.
+@w It was ~ that을 써서 밑줄 친 말을 힘주어 다시 쓰세요.\nMy uncle gave me [this watch]. :: It was this watch that my uncle gave me. :: 힘줄 말을 It was와 that 사이에 끼웁니다.
+@w 조건에 맞게 영어로 쓰세요. '그녀가 떠난 뒤에야 나는 그녀가 그리웠다.'\n조건: Only after she left로 시작하고 miss를 쓸 것 :: Only after she left did I miss her. :: Only ~가 앞에 왔으므로 did + 주어 + 원형으로 뒤집습니다. left가 아니라 큰 줄기를 뒤집는 데 조심하세요.
+@c 밑줄 친 It이 힘주는 문장(강조)에 쓰인 것끼리 묶은 것은?\nⓐ [It] was Yuna that I wanted to see.\nⓑ [It] is lucky that no one was hurt.\nⓒ [It] was at noon that the alarm rang.\nⓓ [It] is clear that he made a mistake. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓐ와 ⓒ는 It was와 that을 지우면 문장이 맞춰집니다. ⓑ와 ⓓ는 가주어입니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nRarely (A)[he eats / does he eat] breakfast. When (B)[hungry / hungrily], he just drinks milk. Next to his bed (C)[is / are] always two bottles of milk. :: does he eat - hungry - are | does he eat - hungrily - is | he eats - hungry - are | he eats - hungrily - is :: (A) rarely는 부정어, (B) he is가 빠진 보어 자리, (C) 주어는 뒤에 있는 two bottles입니다.

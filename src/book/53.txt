@@ -1,0 +1,148 @@
+#U 53|접속사 심화: unless, in case, provided
+#G 조건, 목적, 대비를 나타내는 여러 접속사를 뜻에 맞게 고를 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? I don't like (his / he) shouting. >> his :: 동명사 앞에는 소유격입니다.
+? Unless you (eat / don't eat), you'll be hungry. >> eat :: not이 unless 안에 있습니다.
+? If it (snows / will snow), we'll make a snowman. >> snows :: 조건의 곁가지는 현재형입니다.
+? 명사 앞에 쓰는 것은? (because / because of) >> because of :: 전치사입니다.
+? so that의 뜻은? >> ~하도록 :: 목적입니다. so ~ that은 '너무 ~해서'입니다.
+## 먼저 보기: 비가 올까 봐, 비가 오면
+%incase|if it rains는 비가 온 뒤에, in case it rains는 비가 오기 전에|pan
+%+ s | 🌧️➡️☂️ | *if* it rains | 비가 오면 (그때 산다)
+%+ c | ☂️➡️❓🌧️ | *in case* it rains | 비가 올까 봐 (미리 산다)
+* I'll buy an umbrella if it rains. = 비가 오면 우산을 살 것이다. (비가 온 다음에)
+* I'll buy an umbrella in case it rains. = 비가 올까 봐 우산을 살 것이다. (미리)
+if 하나로 뭉뚱그리던 조건을 이제 잘게 나눕니다. 수능 지문은 이 작은 차이로 글쓴이의 생각을 나타냅니다.
+## 조건을 나타내는 접속사
+|접속사|뜻|느낌|
+|if|만약 ~하면|가장 넓게 쓰임|
+|**unless**|~하지 않는 한 (= if ~ not)|'단 하나의 예외'|
+|**as long as**, so long as|~하기만 하면, ~하는 한|약속하는 느낌|
+|**provided (that)**, providing|~라는 조건으로|계약서처럼 딱딱함|
+|**once**|일단 ~하면|한 번 하고 나면|
+|**in case**|~할 경우에 대비해|미리 준비|
+|suppose, supposing (that)|만약 ~라면|상상해 보자|
+* You can go out as long as you come back by nine. = 아홉 시까지 돌아오기만 하면 나가도 된다.
+* You may use the room provided that you keep it clean. = 깨끗이 쓴다는 조건으로 그 방을 써도 된다.
+* Once you start, you can't stop. = 일단 시작하면 멈출 수 없다.
+& **unless는 문을 닫고(안 하면 안 돼), as long as는 문을 엽니다(하기만 하면 돼).**
+? You can borrow it (as long as / unless) you bring it back. >> as long as :: '돌려주기만 하면'입니다.
+? You can't borrow it (as long as / unless) you have a card. >> unless :: '카드가 없으면'입니다.
+? (Once / Unless) you learn to swim, you never forget. >> Once :: '일단 배우면'입니다.
+? Take some water (in case / unless) you get thirsty. >> in case :: 목마를 때에 대비합니다.
+## 조건과 때의 곁가지에는 will 금지
+위의 접속사는 모두 **때와 조건의 곁가지**입니다. 앞으로의 일이라도 **현재형**을 씁니다. 이미 끝낸 상태를 말하면 have p.p.도 씁니다.
+* I'll lend you the book when I have finished it. = 다 읽으면 그 책을 빌려줄게.
+? Write it down in case you (forget / will forget). >> forget :: in case 뒤에도 현재형입니다.
+? As soon as he (comes / will come), we'll start. >> comes :: 때의 곁가지입니다.
+## 목적: ~하도록, ~하지 않도록
+|모양|뜻|
+|**so that**, in order that + 주어 + can, will|~하도록|
+|**so that** + 주어 + won't, can't|~하지 않도록|
+|**lest** + 주어 + (should) + 원형|~하지 않도록 (이미 부정이 들어 있음)|
+|for fear (that) + 주어 + may, might|~할까 봐|
+* He whispered so that he wouldn't wake the baby. = 그는 아기를 깨우지 않으려고 속삭였다.
+* He whispered lest he should wake the baby. = 그는 아기를 깨우지 않으려고 속삭였다.
+? She took notes so that she (won't / wouldn't) forget. >> wouldn't :: took에 맞춰 한 칸 내려갑니다.
+? Be careful lest you (fall / don't fall). >> fall :: lest에 이미 '않도록'이 들어 있습니다.
+## 때를 나타내는 여러 모양
+|모양|뜻|
+|as soon as, the moment, the minute|~하자마자|
+|by the time|~할 때쯤에는 (이미)|
+|until, till|~할 때까지|
+|every time, each time|~할 때마다|
+|not A until B|B하고 나서야 A하다|
+* The moment she saw him, she smiled. = 그를 보자마자 그녀는 미소 지었다.
+* By the time we arrived, the food had gone cold. = 우리가 도착했을 때쯤에는 음식이 식어 있었다.
+* I didn't know it until he told me. = 그가 말해 주고 나서야 나는 그것을 알았다.
+the moment, every time은 생김새가 명사지만 뒤에 주어 + 동사를 거느리고 **접속사 노릇**을 합니다.
+? (By the time / Until) I woke up, everyone had left. >> By the time :: '깼을 때쯤에는 이미'입니다.
+? He didn't come home until midnight.의 뜻은? (자정까지 집에 있었다 / 자정이 되어서야 집에 왔다) >> 자정이 되어서야 집에 왔다 :: not A until B입니다.
+## 양보: 비록 ~지만
+though 무리 말고도 이런 모양이 있습니다.
+|모양|뜻|
+|even if|설령 ~하더라도 (가정)|
+|whether A or B|A이든 B이든|
+|while, whereas|~인 반면|
+|형용사 + as(though) + 주어 + 동사|비록 ~지만|
+* Whether you like it or not, you have to go. = 네가 좋든 싫든 가야 한다.
+* Young as he is, he is very wise. = 그는 비록 어리지만 아주 지혜롭다. (= Though he is young)
+%asthough|Though he is young을 Young as he is로 뒤집는다|rows
+%+ 보통 | Though:m he:s is:v young,:c ...:m
+%+ 뒤집기 | Young:c as:m he:s is,:v ...:m
+45단원에서 whether는 '~인지'였습니다. 쉼표로 떨어진 whether ~ or는 '~이든'입니다.
+? Tired as I was, I kept walking. = ___ I was tired, I kept walking. >> Though :: although도 됩니다.
+? Whether it rains or not, we will go.의 whether는? (~인지 / ~이든) >> ~이든 :: 지워도 문장이 남습니다.
+## 까닭: 이제 ~하니까
+|모양|뜻|
+|now that|이제 ~하니까|
+|seeing that|~인 것을 보니|
+|in that|~라는 점에서|
+* Now that you are fifteen, you can stay home alone. = 이제 열다섯 살이니 집에 혼자 있어도 된다.
+? (Now that / Unless) the exam is over, let's have fun. >> Now that :: '이제 끝났으니'입니다.
+## 자주 틀리는 것
+! **unless, lest 뒤에 not을 또 쓰지 마세요.** 이미 부정이 들어 있습니다.
+! **in case와 in case of.** in case + 주어 + 동사, **in case of** + 명사. In case of fire, call 119.
+! **unless와 if not이 늘 바뀌지는 않습니다.** 상상(가정법)에는 unless를 쓰지 않는 것이 보통입니다.
+? (In case / In case of) an emergency, press this button. >> In case of :: 뒤에 명사만 있습니다.
+? I won't go unless you (come / don't come) with me. >> come :: '함께 가지 않으면'입니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|빈칸에 알맞은 **접속사**는?|미리 준비면 in case, 예외 하나면 unless, 허락 조건이면 as long as|
+|**같은 뜻**이 되도록 바꿔 쓰시오.|If ~ not → Unless, so that ~ won't → lest|
+|not ~ until의 **해석**|'~하고 나서야 비로소'로 읽기|
+? If you don't water it, it will die. = ___ you water it, it will die. >> Unless :: if ~ not입니다.
+? 미리 준비하는 뜻이 있는 문장은? (I'll take a map if I get lost. / I'll take a map in case I get lost.) >> I'll take a map in case I get lost. :: 길을 잃을 때에 대비합니다.
+## 끊어 읽기
+/ You / will be fine / as long as / you / follow / the rules. = 너는 / 괜찮을 것이다 / ~하기만 하면 / 네가 / 따르다 / 규칙을 = 규칙을 따르기만 하면 너는 괜찮을 것이다.
+/ People / don't know / the value of health / until / they / lose / it. = 사람들은 / 알지 못한다 / 건강의 가치를 / ~할 때까지 / 그들이 / 잃다 / 그것을 = 사람들은 건강을 잃고 나서야 그 가치를 안다.
+/ She / wrote / her name / on the bag / in case / she / lost / it. = 그녀는 / 썼다 / 이름을 / 가방에 / ~할까 봐 / 그녀가 / 잃어버리다 / 그것을 = 그녀는 가방을 잃어버릴까 봐 가방에 이름을 썼다.
+## 한눈에 정리
+|뜻|접속사|
+|안 하면|unless|
+|하기만 하면|as long as, provided that|
+|일단 하면|once|
+|할까 봐 미리|in case, lest, for fear that|
+|하자마자|as soon as, the moment|
+|하고 나서야|not ~ until|
+~ unless와 lest에는 not이 들어 있다. 때와 조건에는 현재형. in case는 미리 준비.
+=1
+@c 빈칸에 알맞은 말은? ___ you hurry, you will miss the bus. :: Unless | If | Once | Because :: '서두르지 않으면'입니다.
+@c 빈칸에 알맞은 말은? Bring a coat ___ it gets cold. :: in case | unless | until | though :: 추워질 때에 대비합니다.
+@c 빈칸에 알맞은 말은? You can stay here ___ you are quiet. :: as long as | unless | in case of | lest :: '조용히 하기만 하면'입니다.
+@c 'once'가 접속사일 때의 뜻은? :: 일단 ~하면 | ~할 때마다 | ~하지 않으면 | 비록 ~지만 :: Once you start, ...처럼 씁니다.
+@c 빈칸에 알맞은 말은? The moment he ___ the news, he will be happy. :: hears | will hear | heard | hearing :: 때의 곁가지에는 현재형입니다.
+@c 빈칸에 알맞은 말은? ___ fire, use the stairs. :: In case of | In case | Unless | As long as :: 뒤에 명사만 있습니다.
+@c 'now that'의 뜻은? :: 이제 ~하니까 | 지금까지 | ~하자마자 | ~할 때까지 :: 까닭을 나타냅니다.
+@c 빈칸에 알맞은 말은? I didn't sleep ___ I finished the book. :: until | unless | in case | once :: '다 읽고 나서야 잤다'입니다.
+@c 'provided that'과 뜻이 가장 가까운 것은? :: if | though | because | until :: '~라는 조건으로'입니다.
+@c 빈칸에 알맞은 말은? ___ you win or lose, I'm proud of you. :: Whether | Unless | Once | Lest :: whether A or B는 'A이든 B이든'입니다.
+=2
+@c 어법상 틀린 문장은? :: Unless you don't practice, you can't improve. | If you don't practice, you can't improve. | Unless you practice, you can't improve. | You can't improve unless you practice. :: unless에 not이 들어 있습니다.
+@c 문장의 해석이 바르지 않은 것은? :: He left lest he should be seen. (그는 눈에 띄려고 떠났다.) | Once you taste it, you'll love it. (일단 맛보면 좋아할 것이다.) | Take this in case you're hungry. (배고플지 모르니 가져가라.) | Poor as she is, she is happy. (가난하지만 행복하다.) :: lest는 '~하지 않도록'이므로 '눈에 띄지 않으려고'입니다.
+@c 빈칸에 차례로 알맞은 말은? I'll keep the receipt ___ I need to return the shoes. The store won't take them back ___ I have it. :: in case - unless | unless - in case | as long as - once | once - as long as :: '반품해야 할 때에 대비해', '영수증이 없으면'입니다.
+@c 두 문장의 뜻이 같지 않은 것은? :: Call me if you get lost. = Call me in case you get lost. | Unless it rains, we'll go. = If it doesn't rain, we'll go. | As soon as I saw it, I ran. = The moment I saw it, I ran. | Though she is small, she is strong. = Small as she is, she is strong. :: if는 길을 잃은 뒤에, in case는 길을 잃을 때에 대비해 미리 전화하라는 말입니다.
+@c 어법상 바른 문장은? :: I'll wait until you come back. | I'll wait until you will come back. | I'll wait until you came back. | I'll wait until your come back. :: 때의 곁가지에는 현재형입니다.
+@c 밑줄 친 whether의 뜻이 나머지와 다른 것은? :: [Whether] you agree or not, I'll do it. | I wonder [whether] he is right. | She asked [whether] I was free. | [Whether] he can come is not clear. :: '~이든'이고, 나머지는 '~인지'입니다.
+@c 빈칸에 알맞은 말은? By the time the police came, the thief ___. :: had already run away | already runs away | has already run away | will run away :: 경찰이 온 과거보다 먼저 일어난 일입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? You can play outside [unless] you finish your homework first. :: as long as | lest | even if | 고칠 필요 없음 :: '먼저 끝내기만 하면'이라는 허락의 조건입니다.
+@c 'He didn't realize his mistake until he got home.'의 뜻은? :: 그는 집에 가고 나서야 실수를 깨달았다. | 그는 집에 갈 때까지 실수하지 않았다. | 그는 실수를 깨닫고 집에 갔다. | 그는 집에 가서도 실수를 몰랐다. :: not A until B는 'B하고 나서야 A하다'입니다.
+@c 빈칸에 들어갈 수 없는 말은? She spoke slowly ___ everyone could understand. :: in case of | so that | in order that | so :: in case of 뒤에는 명사만 옵니다.
+=3
+@w unless를 써서 바꿔 쓰세요. If you don't wear a helmet, you can't ride here. :: Unless you wear a helmet, you can't ride here. :: not을 뺍니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Once you will try it, you will like it. :: Once you try it, you will like it. :: 때와 조건의 곁가지에는 현재형입니다.
+@w 빈칸에 알맞은 두 단어를 쓰세요. '추울까 봐' Take gloves ___ ___ it gets cold. :: in case :: 미리 준비합니다.
+@w Though로 시작하여 다시 쓰세요. Rich as he is, he is not happy. :: Though he is rich, he is not happy. / Although he is rich, he is not happy. :: 앞으로 나간 형용사를 제자리로 돌립니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. In case an accident, call this number. :: In case of an accident, call this number. :: 명사 앞에는 in case of입니다.
+@w 빈칸에 알맞은 세 단어를 쓰세요. '~하기만 하면' You can use my computer ___ ___ ___ you ask first. :: as long as / so long as :: 허락의 조건입니다.
+@o 이제 봄이 왔으니 꽃을 심자. :: Now that spring is here, let's plant flowers. :: now that + 주어 + 동사
+@o 나는 늦지 않으려고 택시를 탔다. :: I took a taxi so that I wouldn't be late. :: so that + 주어 + wouldn't
+@o 그녀는 울 때마다 나에게 전화한다. :: Every time she cries, she calls me. :: every time이 접속사 노릇을 합니다.
+@o 네가 사과하지 않는 한 나는 말하지 않을 것이다. :: I won't talk unless you say sorry. :: unless + 주어 + 동사
+=4
+@w not ~ until을 써서 같은 뜻의 문장으로 바꿔 쓰세요.\nI understood the joke only after my friend explained it. :: I didn't understand the joke until my friend explained it. / I did not understand the joke until my friend explained it. :: '설명하고 나서야 이해했다'입니다.
+@w 조건에 맞게 영어로 쓰세요. '배터리가 다 될 경우에 대비해 나는 충전기를 가지고 다닌다.'\n조건: I carry a charger로 시작하고 my battery, run out을 쓰되 필요하면 모양을 바꿀 것 :: I carry a charger in case my battery runs out. :: 미리 준비하는 뜻이므로 in case, 뒤에는 현재형입니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nShe hid the present lest her son shouldn't find it. :: She hid the present lest her son should find it. / She hid the present lest her son find it. :: lest에 이미 부정이 들어 있습니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\n(A)[Now that / Unless] you have a bike, you can ride to school. Always wear a helmet (B)[as long as / in case] you fall. You may ride after dark (C)[provided that / lest] you turn on the light. :: Now that - in case - provided that | Now that - as long as - lest | Unless - in case - provided that | Unless - as long as - lest :: (A) '이제 있으니', (B) 넘어질 때에 대비해, (C) '불을 켠다는 조건으로'입니다.
+@c 어법상 바른 것끼리 묶은 것은?\nⓐ The minute the bell rang, the kids ran out.\nⓑ Unless it will rain, the game will go on.\nⓒ Strange as it sounds, it is true.\nⓓ In case of you get lost, take this map. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓑ는 Unless it rains, ⓓ는 In case you get lost가 맞습니다.

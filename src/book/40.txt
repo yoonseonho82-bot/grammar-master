@@ -14,9 +14,9 @@
 사진 한 장에 주인공과 배경이 함께 찍히듯, 영어는 **with**로 배경을 덧붙입니다. 이때 배경 속 명사가 **스스로 하면 -ing, 당하면 p.p.**입니다. 31단원에서 배운 '네가 했니, 당했니?'가 이 단원의 전부입니다.
 ## 당하는 분사구문: p.p.로 시작하기
 큰 줄기의 주어가 그 일을 **당하면** Being + p.p.가 되는데, **Being은 보통 뺍니다.** 그래서 p.p.로 시작하는 문장이 나옵니다.
-%passp|Because it was written in easy English에서 Written in easy English로|rows
-%+ 원래 | Because_it_was_written_in_easy_English,:m the_book:s is:v popular.:c
-%+ 줄이면 | Written_in_easy_English,:m the_book:s is:v popular.:c
+%passp|As it is made of ice를 Made of ice로 줄인다. 얼음으로 만들어져서 녹는다|rows
+%+ 원래 | As_it_is_made_of_ice,:m it:s melts.:v
+%+ 줄이면 | Made_of_ice,:m it:s melts.:v
 * Written in easy English, the book is popular. = 쉬운 영어로 쓰여서 그 책은 인기가 있다. (책이 쓰임)
 * Seen from the sky, the island looks like a heart. = 하늘에서 보면 그 섬은 하트처럼 보인다. (섬이 보임)
 & 쉼표 뒤의 **주어를 끌어와** 물어보세요. '섬이 보니, 보이니?' 보이니까 Seen입니다.

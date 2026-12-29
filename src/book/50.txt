@@ -1,0 +1,94 @@
+#U 50|조동사 + have p.p.
+#G 지난 일을 추측하고, 하지 않은 일을 아쉬워하는 말을 쓸 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? I wish I (went / had gone) there last week. >> had gone :: 지난주의 아쉬움입니다.
+? If I had known, I would (help / have helped). >> have helped :: 그때의 반대입니다.
+? He must be sick.의 must는? (의무 / 추측) >> 추측 :: '틀림없이 아프다'입니다.
+? must(틀림없다)의 반대말은? >> can't :: '~일 리가 없다'입니다.
+? 조동사 뒤에는? >> 동사원형 :: 그래서 과거형을 쓸 수 없습니다.
+## 먼저 보기: 땅이 젖어 있어요
+%wet|젖은 땅을 보고 비가 왔음에 틀림없다고 짐작한다|pan
+%+ s | 💧🛣️👀 | The ground is wet. | 지금 본 것
+%+ v | 🌧️⏪💭 | It *must have rained*. | 비가 왔던 게 틀림없다
+어젯밤 비가 오는 것을 보지는 못했습니다. 그래도 젖은 땅을 보고 **지난 일을 짐작**할 수 있습니다. 조동사 뒤에는 원형만 오므로 과거형을 쓸 수 없지요. 그래서 '지난 일'이라는 표시로 **have + p.p.**를 붙입니다.
+## 지난 일을 짐작하기
+|표현|뜻|확신|
+|**must** have p.p.|~했음에 **틀림없다**|아주 강함|
+|**may, might, could** have p.p.|~했을**지도 모른다**|반반|
+|**can't, cannot** have p.p.|~했을 **리가 없다**|강하게 아님|
+* It must have rained last night. = 어젯밤에 비가 왔음에 틀림없다.
+* She may have missed the bus. = 그녀는 버스를 놓쳤을지도 모른다.
+* He can't have done it. He was with me. = 그가 했을 리 없다. 나와 함께 있었다.
+|때|짐작|
+|지금|He **must be** sick. 아픈 게 틀림없다|
+|지난 일|He **must have been** sick. 아팠던 게 틀림없다|
+& **조동사는 마음(짐작의 세기), have p.p.는 시계(지난 일).** 둘을 따로 해석해서 붙이세요. must(틀림없다) + have rained(비가 왔다)
+? She looks tired. She (must work / must have worked) late last night. >> must have worked :: 어젯밤의 일입니다.
+? He was in Busan. You (must / can't) have seen him here. >> can't :: 보았을 리가 없습니다.
+? I'm not sure, but he (may / must) have forgotten. >> may :: 확실하지 않습니다.
+## 하지 않아서 아쉬운 일
+%shouldhave|should have studied는 했어야 했는데 하지 않았다|pan
+%+ m | 📺😆⏪ | I didn't study. | 그때 한 일
+%+ v | 📝😭 | I *should have studied*. | 공부했어야 했는데
+|표현|뜻|실제로는|
+|**should** have p.p.|~했어야 했는데|하지 **않았다**|
+|**should not** have p.p.|~하지 말았어야 했는데|**했다**|
+|**could** have p.p.|~할 수도 있었는데|하지 **않았다**|
+|**need not** have p.p.|~할 필요가 없었는데|**했다**|
+* I should have studied harder. = 더 열심히 공부했어야 했는데. (하지 않았다)
+* You shouldn't have said that. = 그렇게 말하지 말았어야 했다. (말했다)
+* You could have called me. = 나에게 전화할 수도 있었잖아. (전화하지 않았다)
+should have p.p.는 **I wish + had p.p.**와 통합니다. I wish I had studied harder.
+? I'm cold. I (should have brought / must have brought) a jacket. >> should have brought :: 가져오지 않아서 아쉽습니다.
+? You shouldn't have eaten so much. 많이 먹었나요? >> 먹었다 :: 부정이면 실제로는 했습니다.
+? It didn't rain. I (needn't have brought / must have brought) my umbrella. >> needn't have brought :: 가져올 필요가 없었는데 가져왔습니다.
+## 셋을 가려내기
+우리말 '~해야 했다'가 셋으로 갈립니다. 가장 많이 나오는 함정입니다.
+|표현|뜻|실제로는|
+|**had to** go|가야 했다|**갔다**|
+|**should have** gone|갔어야 했는데|**안 갔다**|
+|**must have** gone|갔음에 틀림없다|**갔을 것**이다 (짐작)|
+? 'I had to wait.'에서 실제로 기다렸나요? >> 기다렸다 :: had to는 정말로 한 일입니다.
+? '그는 집에 갔음에 틀림없다'는? He (should / must) have gone home. >> must :: 확신하는 짐작입니다.
+? 'You should have seen it.'에서 실제로 보았나요? >> 보지 않았다 :: 아쉬움입니다. '네가 봤어야 했는데'
+## 조동사가 들어간 굳은 말
+|표현|뜻|예|
+|would rather A than B|B하느니 차라리 A하겠다|I **would rather** stay **than** go.|
+|may well + 원형|~하는 것도 당연하다|You **may well** be angry.|
+|may(might) as well + 원형|~하는 편이 낫다|We **may as well** walk.|
+|cannot ~ too + 형용사|아무리 ~해도 지나치지 않다|You **cannot** be **too** careful.|
+|had better + 원형|~하는 게 좋겠다 (안 하면 탈 남)|You **had better** hurry.|
+* You cannot be too careful. = 아무리 조심해도 지나치지 않다.
+* I would rather stay than go. = 나는 가느니 차라리 있겠다.
+? I would rather walk than (take / to take) the bus. >> take :: A와 B 모두 동사원형입니다.
+? You may well be proud of her.의 뜻은? (자랑스러워하는 것도 당연하다 / 자랑하는 편이 낫다) >> 자랑스러워하는 것도 당연하다 :: well은 '충분히'라는 느낌입니다.
+## 자주 틀리는 것
+! **have를 has나 had로 바꾸지 마세요.** He must **has** gone.(X) → He must **have** gone.(O) 조동사 뒤는 원형 have입니다.
+! **must have p.p.를 '~해야 했다'로 읽지 마세요.** '~했음에 틀림없다'입니다.
+! **should of라고 쓰지 마세요.** 소리는 비슷하지만 should **have**입니다.
+? She may (has / have) left already. >> have :: 조동사 뒤에는 원형입니다.
+? 'She must have been a teacher.'의 뜻은? (선생님이어야 했다 / 선생님이었음에 틀림없다) >> 선생님이었음에 틀림없다 :: 짐작입니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|빈칸에 **must have / should have**|했을 것이라는 짐작인지, 안 해서 아쉬운지|
+|**같은 뜻**으로 바꿔 쓰시오. (I'm sorry I didn't ~)|should have p.p.|
+|대화의 흐름에 맞는 말은?|증거가 있으면 must, 알리바이가 있으면 can't|
+? I'm sure that he forgot it. = He ___ ___ ___ it. >> must have forgotten :: 확신하는 짐작입니다.
+? I regret eating the ice cream. = I ___ ___ ___ the ice cream. >> shouldn't have eaten :: 먹은 것을 후회합니다.
+## 끊어 읽기
+/ Someone / must have left / the window / open / all night. = 누군가 / ~해 두었음에 틀림없다 / 창문을 / 열린 채로 / 밤새 = 누군가 밤새 창문을 열어 두었음에 틀림없다.
+/ We / should have booked / the tickets / a month ago. = 우리는 / 예매했어야 했는데 / 표를 / 한 달 전에 = 우리는 한 달 전에 표를 예매했어야 했는데.
+/ The dinosaurs / may have died out / because / a huge rock / hit / the earth. = 공룡은 / 사라졌을지도 모른다 / 왜냐하면 / 거대한 바위가 / 부딪쳤다 / 지구에 = 공룡은 거대한 바위가 지구에 부딪쳐서 사라졌을지도 모른다.
+## 한눈에 정리
+|짐작|아쉬움|
+|must have p.p. 했음에 틀림없다|should have p.p. 했어야 했는데|
+|may have p.p. 했을지도 모른다|could have p.p. 할 수도 있었는데|
+|can't have p.p. 했을 리 없다|shouldn't have p.p. 하지 말았어야 했는데|
+~ must have는 짐작, should have는 후회, had to는 정말 했다.
+=4
+@w should를 써서 같은 뜻의 문장으로 바꿔 쓰세요.\nI'm sorry that I didn't listen to my mom. :: I should have listened to my mom. :: 하지 않아서 아쉬운 일은 should have p.p.입니다.
+@w 조건에 맞게 영어로 쓰세요. '그들은 길을 잃었음에 틀림없다.'\n조건: get lost를 쓰되 필요하면 모양을 바꿀 것 :: They must have gotten lost. / They must have got lost. :: 확신하는 지난 일의 짐작이므로 must have p.p.입니다.
+@w 빈칸에 알맞은 말을 써서 문장 전체를 완성하세요. (write를 쓸 것)\nMina ___ this letter. It is in Spanish, but she doesn't know any Spanish. :: Mina can't have written this letter. / Mina cannot have written this letter. / Mina couldn't have written this letter. :: 스페인어를 모르므로 썼을 리가 없습니다.
+@c 문장을 읽고 알 수 있는 사실이 바르지 않은 것은? :: You needn't have hurried. (서두르지 않았다.) | He had to leave early. (일찍 떠났다.) | She should have called us. (전화하지 않았다.) | You shouldn't have opened it. (열었다.) :: '서두를 필요가 없었는데'이므로 실제로는 서둘렀습니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nA: The cake is gone! Who ate it?\nB: Dad (A)[can't / must] have eaten it. He's on a trip.\nA: Look, the dog has cream on its nose. It (B)[must / should] have eaten it!\nB: Oh no. I (C)[must / should] have put the cake in the fridge. :: can't - must - should | must - should - must | can't - should - must | must - must - should :: (A) 집에 없었으므로 '먹었을 리 없다', (B) 증거가 있는 짐작, (C) 하지 않아서 후회합니다.
