@@ -5,7 +5,7 @@ shutil.rmtree(D,ignore_errors=True);shutil.copytree(A,D);shutil.copytree('site-s
 s=open(D+'index.html').read()
 def r(a,b,re_=0):
     global s;n=len(re.findall(a,s)) if re_ else s.count(a);assert n==1,(a,n);s=re.sub(a,lambda m:b,s) if re_ else s.replace(a,b)
-T='왕초보부터 수능 어법까지 60단원. 해설강의를 듣고, 설명을 읽고, 1,800문항을 풀어 보는 영어 문법 학습 앱입니다.'
+T='왕초보부터 수능 어법까지 60단원. 해설강의를 듣고, 설명을 읽고, 1,810문항을 풀어 보는 영어 문법 학습 앱입니다.'
 r(r'<meta name="claude:search"[^>]*>',f'<meta name="description" content="{T}">\n<meta property="og:title" content="영어 문법 마스터"><meta property="og:description" content="{T}">\n<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-180.png">\n<meta name="theme-color" content="#1d43d8"><meta name="apple-mobile-web-app-title" content="영문법 마스터"><meta name="mobile-web-app-capable" content="yes">',1)
 r('width=device-width,initial-scale=1','width=device-width,initial-scale=1,viewport-fit=cover')
 r('<link rel="stylesheet" href="https://fonts','<link rel="stylesheet" crossorigin href="https://fonts')

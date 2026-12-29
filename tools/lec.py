@@ -21,7 +21,7 @@ def units(root='/home/user/grammar-master/lec/'):
                 if ty=='a':
                     assert q is not None,(n,x);q[3]=k;q=None
                 L.append([ty,x[2:],len(S)-1]+([1] if rep else []));continue
-            m=re.match(r'(@@|@x|@o|@n|@s|@t|@\?|@) (.*)',x);assert m,(n,x)
+            m=re.match(r'(@@|@x|@o|@n|@s|@t|@p|@\?|@) (.*)',x);assert m,(n,x)
             ty,v=m[1],m[2]
             if ty=='@?':
                 a,c=v.split(' >> ');q=['q',a,c,None,k];it.append(q)
@@ -36,7 +36,7 @@ def units(root='/home/user/grammar-master/lec/'):
                 r=v.split('|')
                 if it and it[-1][0]=='t': it[-1][1].append(r);it[-1][2].append(k);assert len(r)==len(it[-1][1][0]),(n,v)
                 else: it.append(['t',[r],[k],k])
-            else: it.append([{'@':'b','@@':'m','@x':'x','@o':'o','@n':'n'}[ty],v,k])
+            else: it.append([{'@':'b','@@':'m','@x':'x','@o':'o','@n':'n','@p':'p'}[ty],v,k])
         assert q is None,n
         R[int(n)]={'s':S,'l':L}
         if v2:R[int(n)]['slow']=1

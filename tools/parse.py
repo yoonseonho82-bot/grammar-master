@@ -67,6 +67,11 @@ def parse(f):
             m=re.match(r'\? (.+?) >> (.+?) :: (.+)$',l)
             if not m: errs.append(f'{w}: 바로 확인 형식'); continue
             u['body'].append(['c',*m.groups()])
+        elif l[0]=='%': a,b=l[1:].split('|',1);u['body'].append(['i',a.strip(),b.strip()]);assert __import__('os').path.exists(R+f'src/art/{a.strip()}.svg'),a
+        elif l[:2]=='/ ':
+            e,k,f=re.split(r' = ',l[2:],maxsplit=2);e,k=[[y.strip() for y in x.split(' / ')] for x in(e,k)]
+            if len(e)!=len(k): errs.append(f'{w}: 끊어 읽기 칸 수')
+            u['body'].append(['r',e,k,f.strip()])
         elif l[:2]=='~ ': u['body'].append(['s',l[2:]])
         else: u['body'].append(['p',l])
     return u
@@ -88,7 +93,7 @@ if __name__=='__main__':
     seen=collections.defaultdict(list)
     for u in U:
         c=collections.Counter(x['l'] for x in u['qs'])
-        if any(c[i]!=10 for i in (1,2,3)): errs.append(f"{u['n']}단원 문항 수 {dict(c)}")
+        if any(c[i]!=10 for i in (1,2,3)) or c[4] not in(0,5): errs.append(f"{u['n']}단원 문항 수 {dict(c)}")
         for i,x in enumerate(u['qs'],1): seen[(x['q'],str(sorted(x.get('o',x['a']))))].append((u['n'],i))
     for k,v in seen.items():
         if len(v)>1: errs.append(f'중복 {v} {k[0][:50]}')

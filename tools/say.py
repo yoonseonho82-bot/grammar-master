@@ -6,6 +6,7 @@ def jobs():
     for i,u in enumerate(A):
         for b in u['body']:
             if b[0]=='x' and not re.search(r'[가-힣+~→]',b[1]):J.setdefault(clean(b[1]),i+1)
+            if b[0]=='r':J.setdefault(' '.join(b[1]),i+1)
         for q in u['qs']:
             if q['t']=='o':J.setdefault(clean(q['a'][0]),i+1)
     for e in X:

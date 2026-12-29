@@ -33,7 +33,7 @@ class Book:
                 if x+w>s.w and tok.strip(): n+=1;x=base
                 x+=w
         return prev+nxt+n*z*ls/100
-    def __init__(s): s.cs={};s.ps={};s.bs={};s.ts={};s.secs=[];s.id=1000;s.ck={};s.pk={};s.marks=[]; s.bf();s.bf(fill=None);s.c();s.p_()
+    def __init__(s): s.cs={};s.ps={};s.bs={};s.ts={};s.secs=[];s.id=1000;s.ck={};s.pk={};s.marks=[];s.im={}; s.bf();s.bf(fill=None);s.c();s.p_()
     def nid(s): s.id+=1; return s.id
     def bf(s,l=0,r=0,t=0,b=0,fill=None,col='#000000'):   # 굵기 mm, 0은 없음
         return s.bs.setdefault((l,r,t,b,fill,col),len(s.bs)+1)
@@ -113,6 +113,7 @@ class Book:
     def save(s,path,title,prv):
         n=len(s.secs);h=s.header()
         man=''.join(f'<opf:item id="section{i}" href="Contents/section{i}.xml" media-type="application/xml"/>' for i in range(n))
+        man+=''.join(f'<opf:item id="image{i}" href="BinData/image{i}.png" media-type="image/png" isEmbeded="1"/>' for i in s.im.values())
         sp=''.join(f'<opf:itemref idref="section{i}" linear="yes"/>' for i in range(n))
         hpf=f'{HD}<opf:package {NS} version="" unique-identifier="" id=""><opf:metadata><opf:title>{escape(title)}</opf:title><opf:language>ko</opf:language><opf:meta name="creator" content="text"/><opf:meta name="subject" content="text"/><opf:meta name="description" content="text"/><opf:meta name="keyword" content="text"/></opf:metadata><opf:manifest><opf:item id="header" href="Contents/header.xml" media-type="application/xml"/>{man}<opf:item id="settings" href="settings.xml" media-type="application/xml"/></opf:manifest><opf:spine><opf:itemref idref="header" linear="yes"/>{sp}</opf:spine></opf:package>'
         R='http://www.w3.org/1999/02/22-rdf-syntax-ns#';K='http://www.hancom.co.kr/hwpml/2016/meta/pkg#'
@@ -122,6 +123,7 @@ class Book:
             z.writestr('mimetype','application/hwp+zip',compress_type=zipfile.ZIP_STORED)
             z.writestr('version.xml',f'{HD}<hv:HCFVersion xmlns:hv="http://www.hancom.co.kr/hwpml/2011/version" tagetApplication="WORDPROCESSOR" major="5" minor="1" micro="1" buildNumber="0" os="1" xmlVersion="1.5" application="Hancom Office Hangul" appVersion="12.0.0.0"/>')
             z.writestr('Contents/header.xml',h)
+            for k,i in s.im.items(): z.write(f'build/art/{k}.png',f'BinData/image{i}.png')
             for i,x in enumerate(s.secs): z.writestr(f'Contents/section{i}.xml',x)
             z.writestr('Contents/content.hpf',hpf);z.writestr('Preview/PrvText.txt',prv)
             z.writestr('settings.xml',f'{HD}<ha:HWPApplicationSetting xmlns:ha="http://www.hancom.co.kr/hwpml/2011/app"><ha:CaretPosition listIDRef="0" paraIDRef="0" pos="0"/></ha:HWPApplicationSetting>')
@@ -148,6 +150,19 @@ def notes(b,label,rows,fill,line=0,w=BW):
     k=4400;n=len(rows);f=lambda l,r:b.bf(l,r,line,line,fill)
     lab=''.join(b.P([(b.c(9.5,1),t)],b.p_('CENTER',ls=125)) for t in label.split('\n'))
     return b.T([[(lab,f(line,0),'CENTER'),(''.join(b.P(r,b.p_(ls=150,nxt=150 if i<n-1 else 0)) for i,r in enumerate(rows)),f(0,line),'CENTER')]],[k,w-k],pad=(300,400,350,350),anchor=b.p_(ls=100,prev=500,nxt=500))
+def picture(b,k):
+    from PIL import Image
+    p=f'build/art/{k}.png';a,c=Image.open(p).size;w=41000;h=w*c//a
+    n=b.im.setdefault(k,len(b.im)+1);z=f'width="{w}" height="{h}"';M=lambda t:f'<hc:{t}Matrix e1="1" e2="0" e3="0" e4="0" e5="1" e6="0"/>'
+    x=f'<hp:pic id="{b.nid()}" zOrder="0" numberingType="PICTURE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" href="" groupLevel="0" instid="{b.nid()}" reverse="0"><hp:offset x="0" y="0"/><hp:orgSz {z}/><hp:curSz {z}/><hp:flip horizontal="0" vertical="0"/><hp:rotationInfo angle="0" centerX="{w//2}" centerY="{h//2}" rotateimage="1"/><hp:renderingInfo>{M("trans")}{M("sca")}{M("rot")}</hp:renderingInfo><hc:img binaryItemIDRef="image{n}" bright="0" contrast="0" effect="REAL_PIC" alpha="0"/><hp:imgRect><hc:pt0 x="0" y="0"/><hc:pt1 x="{w}" y="0"/><hc:pt2 x="{w}" y="{h}"/><hc:pt3 x="0" y="{h}"/></hp:imgRect><hp:imgClip left="0" right="{w}" top="0" bottom="{h}"/><hp:inMargin left="0" right="0" top="0" bottom="0"/><hp:imgDim dimwidth="{w}" dimheight="{h}"/><hp:effects/><hp:sz width="{w}" widthRelTo="ABSOLUTE" height="{h}" heightRelTo="ABSOLUTE" protect="0"/><hp:pos treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="COLUMN" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/><hp:outMargin left="0" right="0" top="0" bottom="0"/></hp:pic>'
+    return f'<hp:p id="{b.nid()}" paraPrIDRef="{b.p_("CENTER",ls=100,prev=300,nxt=500)}" styleIDRef="0" pageBreak="0" columnBreak="0" merged="0"><hp:run charPrIDRef="{b.c(9.5)}">{x}<hp:t/></hp:run></hp:p>'
+def cuts(b,xs):
+    """끊어 읽기: 칸마다 영어, 뜻, 아래에 자연스러운 우리말"""
+    h=''
+    for e,k,f in xs:
+        m=[max(vis(x)*1.28,vis(y)*1.05)+2 for x,y in zip(e,k)];q=min(1300,BW/sum(m));W=[int(x*q) for x in m];g=lambda i:b.bf(0,0 if i==len(e)-1 else .3,0,0,LT,'#7F7F7F')
+        h+=b.T([[(b.P(b.rich(x,10,1),b.p_('CENTER',ls=130,keep=1))+b.P(b.rich(y,9,0,DK),b.p_('CENTER',ls=130)),g(i),'CENTER') for i,(x,y) in enumerate(zip(e,k))]],W,pad=(200,200,260,260),anchor=b.p_(ls=100,prev=300,nxt=0,keep=1))+b.P([(b.c(9,0,DK),'→ '),*b.rich(f,9,0,DK)],b.p_(left=300,prev=200,nxt=450,ls=140))
+    return h
 def vis(t): return sum(1 if ord(c)>0x2000 else .55 for c in re.sub(r'\*\*|[\[\]]','',t))
 def grid(b,rows,w=BW,keep=1,sz=9,widths=None):
     n=len(rows[0])
@@ -176,10 +191,15 @@ def lesson_(b,u,two):
             j=i
             while j<len(B) and B[j][0]=='x': j+=1
             h+=examples(b,B[i:j]);i=j;continue
+        if k[0]=='r':
+            j=i
+            while j<len(B) and B[j][0]=='r': j+=1
+            h+=cuts(b,[x[1:] for x in B[i:j]]);i=j;continue
         if k[0]=='h':
             x=heading(b,k[1]);h+=x.replace('pageBreak="0"','pageBreak="1"',1) if i==cut else x
         elif k[0]=='p': h+=b.P(b.rich(k[1],10),b.p_(ls=160,nxt=250))
         elif k[0]=='b': h+=b.P([(b.c(10),'• '),*b.rich(k[1],10)],b.p_(left=400,ind=-1080,ls=155,nxt=150))
+        elif k[0]=='i': h+=picture(b,k[1])
         elif k[0]=='t': h+=grid(b,k[1])
         elif k[0]=='n': h+=box(b,'주의',k[1],LT,0)
         elif k[0]=='m':
@@ -201,7 +221,7 @@ def question(b,n,q):
     if q['t']=='o': first='다음 뜻이 되도록 단어를 배열하세요. '+first
     long=bool(rest)
     h=b.P([(b.c(10,1),f'{n}\t'),*b.rich(first,9.5,ul=True)],qs,3)
-    for r in rest: h+=b.P(b.rich(r,9.5,ul=True),b.p_('JUSTIFY',left=L,nxt=200,ls=165,keep=1,bf=None))
+    for r in rest: h+=b.P(b.rich(r,9.5,ul=True),b.p_('LEFT',left=L,nxt=200,ls=165,keep=1,bf=None))
     if q['t']=='c':
         o=q['o'];same=all(CIR[i]==x for i,x in enumerate(o))
         lab=[CIR[i] if same else f'{CIR[i]} {x}' for i,x in enumerate(o)]
@@ -272,7 +292,7 @@ pages=lambda k:json.load(open(f'out/pages-{k}.json')) if os.path.exists(f'out/pa
 
 def main():
     b=Book();setup(b);pg=pages(1);P=lambda k:pg.get(k,'0')
-    b.sec(cover(b,'본책',['60단원 설명과 단원별 문제 1,800문항','진단평가와 모의고사 5회 180문항','불규칙동사, 구동사, 전치사 숙어 암기표']),num=False)
+    b.sec(cover(b,'본책',['60단원 설명과 단원별 문제 1,810문항','진단평가와 모의고사 5회 180문항','불규칙동사, 구동사, 전치사 숙어 암기표']),num=False)
     g=b.P([(b.c(18,1),'이 책을 공부하는 방법')],b.p_(nxt=900,ls=130))
     for t,d in [('시작점을 찾는다','먼저 진단평가 30문항을 풉니다. 한 부에 5문항씩 들어 있습니다. 3개 이하로 맞힌 부가 있으면 그 부의 첫 단원부터 시작합니다. 처음 배우는 사람은 1단원부터 차례로 봅니다.'),('설명을 읽고 예문을 소리 내어 읽는다','굵은 글씨와 예문을 먼저 봅니다. 주의 상자에는 우리말 때문에 자주 틀리는 점을, 정리 상자에는 그 단원에서 꼭 기억할 한 줄을 적었습니다.'),('세 단계로 문제를 푼다','기본 10문항은 개념 확인, 응용 10문항은 비슷한 것 구별하기, 실전 10문항은 직접 쓰기와 배열하기입니다. 24문항 이상 맞히면 다음 단원으로 넘어갑니다.'),('틀린 문제는 번호에 표시하고 다시 푼다','정답과 해설은 따로 묶었습니다. 틀린 까닭을 읽고, 사흘 뒤에 표시한 문제만 다시 풉니다.'),('부가 끝날 때마다 모의고사를 본다','1회는 1·2부, 2회는 3부, 3회는 4부, 4회는 5부, 5회는 6부를 마친 뒤에 시간을 재고 풉니다.')]:
         g+=heading(b,t)+b.P(b.rich(d,10.5),b.p_(ls=170))
@@ -293,7 +313,8 @@ def main():
             n=f"{u['n']}. {u['title']}"
             b.sec(lesson(b,u),1,n,mark=f"u{u['n']}")
             h=[];i=0
-            for l,t in((1,'기본 문제'),(2,'응용 문제'),(3,'실전 문제')):
+            for l,t in((1,'기본 문제'),(2,'응용 문제'),(3,'실전 문제'),(4,'서술형과 도전 문제')):
+                if not any(q['l']==l for q in u['qs']): continue
                 h+=bars(b,t,l==1)
                 for q in u['qs']:
                     if q['l']==l: i+=1;h.append((lambda i=i,q=q:question(b,i,q),0))
@@ -304,7 +325,7 @@ def main():
         if k=='irregular': w=[4700,6000,6000,CW-16700]
         elif k!='confuse': w=[11000,CW-11000]
         b.sec(band(b,'표',t,w=w1)+grid(b,[hd]+[[c.replace('/',' / ') if k=='irregular' else c for c in x] for x in A[k]],w1,keep=0,sz=9,widths=w),2 if k!='confuse' else 1,'부록 '+t,mark=k)
-    b.save('out/영어문법마스터_본책.hwpx','영어 문법 마스터 본책','영어 문법 마스터 본책\r\n60단원 설명과 문제 1,980문항\r\n')
+    b.save('out/영어문법마스터_본책.hwpx','영어 문법 마스터 본책','영어 문법 마스터 본책\r\n60단원 설명과 문제 1,990문항\r\n')
     json.dump(b.marks,open('out/marks-1.json','w'))
     b=Book();setup(b);pg=pages(2);P=lambda k:pg.get(k,'0')
     b.sec(cover(b,'정답과 해설',['단원별 문제, 진단평가, 모의고사 전 문항 해설']),num=False)

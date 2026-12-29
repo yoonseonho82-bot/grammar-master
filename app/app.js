@@ -4,7 +4,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 // 원고 기호: **굵게**, [밑줄], ___ 빈칸
 const bold=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
 const mark=s=>bold(s).replace(/\[([^\]]+)\]/g,'<u>$1</u>').replace(/_{3,}/g,'<span class="bl" role="img" aria-label="빈칸"></span>');
-const CIR='①②③④⑤', LV=['','기본','응용','실전'];
+const CIR='①②③④⑤', LV=['','기본','응용','실전','서술형·도전'], TOTAL=IDX.reduce((s,u)=>s+u.c,0);
 const PARTS=[...new Set(IDX.map(u=>u.part))];
 
 /* ---------- 학습 기록 ----------
@@ -119,14 +119,14 @@ function home(){
   nav('units');
   const done=IDX.reduce((s,u)=>s+got(u.n),0), next=IDX.find(u=>got(u.n)<24)||IDX[59], w=wrongs().length, dx=rec.dx?.runs?.length;
   show(`<div class="hero"><div class="in"><div><h1>영어 문법 마스터</h1>
-  <p>${done?`1,800문항 가운데 ${done.toLocaleString()}문항을 맞혔습니다.${w?` 오답노트에 ${w}문항이 있습니다.`:''}`:'문장의 재료인 품사부터 수능 어법까지 60단원을 차례로 공부합니다. 한 단원은 해설강의와 설명, 30문항입니다.'}</p>
+  <p>${done?`${TOTAL.toLocaleString()}문항 가운데 ${done.toLocaleString()}문항을 맞혔습니다.${w?` 오답노트에 ${w}문항이 있습니다.`:''}`:'문장의 뼈대부터 수능 어법까지 차례로 공부합니다. 한 단원은 해설강의와 설명, 문제입니다.'}</p>
   <button class="go" id="go">${done?`${next.n}단원 이어서 하기`:'1단원부터 시작하기'}</button><button class="dx" id="lgo">${next.n}단원 강의 보기</button>${dx?'':'<button class="dx" id="dx">진단평가로 시작점 찾기</button>'}</div>
   <div class="page"><small>${done?'이어서 할 단원':'첫 단원'}</small><b>${next.n}. ${esc(next.title)}</b><p class="pen"><span lang="en">${esc(next.x[0])}</span></p><small>${esc(next.x[1])}</small><p style="margin:12px 0 0"><span class="sum">${esc(next.s)}</span></p></div></div></div>
   <div class="in">${resume()}<div class="find"><input id="find" type="search" placeholder="단원 찾기: 현재완료, that, 비교급" aria-label="단원 찾기" autocomplete="off"></div>
   <div id="list"></div></div>`);
   const list=f=>{
     const h=PARTS.map(p=>{const us=IDX.filter(u=>u.part===p&&(!f||(u.n+' '+u.title+' '+u.k).toLowerCase().includes(f)));
-      return us.length?`<section class="part"><div><h2>${esc(p)}</h2><p>${us[0].n}~${us[us.length-1].n}단원</p></div><div class="units">${us.map(u=>{const g=got(u.n);return`<a href="#unit-${u.n}" class="${u===next?'now':g===30?'full':''}"><i>${u.n}</i><span>${esc(u.title)}</span><em>${g===30?'완료':g?g+' / 30':''}</em>${g?`<span class="bar"><u style="width:${g/.3}%"></u></span>`:''}</a>`}).join('')}</div></section>`:''}).join('');
+      return us.length?`<section class="part"><div><h2>${esc(p)}</h2><p>${us[0].n}~${us[us.length-1].n}단원</p></div><div class="units">${us.map(u=>{const g=got(u.n);return`<a href="#unit-${u.n}" class="${u===next?'now':g===u.c?'full':''}"><i>${u.n}</i><span>${esc(u.title)}</span><em>${g===u.c?'완료':g?g+' / '+u.c:''}</em>${g?`<span class="bar"><u style="width:${g/u.c*100}%"></u></span>`:''}</a>`}).join('')}</div></section>`:''}).join('');
     $('#list').innerHTML=h||'<p>맞는 단원이 없습니다. 다른 낱말로 찾아보세요.</p>'};
   list('');$('#find').oninput=e=>list(e.target.value.trim().toLowerCase());
   $('#go').onclick=()=>{location.hash='unit-'+next.n};$('#lgo').onclick=()=>openLec(next.n);if($('#dx'))$('#dx').onclick=()=>{location.hash='exams'}}
@@ -141,12 +141,13 @@ async function unit(n){
     if(b[0]==='b'&&!ul){h+='<ul>';ul=true}if(b[0]!=='b'&&ul){h+='</ul>';ul=false}
     h+=b[0]==='h'?`<h2>${nb(b[1])}</h2>`:b[0]==='p'?`<p>${nb(b[1])}</p>`:b[0]==='b'?`<li>${nb(b[1])}</li>`
      :b[0]==='x'?`<div class="ex"><b lang="en">${bold(b[1])}</b><span>${bold(b[2])}</span>${sayBtn(b[1])}</div>`
+     :b[0]==='i'?`<figure class="art">${ART[b[1]]}</figure>`:b[0]==='r'?`<div class="cut"><div>${b[1].map((e,i)=>`<q><span><b lang="en">${bold(e)}</b><small>${bold(b[2][i])}</small></span>${i<b[1].length-1?'<i>/</i></q>':'</q>'}`).join('')}</div><p>${bold(b[3])}</p>${sayBtn(b[1].join(' '))}</div>`
      :b[0]==='t'?table(b[1]):b[0]==='m'?`<p class="memo"><strong>외우는 방법</strong>${nb(b[1])}</p>`:b[0]==='c'?`<details class="chk"><summary><small>바로 확인 ${++cn}</small><span>${nb(b[1])}</span><em></em></summary><p><b>${nb(b[2])}</b> ${nb(b[3])}</p></details>`:b[0]==='n'?`<p class="note"><strong>주의</strong> ${nb(b[1])}</p>`:`<p class="key">${nb(b[1])}</p>`}
   if(ul)h+='</ul>';
   const lv=l=>u.qs.map((q,i)=>q.l===l?i:-1).filter(i=>i>=0), g=l=>lv(l).filter(i=>rec['u'+n]?.q[i]?.[0]===1).length;
   show(`<div class="top"><div class="in"><a href="#units">단원 목록</a><h1>${n}. ${esc(u.title)}</h1><p>${bold(u.goal)}</p><button class="pri lecgo" id="lecgo">${PLAY}<span>${rec['u'+n]?.l?.[2]?'해설강의 다시 보기':'해설강의 보기'}</span><small>${min(LEC[n-1])}</small></button><button class="sec jump" id="jump">문제로 바로 가기</button></div></div>
   <div class="in"><article class="lesson">${resume()}${h}</article></div>
-  <div class="levels" id="lv"><div class="in"><h2>문제 풀기</h2><div class="lv">${[1,2,3].map(l=>`<button data-l="${l}"><b>${LV[l]} 10문항</b><small>${['','개념을 바로 확인합니다.','비슷한 것을 구별합니다.','직접 쓰고 배열합니다.'][l]}<br>${g(l)?`10문항 중 ${g(l)}문항 맞힘`:'아직 풀지 않음'}</small></button>`).join('')}</div>
+  <div class="levels" id="lv"><div class="in"><h2>문제 풀기</h2><div class="lv">${[1,2,3,4].filter(l=>lv(l).length).map(l=>`<button data-l="${l}"><b>${LV[l]} ${lv(l).length}문항</b><small>${['','개념을 바로 확인합니다.','비슷한 것을 구별합니다.','직접 쓰고 배열합니다.','시험처럼 쓰고, 한 단계 어려운 문제에 도전합니다.'][l]}<br>${g(l)?`${lv(l).length}문항 중 ${g(l)}문항 맞힘`:'아직 풀지 않음'}</small></button>`).join('')}</div>
   <nav class="pn" aria-label="다른 단원">${n>1?`<a href="#unit-${n-1}"><small>이전 단원</small>${n-1}. ${esc(IDX[n-2].title)}</a>`:'<span></span>'}${n<60?`<a href="#unit-${n+1}"><small>다음 단원</small>${n+1}. ${esc(IDX[n].title)}</a>`:''}</nav></div></div>`);
   $('#lecgo').onclick=()=>openLec(n);$('#jump').onclick=()=>$('#lv').scrollIntoView();
   document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>drill(n,u,+b.dataset.l))}
@@ -181,7 +182,7 @@ function lectures(){
 const lit=(i,d,big)=>{const[k,v]=i;
   return k==='n'?`<div class="mem"><small>외우는 방법</small><p class="w">${hand(v)}</p></div>`:k==='b'?`<p class="w">${hand(v)}</p>`:k==='m'?`<p class="m">${hand(v)}</p>`
   :k==='x'||k==='o'?`<p class="ox ${k}"><i role="img" aria-label="${k==='x'?'틀린 표현':'맞는 표현'}">${k==='x'?'✕':'○'}</i><span>${hand(v)}</span></p>`
-  :k==='s'?`<div class="blk">${v.map(([a,b])=>`<span><b>${hand(a)}</b><small>${hand(b)}</small></span>`).join('')}</div>`
+  :k==='p'?`<figure class="art">${ART[v]}</figure>`:k==='s'?`<div class="blk">${v.map(([a,b])=>`<span><b>${hand(a)}</b><small>${hand(b)}</small></span>`).join('')}</div>`
   :k==='t'?`<table><thead><tr>${v[0].map(c=>`<th>${hand(c)}</th>`).join('')}</tr></thead><tbody>${v.slice(1).map((r,j)=>`<tr data-r="${i[2][j+1]}">${r.map(c=>`<td>${hand(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`
   :`<div class="ck"><small>확인 문제</small><p class="w">${hand(v)}</p><p class="an" data-a="${i[3]}">${hand(i[2])}</p><p class="th"><i></i>잠깐 생각해 보세요</p></div>`};
 
@@ -332,12 +333,12 @@ function result(s,qs){
     ${Object.keys(by).map(k=>`<div class="pb"><b>${esc(PARTS[k])}</b><span><i style="width:${by[k][0]/by[k][1]*100}%"></i></span><em style="font-style:normal">${by[k][0]} / ${by[k][1]}</em></div>`).join('')}
     ${us.length?`<h2 style="margin-top:28px;font-size:22px">다시 볼 단원</h2><div class="units">${us.map(u=>`<a href="#unit-${u}"><i>${u}</i><span>${esc(IDX[u-1].title)}</span><em></em></a>`).join('')}</div>`:''}`}
   const full=!s.exam&&s.n&&(!s.review||g===n),pass=g/n>=.7,nx=s.exam==='dx'?(k=>k<0?53:IDX.find(u=>u.part===PARTS[k]).n)(dxWeak(s,qs)):0;
-  const fwd=nx?`${nx}단원으로 가기`:full?(s.l<3?`${LV[s.l+1]} 10문항 풀기`:s.n<60?`다음 ${s.n+1}단원으로 가기`:''):'',re=g<n&&!s.exam;
+  const fwd=nx?`${nx}단원으로 가기`:full?(s.l<(s.n&&IDX[s.n-1].c>30?4:3)?`${LV[s.l+1]} ${s.l===3?IDX[s.n-1].c-30:10}문항 풀기`:s.n<60?`다음 ${s.n+1}단원으로 가기`:''):'',re=g<n&&!s.exam;
   show(`<div class="in quiz"><div class="qh"><span>${esc(s.title)}</span></div><p class="score">${g}<small> / ${n}</small></p>${extra}
   ${full&&!pass?`<p class="key">7문항보다 적게 맞혔습니다. 설명이나 강의를 한 번 더 보고 다시 풀면 훨씬 쉬워집니다.</p>`:''}<div class="act">${fwd?`<button class="${pass||nx?'pri':'sec'}" id="fw">${fwd}</button>`:''}${re?`<button class="${fwd&&pass?'sec':'pri'}" id="re">틀린 문제 다시 풀기</button>`:''}<button class="${fwd||re?'sec':'pri'}" id="bk">${s.back.startsWith('unit')?'단원으로 돌아가기':s.back==='review'?'오답노트로 돌아가기':'시험 목록으로 돌아가기'}</button></div>
   ${g<n?`<h2 style="margin:34px 0 12px;font-size:22px">틀린 문제</h2>${qs.map((q,i)=>s.ok[i]?'':card(q,s.ans[i],i,s.exam?i+1+'. ':'',s.exam&&q.t!=='c'&&has(s.ans[i]),s.n&&!s.review?0:unitOf(s.list[i][0],q))).join('')}`:''}</div>`);
   $('#bk').onclick=()=>{location.hash=s.back};
-  if($('#fw'))$('#fw').onclick=async()=>{if(nx||s.l===3)location.hash='unit-'+(nx||s.n+1);else drill(s.n,(await units())[s.n-1],s.l+1)};
+  if($('#fw'))$('#fw').onclick=async()=>{if(nx||s.l===(s.n&&IDX[s.n-1].c>30?4:3))location.hash='unit-'+(nx||s.n+1);else drill(s.n,(await units())[s.n-1],s.l+1)};
   if($('#re'))$('#re').onclick=()=>start({title:s.title.replace(/ 다시$/,'')+' 다시',back:s.back,review:true,n:s.n,l:s.l,list:s.list.filter((_,i)=>!s.ok[i])});
   app.querySelectorAll('[data-fix]').forEach(b=>b.onclick=()=>{const i=+b.dataset.fix;s.ok[i]=true;note(...s.list[i],true,true);saveRun(s,qs);keep();const y=scrollY;result(s,qs);scrollTo(0,y)})}
 const card=(q,a,i,no,fix,un)=>`<div class="rev"><div class="q ${q.q.includes('\n')?'long':''}">${no}${mark(q.q)}</div>${a!==undefined?`<p><span class="r">내 답</span> ${mark(said(q,a))}</p>`:''}<p><span class="g">정답</span> ${mark(answer(q))}</p><p>${bold(q.e)}</p>${fix?`<button class="sec" data-fix="${i}">내 답도 맞는 문장이면 정답으로 처리</button>`:''}${un?`<p>${toUnit(un)}</p>`:''}</div>`;

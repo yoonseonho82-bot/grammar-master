@@ -47,7 +47,7 @@ def do(n):
 if __name__=='__main__':
     os.makedirs(OUT,exist_ok=True);N=[int(x) for x in sys.argv[1:]] or range(1,61)
     with ProcessPoolExecutor(4) as p:D=dict(p.map(do,N))
-    s=open('../app/index-data.js').read().split('\nconst LEC=')[0].rstrip()
+    s=open('../app/index-data.js').read()
     old=[round(json.load(open(f'{OUT}u{n:02d}.json'))['d']) if os.path.exists(f'{OUT}u{n:02d}.json') else 180 for n in range(1,61)]
-    open('../app/index-data.js','w').write(s+'\nconst LEC='+json.dumps(old)+';\n')
+    open('../app/index-data.js','w').write(re.sub(r'const LEC=.*?;\n',lambda m:'const LEC='+json.dumps(old)+';\n',s))
     print(sum(old)/3600,'시간',min(old),max(old),subprocess.run('du -ch ../app/lec/*.mp3|tail -1',shell=True,capture_output=True,text=True).stdout)

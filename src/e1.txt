@@ -1,6 +1,6 @@
 #E m1|모의고사 1회: 기초 총괄|1부와 2부(1~20단원) 범위의 내신형 시험입니다.|30
-@c 밑줄 친 단어의 품사가 나머지와 다른 것은? :: She smiled [brightly]. | It is a [friendly] dog. | He has a [lovely] voice. | The street looks [lonely]. :: brightly만 부사이고 나머지는 -ly로 끝나는 형용사입니다. #1
-@c 밑줄 친 부분이 보어인 것은? :: My favorite subject is [science]. | I study [science] every day. | We learn [science] at school. | She teaches [science]. :: 주어 = science 관계이므로 보어입니다. #2
+@c 밑줄 친 단어의 품사가 나머지와 다른 것은? :: She smiled [brightly]. | It is a [friendly] dog. | He has a [lovely] voice. | The street looks [lonely]. :: brightly만 부사이고 나머지는 -ly로 끝나는 형용사입니다. #2
+@c 밑줄 친 부분이 보어인 것은? :: My favorite subject is [science]. | I study [science] every day. | We learn [science] at school. | She teaches [science]. :: 주어 = science 관계이므로 보어입니다. #1
 @c 빈칸에 차례로 알맞은 말은? Tom and ___ are cousins. ___ mothers are sisters. :: I - Our | me - Our | I - Us | me - We :: 주어 자리는 I, 명사 mothers 앞은 소유격 Our입니다. #3
 @c 어법상 바른 문장은? :: The books in my bag are heavy. | The books in my bag is heavy. | The book in my bags are heavy. | The books in my bag am heavy. :: 주어의 핵심 books가 복수입니다. #4
 @c 대화의 빈칸에 알맞은 말은? A: Are you and your sister twins? B: ___ I'm two years older. :: No, we aren't. | No, I'm not. | No, they aren't. | Yes, we are. :: '너와 네 여동생'은 '우리'로 답합니다. #5

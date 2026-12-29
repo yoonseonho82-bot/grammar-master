@@ -1,96 +1,126 @@
-#U 1|문장의 재료, 8품사|1
-#G 단어가 문장 안에서 하는 일에 따라 여덟 가지로 나눌 수 있다.
-## 단어마다 맡은 일이 있습니다
-축구팀에는 골을 넣는 선수도 있고 골을 막는 선수도 있습니다. 영어 단어도 문장에서 **맡은 일**이 저마다 다릅니다. 단어를 하는 일에 따라 나눈 이름이 **품사**입니다.
-영어의 품사는 여덟 가지입니다. 한꺼번에 외우지 않아도 됩니다. 중요한 네 가지를 먼저 배우고, 나머지 네 가지는 그다음에 봅니다.
-## 이름은 명사, 움직임은 동사
-**명사**는 사람, 물건, 장소의 **이름**입니다. 음악(music)이나 사랑(love)처럼 만질 수 없는 것의 이름도 명사입니다.
-**동사**는 **움직임이나 상태**를 나타냅니다. 우리말로 '먹다, 달리다, 좋아하다, ~이다'에 해당하는 말입니다.
-|품사|하는 일|예|
-|명사|이름|teacher 선생님, book 책, school 학교, music 음악|
-|동사|움직임, 상태|eat 먹다, run 달리다, like 좋아하다, is ~이다|
-* The boy **runs**. = 그 소년은 달린다. (boy는 명사, runs는 동사)
-* Mina **likes** music. = 미나는 음악을 좋아한다. (Mina와 music은 명사, likes는 동사)
-& '이것의 이름은 ○○'에서 ○○에 들어가면 명사입니다. 이것의 이름은 **책**, 이것의 이름은 **사랑**.
-? 명사를 고르세요. (desk / slowly / eat) >> desk :: 책상이라는 물건의 이름입니다.
-? '노래하다'라는 뜻의 동사는? (song / sing) >> sing :: song은 '노래'라는 이름이므로 명사입니다.
-## 꾸며 주는 말, 형용사와 부사
-**형용사**는 **명사**가 어떤지 알려 줍니다. 명사 바로 앞에 놓거나, is 같은 동사 뒤에서 상태를 설명합니다.
-* She is a **kind** girl. = 그녀는 친절한 소녀이다. (어떤 소녀? 친절한)
-* The room is **clean**. = 그 방은 깨끗하다. (방이 어떤 상태? 깨끗한)
-**부사**는 명사가 아닌 나머지, 곧 **동사, 형용사, 다른 부사**를 꾸밉니다. '어떻게, 얼마나'를 알려 줍니다.
-* She speaks **kindly**. = 그녀는 친절하게 말한다. (어떻게 말해? 친절하게)
-* It is a **very** tall tree. = 그것은 매우 큰 나무이다. (얼마나 큰? 매우)
-부사는 대부분 형용사 끝에 **-ly**를 붙여 만듭니다.
-|형용사|부사|만드는 법|
-|quick 빠른|quick**ly** 빠르게|-ly를 붙임|
-|eas**y** 쉬운|eas**ily** 쉽게|자음 + y는 y를 i로 바꾸고 -ly|
-|fast 빠른|fast 빠르게|모양이 같음|
-& 우리말로 '**~한**'이면 형용사, '**~하게**'이면 부사일 때가 많습니다. 친절**한** kind, 친절**하게** kindly.
-? a (quiet / quietly) room >> quiet :: 명사 room을 꾸미므로 형용사입니다.
-? He walks (quiet / quietly). >> quietly :: 동사 walks를 꾸미므로 부사입니다.
-? happy(행복한)를 부사로 바꾸면? >> happily :: y를 i로 바꾸고 -ly를 붙입니다.
-## 나머지 네 가지 품사
-|품사|하는 일|예|
-|대명사|명사를 대신함|he 그, she 그녀, it 그것|
-|전치사|명사 앞에 붙어 장소, 시간 등을 나타냄|in ~ 안에, at ~에, under ~ 아래에|
-|접속사|말과 말을 이어 줌|and 그리고, but 하지만, because ~ 때문에|
-|감탄사|놀람이나 기쁨을 나타냄|wow 와, oh 오|
-* She lives **in** Seoul. = 그녀는 서울에 산다. (She는 대명사, in은 전치사)
-* Tom **and** Amy are kind. = 톰과 에이미는 친절하다. (and는 접속사)
-& 이름을 풀어 보면 쉽습니다. **대**명사는 명사 **대신**, **전치**사는 명사 **앞에 놓는** 말, **접속**사는 **이어 붙이는** 말입니다.
-? The cat is under the desk.에서 전치사는? >> under :: 명사 the desk 앞에서 위치를 나타냅니다.
-? I am small (in / but) strong. >> but :: '작지만 힘세다'로 두 말을 잇는 접속사입니다.
-## 같은 단어도 하는 일이 바뀝니다
-같은 선수가 어제는 공격, 오늘은 수비를 맡기도 합니다. 단어도 마찬가지입니다. 품사는 단어의 생김새가 아니라 **그 문장에서 하는 일**로 정합니다.
-* I drink **water** every day. = 나는 매일 물을 마신다. ('물'이라는 이름, 명사)
-* I **water** the flowers. = 나는 꽃에 물을 준다. ('물을 주다'라는 움직임, 동사)
-? They play soccer.에서 play의 품사는? (명사 / 동사) >> 동사 :: '하다'라는 움직임입니다. play는 '연극'이라는 명사로도 쓰입니다.
+#U 1|문장의 뼈대, 주어와 동사|1
+#G 영어 문장에서 동사와 주어를 찾고, 어디까지가 뼈대이고 무엇이 덧붙인 말인지 가려낼 수 있다.
+## 먼저 보기: 문장은 기차입니다
+%train|문장 기차. 맨 앞은 기관사 칸(주어) My brother, 그다음은 엔진 칸(동사) plays, 짐칸(목적어) the guitar, 마지막은 떼어 낼 수 있는 칸(수식어) every day
+영어 문장은 칸마다 할 일이 정해진 기차와 같습니다.
+- **기관사 칸**: 누가 움직이는지 알려 줍니다. 이름은 **주어**입니다.
+- **엔진 칸**: 기차를 달리게 합니다. 이름은 **동사**입니다. 엔진이 없으면 기차가 서 있듯이, 동사가 없으면 문장이 되지 않습니다.
+- **뒤에 붙는 칸**: 짐을 싣는 칸도 있고, 떼어 내도 되는 칸도 있습니다.
+## 영어는 자리가 뜻을 정합니다
+우리말은 '나는 사과를 먹는다'를 '사과를 나는 먹는다'로 바꿔도 뜻이 같습니다. '**는, 를**' 같은 꼬리표가 붙어 있기 때문입니다. 영어에는 이런 꼬리표가 없습니다. 칸의 **자리**가 뜻을 정합니다.
+* Tom likes Amy. = 톰은 에이미를 좋아한다.
+* Amy likes Tom. = 에이미는 톰을 좋아한다.
+단어 세 개가 똑같은데, 자리가 바뀌니 좋아하는 사람이 바뀌었습니다.
+또 우리말은 '먹는다'가 맨 끝에 오지만, 영어는 '**누가**' 바로 다음에 '**한다**'가 옵니다.
+|누가|한다|무엇을|
+|I 나는|eat 먹는다|apples. 사과를|
+|Mina 미나는|likes 좋아한다|dogs. 개를|
+* I eat apples. = 나는 사과를 먹는다.
+& 영어로 말하기 전에 '**누가 한다!**'부터 외치세요. '나는 먹는다! 무엇을? 사과를.' 이 순서가 영어 순서입니다.
+? '나는 음악을 좋아한다'는? (I like music. / I music like.) >> I like music. :: '누가 + 한다'가 먼저 옵니다.
+## 엔진부터 찾고, 기관사를 찾으세요
+'**~한다, ~이다**'에 해당하는 말이 **동사**, '**누가, 무엇이**'에 해당하는 말이 **주어**입니다. 찾을 때는 동사가 먼저입니다. 동사를 찾은 다음 그 앞에 대고 '**누가?**' 하고 물으면 주어가 나옵니다.
+* Birds **sing**. = 새들이 노래한다. (노래한다. 누가? 새들이)
+* My sister **plays** the piano. = 내 여동생은 피아노를 친다. (친다. 누가? 내 여동생이)
+주어는 한 단어가 아닐 때가 많습니다. 꾸미는 말까지 모두 기관사 칸에 함께 탑니다.
+* The boy in the park **is** Tom. = 공원에 있는 그 소년은 톰이다. (주어는 The boy in the park)
+& **엔진은 하나!** 문장 하나에 동사는 하나입니다. 이 한마디가 수능 어법 문제까지 통합니다. (동사를 더 쓰려면 and 같은 이음말이 있어야 합니다.)
+? The little dog runs fast.에서 동사는? >> runs :: '달린다'라는 움직임입니다.
+? 같은 문장에서 주어는? >> The little dog :: 누가 달리나요? 그 작은 개입니다.
+## 짐을 싣는 칸, 목적어와 보어
+동사 뒤에는 뜻을 채워 주는 말이 자주 옵니다. '**무엇을, 누구를**'에 해당하면 **목적어**, 주어가 **무엇인지, 어떤지** 설명하면 **보어**입니다. 보어는 '보충하는 말'이라는 뜻입니다.
+* Mina likes **dogs**. = 미나는 개를 좋아한다. (무엇을? 개를. 목적어)
+* My dog is **cute**. = 우리 개는 귀엽다. (개가 어떤데? 귀여운. 보어)
+둘이 헷갈리면 주어와 견주어 보세요.
+%equal|왼쪽은 She is a doctor. 그녀와 의사가 같은 사람이라 등호가 되고 보어. 오른쪽은 She knows a doctor. 그녀와 의사가 다른 사람이라 등호가 안 되고 목적어
+* She is **a doctor**. = 그녀는 의사이다. (그녀 = 의사, 보어)
+* She knows **a doctor**. = 그녀는 의사를 한 명 안다. (그녀 ≠ 의사, 목적어)
+& 주어와 그 말 사이에 **등호(=)**를 넣어 보세요. 말이 되면 보어, 안 되면 목적어입니다.
+? He is my uncle.에서 my uncle은? (목적어 / 보어) >> 보어 :: 그 = 내 삼촌이 됩니다.
+? He helps my uncle.에서 my uncle은? (목적어 / 보어) >> 목적어 :: 그와 삼촌은 다른 사람입니다.
+## 떼어 내도 되는 칸, 수식어
+**언제, 어디서, 어떻게**를 덧붙이는 말이 **수식어**입니다. 맨 뒤 칸을 떼어 내도 기차가 달리듯이, 수식어를 빼도 문장이 됩니다.
+* I eat apples **every day**. = 나는 매일 사과를 먹는다. (언제)
+* Mina sings **in her room**. = 미나는 자기 방에서 노래한다. (어디서)
+주어, 동사, 목적어, 보어, 수식어를 모두 합쳐 **문장 성분**이라고 합니다. 칸의 이름이라고 생각하면 됩니다.
+? We play soccer after lunch.에서 떼어 내도 되는 말은? >> after lunch :: '점심을 먹고 나서'라는 시간을 덧붙인 말입니다.
+## 긴 문장에서 동사 찾기
+문장이 길어지면 주어와 동사가 멀리 떨어집니다. 시험은 바로 이 틈을 노립니다. **괄호**를 쓰면 쉽습니다.
+|차례|할 일|예|
+|1|in, on, at, with, of 같은 짧은 말부터 그 뒤의 이름까지 괄호로 묶기|The girl (with long hair) knows my name.|
+|2|남은 말에서 '~한다, ~이다' 찾기|The girl **knows** my name.|
+|3|'누가?' 하고 묻기|누가 알지? **The girl** with long hair|
+* The girl with long hair **knows** my name. = 머리가 긴 그 소녀는 내 이름을 안다. (동사 knows)
+* The books on the desk **are** mine. = 책상 위에 있는 그 책들은 내 것이다. (동사 are)
+? The man at the door has a big bag.에서 괄호로 묶을 말은? >> at the door :: at부터 이름 the door까지입니다.
+? 같은 문장에서 동사는? >> has :: 괄호를 빼면 The man has a big bag.이 남습니다.
+## 문장을 쓰는 규칙
+- 문장의 **첫 글자**는 대문자로 씁니다.
+- 끝에는 마침표(**.**)를 찍습니다. 묻는 문장에는 물음표(**?**)를 씁니다.
+- **I**(나)와 사람, 나라, 요일, 달(월)의 이름은 문장 중간에서도 대문자로 시작합니다. Tom, Korea, Sunday, May
+? 바르게 쓴 것은? (My name is tom. / My name is Tom.) >> My name is Tom. :: 사람 이름은 대문자로 시작합니다.
 ## 자주 틀리는 것
-! **-ly로 끝난다고 모두 부사는 아닙니다.** friendly(친절한), lovely(사랑스러운), lonely(외로운)는 형용사입니다. a friend**ly** girl처럼 명사를 꾸밉니다.
-! **happy는 '행복하다'가 아니라 '행복한'입니다.** 형용사는 동사가 아니므로 is 같은 동사가 따로 있어야 합니다. He happy.(X) He **is** happy.(O)
-? She is a lovely baby.에서 lovely의 품사는? >> 형용사 :: 명사 baby를 꾸밉니다.
+%twoengine|I am love pizza. am과 love, 엔진이 두 개라 틀린 문장
+! **엔진을 두 개 달지 마세요.** '나는 피자를 좋아해'를 I **am like** pizza.(X)로 쓰는 실수가 아주 많습니다. am과 '좋아한다'는 뜻의 동사 like를 함께 달 수 없습니다. 영어를 쓰는 사람에게는 '나는 피자 같아'라는 엉뚱한 말로 들립니다. I **like** pizza.(O)
+! **엔진을 빼먹지 마세요.** '배고파'는 Hungry.(X)가 아니라 I **am** hungry.(O)입니다. 우리말에 없어도 주어와 동사를 넣어야 합니다.
+%noengine|the cute dog in the park. 엔진 칸이 비어 있어 문장이 아님
+! **길다고 모두 문장은 아닙니다.** the cute dog in the park는 '공원에 있는 귀여운 개'에서 끝났습니다. The cute dog in the park **is** mine.이어야 문장입니다.
+? 문장인 것은? (The girl with a red bag. / The girl has a red bag.) >> The girl has a red bag. :: 동사 has가 있습니다.
+? '그들은 매일 축구를 한다'는? (They are play soccer every day. / They play soccer every day.) >> They play soccer every day. :: are와 play는 둘 다 동사라 함께 쓸 수 없습니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|밑줄 친 부분의 쓰임이 **나머지와 다른 것**은?|넷 다 등호(=)를 넣어 보기. 하나만 되거나 하나만 안 됩니다.|
+|**어법상 틀린** 문장은?|동사를 세기. 0개이거나, 이음말 없이 2개면 틀린 문장입니다.|
+|우리말과 같은 뜻이 되도록 **배열**하시오.|'누가 한다'를 먼저 놓고, 언제·어디서는 뒤로 보내기.|
+## 끊어 읽기
+영어를 거꾸로 돌아와 해석하면 느립니다. 칸마다 끊어서 앞에서부터 차례로 읽으세요.
+/ My brother / plays / the guitar / every day. = 내 형은 / 친다 / 기타를 / 매일 = 내 형은 매일 기타를 친다.
+/ The boy / in the park / is / my friend. = 그 소년은 / 공원에 있는 / ~이다 / 내 친구 = 공원에 있는 그 소년은 내 친구이다.
+/ The girl / with long hair / knows / my name. = 그 소녀는 / 머리가 긴 / 안다 / 내 이름을 = 머리가 긴 그 소녀는 내 이름을 안다.
 ## 한눈에 정리
-|품사|하는 일|예|
-|명사|이름|book, Mina, love|
-|동사|움직임, 상태|run, like, is|
-|형용사|명사를 꾸밈, 상태를 설명함|big, happy|
-|부사|동사, 형용사, 다른 부사를 꾸밈|slowly, very|
-|대명사|명사를 대신함|she, it|
-|전치사|명사 앞에 붙음|in, at|
-|접속사|말을 이어 줌|and, but|
-|감탄사|느낌을 나타냄|wow, oh|
-~ 이름은 명사, 움직임·상태는 동사, 명사를 꾸미면 형용사, 나머지를 꾸미면 부사.
+|문장 성분|기차에서는|뜻|찾는 법|
+|동사|엔진 칸|~한다, ~이다|가장 먼저 찾기. 하나뿐|
+|주어|기관사 칸|누가, 무엇이|동사에 대고 '누가?'|
+|목적어|짐칸|무엇을, 누구를|주어 ≠ 그 말|
+|보어|짐칸|무엇이다, 어떠하다|주어 = 그 말|
+|수식어|떼어 내는 칸|언제, 어디서, 어떻게|빼도 문장이 됨|
+~ 엔진(동사)은 하나! 동사를 먼저 찾고 '누가?' 하고 묻는다.
 =1
-@c 다음 중 명사는? :: teacher | happy | run | slowly :: teacher(선생님)는 사람을 가리키는 이름이므로 명사입니다.
-@c 다음 중 동사는? :: eat | apple | beautiful | with :: eat(먹다)은 동작을 나타내는 동사입니다.
-@c 다음 중 형용사는? :: small | sing | they | quickly :: small(작은)은 명사를 꾸미는 형용사입니다.
-@c 다음 중 부사는? :: quietly | quiet | desk | under :: quietly(조용하게)는 동사를 꾸미는 부사입니다. quiet는 형용사입니다.
-@c 다음 중 대명사는? :: she | Sora | sister | sing :: she는 이름을 대신하는 대명사입니다. Sora와 sister는 명사입니다.
-@c 다음 중 전치사는? :: at | and | am | old :: at은 at school처럼 명사 앞에 쓰는 전치사입니다.
-@c 다음 중 접속사는? :: but | on | big | wow :: but(그러나)은 말과 말을 잇는 접속사입니다.
-@c 단어와 품사가 잘못 짝지어진 것은? :: happy - 명사 | dog - 명사 | sleep - 동사 | oh - 감탄사 :: happy(행복한)는 형용사입니다. 명사는 happiness입니다.
-@c 밑줄 친 단어의 품사는? I [like] music. :: 동사 | 명사 | 형용사 | 전치사 :: like가 '좋아하다'라는 뜻의 동사로 쓰였습니다.
-@c 밑줄 친 단어의 품사는? We live [in] Seoul. :: 전치사 | 접속사 | 부사 | 대명사 :: in이 명사 Seoul 앞에서 장소를 나타내므로 전치사입니다.
+@c 다음 문장의 주어는? My brother plays the guitar. :: My brother | plays | the guitar | brother plays :: '누가?'에 대한 답이 My brother입니다.
+@c 다음 문장의 동사는? The students study math. :: study | The students | math | students :: '공부한다'라는 동작을 나타내는 study가 동사입니다.
+@c 다음 문장의 목적어는? I drink milk every morning. :: milk | I | drink | every morning :: '무엇을?' 마시는지에 대한 답이 milk입니다.
+@c 다음 문장의 보어는? The baby is cute. :: cute | The baby | is | baby is :: 주어 The baby의 상태를 설명하는 cute가 보어입니다.
+@c 다음 문장의 수식어는? She runs in the morning. :: in the morning | She | runs | She runs :: in the morning은 시간을 알려 주며, 빼도 문장이 됩니다.
+@c 올바른 영어 문장은? :: We like pizza. | We pizza like. | Like we pizza. | Pizza we like do. :: 영어의 기본 순서는 '주어 + 동사 + 목적어'입니다.
+@c 문장을 바르게 쓴 것은? :: I live in Korea. | i live in Korea. | I live in korea. | I live in Korea :: I와 나라 이름은 대문자로 쓰고 문장 끝에 마침표를 찍습니다.
+@c '그는 배고프다'를 바르게 쓴 것은? :: He is hungry. | He hungry. | Is hungry. | Hungry he. :: 영어 문장에는 주어 He와 동사 is가 모두 필요합니다.
+@c 동사가 없어서 문장이 아닌 것은? :: The tall boy in the room. | The boy runs. | Birds sing. | She is tall. :: The tall boy in the room은 '방에 있는 키 큰 소년'일 뿐 동사가 없습니다.
+@c 다음 중 문장에 꼭 있어야 하는 두 가지는? :: 주어와 동사 | 주어와 목적어 | 동사와 수식어 | 목적어와 보어 :: 기관사(주어)와 엔진(동사)이 있어야 기차가 달립니다.
 =2
-@c 밑줄 친 단어의 품사가 나머지와 다른 것은? :: He runs [fast]. | She has a [red] bag. | The room is [clean]. | This is an [old] car. :: fast는 동사 runs를 꾸미는 부사이고, 나머지는 모두 형용사입니다.
-@c 다음 중 형용사가 아닌 것은? :: really | friendly | lovely | lonely :: really(정말로)는 부사입니다. 나머지는 -ly로 끝나지만 형용사입니다.
-@c 빈칸에 알맞은 말은? The turtle walks ___. :: slowly | slow | a slow | slowness :: 동사 walks를 꾸미므로 부사 slowly가 필요합니다.
-@c 빈칸에 알맞은 말은? This is a ___ song. :: beautiful | beautifully | beauty | sing :: 명사 song을 꾸미므로 형용사 beautiful이 필요합니다.
-@c 밑줄 친 water의 품사가 나머지와 다른 것은? :: I [water] the plants. | The [water] is cold. | Give me some [water]. | Fish live in [water]. :: '물을 주다'라는 동사로 쓰였습니다. 나머지는 모두 '물'이라는 명사입니다.
-@c 다음 문장에서 접속사는? Tom and I play soccer after school. :: and | after | I | play :: and는 Tom과 I를 잇는 접속사입니다. 여기서 after는 명사 school 앞에 쓴 전치사입니다.
-@c 다음 문장에서 부사는 무엇인가? The very old man smiles. :: very | old | man | smiles :: very가 형용사 old를 꾸미므로 부사입니다.
-@c 밑줄 친 단어와 품사가 같은 것은? The [happy] boy sings. :: new | sadly | boy | dance :: happy는 형용사이고, new(새로운)도 형용사입니다.
-@c 밑줄 친 부분이 꾸미는 말은? She sings [very well]. :: sings | She | very | 없음 :: very well(매우 잘)이 동사 sings를 꾸밉니다.
-@c 다음 중 품사가 모두 같은 단어끼리 묶인 것은? :: book, desk, love | run, go, happy | in, on, and | big, small, slowly :: book, desk, love는 모두 명사로 쓸 수 있습니다. 나머지는 happy(형용사), and(접속사), slowly(부사)가 섞여 있습니다.
+@c 밑줄 친 부분의 역할이 나머지와 다른 것은? :: My father is [a cook]. | I know [a cook]. | She meets [a cook]. | We need [a cook]. :: My father = a cook이므로 보어입니다. 나머지는 모두 목적어입니다.
+@c 밑줄 친 부분이 목적어인 것은? :: He opens [the window]. | He is [a student]. | [The window] is big. | They look [happy]. :: '무엇을' 여는지 나타내므로 목적어입니다.
+@c 밑줄 친 부분의 문장 성분은? They sing [loudly]. :: 수식어 | 목적어 | 보어 | 주어 :: '크게'라고 어떻게 노래하는지 덧붙인 말입니다. 빼도 They sing.이라는 문장이 됩니다.
+@c 다음 문장에서 동사는? The girl with long hair knows my name. :: knows | with | girl | hair :: with long hair는 주어를 꾸미는 말이고 동사는 knows입니다.
+@c 다음 문장의 주어 전체는? The book on the desk is mine. :: The book on the desk | The book | the desk | on the desk :: on the desk가 The book을 꾸미므로 함께 주어 부분을 이룹니다.
+@c Tom을 목적어로 쓴 문장은? :: The teacher helps Tom. | Tom helps the teacher. | Tom is a teacher. | The boy is Tom. :: helps의 대상이 Tom이므로 목적어입니다. The boy is Tom에서 Tom은 보어입니다.
+@c 다음 문장의 성분을 순서대로 바르게 나타낸 것은? Jinho reads books. :: 주어 - 동사 - 목적어 | 주어 - 목적어 - 동사 | 주어 - 동사 - 보어 | 목적어 - 동사 - 주어 :: Jinho가(주어) 읽는다(동사) 책을(목적어).
+@c 다음 문장의 성분을 순서대로 바르게 나타낸 것은? The soup is hot. :: 주어 - 동사 - 보어 | 주어 - 동사 - 목적어 | 주어 - 동사 - 수식어 | 주어 - 보어 - 동사 :: hot이 주어 The soup의 상태를 설명하는 보어입니다.
+@c 어법상 바른 문장은? :: Birds fly in the sky. | Birds in the sky. | Fly birds in the sky. | Birds the sky fly in. :: '주어 + 동사 + 수식어' 순서입니다.
+@c 어법상 틀린 문장은? :: I am love music. | I love music. | I am a singer. | Music is fun. :: am과 love가 모두 동사입니다. 엔진은 하나여야 하므로 I love music.이 맞습니다.
 =3
-@w 형용사를 부사로 바꿔 쓰세요. quick → ___ :: quickly :: 대부분의 형용사는 -ly를 붙이면 부사가 됩니다.
-@w 형용사를 부사로 바꿔 쓰세요. easy → ___ :: easily :: '자음 + y'로 끝나면 y를 i로 바꾸고 -ly를 붙입니다.
-@w 괄호 안의 단어를 알맞은 형태로 쓰세요. He closed the door (careful). :: carefully :: 동사 closed를 꾸미므로 부사 carefully를 씁니다.
-@w 다음 문장에서 전치사를 찾아 쓰세요. The cat sleeps under the table. :: under :: under가 명사 the table 앞에서 위치를 나타냅니다.
-@w 다음 문장에서 대명사를 찾아 쓰세요. Mina likes him. :: him :: him은 남자를 대신 가리키는 대명사입니다.
-@w 다음 문장에서 형용사를 찾아 쓰세요. The brave girl runs fast. :: brave :: brave가 명사 girl을 꾸밉니다. fast는 부사입니다.
-@w 빈칸에 알맞은 접속사를 쓰세요. '나는 피곤하지만 행복하다.' I am tired ___ happy. :: but :: 반대되는 내용은 but으로 잇습니다.
-@o 그 작은 개는 빨리 달린다. :: The small dog runs fast. :: 형용사 small은 명사 앞에, 부사 fast는 동사 뒤에 놓습니다.
-@o 그녀는 매우 친절한 선생님이다. :: She is a very kind teacher. :: '관사 + 부사 + 형용사 + 명사' 순서입니다.
-@o 그들은 공원에서 행복하게 논다. :: They play happily in the park. / They happily play in the park. / They play in the park happily. :: 부사 happily가 동사 play를 꾸밉니다.
+@w 틀린 부분을 고쳐 문장을 다시 쓰세요. We are play tennis on Sundays. :: We play tennis on Sundays. :: are와 play는 둘 다 동사입니다. 치는 움직임을 말하므로 play만 남깁니다.
+@w 다음 문장의 목적어를 찾아 쓰세요. She teaches English at a school. :: English :: '무엇을' 가르치는지에 대한 답이 English입니다.
+@w 다음 문장의 주어를 찾아 쓰세요. In summer, we swim in the sea. :: we :: In summer는 수식어이고 swim의 주체는 we입니다.
+@w 다음 문장의 보어를 찾아 쓰세요. The sky looks blue. :: blue :: 주어 The sky의 상태를 설명합니다.
+@w 틀린 부분을 고쳐 문장을 다시 쓰세요. My mom coffee drinks. :: My mom drinks coffee. :: 동사 drinks가 주어 바로 뒤에 옵니다.
+@o 나는 매일 영어를 공부한다. :: I study English every day. / Every day I study English. :: 주어 + 동사 + 목적어 + 시간 순서입니다.
+@o 내 친구는 가수이다. :: My friend is a singer. :: 주어 + be동사 + 보어 순서입니다.
+@o 그 고양이는 침대에서 잔다. :: The cat sleeps on the bed. :: 주어 + 동사 + 장소 순서입니다.
+@o 우리는 방과 후에 농구를 한다. :: We play basketball after school. / After school we play basketball. :: 주어 + 동사 + 목적어 + 시간 순서입니다.
+@o 저 키 큰 소년이 내 이름을 안다. :: That tall boy knows my name. :: That tall boy 전체가 주어입니다.
+=4
+@w 조건에 맞게 영어로 쓰세요. '내 남동생은 방과 후에 기타를 친다.'\n조건: My brother로 시작하고, plays와 after school을 쓸 것 :: My brother plays the guitar after school. / My brother plays guitar after school. :: 누가(My brother) + 한다(plays) + 무엇을(the guitar) + 언제(after school) 순서입니다.
+@w 다음은 동사가 없어 문장이 아닙니다. 한 단어를 넣어 '큰 가방을 든 그 소년은 내 친구이다'라는 문장으로 쓰세요.\nThe boy with a big bag my friend. :: The boy with a big bag is my friend. :: with a big bag을 괄호로 묶으면 The boy와 my friend만 남습니다. 둘을 잇는 동사 is가 필요합니다.
+@w 두 문장에서 a teacher의 문장 성분을 차례대로 쓰세요. (예: 주어, 동사)\n(1) My aunt is a teacher. (2) My aunt needs a teacher. :: 보어, 목적어 / (1) 보어 (2) 목적어 :: (1) 이모 = 선생님이므로 보어입니다. (2) 이모 ≠ 선생님이므로 목적어입니다.
+@c 다음 문장의 동사는?\nThe small white dog in front of the big house near the park looks hungry. :: looks | front | house | near :: in front of the big house와 near the park를 괄호로 묶으면 The small white dog looks hungry.가 남습니다.
+@c 문장인 것끼리 바르게 묶은 것은?\nⓐ The tall man at the door.\nⓑ My dog sleeps under the bed.\nⓒ Is very cold today.\nⓓ The flowers in the garden are beautiful. :: ⓑ, ⓓ | ⓐ, ⓑ | ⓑ, ⓒ | ⓒ, ⓓ :: ⓐ에는 동사가 없고, ⓒ에는 주어가 없습니다(It is very cold today.). ⓑ는 sleeps, ⓓ는 are가 동사입니다.
