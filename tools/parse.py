@@ -42,9 +42,10 @@ def split(t):
     """물음과 영어 문장을 다른 줄로 나눈다. 물음 바로 뒤 괄호(조건)는 물음 줄에 두고, 괄호만 있으면 나누지 않는다"""
     a,*z=t.split('\n',1)
     m=re.match(r"(.*?[가-힣)\]'’][?.](?: \((?![^()]* / [^()]* / )[^()]*\))?) (?=(?:['‘\"“]*(?:\d{4}|\[?[A-Za-z]|_{3})|[ⓐ<]|\[보기|\([^()]* / |['‘][^'’]*[가-힣]))(.+)$",a)
-    if m and re.search(KO,m[1][-14:]+m[1]) and re.search('[A-Za-z]',m[2]):
+    if m and re.search(KO,m[1][-14:]+m[1]) and re.search(r"[A-Za-z]|^['‘]",m[2]):
         b=m[2];k=re.match(r"(['‘][^'’]*[가-힣][^'’]*['’])\s+(?=[A-Z_(\[])(.+)$",b);a=m[1]+'\n'+(k[1]+'\n'+k[2] if k else b)
-    return '\n'.join([a,*z])
+    t='\n'.join([a,*z])
+    return re.sub(r' (?=[B-D]: )','\n',t) if re.search(r'^A: ',t,re.M) else t
 def parse(f):
     u=dict(body=[],qs=[]); lv=0
     for n,l in enumerate(open(f,encoding='utf8'),1):
