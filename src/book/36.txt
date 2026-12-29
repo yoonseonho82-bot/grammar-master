@@ -1,0 +1,147 @@
+#U 36|one, another, the other, 재귀대명사
+#G 여러 개를 하나씩 가리키고, myself 같은 말을 알맞게 쓸 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? taller than any other (student / students) >> student :: any other 뒤에는 하나입니다.
+? The tail of a cat is longer than (that / those) of a rabbit. >> that :: 꼬리 하나를 받습니다.
+? This is (my / mine) pen. >> my :: 뒤에 명사가 있습니다.
+? every (child / children) >> child :: every 뒤에는 하나입니다.
+? He loves (she / her). >> her :: 목적어 칸입니다.
+## 먼저 보기: 사탕을 하나씩 집어 보세요
+%two2|두 개에서 하나는 one, 남은 하나는 the other|pan
+%+ s | 🍬 | *one* | 하나
+%+ v | 🍭 | *the other* | 마지막 남은 하나
+%three3|세 개에서 하나는 one, 또 하나는 another, 마지막은 the other|pan
+%+ s | 🍬 | *one* | 하나
+%+ o | 🍫 | *another* | 또 하나
+%+ v | 🍭 | *the other* | 마지막 남은 하나
+**the**가 붙으면 '**그 남은 것**'입니다. 더 남아 있으면 the를 붙일 수 없습니다. 마지막을 집을 때 비로소 the가 붙습니다.
+## one과 it
+|말|가리키는 것|예|
+|**it**|바로 **그것**|I lost my pen. I'm looking for **it**.|
+|**one**|같은 종류의 **아무거나 하나**|I lost my pen. I need to buy **one**.|
+* I lost my pen, so I bought one. = 나는 펜을 잃어버려서 (새것) 하나를 샀다.
+* I found my pen. It was under the bed. = 내 펜을 찾았다. 그것은 침대 밑에 있었다.
+여럿이면 **ones**를 씁니다. 형용사도 붙일 수 있습니다. the red **one**, the red **ones**
+* These shoes are small. Do you have bigger ones? = 이 신발은 작네요. 더 큰 것 있나요?
+? My bike is old. I want a new (it / one). >> one :: 바로 그 자전거가 아니라 자전거라는 종류입니다.
+? Where is my phone? Did you see (it / one)? >> it :: 바로 내 그 전화기입니다.
+? I like the blue shoes more than the black (one / ones). >> ones :: 신발이라 여럿입니다.
+## another, the other, others, the others
+|남은 개수|하나일 때|여럿일 때|
+|**더 있을 때** (the 없음)|**another** 또 다른 하나|**others** 다른 것들|
+|**남은 전부** (the 있음)|**the other** 나머지 하나|**the others** 나머지 모두|
+* I have two dogs. One is white, and the other is black. = 나는 개가 두 마리 있다. 한 마리는 희고 나머지 한 마리는 검다.
+* I don't like this cap. Show me another. = 이 모자는 마음에 안 들어요. 다른 것을 보여 주세요.
+* Some like tea, and others like coffee. = 어떤 사람들은 차를 좋아하고, 다른 사람들은 커피를 좋아한다.
+* There are ten students. Three are here, and the others are outside. = 학생이 열 명 있다. 셋은 여기 있고 나머지는 모두 밖에 있다.
+& another는 **an + other**입니다. an이 들어 있으니 **하나**이고, 앞에 the를 또 붙일 수 없습니다.
+? I have two sisters. One is a cook, and (another / the other) is a nurse. >> the other :: 둘 가운데 남은 하나입니다.
+? This cookie is good. Can I have (another / the other)? >> another :: '하나 더'입니다.
+? Some people were singing, and (others / the other) were dancing. >> others :: 다른 사람들, 여럿입니다.
+## 명사와 함께 쓸 때
+|말|뒤에 오는 명사|예|
+|another|하나|another **book**|
+|other|여럿|other **books**|
+|the other|하나, 여럿 모두|the other **book**, the other **books**|
+others와 the others는 이미 여럿을 나타내는 **대명사**라 뒤에 명사가 오지 못합니다. others **books**(X)
+? (Another / Other) students want to join. >> Other :: 뒤의 students가 여럿입니다.
+? I need another (chair / chairs). >> chair :: another 뒤에는 하나입니다.
+## 서로서로, 각각, 둘 다
+|말|뜻|동사|
+|each|각각|단수: **Each** of us **has** a dream.|
+|both|둘 다|복수: **Both** of them **are** kind.|
+|either / neither|둘 가운데 하나 / 둘 다 아닌|단수: **Neither** of them **is** true.|
+|each other, one another|서로|They help **each other**.|
+all, every, both에 not을 붙이면 '**모두가 ~한 것은 아니다**'입니다. 하나도 없다는 뜻이 아닙니다.
+* Not every bird can fly. = 모든 새가 날 수 있는 것은 아니다. (나는 새도 있고 못 나는 새도 있음)
+? Each of the rooms (have / has) a TV. >> has :: each는 단수입니다.
+? Not all students like math.의 뜻은? (모두 싫어한다 / 모두가 좋아하는 것은 아니다) >> 모두가 좋아하는 것은 아니다 :: 좋아하는 학생도 있습니다.
+## 재귀대명사: 자기 자신
+동작이 **주어에게 되돌아올 때** 목적어 칸에 씁니다. '되돌아온다'고 해서 **재귀**대명사입니다.
+|한 명|여럿|
+|I - my**self**|we - our**selves**|
+|you - your**self**|you - your**selves**|
+|he - him**self**, she - her**self**, it - it**self**|they - them**selves**|
+%selfie|I cut him은 그를 베었고 I cut myself는 내가 베였다|pan
+%+ s | 👨➡️👦 | He looked at *him*. | 다른 남자를 보았다
+%+ v | 👨🪞 | He looked at *himself*. | 자기 자신을 보았다
+* She introduced herself. = 그녀는 자기소개를 했다.
+* He looked at himself in the mirror. = 그는 거울 속의 자기 모습을 보았다.
+'**직접, 바로 그 사람이**' 하고 힘주어 말할 때도 씁니다. 이때는 목적어가 아니므로 **빼도 문장이 됩니다.**
+* I made this cake myself. = 내가 이 케이크를 직접 만들었다.
+|표현|뜻|
+|by oneself|혼자서|
+|for oneself|혼자 힘으로|
+|enjoy oneself|즐겁게 지내다|
+|help oneself (to)|마음껏 먹다|
+|teach oneself|독학하다|
+|talk to oneself|혼잣말하다|
+* Please help yourself to the cookies. = 쿠키를 마음껏 드세요.
+? The children enjoyed (them / themselves) at the party. >> themselves :: 즐겁게 지냈다는 표현입니다.
+? 빼도 되는 것은? (He hurt himself. / He fixed the car himself.) >> He fixed the car himself. :: '직접'이라고 힘을 준 말입니다.
+? She lives (by herself / by her). >> by herself :: '혼자서'입니다.
+## 자주 틀리는 것
+! **hisself, theirselves라는 말은 없습니다.** **him**self, **them**selves입니다.
+! **주어 자리에 재귀대명사를 쓰지 마세요.** **Myself** did it.(X) → I did it **myself**.(O)
+! **the another**(X), **others people**(X), **another people**(X → **other** people)
+? 바른 말은? (himself / hisself) >> himself :: 목적격 him에 self를 붙입니다.
+? 둘이 아니라 셋 가운데 두 번째를 말할 때는? (another / the other) >> another :: 아직 하나가 더 남아 있습니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|빈칸에 **one, another, the other** 넣기|모두 몇 개인지 숫자에 동그라미, 마지막에 the|
+|밑줄 친 재귀대명사의 **쓰임이 다른 것**은?|빼 보고 문장이 되면 강조, 안 되면 목적어|
+|one과 it 고르기|앞에 나온 바로 그것인지, 같은 종류인지 보기|
+? I have three balls. One is red, ___ is blue, and the other is green. >> another :: 두 번째이고 하나가 더 남아 있습니다.
+? 생략할 수 있는 것은? (I love myself. / I myself cleaned it.) >> I myself cleaned it. :: 빼도 I cleaned it.이 남습니다.
+## 끊어 읽기
+/ Some students / walk / to school, / and others / take / the bus. = 어떤 학생들은 / 걷는다 / 학교까지 / 그리고 다른 학생들은 / 탄다 / 버스를 = 어떤 학생들은 걸어서, 다른 학생들은 버스로 학교에 간다.
+/ My grandfather / taught / himself / to play / the guitar. = 우리 할아버지는 / 가르치셨다 / 자기 자신에게 / 치는 것을 / 기타를 = 우리 할아버지는 기타를 독학하셨다.
+/ If / this size / is / too big, / I'll bring / you / a smaller one. = 만약 / 이 크기가 / ~하면 / 너무 큰 / 내가 가져다줄게요 / 당신에게 / 더 작은 것을 = 이 크기가 너무 크면 더 작은 것을 가져다드릴게요.
+## 한눈에 정리
+|모두 몇 개|차례|
+|둘|one - the other|
+|셋|one - another - the other|
+|여럿, 일부와 다른 일부|some - others|
+|여럿, 일부와 나머지 모두|some - the others|
+재귀대명사는 동작이 나에게 돌아올 때, 또는 '직접'이라고 힘줄 때 씁니다.
+~ 마지막 남은 것에는 the. another는 하나 더. 주어와 목적어가 같으면 self.
+=1
+@c 빈칸에 알맞은 말은? I have two cats. One is gray, and ___ is brown. :: the other | another | others | the others :: 둘 가운데 남은 하나입니다.
+@c 빈칸에 알맞은 말은? I lost my umbrella. I have to buy ___. :: one | it | them | ones :: 같은 종류의 우산 하나입니다.
+@c 빈칸에 알맞은 말은? This juice is delicious. Can I have ___ glass? :: another | other | others | the others :: '한 잔 더'입니다.
+@c 빈칸에 알맞은 말은? He cut ___ with a knife while cooking. :: himself | his | hisself | he :: 동작이 주어에게 돌아왔습니다.
+@c they의 재귀대명사는? :: themselves | theirselves | themself | theyselves :: them + selves입니다.
+@c 빈칸에 알맞은 말은? Some kids like apples, and ___ like bananas. :: others | another | the other | other :: 다른 아이들, 여럿이고 뒤에 명사가 없습니다.
+@c 'by oneself'의 뜻은? :: 혼자서 | 저절로 즐겁게 | 서로 | 마음껏 :: by myself는 '나 혼자서'입니다.
+@c 빈칸에 알맞은 말은? I don't like these gloves. Show me some other ___. :: ones | one | it | them :: 장갑은 여럿이므로 ones입니다.
+@c 빈칸에 알맞은 말은? They looked at each ___ and smiled. :: other | another | others | one :: each other는 '서로'입니다.
+@c 빈칸에 알맞은 말은? Each of the boys ___ a cap. :: has | have | are having | having :: each는 단수입니다.
+=2
+@c 빈칸에 차례로 알맞은 말은? There are three flags. One is Korean, ___ is French, and ___ is Italian. :: another - the other | the other - another | other - the others | another - others :: 두 번째는 another, 마지막은 the other입니다.
+@c 밑줄 친 재귀대명사를 생략할 수 있는 것은? :: She painted the wall [herself]. | She hurt [herself] yesterday. | He is proud of [himself]. | We enjoyed [ourselves] at the beach. :: '직접'이라고 힘준 말이라 빼도 문장이 됩니다.
+@c 어법상 틀린 문장은? :: The another shoe is under the bed. | The other shoe is under the bed. | I need another shoe. | Other shoes are in the box. :: another에는 이미 an이 들어 있어 the를 붙일 수 없습니다.
+@c 어법상 바른 문장은? :: Other people may disagree. | Others people may disagree. | Another people may disagree. | The others people may disagree. :: 여럿인 people 앞에는 other를 씁니다.
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? (it 또는 one) :: I borrowed your book. I'll return ___ tomorrow. | My watch is broken. I need a new ___. | This cup is dirty. Give me a clean ___. | I have no pen. Can you lend me ___? :: '바로 그 책'이므로 it, 나머지는 one입니다.
+@c 문장의 뜻이 바르지 않은 것은? :: Not all birds can fly. (어떤 새도 날지 못한다.) | Both of us are late. (우리 둘 다 늦었다.) | Neither of them came. (그들 둘 다 오지 않았다.) | Help yourself. (마음껏 드세요.) :: '모든 새가 나는 것은 아니다'입니다.
+@c 빈칸에 차례로 알맞은 말은? There are twenty students. Five wear glasses, and ___ don't. :: the others | others | another | the other :: 나머지 열다섯 명 모두이므로 the others입니다.
+@c 밑줄 친 부분이 틀린 것은? :: They made the cake [theirselves]. | I made the cake [myself]. | We talked about [ourselves]. | The dog hurt [itself]. :: themselves가 맞습니다.
+@c 빈칸에 공통으로 알맞은 말은? I went on a trip by ___. / I taught ___ to swim. :: myself | me | mine | my :: '혼자서', '독학하다'입니다.
+@c 문장에서 him과 himself의 뜻이 바르게 짝지어진 것은? Jun was looking at Tom, and Tom was looking at himself. :: Tom은 자기 자신을 보고 있었다. | Tom은 Jun을 보고 있었다. | Jun은 자기 자신을 보고 있었다. | 두 사람은 서로 보고 있었다. :: himself는 바로 앞의 주어 Tom입니다.
+=3
+@w 빈칸에 알맞은 말을 쓰세요. I have two hands. One is clean, but ___ ___ is dirty. :: the other :: 둘 가운데 남은 하나입니다.
+@w 빈칸에 알맞은 말을 쓰세요. (she) She is talking to ___. '그녀는 혼잣말을 하고 있다.' :: herself :: 말하는 사람과 듣는 사람이 같습니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. My camera is too old. I want to buy a new it. :: My camera is too old. I want to buy a new one. / I want to buy a new one. :: 같은 종류의 하나이므로 one입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Neither of the answers are right. :: Neither of the answers is right. :: neither of는 단수로 받습니다.
+@w 빈칸에 알맞은 한 단어를 쓰세요. Would you like ___ piece of cake? (한 조각 더) :: another :: '하나 더'입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. He made the desk hisself. :: He made the desk himself. :: him + self입니다.
+@o 우리는 서로 매일 전화한다. :: We call each other every day. :: each other = 서로
+@o 나는 이 사진들을 직접 찍었다. :: I took these pictures myself. :: 힘주는 말은 끝에 놓습니다.
+@o 모든 꽃이 향기가 좋은 것은 아니다. :: Not every flower smells good. :: Not every + 하나를 나타내는 명사
+@o 파티에서 즐거운 시간 보내셨나요? :: Did you enjoy yourself at the party? :: enjoy oneself
+=4
+@w 빈칸을 채워 문장 전체를 다시 쓰세요.\nMy aunt has three sons. ___ is a farmer, ___ is a pilot, and ___ is still a student. :: My aunt has three sons. One is a farmer, another is a pilot, and the other is still a student. / One is a farmer, another is a pilot, and the other is still a student. :: 셋은 one - another - the other 차례입니다.
+@w 조건에 맞게 영어로 쓰세요. '그 노인은 종종 혼자서 저녁을 먹는다.'\n조건: The old man, often, dinner, by를 쓸 것 :: The old man often eats dinner by himself. / The old man often has dinner by himself. :: 빈도부사는 일반동사 앞, '혼자서'는 by himself입니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nSome of the eggs were broken, but the other were fine. :: Some of the eggs were broken, but the others were fine. :: 나머지 달걀 모두이므로 the others입니다.
+@c 밑줄 친 재귀대명사의 쓰임이 같은 것끼리 묶은 것은?\nⓐ The mayor [himself] opened the door.\nⓑ Please take care of [yourself].\nⓒ I baked the bread [myself].\nⓓ The cat was washing [itself]. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓒ | ⓒ, ⓓ :: ⓐ와 ⓒ는 '직접'이라고 힘준 말이라 뺄 수 있고, ⓑ와 ⓓ는 목적어라 뺄 수 없습니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nI have two umbrellas, but both are old. I want a new (A)[it / one]. One has a hole, and (B)[another / the other] doesn't open. I tried to fix them (C)[me / myself], but I failed. :: one - the other - myself | one - another - me | it - the other - myself | it - another - me :: (A) 새것 하나, (B) 둘 가운데 남은 하나, (C) 직접 고치려 했습니다.

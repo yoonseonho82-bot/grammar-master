@@ -1,0 +1,134 @@
+#U 33|의문사 + to, 간접의문문
+#G 질문을 문장 속에 넣어 '무엇을 해야 할지, 그가 어디 사는지'를 말할 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? He is (enough tall / tall enough) to reach it. >> tall enough :: enough는 형용사 뒤입니다.
+? She is too tired (to walk / walking). >> to walk :: too ~ to입니다.
+? Where (does he live / he lives)? >> does he live :: 직접 묻는 말이므로 의조주동입니다.
+? I don't know where (does he live / he lives). >> he lives :: 문장 안에서는 주어 + 동사입니다.
+? tell의 목적어는 몇 개까지? >> 두 개 :: tell me a story처럼 씁니다.
+## 먼저 보기: 질문이 얌전해집니다
+%indir|Where does he live?가 I know 속에 들어가면 where he lives|rows
+%+ 혼자 물을 때 | Where:o does:c he:s live?:v
+%+ 문장 속에서 | I_know:m where:o he:s lives.:v
+질문은 혼자 있을 때 엔진을 앞으로 내세우며 큰소리를 냅니다. 그런데 다른 문장 **속으로 들어가면** 얌전해져서 **주어 + 동사**라는 본래 순서로 돌아갑니다. does도 필요 없어지고, 가져갔던 s를 돌려줍니다. 이것이 **간접의문문**입니다.
+## 의문사 + to부정사
+가장 짧게 넣는 방법입니다. '**~해야 할지**'라는 덩어리입니다.
+|표현|뜻|
+|what to do|무엇을 해야 할지|
+|how to use it|그것을 어떻게 쓰는지, 쓰는 법|
+|where to go|어디로 가야 할지|
+|when to start|언제 시작해야 할지|
+|which bus to take|어느 버스를 타야 할지|
+|whom to ask|누구에게 물어봐야 할지|
+* I don't know what to do. = 나는 무엇을 해야 할지 모르겠다.
+* She taught me how to use the oven. = 그녀는 나에게 오븐 쓰는 법을 가르쳐 주었다.
+* We couldn't decide which bus to take. = 우리는 어느 버스를 타야 할지 정하지 못했다.
+**why에는 쓰지 못합니다.** why to go(X)
+& **의문사 + to = 의문사 + 주어 + should + 동사원형.** what to do = what I should do. should가 to 안에 접혀 있다고 생각하세요.
+? Tell me when (stop / to stop). >> to stop :: 의문사 뒤에 to부정사입니다.
+? I don't know what I should buy. = I don't know what ___. >> to buy :: 주어 + should를 to로 접습니다.
+? '수영하는 법'은? (how to swim / what to swim) >> how to swim :: 방법은 how입니다.
+## 간접의문문: 의문사가 있을 때
+**의문사 + 주어 + 동사** 순서로 넣습니다.
+|혼자 물을 때|문장 속에서|달라지는 것|
+|Who **is she**?|I know who **she is**.|자리가 제자리로|
+|Where **does he live**?|I know where **he lives**.|does가 사라지고 s가 돌아옴|
+|What **did you eat**?|Tell me what **you ate**.|did가 사라지고 과거형으로|
+|When **can we go**?|I wonder when **we can go**.|조동사는 주어 뒤로|
+* Can you tell me where the station is? = 역이 어디인지 말해 줄래요?
+* I don't remember what she said. = 그녀가 뭐라고 말했는지 기억나지 않는다.
+& **do, does, did는 문 앞에서 신발을 벗습니다.** 문장 안으로 들어올 때 벗어 두고, 뜻(-s, 과거)만 동사가 가지고 들어옵니다.
+? Do you know what time (is it / it is)? >> it is :: 문장 속에서는 주어 + 동사입니다.
+? I wonder how (did he make / he made) it. >> he made :: did를 벗고 과거형이 됩니다.
+? I want to know how old (are you / you are). >> you are :: how old가 한 덩어리로 앞에 옵니다.
+## 의문사가 주어일 때
+의문사가 주어 노릇을 하면 원래 순서가 **의문사 + 동사**이므로 **그대로** 넣습니다.
+* Who broke the window? = 누가 창문을 깼니?
+* I know who broke the window. = 나는 누가 창문을 깼는지 안다.
+? Tell me what (happened / did happen). >> happened :: what이 주어입니다.
+## 간접의문문: 의문사가 없을 때
+Yes나 No로 답하는 질문은 앞에 **if**나 **whether**(~인지 아닌지)를 붙입니다.
+* Is she busy? = 그녀는 바쁘니?
+* I wonder if she is busy. = 나는 그녀가 바쁜지 궁금하다.
+* Ask him whether he likes pizza. = 그가 피자를 좋아하는지 물어봐. (Does he like pizza?)
+if가 '만약 ~하면'일 때와 '~인지'일 때를 가려야 합니다.
+|if의 뜻|자리|예|
+|만약 ~하면|덧붙인 곁가지|I will go **if** it is sunny.|
+|~인지 아닌지|목적어 칸|I don't know **if** he will come.|
+'~인지'의 if 뒤에는 앞으로의 일에 **will을 씁니다.** 주어 자리나 to부정사 앞에서는 if를 쓰지 못하고 whether만 씁니다. (45단원에서 더 배웁니다.)
+? I'm not sure (that / if) the store is open now. '열었는지'이면? >> if :: '~인지'입니다.
+? I wonder if it (rains / will rain) tomorrow. >> will rain :: '비가 올지'라는 목적어이므로 will을 씁니다.
+? Is it true?를 넣으면? I want to know ___ it is true. >> if :: whether도 됩니다.
+## do you think가 들어가면
+**do you think, believe, guess**로 묻는 말은 Yes, No를 묻는 것이 아니라 **의문사의 답**을 묻습니다. 그래서 의문사가 **맨 앞**으로 나갑니다.
+%thinkq|Do you know who he is와 Who do you think he is|rows
+%+ know: 안다, 모른다로 답함 | Do_you_know:c who:o he:s is?:v
+%+ think: 누구인지로 답함 | Who:o do_you_think:c he:s is?:v
+* Do you know who he is? - Yes, I do. = 그가 누구인지 아니? - 응.
+* Who do you think he is? - I think he is a singer. = 그가 누구라고 생각하니? - 가수인 것 같아.
+? (Do you think what / What do you think) she wants? >> What do you think :: 의문사가 맨 앞으로 나갑니다.
+? Where do you think (is he / he is) now? >> he is :: 뒤는 여전히 주어 + 동사입니다.
+## 자주 틀리는 것
+! **안에서는 뒤집지 마세요.** Do you know where **is he**?(X) → Do you know where **he is**?(O) 앞의 Do you know가 이미 질문입니다.
+! **do와 과거형을 함께 쓰지 마세요.** I know what **did he said**.(X) → I know what **he said**.(O)
+! **의문사와 if를 겹쳐 쓰지 마세요.** I wonder **if what** he wants.(X) → I wonder **what** he wants.(O)
+? 바른 문장은? (I forgot where I put it. / I forgot where did I put it.) >> I forgot where I put it. :: 문장 속에서는 주어 + 동사입니다.
+? She asked me (if / that) I was hungry. >> if :: '배고픈지' 물었습니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|두 문장을 **한 문장으로** 쓰시오.|의문사가 있으면 그대로, 없으면 if. 주어 + 동사로 되돌리기|
+|밑줄 친 if의 **쓰임이 다른 것**은?|'~인지'와 '만약'을 넣어 보기|
+|의문사 + to를 **should로** 바꿔 쓰시오.|주어는 큰 줄기의 주어에 맞추기|
+? if의 쓰임이 다른 하나는? (Call me if you are late. / Ask if he is late. / I wonder if he is late.) >> Call me if you are late. :: '만약 늦으면'입니다. 나머지는 '늦는지'입니다.
+? I don't know. + What does she want? → I don't know ___. >> what she wants :: does를 벗고 s가 돌아옵니다.
+## 끊어 읽기
+/ Could you / tell / me / how to get / to the airport? = ~해 주시겠어요 / 말해 / 나에게 / 가는 방법을 / 공항에 = 공항에 가는 방법을 알려 주시겠어요?
+/ Nobody / knows / when / the pyramids / were built. = 아무도 ~않다 / 안다 / 언제 / 피라미드가 / 지어졌는지 = 피라미드가 언제 지어졌는지 아무도 모른다.
+/ I / asked / the driver / if / the bus / went to City Hall. = 나는 / 물었다 / 기사님께 / ~인지 / 그 버스가 / 시청에 가는 = 나는 기사님께 그 버스가 시청에 가는지 물었다.
+## 한눈에 정리
+|질문|문장 속 모양|예|
+|의문사 있음|의문사 + 주어 + 동사|I know **where he lives**.|
+|의문사가 주어|의문사 + 동사|I know **who did** it.|
+|의문사 없음|if, whether + 주어 + 동사|I wonder **if it is** true.|
+|해야 할 일|의문사 + to부정사|I know **what to do**.|
+~ 문장 속에 들어간 질문은 주어 + 동사로. 의문사가 없으면 if. should는 to로 접는다.
+=1
+@c 빈칸에 알맞은 말은? I don't know what ___ for dinner. :: to cook | cook | cooking | cooks :: 의문사 + to부정사입니다.
+@c 빈칸에 알맞은 말은? Do you know where ___? :: she is | is she | does she | she be :: 문장 속에서는 주어 + 동사입니다.
+@c 빈칸에 알맞은 말은? I wonder ___ he is coming. :: if | that | what | who :: 의문사가 없는 질문은 if로 넣습니다.
+@c 'how to swim'의 뜻은? :: 수영하는 방법 | 수영해야 할 곳 | 수영해야 할 때 | 수영한 까닭 :: how는 방법입니다.
+@c 빈칸에 알맞은 말은? Tell me who ___ this picture. :: drew | did draw | drawn | to draw it :: 의문사가 주어이므로 바로 동사가 옵니다.
+@c 'Where does he work?'를 I know 뒤에 바르게 넣은 것은? :: I know where he works. | I know where does he work. | I know where he work. | I know where he does work. :: does가 사라지고 s가 돌아옵니다.
+@c 빈칸에 알맞은 말은? Ask the teacher ___ to hand in the homework. :: when | why | if | that :: '언제 내야 할지'입니다. why와 if 뒤에는 to부정사를 쓰지 않습니다.
+@c 같은 뜻이 되도록 할 때 빈칸에 알맞은 말은? I don't know where to sit. = I don't know where I ___ sit. :: should | did | am | have :: to부정사에 should가 접혀 있습니다.
+@c 빈칸에 알맞은 말은? ___ do you think will win the game? :: Who | If | That | Whether :: do you think가 있으면 의문사가 맨 앞에 옵니다.
+@c 빈칸에 알맞은 말은? I can't remember what she ___ yesterday. :: said | did say | does say | to say :: 문장 속에서 did가 사라지고 과거형이 됩니다.
+=2
+@c 어법상 틀린 문장은? :: I wonder how old is he. | I wonder how old he is. | I wonder if he is old. | How old is he? :: 문장 속에서는 he is입니다.
+@c 어법상 바른 문장은? :: Can you tell me when the movie starts? | Can you tell me when does the movie start? | Can you tell me when starts the movie? | Can you tell me when the movie start? :: 의문사 + 주어 + 동사이고 주어가 하나이므로 starts입니다.
+@c 밑줄 친 if의 쓰임이 나머지와 다른 것은? :: Take a taxi [if] you are tired. | I don't know [if] he is tired. | She asked [if] I was tired. | I wonder [if] they are tired. :: '만약 ~하면'입니다. 나머지는 '~인지'입니다.
+@c 빈칸에 들어갈 수 없는 말은? We don't know ___ to do it. :: why | how | when | where :: why 뒤에는 to부정사를 쓰지 않습니다.
+@c 두 문장을 바르게 합친 것은? I'm not sure. Did she call me? :: I'm not sure if she called me. | I'm not sure if did she call me. | I'm not sure that did she call me. | I'm not sure if she call me. :: did가 사라지고 called가 됩니다.
+@c 어법상 바른 질문은? :: What do you think he wants? | Do you think what he wants? | What do you think does he want? | What you think he wants? :: 의문사 + do you think + 주어 + 동사입니다.
+@c 대화의 빈칸에 알맞은 말은? A: ___ B: Yes, I do. She is my cousin. :: Do you know who she is? | Who do you think she is? | Who is she? | Do you know who is she? :: Yes로 답할 수 있는 질문이고 순서는 who she is입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? He showed me how [fix] the chain. :: to fix | fixing | fixed | 고칠 필요 없음 :: 의문사 + to부정사입니다.
+@c 빈칸에 차례로 알맞은 말은? I asked him where ___ , and he told me which bus ___. :: he lived - to take | did he live - to take | he lived - taking | did he live - take :: 문장 속 질문은 주어 + 동사, '어느 버스를 타야 할지'는 to take입니다.
+@c 어법상 틀린 문장은? :: I don't know who did make this mess. | I don't know who made this mess. | I don't know what to say. | I don't know whether it is safe. :: who가 주어이므로 바로 made입니다.
+=3
+@w 한 문장으로 쓰세요. I don't know. Where is my key? :: I don't know where my key is. / I do not know where my key is. :: 주어 my key가 is 앞으로 갑니다.
+@w 한 문장으로 쓰세요. Tell me. What did you buy? :: Tell me what you bought. :: did가 사라지고 bought가 됩니다.
+@w to부정사를 써서 바꿔 쓰세요. She doesn't know how she should open the box. :: She doesn't know how to open the box. :: 주어 + should를 to로 접습니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Do you know why is he angry? :: Do you know why he is angry? :: 문장 속에서는 주어 + 동사입니다.
+@w if를 써서 한 문장으로 쓰세요. I wonder. Does this bus go downtown? :: I wonder if this bus goes downtown. :: does가 사라지고 goes가 됩니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Do you think when the show will start? :: When do you think the show will start? :: 의문사가 맨 앞으로 나갑니다.
+@o 나는 누구를 믿어야 할지 모르겠다. :: I don't know who to trust. :: 의문사 + to부정사
+@o 너는 그 가게가 언제 닫는지 아니? :: Do you know when the store closes? :: when + 주어 + 동사
+@o 그는 나에게 내가 피곤한지 물었다. :: He asked me if I was tired. :: if + 주어 + 동사
+@o 그녀가 왜 울었다고 생각하니? :: Why do you think she cried? :: 의문사 + do you think + 주어 + 동사
+=4
+@w 한 문장으로 쓰세요.\nCould you tell me? + How long does it take to get there? :: Could you tell me how long it takes to get there? :: how long이 한 덩어리로 앞에 오고, does가 사라지며 takes가 됩니다.
+@w 조건에 맞게 영어로 쓰세요. '그들은 내일 비가 올지 궁금해한다.'\n조건: wonder, if, rain, tomorrow를 쓸 것 :: They wonder if it will rain tomorrow. / They are wondering if it will rain tomorrow. :: '~인지'의 if 뒤에는 앞으로의 일에 will을 씁니다.
+@w 다음 글에서 어법상 틀린 문장을 찾아 바르게 고쳐 쓰세요.\nI lost my way in a new city. I didn't know which way to go. I asked a man where was the subway station. He kindly showed me how to get there. :: I asked a man where the subway station was. :: 문장 속에서는 의문사 + 주어 + 동사입니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nI don't know (A)[if / that] Yuna is home. Do you know where (B)[has she gone / she has gone]? Please tell me what (C)[to do / doing]. :: if - she has gone - to do | that - she has gone - to do | if - has she gone - doing | that - has she gone - to do :: (A) '집에 있는지', (B) 문장 속이므로 주어 + 동사, (C) 의문사 + to부정사입니다.
+@c 어법상 바른 것끼리 묶은 것은?\nⓐ Who do you think is the best player?\nⓑ I'd like to know how much is it.\nⓒ No one knows what caused the fire.\nⓓ She can't decide what wear. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓑ는 how much it is, ⓓ는 what to wear가 맞습니다. ⓒ는 what이 주어입니다.

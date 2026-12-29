@@ -1,0 +1,104 @@
+#U 28|현재완료 1: have p.p.의 뜻
+#G 과거의 일이 지금과 이어질 때 have + p.p.를 만들고 그 뜻을 알아볼 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? It is kind (for / of) you to help me. >> of :: You are kind.가 말이 됩니다.
+? I found (it / that) easy to cook. >> it :: 뒤의 to cook을 대신합니다.
+? eat의 3단 변화는? eat - ate - ___ >> eaten :: 세 번째 모양이 p.p.입니다.
+? go의 3단 변화는? go - went - ___ >> gone :: 외워 두어야 하는 모양입니다.
+? I had my bike (steal / stolen). >> stolen :: 자전거는 도둑맞았으므로 p.p.입니다.
+## 먼저 보기: 열쇠는 지금 어디에?
+%key2|I lost my key는 지난 일만, I have lost my key는 지금도 열쇠가 없다|pan
+%+ m | 🔑📅 | I *lost* my key. | 그때 잃어버렸다 (지금은 모름)
+%+ v | 🔑🚪 | I *have lost* my key. | 잃어버려서 지금 없다
+우리말로는 둘 다 '나는 열쇠를 잃어버렸다'입니다. 그런데 영어는 **지난 일이 지금까지 이어질 때** 다른 모양을 씁니다. 그것이 **현재완료**입니다. have는 '가지고 있다'이지요. '잃어버린 일을 **지금도 가지고 있다**'고 생각하면 됩니다.
+## 과거와 지금을 잇는 다리
+%bridge|과거형은 점 하나, 현재완료는 과거에서 지금까지 이어진 줄|time
+%+ 점 | 15 | 과거형
+%+ 줄 | 25 | 60 | have p.p. | 지금까지 이어짐
+|시제|문장|지금은?|
+|과거|I lost my key.|찾았는지 모른다|
+|현재완료|I have lost my key.|지금도 열쇠가 없다|
+? 지금도 다리가 아픈 것이 분명한 문장은? (I broke my leg. / I have broken my leg.) >> I have broken my leg. :: 지난 일이 지금까지 이어집니다.
+## 만드는 법: have, has + p.p.
+**p.p.**(과거분사)는 3단 변화의 세 번째 모양입니다. go - went - **gone**, see - saw - **seen**. 규칙대로 -ed가 붙는 동사는 두 번째와 세 번째가 같습니다. finish - finished - **finished**
+|종류|모양|예|
+|긍정|have, has + p.p.|She **has eaten** lunch.|
+|부정|have, has + **not** + p.p.|I **haven't seen** it.|
+|의문|**Have, Has** + 주어 + p.p. ~?|**Have** you **been** to Jeju?|
+주어가 he, she, it이면 **has**입니다. 줄여서 I've, you've, he's, she's라고 씁니다.
+* She has eaten lunch. = 그녀는 점심을 먹었다. (그래서 지금 배고프지 않다)
+* I haven't seen the movie. = 나는 그 영화를 본 적이 없다.
+* Have you finished your homework? - Yes, I have. = 숙제 끝냈니? - 응, 끝냈어.
+& 여기서 have는 **조동사 노릇**을 합니다. 그래서 do를 부르지 않고 have가 앞으로 나가고, have 뒤에 not이 붙습니다.
+? He (have / has) left. >> has :: 주어가 he입니다.
+? (Do / Have) you met her? >> Have :: 뒤에 p.p. met이 있으므로 엔진은 have입니다.
+? I have (wrote / written) a letter. >> written :: write - wrote - written, 세 번째 모양입니다.
+## 네 가지 뜻
+현재완료는 '지금까지'라는 하나의 뜻에서 네 갈래로 나뉩니다. **함께 쓰는 말**을 보면 쉽게 가려집니다.
+%perf4|경험, 계속, 완료, 결과 네 가지|pan
+%+ s | 🗺️ | ever, never | 해 본 적 있다
+%+ o | ➡️ | for, since | 쭉 해 왔다
+%+ c | ✅ | just, already | 막 했다
+%+ v | 💔 | lost, gone | 그래서 지금은
+|뜻|함께 쓰는 말|예|
+|경험: ~한 적이 있다|ever, never, before, once, twice|I have never seen snow.|
+|계속: ~해 왔다|for + 기간, since + 시작한 때|I have lived here for ten years.|
+|완료: 막, 벌써 ~했다|just, already, yet|I have just arrived.|
+|결과: ~해 버렸다 (그래서 지금은 …)|lose, go, leave, break|He has gone to Paris.|
+* I have never seen snow. = 나는 눈을 본 적이 없다.
+* I have lived here for ten years. = 나는 여기에서 십 년 동안 살아 왔다. (지금도 산다)
+* I have just arrived. = 나는 막 도착했다.
+* He has gone to Paris. = 그는 파리로 가 버렸다. (그래서 지금 여기 없다)
+& **경·계·완·결.** 경험, 계속, 완료, 결과. 시험에 나오는 네 가지입니다.
+? I have known her since 2020.의 뜻은? (경험 / 계속) >> 계속 :: since는 '~부터 쭉'입니다.
+? Have you ever eaten snails?의 뜻은? (경험 / 완료) >> 경험 :: ever는 '한 번이라도'입니다.
+? The bus has already left.의 뜻은? (계속 / 완료) >> 완료 :: already는 '벌써'입니다.
+## for와 since
+|말|뒤에 오는 것|예|
+|**for**|얼마나 오래 (길이)|for three days, for ten years|
+|**since**|언제부터 (시작한 때)|since Monday, since 2020, since I was five|
+* She has been sick for three days. = 그녀는 사흘 동안 아팠다. (지금도 아프다)
+* She has been sick since Monday. = 그녀는 월요일부터 아팠다.
+& for 뒤에는 **숫자로 센 길이**, since 뒤에는 **달력에 찍을 수 있는 점**이 옵니다.
+? We have been friends (for / since) five years. >> for :: 5년이라는 길이입니다.
+? He has played the piano (for / since) he was six. >> since :: 시작한 때입니다. since 뒤에는 주어 + 동사도 올 수 있습니다.
+## been to와 gone to
+|표현|뜻|지금 있는 곳|
+|have **been** to|~에 가 본 적이 있다|돌아와서 여기|
+|have **gone** to|~에 가 버렸다|거기|
+* She has been to London. = 그녀는 런던에 가 본 적이 있다.
+* She has gone to London. = 그녀는 런던에 가고 없다.
+'나'나 '너'가 가 버렸다면 지금 이야기할 수 없겠지요. 그래서 I, you, we에는 have gone to를 보통 쓰지 않습니다.
+? I have (been / gone) to Busan twice. >> been :: 가 본 적이 있다는 경험입니다.
+? A: Where is Jun? B: He has (been / gone) to the bank. >> gone :: 지금 여기에 없습니다.
+## 자주 틀리는 것
+! **과거형이 아니라 p.p.를 씁니다.** I have **saw**(X) → I have **seen**(O), He has **went**(X) → He has **gone**(O)
+! **지난 때를 콕 찍는 말과 함께 쓰지 못합니다.** I have met him **yesterday**.(X) → I met him yesterday.(O) yesterday, ago, last week, in 2010이 있으면 과거형입니다. (다음 단원에서 자세히 배웁니다.)
+! **She's의 's는 둘입니다.** She's happy.는 is, She's **eaten**.은 has입니다. 뒤가 p.p.이면 has를 먼저 떠올리세요.
+? They have (know / known) each other for a long time. >> known :: know - knew - known입니다.
+? I (lost / have lost) my cap last week. >> lost :: last week이라는 때가 찍혀 있습니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|밑줄 친 현재완료의 **쓰임이 같은 것**은?|함께 쓴 말(ever, for, just)로 경·계·완·결 가르기|
+|두 문장을 현재완료로 **합쳐 쓰시오.**|'시작한 때 + 지금도'이면 for나 since|
+|대화의 빈칸 been / gone|그 사람이 지금 여기 있는지 보기|
+? I lost my bag. I still don't have it.을 한 문장으로 쓰면? >> I have lost my bag. :: 지금도 없으므로 현재완료입니다.
+? 쓰임이 다른 하나는? (I've just eaten. / I've never eaten it. / He has already eaten.) >> I've never eaten it. :: 경험입니다. 나머지는 완료입니다.
+## 끊어 읽기
+/ My grandparents / have lived / in this house / for fifty years. = 우리 할아버지와 할머니는 / 살아 오셨다 / 이 집에서 / 오십 년 동안 = 우리 할아버지와 할머니는 이 집에서 오십 년째 살고 계신다.
+/ Have you / ever tried / Vietnamese food? = 너는 ~한 적 있니 / 한 번이라도 먹어 본 / 베트남 음식을 = 너는 베트남 음식을 먹어 본 적 있니?
+/ The boy / who lives upstairs / has broken / his arm. = 그 소년은 / 위층에 사는 / 부러뜨렸다 (지금도) / 자기 팔을 = 위층에 사는 소년은 팔이 부러졌다.
+## 한눈에 정리
+|뜻|짝이 되는 말|예|
+|경험|ever, never, before, once|I have **never** been there.|
+|계속|for, since|I have lived here **for** two years.|
+|완료|just, already, yet|She has **just** left.|
+|결과|lose, go|He has **gone** home.|
+~ 과거의 일이 지금까지 이어지면 have + p.p. 경·계·완·결.
+=4
+@w 두 문장을 현재완료를 써서 한 문장으로 쓰세요.\nI started to learn Chinese three years ago. I still learn it.\n조건: I have로 시작하고 for를 쓸 것 :: I have learned Chinese for three years. / I have learnt Chinese for three years. / I have been learning Chinese for three years. :: 3년이라는 길이이므로 for를 씁니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nMy uncle has went to Canada, so he isn't here now. :: My uncle has gone to Canada, so he isn't here now. / My uncle has gone to Canada, so he is not here now. :: has 뒤에는 p.p.가 옵니다. go - went - gone입니다.
+@w 조건에 맞게 영어로 쓰세요. '너는 전에 말을 타 본 적이 있니?'\n조건: ever, ride a horse, before를 쓰되 필요하면 모양을 바꿀 것 :: Have you ever ridden a horse before? :: 경험을 묻는 Have you ever + p.p.입니다. ride - rode - ridden
+@c 밑줄 친 부분의 쓰임이 [보기]와 같은 것은?\n[보기] She [has worked] here since 2015. :: We [have had] this car for a long time. | I [have read] the book twice. | He [has just finished] dinner. | They [have gone] to Japan. :: 보기와 이 문장은 '쭉 해 왔다'는 계속입니다. 나머지는 차례로 경험, 완료, 결과입니다.
+@c 대화의 흐름상 어색한 것은? :: A: Is Mina home? B: No, she has been to the store. She isn't back yet. | A: Have you met Mr. Lee? B: No, I haven't. | A: How long have you had a cat? B: Since last spring. | A: Has the train arrived? B: Not yet. :: 가고 없는 사람에게는 has gone to를 씁니다.

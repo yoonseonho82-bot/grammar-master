@@ -1,0 +1,146 @@
+#U 37|접속사 넓히기: though, while, both A and B
+#G 뜻이 여럿인 접속사를 가려 읽고, 접속사와 전치사를 바르게 고를 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? Though he is rich, (but he / he) is not happy. >> he :: 고리는 하나면 됩니다.
+? Unless you (hurry / don't hurry), you'll be late. >> hurry :: unless에 not이 들어 있습니다.
+? I'll call you when I (arrive / will arrive). >> arrive :: 때의 곁가지에는 현재형입니다.
+? 둘 가운데 남은 하나는? (another / the other) >> the other :: 마지막에는 the가 붙습니다.
+? because of 뒤에는? (명사 / 주어 + 동사) >> 명사 :: because 뒤에는 주어 + 동사입니다.
+## 먼저 보기: 고리 뒤를 보세요
+%conjprep|접속사 뒤에는 주어 동사, 전치사 뒤에는 명사|rows
+%+ 접속사 + 문장 | though:c it:s was_raining:v
+%+ 전치사 + 명사 | despite:c the_rain:o
+둘 다 '비가 오는데도'입니다. 그런데 고리(접속사) 뒤에는 **기차(주어 + 동사)**가, 전치사 뒤에는 **명사 하나**가 옵니다. 시험에서는 뜻이 아니라 **뒤에 무엇이 오는지**로 고릅니다.
+## 비록 ~지만: though 무리
+**though, although, even though** 뒤에는 주어 + 동사가 옵니다. 뜻은 거의 같고 even though가 가장 셉니다.
+* Although it was cold, we went swimming. = 추웠지만 우리는 수영하러 갔다.
+* He looks young, though he is over sixty. = 그는 예순이 넘었지만 젊어 보인다.
+**even if**는 '설령 ~하더라도'라는 **가정**입니다. 아직 일어나지 않은 일에 씁니다.
+* Even if it rains, we will go. = 설령 비가 오더라도 우리는 갈 것이다.
+? (Although / Despite) she was tired, she kept working. >> Although :: 뒤에 주어 + 동사가 있습니다.
+? Even though it is raining now는? (지금 비가 온다 / 비가 올지도 모른다) >> 지금 비가 온다 :: even though는 사실, even if는 가정입니다.
+## while의 두 얼굴
+|뜻|예|
+|~하는 **동안**|**While** I was sleeping, it snowed.|
+|~하는 **반면에**|I like tea, **while** my brother likes coffee.|
+* While I was sleeping, it snowed. = 내가 자는 동안 눈이 왔다.
+* I like tea, while my brother likes coffee. = 나는 차를 좋아하는 반면에 형은 커피를 좋아한다.
+앞뒤가 **같은 때**의 일이면 '동안', **서로 다른 점**을 견주면 '반면에'입니다. '반면에'로는 **whereas**도 씁니다.
+? Some birds fly south, while others stay.의 while은? (~하는 동안 / ~하는 반면에) >> ~하는 반면에 :: 떠나는 새와 머무는 새를 견줍니다.
+? While you were out, Tom called.의 while은? >> ~하는 동안 :: 같은 때에 일어난 일입니다.
+## since와 as도 얼굴이 여럿
+|접속사|뜻|예|
+|since|~한 **뒤로 쭉** (큰 줄기가 현재완료)|I have lived here **since** I was born.|
+|since|~하기 **때문에**|**Since** it was late, we went home.|
+|as|~하기 **때문에**|**As** I was tired, I went to bed.|
+|as|~할 **때**, ~하면서|**As** I opened the door, the cat ran out.|
+|as|~**하는 대로**|Do **as** I say.|
+|as|~할**수록**|**As** we get older, we learn more.|
+* Do as I say. = 내가 말하는 대로 해라.
+* As we get older, we learn more. = 나이가 들수록 우리는 더 많이 배운다.
+& as는 '**같은 때, 같은 모습**'을 나타내는 말입니다. 어떤 뜻인지 헷갈리면 '~하면서'를 먼저 넣고, 어색하면 '때문에', '~하는 대로' 차례로 넣어 보세요.
+? Since I don't have money, I can't buy it.의 since는? (~한 뒤로 / ~때문에) >> ~때문에 :: 까닭입니다.
+? As you know, he is busy.의 as는? (~하는 대로, ~하듯이 / ~때문에) >> ~하는 대로, ~하듯이 :: '네가 알고 있듯이'입니다.
+## 접속사와 전치사 짝
+|뜻|접속사 (+ 주어 + 동사)|전치사 (+ 명사)|
+|~ 때문에|because, since, as|because of, due to|
+|~ 동안|while|during, for|
+|~에도 불구하고|though, although|despite, in spite of|
+|~할 때까지|until|until|
+|~ 전에, 뒤에|before, after|before, after|
+* We stayed home because of the storm. = 우리는 폭풍 때문에 집에 있었다.
+* Despite the noise, the baby slept well. = 시끄러운데도 아기는 잘 잤다.
+despite 뒤에는 of를 붙이지 않습니다. **in spite of**에만 of가 있습니다.
+? (During / While) the movie, he fell asleep. >> During :: 뒤에 명사 the movie만 있습니다.
+? (Despite / Although) his age, he runs every day. >> Despite :: 뒤에 명사 his age만 있습니다.
+? She was late (because / due to) the traffic. >> due to :: 뒤에 명사만 있습니다.
+## so that과 so ~ that
+%sothat|so that은 목적, so tired that은 결과|pan
+%+ s | 🎯 | study *so that* I can pass | 합격하려고 (목적)
+%+ c | 💥 | *so* tired *that* I slept | 너무 피곤해서 (결과)
+|모양|뜻|예|
+|so that + 주어 + can, will|~하도록, ~하려고|Speak loudly **so that** everyone can hear.|
+|so + 형용사 + that|너무 ~해서 …하다|It was **so** loud **that** I woke up.|
+* Speak loudly so that everyone can hear. = 모두가 들을 수 있도록 크게 말해라.
+? I took a taxi (so that / so) I could arrive on time. '제시간에 도착하려고'이면? >> so that :: 목적입니다.
+## 짝으로 다니는 접속사 다지기
+|짝|뜻|동사|
+|both A and B|A와 B 둘 다|여럿|
+|either A or B|A나 B 가운데 하나|B|
+|neither A nor B|A도 B도 아닌|B|
+|not only A but (also) B|A뿐 아니라 B도|B|
+|B as well as A|A뿐 아니라 B도|**B**|
+A와 B는 **같은 모양**이어야 합니다. 명사면 명사, -ing면 -ing, to부정사면 to부정사입니다.
+* She is good at both singing and dancing. = 그녀는 노래와 춤 둘 다 잘한다.
+* You can either stay here or come with me. = 너는 여기 있든지 나와 함께 가든지 할 수 있다.
+? He is not only smart but also (kindness / kind). >> kind :: 앞의 smart가 형용사입니다.
+? Neither my brother nor my parents (is / are) home. >> are :: 가까운 my parents에 맞춥니다.
+? 짝이 틀린 것은? (either ~ nor / both ~ and) >> either ~ nor :: either는 or, neither는 nor와 짝입니다.
+## 명령문과 접속사 한 번 더
+명령문 + **and**는 '그러면', 명령문 + **or**는 '그렇지 않으면'입니다.
+* Leave now, or you will miss the train. = 지금 떠나라, 그렇지 않으면 기차를 놓칠 것이다.
+? Take this road, (and / or) you'll get there soon. >> and :: '그러면'입니다.
+## 자주 틀리는 것
+! **despite 뒤에 문장을 쓰지 마세요.** despite **it was raining**(X) → although it was raining, despite **the rain**(O)
+! **despite of는 없는 말입니다.** despite(O), in spite of(O)
+! **neither와 not을 함께 쓰지 마세요.** I do**n't** like **neither** tea nor coffee.(X) → I like **neither** tea nor coffee.(O)
+? 바른 말은? (despite of the cold / in spite of the cold) >> in spite of the cold :: despite에는 of가 없습니다.
+? She not only sings but also (writes / to write) songs. >> writes :: sings와 같은 모양입니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|밑줄 친 while, since, as의 **쓰임이 다른 것**은?|'동안, 반면에', '한 뒤로, 때문에'를 넣어 보기|
+|수능 어법: **because / because of**|뒤에 동사가 있는지부터 찾기|
+|두 문장을 **both ~ and로** 이어 쓰시오.|공통된 부분을 하나로 묶고 다른 부분만 A, B에|
+? since의 뜻이 다른 하나는? (Since it's Sunday, he is home. / Since you're here, help me. / I've been sick since I ate it.) >> I've been sick since I ate it. :: '먹은 뒤로 쭉'입니다. 나머지는 '때문에'입니다.
+? 뒤에 '주어 + 동사'가 올 수 있는 것은? (during / while / despite) >> while :: 나머지는 전치사입니다.
+## 끊어 읽기
+/ Although / the hotel / was old, / the rooms / were / very clean. = 비록 ~지만 / 그 호텔은 / 낡았다 / 방은 / ~했다 / 아주 깨끗한 = 그 호텔은 낡았지만 방은 아주 깨끗했다.
+/ Not only the players / but also the coach / was / surprised / by the score. = 선수들뿐 아니라 / 감독도 / ~했다 / 놀란 / 점수에 = 선수들뿐 아니라 감독도 점수에 놀랐다.
+/ She / wrote down / the number / so that / she / wouldn't forget / it. = 그녀는 / 적었다 / 번호를 / ~하도록 / 그녀가 / 잊지 않다 / 그것을 = 그녀는 잊지 않으려고 번호를 적었다.
+## 한눈에 정리
+|접속사|뜻|조심할 것|
+|though, although|비록 ~지만|명사 앞에는 despite|
+|while|~하는 동안, ~하는 반면에|명사 앞에는 during|
+|since|~한 뒤로, ~때문에|현재완료와 쓰이면 '~한 뒤로'|
+|so that|~하도록|so ~ that은 '너무 ~해서'|
+~ 뒤에 주어 + 동사가 있으면 접속사, 명사만 있으면 전치사. 짝 접속사는 같은 모양끼리.
+=1
+@c 빈칸에 알맞은 말은? ___ it was snowing, he walked to school. :: Although | Despite | Because of | During :: 뒤에 주어 + 동사가 있고 앞뒤가 반대되는 내용입니다.
+@c 빈칸에 알맞은 말은? I read a book ___ I was waiting for the bus. :: while | during | for | despite :: 뒤에 주어 + 동사가 있고 '~하는 동안'입니다.
+@c 빈칸에 알맞은 말은? The picnic was canceled ___ the bad weather. :: because of | because | although | while :: 뒤에 명사만 있습니다.
+@c 빈칸에 알맞은 말은? Both Mina ___ her sister play tennis. :: and | or | nor | but :: both A and B입니다.
+@c 빈칸에 알맞은 말은? You can have either milk ___ juice. :: or | and | nor | but :: either A or B입니다.
+@c 'Since she was sick, she stayed in bed.'의 since의 뜻은? :: ~하기 때문에 | ~한 뒤로 쭉 | ~하는 동안 | ~할 때까지 :: 아픈 것이 까닭입니다.
+@c 빈칸에 알맞은 말은? He is not only a singer but ___ an actor. :: also | and | or | too :: not only A but also B입니다.
+@c 빈칸에 알맞은 말은? ___ the heavy traffic, we arrived on time. :: Despite | Although | Because | While :: 뒤에 명사만 있고 반대되는 내용입니다.
+@c 빈칸에 알맞은 말은? Neither he ___ I know the answer. :: nor | or | and | but :: neither A nor B입니다.
+@c 빈칸에 알맞은 말은? Turn on the light ___ I can read the map. :: so that | because of | despite | while :: '읽을 수 있도록'이라는 목적입니다.
+=2
+@c 밑줄 친 while의 뜻이 나머지와 다른 것은? :: My sister is tall, [while] I am short. | I hurt my leg [while] I was skiing. | He sang [while] he was cooking. | Someone knocked [while] we were eating. :: '~하는 반면에'이고, 나머지는 '~하는 동안'입니다.
+@c 어법상 틀린 문장은? :: Despite he was hungry, he didn't eat. | Although he was hungry, he didn't eat. | Despite his hunger, he didn't eat. | In spite of his hunger, he didn't eat. :: despite 뒤에는 명사가 와야 합니다.
+@c 어법상 바른 문장은? :: Neither you nor he is wrong. | Neither you nor he are wrong. | Neither you or he is wrong. | Neither you nor he isn't wrong. :: 가까운 he에 맞추고, nor와 짝을 이룹니다.
+@c 밑줄 친 since의 뜻이 [보기]와 같은 것은? [보기] We have been friends [since] we were five. :: I haven't seen him [since] he moved. | [Since] it's hot, open the window. | I'll go alone [since] you're busy. | [Since] you asked, I'll tell you. :: 현재완료와 함께 쓰인 '~한 뒤로'입니다.
+@c 빈칸에 차례로 알맞은 말은? ___ the winter, bears sleep. ___ they are sleeping, they don't eat. :: During - While | While - During | During - During | While - While :: 명사 앞은 during, 주어 + 동사 앞은 while입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? She enjoys both [to ski] and skating. :: skiing | ski | skied | 고칠 필요 없음 :: 뒤의 skating과 같은 모양이고 enjoy 뒤이므로 skiing입니다.
+@c 문장의 뜻이 같은 것끼리 짝지은 것은? :: Tom as well as his sisters is kind. - Not only his sisters but also Tom is kind. | Both he and I are late. - Neither he nor I am late. | Either you or I am right. - Both you and I are right. | Not he but I did it. - Both he and I did it. :: B as well as A = not only A but also B입니다.
+@c 밑줄 친 as의 뜻이 '~하는 대로'인 것은? :: Leave the room [as] it is. | [As] it was dark, I turned on the light. | [As] I was sick, I stayed home. | [As] he is young, he can't vote. :: '있는 그대로 두어라'입니다. 나머지는 까닭입니다.
+@c 어법상 틀린 문장은? :: He was so busy so that he skipped lunch. | He was so busy that he skipped lunch. | He skipped lunch because he was busy. | He was busy, so he skipped lunch. :: '너무 ~해서'는 so ~ that입니다.
+@c 빈칸에 알맞은 말은? Not only the teachers but also the principal ___ at the festival. :: was | were | are | be :: 가까운 the principal에 맞춥니다.
+=3
+@w 틀린 부분을 고쳐 다시 쓰세요. Although her illness, she smiled. :: Despite her illness, she smiled. / In spite of her illness, she smiled. :: 뒤에 명사만 있으므로 전치사가 필요합니다.
+@w both ~ and를 써서 한 문장으로 쓰세요. My mom likes jazz. My dad likes jazz, too. :: Both my mom and my dad like jazz. / Both my mom and dad like jazz. :: 여럿이므로 like입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Either my friends or my brother have the ticket. :: Either my friends or my brother has the ticket. :: 가까운 my brother에 맞춥니다.
+@w 빈칸에 알맞은 두 단어를 쓰세요. I set the alarm ___ ___ I could wake up early. :: so that :: '일찍 일어나려고'라는 목적입니다.
+@w because of를 because로 바꿔 다시 쓰세요. We couldn't sleep because of the noise. (it, noisy를 쓸 것) :: We couldn't sleep because it was noisy. :: because 뒤에는 주어 + 동사입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I met her during I was traveling. :: I met her while I was traveling. :: 뒤에 주어 + 동사가 있습니다.
+@o 그는 부자이지만 돈을 거의 쓰지 않는다. :: Although he is rich, he rarely spends money. :: Although + 주어 + 동사
+@o 나는 그 영화도 그 책도 좋아하지 않는다. :: I like neither the movie nor the book. :: neither A nor B에는 이미 부정이 들어 있습니다.
+@o 설령 네가 틀리더라도 나는 네 편이다. :: Even if you are wrong, I am on your side. :: even if = 설령 ~하더라도
+@o 형은 운동을 좋아하는 반면 나는 독서를 좋아한다. :: My brother likes sports, while I like reading. :: while = ~하는 반면에
+=4
+@w 같은 뜻이 되도록 despite를 써서 바꿔 쓰세요.\nAlthough the weather was bad, they enjoyed the trip. :: Despite the bad weather, they enjoyed the trip. / They enjoyed the trip despite the bad weather. :: despite 뒤에는 명사가 오므로 the bad weather로 줄입니다.
+@w 조건에 맞게 영어로 쓰세요. '이 앱은 무료일 뿐만 아니라 쓰기 쉽다.'\n조건: This app으로 시작하고 not only, but also, free, easy to use를 쓸 것 :: This app is not only free but also easy to use. :: free와 easy가 같은 형용사로 나란히 놓입니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe island is famous for both its beaches and that it has good food. :: The island is famous for both its beaches and its good food. / The island is famous for both its beaches and good food. :: both A and B에서 A가 명사이므로 B도 명사로 맞춥니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\n(A)[Though / Despite] many people doubted her, she never gave up. She practiced every day (B)[so that / so] she could be the best. Neither rain nor snow (C)[was / were] a problem for her. :: Though - so that - was | Though - so - were | Despite - so that - was | Despite - so - were :: (A) 뒤에 주어 + 동사, (B) '되려고'라는 목적, (C) 가까운 snow에 맞춥니다.
+@c 어법상 바른 것끼리 묶은 것은?\nⓐ The flight was delayed due to fog.\nⓑ She is loved by both children or adults.\nⓒ He fell asleep while the lesson.\nⓓ Even though I had a map, I got lost. :: ⓐ, ⓓ | ⓐ, ⓑ | ⓑ, ⓒ | ⓒ, ⓓ :: ⓑ는 both ~ and, ⓒ는 during the lesson이 맞습니다.

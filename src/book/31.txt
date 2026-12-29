@@ -1,0 +1,89 @@
+#U 31|분사: 명사를 꾸미는 -ing와 p.p.
+#G 명사가 하는 일이면 -ing, 당한 일이면 p.p.로 꾸밀 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? The bridge (built / was built) in 1998. >> was built :: 다리는 지어지는 것입니다.
+? What (happened / was happened)? >> happened :: 목적어가 없는 동사입니다.
+? steal의 p.p.는? >> stolen :: steal - stole - stolen입니다.
+? The girl (who is) singing is Mina.에서 뺄 수 있는 말은? >> who is :: 주격 관계대명사 + be동사입니다.
+? 명사 앞에 asleep을 쓸 수 있나요? >> 없다 :: 자고 있는 아기는 a sleeping baby입니다.
+## 먼저 보기: 떨어지는 잎, 떨어진 잎
+%leaf|falling leaves는 떨어지고 있는 잎, fallen leaves는 떨어진 잎|pan
+%+ s | 🍂⬇️ | *falling* leaves | 떨어지고 있는 잎
+%+ c | 🍂🟫 | *fallen* leaves | 다 떨어진 잎
+'떨어지다'는 동사지만 '떨어지는, 떨어진'은 명사를 꾸미는 **형용사**입니다. 영어는 동사에 **-ing**를 붙이거나 **p.p.**로 바꿔 형용사를 만듭니다. 이것을 **분사**라고 합니다. 하나는 '하는 중', 하나는 '다 된' 느낌입니다.
+## 두 가지 분사
+|종류|모양|뜻|예|
+|현재분사|**-ing**|~하는, ~하고 있는 (직접 함)|a **boiling** pot 끓고 있는 냄비|
+|과거분사|**p.p.**|~된, ~당한, 다 ~한|a **broken** window 깨진 창문|
+* Look at the running dog. = 달리고 있는 개를 봐. (개가 달린다)
+* The broken window is mine. = 깨진 창문은 내 것이다. (창문이 깨졌다)
+* I like boiled eggs. = 나는 삶은 달걀을 좋아한다. (달걀이 삶아졌다)
+& 꾸밈받는 명사에게 물어보세요. '**네가 했니, 당했니?**' 했으면 -ing, 당했으면 p.p.입니다.
+? a (singing / sung) bird >> singing :: 새가 노래합니다.
+? a (stealing / stolen) car >> stolen :: 차는 도둑맞았습니다.
+? the (closing / closed) door, '닫힌 문'은? >> closed :: 문이 닫힌 상태입니다.
+## 짧으면 앞에서, 길면 뒤에서
+|모양|자리|예|
+|분사 혼자|명사 **앞**|a **sleeping** dog|
+|분사 + 딸린 말|명사 **뒤**|a dog **sleeping on the sofa**|
+%partpos|뒤에 딸린 말이 있으면 명사 뒤로 간다|rows
+%+ 혼자면 앞 | the:m dancing:c girl:s
+%+ 길면 뒤 | the_girl:s dancing_on_the_stage:c
+* I know the girl dancing on the stage. = 나는 무대에서 춤추고 있는 소녀를 안다.
+* The book written by him sold well. = 그가 쓴 책은 잘 팔렸다.
+뒤에서 꾸밀 때는 사이에 **who is, which was**가 숨어 있다고 보면 됩니다. the book (**which was**) written by him
+? the man (standing / stands) at the door >> standing :: '문 앞에 서 있는 남자', 명사를 꾸밉니다.
+? a letter (writing / written) in English >> written :: 편지는 쓰인 것입니다.
+? the boy (kicking / kicked) the ball, '공을 차고 있는 소년'은? >> kicking :: 소년이 찹니다. 뒤에 목적어 the ball도 있습니다.
+## 감정을 나타내는 분사
+excite는 '신나게 **하다**', bore는 '지루하게 **하다**'라는 동사입니다. 그래서 감정을 **주는 쪽은 -ing**, 감정을 **받는 쪽은 p.p.**입니다.
+%feel2|영화는 boring 지루하게 하는, 나는 bored 지루함을 느끼는|pan
+%+ m | 🎬💤 | The movie is *boring*. | 지루하게 한다 (줌)
+%+ c | 🥱 | I am *bored*. | 지루하다 (받음)
+|동사|-ing (주는)|p.p. (느끼는)|
+|excite|exciting 신나는|excited 신난|
+|bore|boring 지루한|bored 지루해하는|
+|surprise|surprising 놀라운|surprised 놀란|
+|interest|interesting 재미있는|interested 관심 있는|
+|disappoint|disappointing 실망스러운|disappointed 실망한|
+|tire|tiring 피곤하게 하는|tired 피곤한|
+* The game was exciting, and we were excited. = 경기는 신났고 우리는 신이 났다.
+? I was (surprising / surprised) at the news. >> surprised :: 놀라움을 느낀 쪽입니다.
+? It was a (tiring / tired) trip. >> tiring :: 여행이 나를 피곤하게 했습니다.
+## 설명하는 자리에서도
+명사를 꾸밀 때만 아니라 **보어 칸**에도 앉습니다.
+* She sat reading a book. = 그녀는 앉아서 책을 읽고 있었다.
+* I had my bag stolen. = 나는 가방을 도둑맞았다.
+* He looked tired. = 그는 피곤해 보였다.
+? He kept me (waiting / waited). >> waiting :: 내가 기다립니다. '나를 계속 기다리게 했다'입니다.
+## 자주 틀리는 것
+! **'사람이면 -ed, 물건이면 -ing'로 외우지 마세요.** He is a **boring** man.(그는 남을 지루하게 하는 사람이다)도 맞습니다. 주는지 받는지로 고릅니다.
+! **스스로 하는 동사의 p.p.에는 '당한' 뜻이 없습니다.** fallen leaves는 '떨어짐을 당한'이 아니라 '**다 떨어진**' 잎입니다. exist, happen, remain은 보통 -ing만 씁니다. an **existing** problem(있는 문제)
+! **진짜 엔진과 꾸미는 분사를 가려내세요.** The boy **playing** the drum **is** my brother. 엔진은 is이고 playing은 꾸미는 말입니다.
+? The people (invite / invited) to the party were happy. >> invited :: '초대받은 사람들', 엔진은 were입니다.
+? My uncle is an (interesting / interested) person. '재미있는 사람'은? >> interesting :: 다른 사람을 재미있게 해 줍니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|빈칸에 **-ing / p.p.** 고르기|꾸밈받는 명사가 하는지, 당하는지. 뒤에 목적어가 있으면 대개 -ing|
+|밑줄 친 -ing의 **쓰임이 다른 것**은?|'~하는 명사'면 분사, '~하는 것'이나 '~하기 위한'이면 동명사|
+|관계대명사를 써서 **바꿔 쓰시오.**|명사와 분사 사이에 who is, which was 넣기|
+? 쓰임이 다른 하나는? (a crying baby / a swimming pool / a barking dog) >> a swimming pool :: '수영하기 위한' 곳입니다. 나머지는 직접 하고 있습니다.
+? the car parked in front of the gate에 숨은 말은? the car ___ parked >> which is :: which was나 that is도 됩니다.
+## 끊어 읽기
+/ The woman / wearing sunglasses / is / a famous actress. = 그 여자는 / 선글라스를 쓴 / ~이다 / 유명한 배우 = 선글라스를 쓴 여자는 유명한 배우이다.
+/ The languages / spoken in Canada / are / English and French. = 언어는 / 캐나다에서 쓰이는 / ~이다 / 영어와 프랑스어 = 캐나다에서 쓰이는 언어는 영어와 프랑스어이다.
+/ I / found / an old box / filled with letters. = 나는 / 발견했다 / 낡은 상자를 / 편지로 가득 찬 = 나는 편지로 가득 찬 낡은 상자를 발견했다.
+## 한눈에 정리
+|물어볼 것|-ing|p.p.|
+|명사가|한다, 하고 있다|당한다, 다 되었다|
+|감정을|준다|느낀다|
+|예|an exciting game|excited fans|
+분사 혼자면 명사 앞, 딸린 말이 있으면 명사 뒤에 놓습니다.
+~ '네가 했니, 당했니?' 했으면 -ing, 당했으면 p.p.
+=4
+@w 분사를 써서 한 문장으로 쓰세요.\nThe boy is Minho. He is carrying a big box.\n조건: 관계대명사를 쓰지 말 것 :: The boy carrying a big box is Minho. :: 뒤에 딸린 말이 있으므로 carrying을 The boy 뒤에 붙입니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe stories telling by my grandfather were interested. (두 곳) :: The stories told by my grandfather were interesting. :: 이야기는 들려지는 것이므로 told, 재미를 주는 쪽이므로 interesting입니다.
+@w 조건에 맞게 영어로 쓰세요. '1950년에 지어진 그 학교는 매우 오래되어 보인다.'\n조건: The school로 시작하고 build, look을 쓰되 필요하면 모양을 바꿀 것 :: The school built in 1950 looks very old. :: '지어진'이므로 p.p. built, 엔진은 looks입니다.
+@c 밑줄 친 부분이 어법상 바른 것은? :: The [crying] child wanted his mom. | We saw the [exciting] fans running into the stadium. | The [breaking] cup was on the floor. | This is a picture [drawing] by a kid. :: 아이가 울고 있으므로 crying입니다. 차례로 excited, broken, drawn이 맞습니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nThe concert (A)[held / holding] last night was amazing. The band (B)[played / playing] first was from Japan. Everyone looked (C)[satisfied / satisfying]. :: held - playing - satisfied | held - played - satisfying | holding - playing - satisfied | holding - played - satisfied :: (A) 콘서트는 열리는 것, (B) 밴드가 연주함, (C) 만족을 느낀 쪽입니다.

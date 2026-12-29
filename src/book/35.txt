@@ -1,0 +1,104 @@
+#U 35|비교 넓히기: as ~ as, 배수, the 비교급
+#G '~만큼', '몇 배', '~할수록 더'를 쓰고 최상급의 뜻을 여러 모양으로 나타낼 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? Remember (locking / to lock) the door tonight. >> to lock :: 앞으로 할 일입니다.
+? She is (very / much) taller than me. >> much :: 비교급 앞에는 much입니다.
+? big의 비교급은? >> bigger :: g를 한 번 더 씁니다.
+? one of the tallest (building / buildings) >> buildings :: 여럿 가운데 하나입니다.
+? good의 비교급은? >> better :: good - better - best입니다.
+## 먼저 보기: 같다, 몇 배다
+%asas|as tall as는 키가 같다, twice as tall as는 두 배다|pan
+%+ o | 🧍🧍 | *as* tall *as* | 키가 같다
+%+ m | 🧍🦒 | *not as* tall *as* | ~만큼은 아니다
+%+ s | 🏠🏢 | *twice as* tall *as* | 두 배다
+20단원의 비교급은 '더 ~하다'였습니다. 이번에는 '**같다**'에서 시작합니다. 여기에 숫자를 붙이면 몇 배인지도 말할 수 있습니다.
+## as ~ as: ~만큼 …한
+**as + 원래 모양 + as.** 가운데에는 -er도 more도 붙이지 않은 **원래 모양(원급)**이 옵니다. 앞의 as는 '그만큼', 뒤의 as는 '~만큼'입니다.
+* She is as tall as her mother. = 그녀는 엄마만큼 키가 크다.
+* He runs as fast as a horse. = 그는 말만큼 빨리 달린다.
+* I am not as tall as you. = 나는 너만큼 키가 크지 않다. (= You are taller than me.)
+부정문에서는 앞의 as 대신 so를 쓸 수도 있습니다. not **so** tall as
+형용사를 쓸지 부사를 쓸지는 **as ~ as를 지우고** 봅니다. She sings (as) beautifully (as a bird). 동사 sings를 꾸미므로 부사입니다.
+? This box is as (big / bigger) as that one. >> big :: as와 as 사이에는 원래 모양입니다.
+? He speaks English as (good / well) as you. >> well :: speaks를 꾸미므로 부사입니다.
+? 톰 150cm, 벤 160cm. Tom is not as tall as ___. >> Ben :: 벤이 더 큽니다.
+## 몇 배인지 말하기
+**몇 배 + as ~ as.** 숫자를 맨 앞에 놓습니다. 두 배는 **twice**, 세 배부터는 **three times**, four times입니다.
+* This room is three times as large as mine. = 이 방은 내 방보다 세 배 크다.
+* This room is three times larger than mine. = 이 방은 내 방보다 세 배 크다. (비교급 + than도 됨)
+* His bag is twice as heavy as mine. = 그의 가방은 내 것보다 두 배 무겁다.
+twice는 보통 as ~ as하고만 씁니다. 절반은 **half as ~ as**입니다.
+& **배수 - as - 원급 - as.** 숫자가 줄의 맨 앞에 섭니다.
+? The river is (as three times long / three times as long) as this one. >> three times as long :: 배수가 맨 앞입니다.
+? '두 배'는? (two times / twice) 더 자주 쓰는 말은? >> twice :: 두 배는 twice입니다.
+## the 비교급, the 비교급: ~할수록 더
+%morethe|The more you practice, the better you play|rows
+%+ 할수록 | The_more:c you:s practice,:v
+%+ 더 …하다 | the_better:c you:s play.:v
+**The + 비교급 + 주어 + 동사, the + 비교급 + 주어 + 동사.** 앞은 '~하면 할수록', 뒤는 '더 …하다'입니다.
+* The more you practice, the better you play. = 연습하면 할수록 더 잘 연주한다.
+* The older we get, the wiser we become. = 나이가 들수록 더 지혜로워진다.
+비교급이 명사를 꾸미던 말이면 **명사까지 함께** 앞으로 나옵니다.
+* The more books you read, the more you learn. = 책을 많이 읽을수록 더 많이 배운다. (The more you read books는 틀림)
+**비교급 + and + 비교급**은 '점점 더 ~한'입니다. 긴 단어는 more and more를 앞에 씁니다.
+* It is getting warmer and warmer. = 날씨가 점점 더 따뜻해지고 있다.
+? The (high / higher) we climbed, the colder it became. >> higher :: the + 비교급이 짝을 이룹니다.
+? The sky grew (dark and dark / darker and darker). >> darker and darker :: '점점 더 어두워졌다'입니다.
+## 최상급의 뜻을 나타내는 여러 모양
+'에베레스트산이 가장 높다'를 다섯 가지로 말할 수 있습니다.
+|모양|예|
+|the + 최상급|Mt. Everest is **the highest** mountain.|
+|비교급 + than **any other** + 하나|Mt. Everest is **higher than any other mountain**.|
+|비교급 + than **all the other** + 여럿|Mt. Everest is **higher than all the other mountains**.|
+|No (other) ~ + 비교급 + than|**No other mountain is higher than** Mt. Everest.|
+|No (other) ~ + as 원급 as|**No other mountain is as high as** Mt. Everest.|
+* No other mountain is as high as Mt. Everest. = 어떤 산도 에베레스트산만큼 높지 않다.
+* Mt. Everest is higher than any other mountain. = 에베레스트산은 다른 어떤 산보다 높다.
+& **any other 뒤는 하나, all the other 뒤는 여럿.** any는 '아무거나 하나'를 집어 드는 손입니다.
+? He is taller than any other (boy / boys) in class. >> boy :: any other 뒤에는 하나입니다.
+? No other city is (bigger / the biggest) than Seoul in Korea. >> bigger :: 뒤에 than이 있습니다.
+## 그 밖의 비교 표현
+|표현|뜻|예|
+|as ~ as possible (as ~ as + 주어 + can)|가능한 한 ~하게|Come **as soon as possible**.|
+|no longer, not ~ any longer|더 이상 ~않다|He is **no longer** a child.|
+|prefer A **to** B|B보다 A를 더 좋아하다|I **prefer** tea **to** coffee.|
+* Come as soon as you can. = 가능한 한 빨리 와.
+? I prefer walking (than / to) running. >> to :: prefer는 than이 아니라 to를 씁니다.
+? Speak as slowly as (can / possible). >> possible :: can을 쓰려면 as you can입니다.
+## 짝 맞추기: that과 those
+비교하는 두 쪽은 **같은 종류**여야 합니다. 앞에 나온 명사를 되풀이하지 않으려고 하나면 **that**, 여럿이면 **those**를 씁니다.
+* The population of China is larger than that of Japan. = 중국의 인구는 일본의 인구보다 많다. (that = the population)
+* The ears of a rabbit are longer than those of a cat. = 토끼의 귀는 고양이의 귀보다 길다. (those = the ears)
+? The weather here is better than (it / that) of my hometown. >> that :: that = the weather입니다.
+? The legs of a horse are longer than (that / those) of a pig. >> those :: legs가 여럿입니다.
+## 자주 틀리는 것
+! **as와 as 사이에 비교급을 쓰지 마세요.** as **taller** as(X) → as **tall** as(O)
+! **any other 뒤에 여럿을 쓰지 마세요.** any other **boys**(X) → any other **boy**(O)
+! **the 비교급 문장에서 명사를 떼어 놓지 마세요.** The more you eat **vegetables**(X) → The more **vegetables** you eat(O)
+? 바른 말은? (as many books as / as many as books) >> as many books as :: many와 명사는 붙어 다닙니다.
+? She is as (kindly / kind) as her sister. >> kind :: is의 보어이므로 형용사입니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|나머지와 **뜻이 다른 것**은?|최상급의 다섯 모양인지, 주인공이 바뀌지 않았는지 보기|
+|표를 보고 **옳은 문장**은?|not as ~ as는 뒤가 더 크다는 것 기억하기|
+|**영작**: ~할수록 더 …하다|the 비교급 + 주어 + 동사를 두 번 쓰기|
+? 뜻이 다른 하나는? (No one is as kind as Amy. / Amy is not as kind as others. / Amy is the kindest.) >> Amy is not as kind as others. :: 에이미가 덜 친절하다는 뜻입니다.
+? A is not as old as B. 나이가 더 많은 쪽은? >> B :: A는 B만큼 나이가 많지 않습니다.
+## 끊어 읽기
+/ My new phone / is / twice as fast / as the old one. = 내 새 전화기는 / ~하다 / 두 배 빠른 / 옛날 것보다 = 내 새 전화기는 옛날 전화기보다 두 배 빠르다.
+/ The more / you / know, / the less / you / fear. = 더 많이 / 네가 / 알수록 / 더 적게 / 너는 / 두려워한다 = 많이 알수록 덜 두려워한다.
+/ No other animal / in the world / is / taller / than the giraffe. = 다른 어떤 동물도 ~않다 / 세상에서 / ~하다 / 더 키가 큰 / 기린보다 = 세상에서 기린보다 키가 큰 동물은 없다.
+## 한눈에 정리
+|표현|뜻|
+|as + 원급 + as|~만큼 …한|
+|배수 + as + 원급 + as|~의 몇 배로 …한|
+|the 비교급, the 비교급|~할수록 더 …하다|
+|비교급 + than any other + 하나|다른 어떤 ~보다 더 …한|
+~ as 사이는 원래 모양, 배수는 맨 앞, any other 뒤는 하나.
+=4
+@w 같은 뜻이 되도록 as ~ as를 써서 바꿔 쓰세요.\nThe red bag is heavier than the blue bag.\n조건: The blue bag으로 시작할 것 :: The blue bag is not as heavy as the red bag. / The blue bag isn't as heavy as the red bag. / The blue bag is not so heavy as the red bag. :: 파란 가방이 덜 무거우므로 not as ~ as입니다.
+@w 조건에 맞게 영어로 쓰세요. '높이 올라갈수록 더 멀리 볼 수 있다.'\n조건: The higher로 시작하고 you, go up, far, can, see를 쓰되 필요하면 모양을 바꿀 것 :: The higher you go up, the farther you can see. / The higher you go up, the further you can see. :: far의 비교급은 farther(further)입니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe tail of a fox is thicker than a dog. :: The tail of a fox is thicker than that of a dog. / The tail of a fox is thicker than a dog's. :: 꼬리와 개가 아니라 꼬리와 꼬리를 견주어야 합니다.
+@c 나머지와 뜻이 다른 문장은? :: The Nile is not longer than other rivers. | The Nile is the longest river. | No other river is as long as the Nile. | The Nile is longer than any other river. :: 첫 문장만 '나일강이 다른 강보다 길지 않다'는 뜻입니다.
+@c 어법상 바른 것끼리 묶은 것은?\nⓐ This tower is three times taller than that one.\nⓑ She has as more friends as her brother.\nⓒ Eat as much vegetables as you can.\nⓓ The harder you train, the stronger you will become. :: ⓐ, ⓓ | ⓐ, ⓑ | ⓑ, ⓒ | ⓒ, ⓓ :: ⓑ는 as many friends as, ⓒ는 vegetables가 여럿이므로 as many입니다.

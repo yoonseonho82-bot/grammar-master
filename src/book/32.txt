@@ -1,0 +1,104 @@
+#U 32|so ~ that, too, enough
+#G '너무 ~해서 …하다'를 세 가지 모양으로 쓰고 서로 바꿀 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? The movie was (boring / bored). >> boring :: 지루함을 주는 쪽입니다.
+? the window (breaking / broken) by the ball >> broken :: 창문은 깨진 것입니다.
+? a chair to sit (on / 없음) >> on :: 원래 sit on a chair입니다.
+? It is easy (for / of) me to swim. >> for :: easy는 성격이 아닙니다.
+? 결과를 이어 주는 말은? (so / because) >> so :: '그래서'입니다.
+## 먼저 보기: 뜨거워서 못 마셔요
+%tooeno|too hot은 넘쳐서 못 하고, warm enough는 딱 되어서 할 수 있다|pan
+%+ v | ☕🔥 | *too* hot *to* drink | 너무 뜨거워 못 마심
+%+ o | ☕😊 | cool *enough to* drink | 마시기에 충분히 식음
+'너무'라는 말에는 두 가지가 있습니다. **넘쳐서 못 하는 것**과 **충분해서 할 수 있는 것**입니다. 이 단원의 세 표현은 모두 이 두 가지를 말하는 방법입니다.
+## so ~ that: 너무 ~해서 …하다
+**so + 형용사, 부사 + that + 주어 + 동사.** that 뒤에는 **결과**가 옵니다.
+* I was so tired that I fell asleep. = 나는 너무 피곤해서 잠들었다.
+* He ran so fast that nobody could catch him. = 그는 아주 빨리 달려서 아무도 그를 잡을 수 없었다.
+가운데에 명사가 오면 so 대신 **such**를 씁니다. **such + a + 형용사 + 명사 + that**
+* It was such a hot day that we went swimming. = 아주 더운 날이어서 우리는 수영하러 갔다.
+& so와 that을 만나면 화살표를 그리세요. **so 까닭 → that 결과.**
+? The box was (so / such) heavy that I couldn't lift it. >> so :: 뒤에 형용사만 있습니다.
+? She is (so / such) a kind girl that everyone likes her. >> such :: 뒤에 명사 girl이 있습니다.
+## too ~ to: 너무 ~해서 …할 수 없다
+**too + 형용사, 부사 + to + 동사원형.** not이 보이지 않지만 뜻은 **'못 한다'**입니다.
+* He is too young to drive. = 그는 너무 어려서 운전할 수 없다.
+* This bag is too heavy to carry. = 이 가방은 너무 무거워서 들 수 없다.
+누가 하는지 밝히려면 to 앞에 **for + 사람**을 넣습니다.
+* The question was too hard for me to answer. = 그 질문은 내가 답하기에는 너무 어려웠다.
+& **too는 넘쳐흐르는 컵**입니다. 넘치면 못 마시지요. too를 보면 '못 한다'가 숨어 있습니다.
+? I was too busy (eating / to eat) lunch. >> to eat :: too + 형용사 + to부정사입니다.
+? She is too short to reach the shelf.의 뜻은? (닿을 수 있다 / 닿을 수 없다) >> 닿을 수 없다 :: too에는 '못 한다'가 숨어 있습니다.
+## enough to: …할 만큼 충분히 ~하다
+순서가 중요합니다. **형용사, 부사 + enough + to + 동사원형.** enough가 형용사 **뒤**에 옵니다.
+* She is old enough to vote. = 그녀는 투표할 만큼 나이가 들었다.
+* He spoke loudly enough to be heard. = 그는 들릴 만큼 충분히 크게 말했다.
+명사와 쓸 때는 명사 **앞**에 옵니다. I have **enough money** to buy it.
+& **형·이너프·투, 이너프·명·투.** 형용사는 앞에서 끌고, 명사는 뒤에서 밀어 줍니다.
+? He is (strong enough / enough strong) to lift it. >> strong enough :: enough는 형용사 뒤입니다.
+? We have (time enough / enough time) to eat. >> enough time :: 명사 앞에 옵니다.
+## 서로 바꿔 쓰기
+|짧은 문장|so ~ that으로|
+|too ~ to|so ~ that + 주어 + **can't**|
+|~ enough to|so ~ that + 주어 + **can**|
+* He is too young to drive. = 그는 너무 어려서 운전할 수 없다.
+* He is so young that he can't drive. = 그는 너무 어려서 운전할 수 없다.
+* She is old enough to vote. = 그녀는 투표할 만큼 나이가 들었다.
+* She is so old that she can vote. = 그녀는 나이가 들어서 투표할 수 있다.
+that 뒤는 **온전한 문장**이어야 합니다. 그래서 바꿀 때 두 가지를 조심합니다. 첫째, 엔진이 과거이면 **couldn't, could**로 씁니다. 둘째, to부정사 뒤에 없던 **목적어를 되살립니다.**
+* The tea is too hot to drink. = 차가 너무 뜨거워서 마실 수 없다.
+* The tea is so hot that I can't drink it. = 차가 너무 뜨거워서 마실 수 없다. (it을 되살림)
+? He was too tired to walk. = He was so tired that he (can't / couldn't) walk. >> couldn't :: was가 과거입니다.
+? This soup is so salty that I can't (eat / eat it). >> eat it :: that 뒤는 온전한 문장입니다.
+## 의미상 주어: for와 of 한 번 더
+to부정사가 나타내는 일을 하는 사람을 **의미상 주어**라고 합니다. 문장의 주어와 다를 때 to 앞에 밝힙니다.
+|쓰는 말|언제|예|
+|**for** + 목적격|대부분|It is hard **for him** to wait.|
+|**of** + 목적격|사람의 성격 (kind, wise, foolish, rude, careless)|It is kind **of you** to help me.|
+? It was wise (for / of) her to say no. >> of :: She was wise.가 말이 됩니다.
+## 더 앞선 일은 to have p.p.
+**seem to**는 '~인 것 같다'입니다. 지금 그런 것 같으면 to + 동사원형, **그전에** 그랬던 것 같으면 **to have p.p.**를 씁니다.
+* He seems to be rich. = 그는 부자인 것 같다. (= It seems that he is rich.)
+* He seems to have been rich. = 그는 부자였던 것 같다. (= It seems that he was rich.)
+? She seems to (be / have been) sick last week. >> have been :: 지금보다 앞선 지난주의 일입니다.
+## 문장 앞에 붙이는 to부정사
+|표현|뜻|
+|to tell the truth|사실대로 말하면|
+|to be honest, to be frank|솔직히 말하면|
+|to begin with|우선, 먼저|
+|strange to say|이상한 말이지만|
+|so to speak|말하자면|
+|needless to say|말할 필요도 없이|
+* To tell the truth, I don't like carrots. = 사실대로 말하면 나는 당근을 좋아하지 않는다.
+? '솔직히 말하면'은? (To be honest / To begin with) >> To be honest :: honest가 '정직한'입니다.
+## 자주 틀리는 것
+! **enough를 앞에 쓰지 마세요.** **enough old** to vote(X) → **old enough** to vote(O)
+! **too ~ to에 not을 넣지 마세요.** too tired **not** to walk(X) 이미 '못 한다'가 들어 있습니다.
+! **so ~ that과 so that은 다릅니다.** 붙어 있는 **so that**은 '~하도록, ~하려고'라는 목적입니다. I got up early **so that** I could catch the bus.(버스를 타려고)
+! **too와 very는 다릅니다.** It is **very** hot.은 그냥 '아주 덥다', It is **too** hot.은 '지나치게 덥다'입니다.
+? I studied hard (so that / so hard that) I could pass. '합격하려고'이면? >> so that :: 목적입니다.
+? The coffee is too hot to (drink / drink it). >> drink :: 주어 The coffee가 이미 목적어 노릇을 합니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|**같은 뜻**이 되도록 바꿔 쓰시오.|too는 can't, enough는 can. 때 맞추기, 목적어 되살리기|
+|**enough의 위치**가 바른 것은?|형용사 뒤, 명사 앞|
+|두 문장의 뜻이 **다른 것**은?|too ~ to 옆에 can이 있으면 틀린 짝|
+? 뜻이 다른 짝은? (too big to wear = so big that I can't wear it / tall enough to touch = so tall that he can't touch) >> tall enough to touch = so tall that he can't touch :: enough to는 can입니다.
+? The room is so dark that we can't see. = The room is ___ to see. >> too dark for us :: '못 한다'이므로 too, 보는 사람은 우리입니다.
+## 끊어 읽기
+/ The movie / was / so sad / that / everyone / cried. = 그 영화는 / ~했다 / 너무 슬픈 / 그래서 / 모두가 / 울었다 = 그 영화는 너무 슬퍼서 모두가 울었다.
+/ My sister / is not / tall enough / to ride / the roller coaster. = 내 여동생은 / ~하지 않다 / 충분히 키가 큰 / 탈 만큼 / 롤러코스터를 = 내 여동생은 롤러코스터를 탈 만큼 키가 크지 않다.
+/ It / was / too late / for us / to turn back. = (때) / ~했다 / 너무 늦은 / 우리가 / 돌아가기에는 = 우리가 돌아가기에는 너무 늦었다.
+## 한눈에 정리
+|표현|뜻|바꿔 쓰면|
+|so + 형용사 + that|너무 ~해서 …하다||
+|too + 형용사 + to|너무 ~해서 …할 수 없다|so ~ that + can't|
+|형용사 + enough + to|…할 만큼 충분히 ~하다|so ~ that + can|
+~ too는 넘쳐서 못 하고, enough는 충분해서 한다. enough는 형용사 뒤.
+=4
+@w so ~ that을 써서 같은 뜻의 문장으로 바꿔 쓰세요.\nThe box was too heavy for me to lift. :: The box was so heavy that I couldn't lift it. / The box was so heavy that I could not lift it. :: was이므로 couldn't, 목적어 it을 되살립니다.
+@w too를 써서 두 문장을 한 문장으로 쓰세요.\nMy brother is very shy. He can't sing in front of people. :: My brother is too shy to sing in front of people. :: '너무 ~해서 할 수 없다'이므로 too ~ to입니다.
+@w 조건에 맞게 영어로 쓰세요. '그 방은 우리가 모두 잘 만큼 충분히 넓다.'\n조건: The room, large, enough, for, all, sleep in을 쓸 것 :: The room is large enough for us all to sleep in. / The room is large enough for all of us to sleep in. :: 형용사 + enough + for + 사람 + to부정사 순서이고 전치사 in을 남깁니다.
+@c 어법상 바른 것끼리 묶은 것은?\nⓐ It was such an interesting book that I read it twice.\nⓑ He isn't enough brave to go alone.\nⓒ These shoes are too small for me to wear them.\nⓓ She seems to have lost her way. :: ⓐ, ⓓ | ⓐ, ⓑ | ⓑ, ⓒ | ⓒ, ⓓ :: ⓑ는 brave enough, ⓒ는 them을 빼야 합니다. ⓓ는 '길을 잃었던 것 같다'입니다.
+@c 짝지은 두 문장의 뜻이 다른 것은? :: He is rich enough to buy the car. = He is so rich that he can't buy the car. | It is too dark to read. = It is so dark that we can't read. | She was too weak to stand. = She was so weak that she couldn't stand. | It seems that he is busy. = He seems to be busy. :: enough to는 '할 수 있다'이므로 can입니다.
