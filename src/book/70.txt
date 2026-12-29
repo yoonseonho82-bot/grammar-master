@@ -1,0 +1,154 @@
+#U 70|서술형 3: 조건 영작
+#G 주어진 조건을 하나씩 지키며 우리말을 바른 영어 문장으로 쓸 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? 배열할 때 가장 먼저 찾는 것은? >> 엔진(동사) :: 틀은 동사가 정합니다.
+? 우리말의 맨 끝은 영어의 몇 번째 칸? >> 두 번째 :: 주어 다음이 동사입니다.
+? I (saw / have seen) him yesterday. >> saw :: yesterday는 과거의 한때입니다.
+? It is kind (for / of) you. >> of :: 성격입니다.
+? too heavy to lift = so heavy that ___ ___ lift it (I) >> I can't :: too에는 '못 한다'가 들어 있습니다.
+## 먼저 보기: 조건은 요리 재료표
+%recipe|우리말은 만들 요리, 조건은 꼭 넣어야 할 재료|pan
+%+ s | 🍲 | 우리말 | 만들 요리
+%+ c | 📋 | 조건 | 꼭 넣을 재료와 개수
+%+ o | ✅ | 확인 | 하나라도 빠지면 감점
+조건 영작은 '우리말을 영어로 쓰되 **조건을 지키라**'는 문제입니다. 문장이 아무리 멋져도 조건을 어기면 점수를 잃습니다. 반대로 조건은 **힌트**입니다. 무슨 문법을 쓸지 알려 주니까요.
+## 조건 읽는 법
+|조건|알려 주는 것|
+|'**가주어**를 사용할 것'|It is ~ to(that) ~|
+|'**관계대명사**를 사용할 것'|명사 + who, which, that|
+|'**수동태**로 쓸 것'|be + p.p.|
+|'too ~ to를 쓸 것'|틀이 정해짐|
+|'**8단어**로 쓸 것'|낱말 수를 세어 맞추기|
+|'(be, interest, in)을 쓸 것'|낱말 모양을 바꿔야 할 수 있음|
+|'필요하면 **어형을 바꿀 것**'|때, 수, -ing, p.p. 가운데 하나를 바꾸라는 뜻|
+|'**축약형**을 쓰지 말 것'|don't 대신 do not|
+& 조건마다 앞에 **번호**를 붙이고, 다 쓴 다음 번호에 **체크**하세요.
+? '어형을 바꿀 것'이라는 조건이 있는데 바꾼 말이 없다면? >> 다시 살핀다 :: 바꿔야 할 말이 있다는 신호입니다.
+? '5단어로 쓸 것'에서 don't는 몇 단어? >> 한 단어 :: 붙어 있는 낱말 하나로 셉니다.
+? '가주어를 쓸 것'이면 첫 낱말은? >> It :: It is ~ to 틀입니다.
+## 여섯 걸음
+- 우리말의 **끝**을 보고 **동사와 때**를 정한다.
+- 주어를 정한다. 우리말에 주어가 없으면 **찾아 넣는다.**
+- 조건을 보고 **틀**을 고른다.
+- 칸을 채운다. **꾸미는 말은 명사 뒤**로.
+- 수, 때, 태, 관사, -s를 확인한다.
+- 조건 번호에 체크한다.
+%write6|비 때문에 소풍이 취소되었다를 칸에 채운다|rows
+%+ 우리말 | 소풍이:s 취소되었다:v 비_때문에:m
+%+ 영어 | The_picnic:s was_canceled:v because_of_the_rain.:m
+* The picnic was canceled because of the rain. = 비 때문에 소풍이 취소되었다.
+? '취소되었다'는 (능동 / 수동)? >> 수동 :: 소풍은 취소되는 것입니다.
+? '배고프면 이 빵을 먹어'의 앞쪽 주어는? >> you :: 우리말에 없지만 영어에는 꼭 넣습니다.
+## 우리말에 속기 쉬운 곳
+우리말과 영어는 짝이 꼭 맞지 않습니다. **뜻**을 보고 옮기세요.
+|우리말|속은 영어|바른 영어|
+|나는 키가 크다|My height is big|I **am tall**|
+|감기에 걸렸다|I caught by a cold|I **have a cold** / I caught a cold|
+|~에 대해 토론하다|discuss **about** it|**discuss** it|
+|~와 결혼하다|marry **with** him|**marry** him|
+|~에 도착하다|reach **to** Seoul|**reach** Seoul / arrive **in** Seoul|
+|~에게 전화하다|call **to** me|**call** me|
+|어제 재미있게 놀았다|I played fun|I **had fun** yesterday|
+|~해 본 적이 있다|I did ~|I **have been / tried**|
+|비가 많이 온다|Rain comes many|**It** rains **a lot**|
+? '우리는 그 문제를 토론했다'는? We discussed (the problem / about the problem). >> the problem :: discuss는 바로 목적어를 부릅니다.
+? '나는 제주도에 가 본 적이 있다'는? I have (gone / been) to Jeju. >> been :: gone은 가고 없다는 뜻입니다.
+? '머리를 잘랐다'(미용실에서)는? I had my hair ___. >> cut :: 머리는 잘리는 것이므로 p.p.입니다.
+## 우리말 끝을 보고 고르는 동사 모양
+|우리말의 끝|영어|
+|~한다, ~이다|현재형|
+|~하고 있다|be + -ing|
+|~했다|과거형|
+|~해 왔다, ~해 본 적 있다, 벌써 ~했다|have + p.p.|
+|~했었다 (더 앞선 일)|had + p.p.|
+|~되다, ~당하다, ~지다|be + p.p.|
+|~할 것이다, ~하려고 한다|will, be going to|
+|~해야 한다 / ~했어야 했는데|must, have to / should have p.p.|
+|~임에 틀림없다 / ~였음에 틀림없다|must be / must have p.p.|
+|~라면 ~할 텐데|가정법|
+|~하곤 했다|used to|
+? '우리는 10년째 친구로 지내고 있다'는? We ___ ___ friends for ten years. >> have been :: 과거부터 지금까지입니다.
+? '여기에 큰 나무가 있었다(지금은 없다)'는? There ___ ___ be a big tree here. >> used to :: 지금은 없는 상태입니다.
+? '그 노래는 많은 사람에게 사랑받는다'는? The song ___ ___ by many people. >> is loved :: 받는 쪽입니다.
+## 조건별로 써 보기
+같은 우리말도 조건에 따라 다르게 씁니다. '나는 너무 피곤해서 걸을 수 없었다.'
+|조건|답|
+|so ~ that|I was so tired that I couldn't walk.|
+|too ~ to|I was too tired to walk.|
+|분사구문|Being too tired, I couldn't walk.|
+* I was too tired to walk. = 나는 너무 피곤해서 걸을 수 없었다.
+? '영어를 배우는 것은 재미있다'를 동명사 주어로 쓰면? >> Learning English is fun. :: 가주어를 쓰라면 It is fun to learn English.입니다.
+? '7단어로, 가주어를 써서: 물을 많이 마시는 것은 중요하다'는? >> It is important to drink much water. :: 세어 보면 7단어입니다.
+## 낱말 수가 맞지 않을 때
+|모자라면|넘치면|
+|관계대명사 that, which를 살린다|관계대명사, that을 뺀다|
+|don't → do not|do not → don't|
+|to부정사의 의미상 주어 for ~를 넣는다|who is, which are를 뺀다|
+? 'The man who is standing there is my uncle.'에서 두 낱말을 줄이면? >> The man standing there is my uncle. :: who is를 뺍니다.
+## 자주 틀리는 것
+! **관사와 -s**를 빠뜨리는 감점이 가장 많습니다. 셀 수 있는 명사 하나면 a, the, my 가운데 하나를 꼭 붙이세요.
+! **조건의 낱말을 바꿔 쓰지 마세요.** '(begin)'을 쓰라고 했는데 start를 쓰면 틀립니다.
+! **동사 두 개를 나란히** 쓰지 마세요. I am go(X), She is likes(X)
+! **우리말의 '~은/는'이 늘 주어는 아닙니다.** '이 책은 내가 썼다' → I wrote this book.
+? 틀린 곳은? She is student. >> student 앞에 a가 없다 :: 셀 수 있는 명사 하나입니다.
+? 틀린 곳은? I am agree with you. >> am :: agree는 일반동사입니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|<조건>에 맞게 **영작**하시오.|조건에 번호, 동사부터 정하기|
+|**주어진 단어를 이용**하여 쓰시오.|모양을 바꿔야 하는 낱말 찾기|
+|대화의 빈칸에 알맞은 **문장**을 쓰시오.|앞뒤 말의 때와 사람 맞추기|
+? '(1) 9단어 (2) 관계대명사를 쓸 것'이면 다 쓴 뒤 할 일은? >> 낱말 수를 세고 관계대명사가 있는지 본다 :: 조건 번호마다 체크합니다.
+? '그는 창문을 열어 둔 채 잤다'를 with를 써서 쓰면? He slept with the window ___. >> open :: open은 '열린'이라는 형용사입니다.
+## 끊어 읽기
+/ It / is / important / to follow / every condition / carefully. = (가짜 주어) / ~하다 / 중요한 / 지키는 것은 / 모든 조건을 / 꼼꼼하게 = 모든 조건을 꼼꼼하게 지키는 것이 중요하다.
+/ She / is / the first woman / who / climbed / the mountain / alone. = 그녀는 / ~이다 / 첫 번째 여성 / 그 사람은 / 올랐다 / 그 산을 / 혼자 = 그녀는 그 산을 혼자 오른 첫 번째 여성이다.
+/ This letter / must have been written / by someone / who knows / us. = 이 편지는 / 쓰였음에 틀림없다 / 누군가에 의해 / 아는 / 우리를 = 이 편지는 우리를 아는 누군가가 썼음에 틀림없다.
+## 한눈에 정리
+|걸음|하는 일|
+|1|우리말 끝 → 동사와 때|
+|2|숨은 주어 찾기|
+|3|조건 → 틀|
+|4|칸 채우기, 꾸미는 말은 뒤|
+|5|수, 때, 태, 관사, -s|
+|6|조건 번호 체크|
+~ 조건은 족쇄가 아니라 힌트. 동사부터 정하고, 다 쓰면 조건마다 체크.
+=1
+@c '나는 키가 크다'를 바르게 옮긴 것은? :: I am tall. | My tall is big. | I have tall. | I tall. :: 영어는 '나 = 큰'으로 말합니다.
+@c '비가 온다'의 주어는? :: It | Rain | The sky | You :: 날씨의 It입니다.
+@c '가주어를 쓸 것'이라는 조건에 맞는 첫머리는? :: It is | There is | What is | That is what :: It is ~ to 틀입니다.
+@c '그 문은 잠겨 있었다'에 알맞은 동사는? :: was locked | locked | was locking | has locking :: 문은 잠기는 것이므로 be + p.p.입니다.
+@c '그녀는 지금 자고 있다'에 알맞은 동사는? :: is sleeping | sleeps | slept | has slept :: 지금 하고 있는 일입니다.
+@c '나는 그 영화를 본 적이 있다'에 알맞은 동사는? :: have seen | saw | am seeing | had see :: 해 본 적은 have + p.p.입니다.
+@c '어형을 바꿀 것'의 뜻은? :: 낱말의 모양을 알맞게 바꾸라 | 낱말의 순서만 바꾸라 | 다른 낱말로 바꾸라 | 낱말을 빼라 :: 때, 수, -ing, p.p.로 바꿉니다.
+@c 단어 수는? I don't like it. :: 4개 | 5개 | 3개 | 6개 :: don't를 하나로 셉니다.
+@c '그와 결혼하다'를 바르게 옮긴 것은? :: marry him | marry with him | marry to him | marry for him :: marry는 바로 목적어를 부릅니다.
+@c 빠진 말은? He is good teacher. :: a | the most | an | to :: He is a good teacher.입니다.
+=2
+@c 우리말을 바르게 옮긴 것은? '이 책은 읽을 가치가 있다.' :: This book is worth reading. | This book is worth to read. | This book worth reading. | This book is worthy read. :: be worth + 동명사입니다.
+@c 조건에 맞는 것은? '7단어, 관계대명사를 쓸 것: 나는 노래할 수 있는 새를 보았다.' :: I saw a bird that could sing. | I saw a singing bird. | I saw a bird and it could sing. | I saw a bird that it could sing. :: that을 넣어 세면 7단어이고, 관계대명사 뒤에 it을 겹쳐 쓰지 않습니다.
+@c 우리말을 바르게 옮긴 것은? '나는 지갑을 도난당했다.' :: I had my wallet stolen. | I stole my wallet. | I had stolen my wallet. | I was stolen my wallet. :: have + 목적어 + p.p.로 당한 일을 나타냅니다.
+@c 우리말을 바르게 옮긴 것은? '그는 아팠음에 틀림없다.' :: He must have been sick. | He must be sick. | He had to be sick. | He should have been sick. :: 지난 일의 확신입니다.
+@c 조건에 맞는 것은? 'too를 쓸 것: 이 차는 마시기에 너무 뜨겁다.' :: This tea is too hot to drink. | This tea is so hot to drink. | This tea is too hot to drink it. | This tea is too hot drinking. :: 주어가 drink의 목적어이므로 it을 겹쳐 쓰지 않습니다.
+@c 우리말을 바르게 옮긴 것은? '우리는 그 계획에 대해 토론했다.' :: We discussed the plan. | We discussed about the plan. | We discussed on the plan. | We were discussed the plan. :: discuss 뒤에 전치사를 쓰지 않습니다.
+@c '네가 내 옆에 있다면 좋을 텐데.'를 바르게 옮긴 것은? :: I wish you were next to me. | I wish you are next to me. | I hope you were next to me. | I wish you have been next to me. :: 지금의 아쉬움은 과거형입니다.
+@c 잘못 옮긴 것은? :: 그는 역에 도착했다. → He arrived the station. | 그는 역에 도착했다. → He reached the station. | 그는 역에 도착했다. → He got to the station. | 그는 역에 도착했다. → He arrived at the station. :: arrive는 at이나 in이 필요합니다.
+@c '10년 전에 지어진 학교'를 바르게 옮긴 것은? :: the school built ten years ago | the school building ten years ago | the built school since ten years | the school was built ten years ago :: 명사를 꾸미는 p.p.입니다. 마지막은 문장입니다.
+@c '그녀는 요리하는 것뿐만 아니라 먹는 것도 좋아한다.'를 바르게 옮긴 것은? :: She likes not only cooking but also eating. | She likes not only cook but also eating. | She not only likes cooking but also eating. | She likes both cooking or eating. :: 짝의 모양을 맞춥니다.
+=3
+@w 조건에 맞게 쓰세요. '나는 음악 듣는 것을 즐긴다.' (조건: 5단어, enjoy, listen) :: I enjoy listening to music. :: enjoy + 동명사, listen to입니다.
+@w 조건에 맞게 쓰세요. '이 다리는 1990년에 지어졌다.' (조건: 6단어, build) :: This bridge was built in 1990. :: 다리는 지어진 것이므로 수동태입니다.
+@w 조건에 맞게 쓰세요. '그는 물을 마시려고 멈췄다.' (조건: stop, drink, water) :: He stopped to drink water. / He stopped to drink some water. :: '~하려고 멈추다'는 stop + to부정사입니다.
+@w 조건에 맞게 쓰세요. '그 소년은 달리기에 너무 피곤했다.' (조건: too를 쓰고 7단어로) :: The boy was too tired to run. :: too + 형용사 + to부정사입니다.
+@w 조건에 맞게 쓰세요. '일찍 일어나는 것은 어렵다.' (조건: 가주어를 쓰고 7단어로, hard) :: It is hard to get up early. :: It is ~ to 틀입니다.
+@w 조건에 맞게 쓰세요. '너는 더 일찍 왔어야 했다.' (조건: should, early를 쓰되 어형을 바꿀 것) :: You should have come earlier. :: 하지 않아서 아쉬운 지난 일입니다.
+@o 나는 그녀에게 창문을 열어 달라고 부탁했다. :: I asked her to open the window. :: ask + 사람 + to부정사
+@o 어제 내가 만난 남자는 의사이다. :: The man I met yesterday is a doctor. :: 꾸미는 말은 명사 뒤
+@o 나는 언제 떠나야 할지 모르겠다. :: I don't know when to leave. :: 의문사 + to부정사
+@o 그 산은 눈으로 덮여 있다. :: The mountain is covered with snow. :: be covered with
+=4
+@w 조건에 맞게 영어로 쓰세요. '우리가 어제 먹은 피자는 내가 먹어 본 것 가운데 가장 맛있었다.'\n조건: 1. The pizza로 시작할 것 2. good과 ever를 쓰되 필요하면 어형을 바꿀 것 3. 관계대명사는 쓰지 말 것 4. have를 쓸 것 (eat) :: The pizza we ate yesterday was the best I have ever eaten. / The pizza we ate yesterday was the best pizza I have ever eaten. / The pizza we ate yesterday was the best I had ever eaten. / The pizza we ate yesterday was the best pizza I had ever eaten. / The pizza we had yesterday was the best I have ever eaten. / The pizza we had yesterday was the best pizza I have ever eaten. :: 최상급 뒤에 '이제까지 ~해 본'은 ever와 완료형입니다.
+@w 조건에 맞게 영어로 쓰세요. '그 아이는 부모님이 돌아오실 때까지 울음을 멈추지 않았다.'\n조건: until, stop, cry, his parents, come back을 쓰되 필요하면 어형을 바꿀 것. The child로 시작할 것 :: The child didn't stop crying until his parents came back. / The child did not stop crying until his parents came back. :: '~하는 것을 멈추다'는 stop + 동명사, until 뒤도 과거형입니다.
+@w 대화의 흐름에 맞게 밑줄 친 우리말을 영어로 쓰세요. (조건: 6단어, have를 쓸 것)\nA: Do you want to watch the dolphin movie with me?\nB: Sorry, but [나는 그것을 벌써 두 번 봤어]. (already, see, twice) :: I have already seen it twice. :: 지금까지의 횟수이므로 have + p.p., already는 have 뒤입니다.
+@c 조건을 모두 지킨 것은?\n'나는 이 가방을 살 만큼 충분한 돈이 없다.'\n조건: 1. enough를 쓸 것 2. 축약형을 쓰지 말 것 3. 10단어로 쓸 것 :: I do not have enough money to buy this bag. | I don't have enough money to buy this bag. | I do not have the money enough buying this bag. | I am not enough rich so that I buy this bag. :: 세어 보면 10단어입니다. 둘째는 축약형을 썼고, 나머지는 enough의 자리와 뒤의 모양이 틀렸습니다.
+@c 우리말을 영어로 옮길 때 고쳐야 할 곳이 있는 것은? :: 나는 네 의견에 동의한다. → I am agree with your opinion. | 그는 요리를 잘한다. → He is good at cooking. | 우리는 서울에 도착했다. → We arrived in Seoul. | 나는 이를 뽑았다. → I had my tooth pulled out. :: agree는 일반동사이므로 I agree with your opinion.입니다.

@@ -1,0 +1,159 @@
+#U 71|서술형 4: 문장 바꿔 쓰기
+#G 뜻은 그대로 두고 문장의 틀을 바꿔 쓸 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? 조건 영작에서 가장 먼저 정하는 것은? >> 동사와 때 :: 우리말의 끝을 봅니다.
+? If I had time, ...의 진짜 사실은? >> I don't have time :: 긍정과 부정, 때가 바뀝니다.
+? said to를 간접화법으로 바꾸면? >> told :: 뒤에 사람이 옵니다.
+? too ~ to를 so ~ that으로 바꾸면 뒤에? >> can't, couldn't :: '못 한다'가 드러납니다.
+? unless는? >> if ~ not :: 이미 부정이 들어 있습니다.
+## 먼저 보기: 옷만 갈아입기
+%clothes|같은 뜻이 다른 틀을 입는다|pan
+%+ s | 👕 | Dad *cooked* it. | 능동태
+%+ o | 👔 | It *was cooked* by Dad. | 수동태
+사람은 그대로인데 옷만 갈아입는 것과 같습니다. **뜻은 그대로, 틀만** 바꿉니다. 그래서 바꾸기 전후에 **세 가지**가 같은지 꼭 확인합니다. **누가 하나, 언제인가, 긍정인가 부정인가.**
+## 바꾸는 순서
+- 두 문장을 나란히 놓고 **같은 말끼리 줄을 긋는다.**
+- 남은 말이 **어떤 틀**인지 알아낸다.
+- 틀에 맞게 **때, 수, 긍정과 부정**을 옮긴다.
+- 되돌려 읽어 **뜻이 같은지** 본다.
+? '뜻이 같은지' 볼 때 확인할 세 가지는? >> 누가, 언제, 긍정인지 부정인지 :: 하나라도 다르면 틀립니다.
+## 꼭 나오는 짝 1: 이유, 정도, 목적
+|바꾸기 전|바꾼 뒤|조심할 것|
+|too 형 to 원형|**so 형 that 주어 can't** 원형|때를 맞춤 (couldn't), 목적어 되살리기|
+|형 enough to 원형|**so 형 that 주어 can** 원형|긍정|
+|to, in order to 원형|**so that 주어 can(will)** 원형|때를 맞춤|
+|because 문장|**because of** 명사|뒤의 모양|
+|although 문장|**despite, in spite of** 명사, -ing|뒤의 모양|
+|as soon as 문장|**on(upon) -ing**|주어가 같을 때|
+* The bag was too heavy for me to carry. = 그 가방은 내가 들기에 너무 무거웠다.
+* The bag was so heavy that I couldn't carry it. = 그 가방은 너무 무거워서 나는 들 수 없었다. (**it**이 되살아남)
+? He is too young to drive. = He is so young that he ___ drive. >> can't :: is에 맞춰 현재입니다.
+? She was rich enough to buy it. = She was so rich that she ___ buy it. >> could :: was에 맞춰 과거, 긍정입니다.
+? Although it rained, ... = Despite ___ ___, ... >> the rain :: 명사로 바꿉니다.
+## 꼭 나오는 짝 2: 비교
+|바꾸기 전|바꾼 뒤|
+|A is taller than B|B is **not as(so)** tall **as** A / B is **shorter than** A|
+|He is the tallest boy|**No other** boy is **taller than** he / as tall as he|
+| |He is **taller than any other** boy|
+|This is the best movie I've seen|I've **never** seen a **better** movie than this|
+any other 뒤에는 **단수** 명사입니다.
+* No other boy in the class is as tall as Jun. = 반에서 준만큼 키가 큰 소년은 없다.
+? Jun is the tallest boy. = Jun is taller than any other ___. (boy / boys) >> boy :: any other + 단수입니다.
+? Gold is heavier than iron. = Iron is not ___ ___ ___ gold. >> as heavy as :: 앞뒤 순서가 바뀝니다. so heavy as도 됩니다.
+## 꼭 나오는 짝 3: 문장 틀
+|바꾸기 전|바꾼 뒤|
+|능동태|목적어 + be p.p. + by 주어|
+|It seems that he is ~|He seems to be ~|
+|It seems that he was ~|He seems to have been ~|
+|Learning is fun|It is fun to learn|
+|명령문, and ~|If you ~, you will ~|
+|명령문, or ~|If you don't ~ / Unless you ~|
+|I don't know what to do|I don't know what I should do|
+|the girl who is singing|the girl singing|
+|When I saw him, I ~|Seeing him, I ~|
+%morph|It seems that he is rich를 He seems to be rich로|rows
+%+ 앞 | It:m seems:v that:c he:s is:v rich.:o
+%+ 뒤 | He:s seems:v to_be:c rich.:o
+? Hurry up, or you'll be late. = ___ you hurry up, you'll be late. >> Unless :: or는 '그렇지 않으면'입니다.
+? They say that he is a genius. = He is said ___ ___ a genius. >> to be :: 때가 같습니다.
+? I don't know where I should go. = I don't know where ___ ___. >> to go :: 의문사 + to부정사입니다.
+## 꼭 나오는 짝 4: 때와 상상
+|바꾸기 전|바꾼 뒤|
+|He started to live here in 2020 and still does|He **has lived** here **since** 2020|
+|It is two years since he left|He left two years **ago** / He has been gone for two years|
+|I lost it and I don't have it|I **have lost** it|
+|As I don't have ~, I can't|If I **had** ~, I **could**|
+|As I didn't ~, I didn't|If I **had p.p.** ~, I **would have p.p.**|
+|I'm sorry I don't ~|I wish I 과거형|
+|I'm sorry I didn't ~|I wish I had p.p. / I should have p.p.|
+|I'm sure he was ~|He **must have been** ~|
+? I'm sorry I can't swim. = I wish I ___ swim. >> could :: 한 칸 뒤로 갑니다.
+? He began to study at two and is still studying. It is five now. = He ___ ___ ___ for three hours. >> has been studying :: 지금까지 이어집니다.
+? I'm sure he forgot. = He must ___ ___. >> have forgotten :: 지난 일의 짐작입니다.
+## 꼭 나오는 짝 5: 짧은 표현
+|앞|뒤|
+|can|be able to|
+|must|have to|
+|must not|주의: **don't have to가 아님**|
+|let's|How about -ing? / Why don't we ~?|
+|spend 시간 -ing|It takes 사람 시간 to|
+|give me a book|give a book **to** me|
+|buy me a book|buy a book **for** me|
+|both A and B|not only A but also B / B as well as A|
+? It took me an hour to finish it. = I ___ an hour finishing it. >> spent :: spend + 시간 + -ing입니다.
+? Mom made me a cake. = Mom made a cake ___ me. >> for :: make는 for입니다.
+? He can sing as well as dance.에서 힘주는 것은? (노래 / 춤) >> 노래 :: B as well as A는 B를 강조합니다. not only dance but also sing입니다.
+## 비슷하지만 뜻이 다른 짝
+같아 보여도 **뜻이 달라지는** 짝은 바꿔 쓸 수 없습니다.
+|이것은|저것과 다릅니다|
+|He **has been** to Paris (가 본 적)|He **has gone** to Paris (가고 없음)|
+|I **stopped smoking** (끊음)|I **stopped to smoke** (피우려고 멈춤)|
+|You **must not** go (금지)|You **don't have to** go (안 가도 됨)|
+|**few** friends (거의 없음)|**a few** friends (조금 있음)|
+|I **used to** live (예전에)|I **am used to** living (익숙함)|
+? 'You need not come.'과 같은 뜻은? (You must not come. / You don't have to come.) >> You don't have to come. :: 필요가 없다는 뜻입니다.
+## 자주 틀리는 것
+! **too ~ to를 바꿀 때 목적어를 되살리지 않는 실수.** so heavy that I can't lift **it**
+! **때를 그대로 옮기는 실수.** 가정법은 한 칸 뒤로, 사실은 한 칸 앞으로
+! **수동태에서 be의 수**는 새 주어에 맞춥니다.
+! **비교를 뒤집을 때 A와 B의 자리**도 바꿉니다.
+? 바른 것은? This tea is so hot that I can't drink (it / 없음). >> it :: that 뒤는 온전한 문장이어야 합니다.
+? 바른 것은? Someone broke the windows. = The windows (was / were) broken. >> were :: 새 주어가 여럿입니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|두 문장의 뜻이 같도록 **빈칸**을 채우시오.|같은 말에 줄 긋고 남은 틀 찾기|
+|주어진 말로 **시작**하여 다시 쓰시오.|첫 낱말이 새 주어이거나 새 틀|
+|뜻이 **다른 하나**는?|누가, 언제, 긍정과 부정 견주기|
+? 'It으로 시작하시오'라면 떠올릴 틀 두 가지는? >> 가주어, 강조 :: It is ~ to(that), It is ~ that입니다.
+? 'If로 시작하시오'인데 원래 문장이 As I am busy, I can't go.라면? If I ___ ___, I could go. >> were not :: 가정법으로 뒤집습니다.
+## 끊어 읽기
+/ There are / many ways / to say / the same thing. = ~이 있다 / 많은 방법이 / 말하는 / 같은 것을 = 같은 것을 말하는 방법은 여러 가지이다.
+/ No other subject / is / as interesting / to me / as science. = 다른 어떤 과목도 ~않다 / ~이다 / 그만큼 재미있는 / 나에게 / 과학만큼 = 나에게 과학만큼 재미있는 과목은 없다.
+/ On hearing / the news, / she / jumped up / and shouted. = 듣자마자 / 그 소식을 / 그녀는 / 벌떡 일어났다 / 그리고 소리쳤다 = 그 소식을 듣자마자 그녀는 벌떡 일어나 소리쳤다.
+## 한눈에 정리
+|무리|짝|
+|정도|too ~ to = so ~ that can't / enough to = so ~ that can|
+|비교|최상급 = No other ~ as = any other + 단수|
+|문장 틀|It seems that = seem to / 명령문 or = Unless|
+|상상|As(사실) ↔ If(반대, 한 칸 뒤)|
+~ 뜻은 그대로, 틀만 바꾼다. 누가, 언제, 긍정과 부정 세 가지를 확인한다.
+=1
+@c 뜻이 같은 것은? I am able to swim. :: I can swim. | I must swim. | I may swim. | I should swim. :: be able to = can입니다.
+@c 빈칸에 알맞은 말은? Tom is taller than Ben. = Ben is ___ than Tom. :: shorter | taller | tallest | tall :: 자리가 바뀌었으므로 반대말을 씁니다.
+@c 빈칸에 알맞은 말은? He gave me a pen. = He gave a pen ___ me. :: to | for | of | at :: give는 to입니다.
+@c 빈칸에 알맞은 말은? Mina wrote this. = This ___ written by Mina. :: was | is | were | did :: wrote가 과거이고 This가 하나입니다.
+@c 뜻이 같은 것은? To read is fun. :: It is fun to read. | It is reading fun. | Fun reads it. | It reads fun. :: 가주어로 바꾼 문장입니다.
+@c 빈칸에 알맞은 말은? If you don't run = ___ you run :: Unless | Though | Because | As soon as :: unless = if ~ not입니다.
+@c 뜻이 같은 것은? Let's go out. :: How about going out? | Don't go out. | You must go out. | How do we go out? :: 권유하는 말입니다.
+@c 빈칸에 알맞은 말은? too tired to walk = so tired that I ___ walk (과거) :: couldn't | could | can | didn't have to :: '너무 피곤해서 못 걸었다'입니다.
+@c 'the boy who is running'을 줄인 것은? :: the boy running | the boy runs | the boy ran | the boy to running :: who is를 뺍니다.
+@c 뜻이 같은 것은? You don't have to go. :: You need not go. | You must not go. | You can't go. | You should not go. :: 갈 필요가 없다는 뜻입니다.
+=2
+@c 두 문장의 뜻이 같지 않은 것은? :: He has gone to Rome. = He has been to Rome. | She is too weak to stand. = She is so weak that she can't stand. | As soon as he saw me, he ran. = On seeing me, he ran. | It seems that she knows. = She seems to know. :: has gone은 가고 없는 것, has been은 가 본 적이 있는 것입니다.
+@c 최상급의 뜻이 아닌 것은? :: Mt. Halla is as high as other mountains in Korea. | Mt. Halla is the highest mountain in South Korea. | No other mountain in South Korea is higher than Mt. Halla. | Mt. Halla is higher than any other mountain in South Korea. :: '다른 산들만큼 높다'는 뜻입니다.
+@c 빈칸에 알맞은 말은? As he is not here, we can't start. = If he ___ here, we could start. :: were | is | weren't | had been :: 부정이 긍정으로, 현재가 과거형으로 바뀝니다.
+@c 바르게 바꾼 것은? The soup is too salty for me to eat. :: The soup is so salty that I can't eat it. | The soup is so salty that I can't eat. | The soup is so salty that I can eat it. | The soup is such salty that I can't eat it. :: 목적어 it을 되살립니다.
+@c 바르게 바꾼 것은? They built the tower in 1889. :: The tower was built in 1889. | The tower built in 1889. | The tower is built in 1889. | The tower was building in 1889. :: be + p.p., 때는 과거입니다.
+@c 뜻이 같은 것은? I regret not telling you. :: I should have told you. | I must have told you. | I shouldn't have told you. | I didn't have to tell you. :: 말하지 않은 것을 후회합니다.
+@c 빈칸에 알맞은 말은? It took him two years to write the book. = He ___ two years writing the book. :: spent | took | had | made :: spend + 시간 + -ing입니다.
+@c 바르게 바꾼 것은? She said to me, "I will help you." :: She told me that she would help me. | She said me that she will help me. | She told me that I would help you. | She told to me that she would help you. :: 사람과 때를 모두 바꿉니다.
+@c 'He plays the piano as well as the violin.'과 같은 뜻은? (둘 다 연주) :: He plays not only the violin but also the piano. | He plays the piano better than the violin. | He plays either the piano or the violin. | He plays not the violin but the piano. :: B as well as A = not only A but also B입니다.
+@c 뜻이 나머지와 다른 하나는? :: I saw her for the first time a year ago. | It has been a year since I last saw her. | I last saw her a year ago. | I haven't seen her for a year. :: 나머지는 '마지막으로 본 지 일 년이 되었다'는 뜻이고, 이 문장은 '일 년 전에 처음 보았다'는 뜻입니다.
+=3
+@w He로 시작하여 다시 쓰세요. It seems that he is angry. :: He seems to be angry. / He seems angry. :: that 속의 주어를 앞으로 보냅니다.
+@w 빈칸에 알맞은 세 단어를 쓰세요. The water is too cold for us to swim in. = The water is so cold ___ ___ ___ swim in it. :: that we can't / that we cannot :: '너무 차가워서 못 한다'입니다.
+@w No other로 시작하여 다시 쓰세요. (as를 쓸 것) Soyu is the fastest girl in my class. :: No other girl in my class is as fast as Soyu. / No other girl in my class is so fast as Soyu. :: 최상급을 '다른 누구도 ~만큼 ~않다'로 바꿉니다.
+@w Unless로 시작하여 다시 쓰세요. If you don't have a ticket, you can't enter. :: Unless you have a ticket, you can't enter. :: not을 뺍니다.
+@w 수동태로 바꿔 쓰세요. The dog bit the boys. :: The boys were bitten by the dog. :: 새 주어가 여럿이므로 were입니다.
+@w I wish로 시작하여 다시 쓰세요. I'm sorry that I don't have a brother. :: I wish I had a brother. / I wish that I had a brother. :: 지금의 아쉬움은 과거형입니다.
+@o 우리는 버스를 놓치지 않으려고 뛰었다. (so that) :: We ran so that we wouldn't miss the bus. :: so that + 주어 + wouldn't
+@o 이 문제는 저 문제만큼 어렵지 않다. :: This problem is not as difficult as that one. :: not as ~ as
+@o 그녀는 부자였던 것 같다. (She로 시작) :: She seems to have been rich. :: 앞선 때는 to have p.p.
+@o 네가 없었다면 나는 이기지 못했을 것이다. (Without으로 시작) :: Without you, I couldn't have won. :: 그때의 반대는 could have p.p.
+=4
+@w 주어진 말로 시작하여 같은 뜻의 문장으로 다시 쓰세요.\nAs I didn't have an umbrella, I got wet.\n→ If I ___________ :: If I had had an umbrella, I wouldn't have gotten wet. / If I had had an umbrella, I would not have gotten wet. / If I had had an umbrella, I wouldn't have got wet. :: 그때의 반대이므로 had p.p.와 would have p.p.이고, 긍정과 부정을 뒤집습니다.
+@w 분사구문을 접속사가 있는 문장으로 바꿔 쓰세요. (Because로 시작)\nNot knowing his address, I couldn't write to him. :: Because I didn't know his address, I couldn't write to him. / Because I did not know his address, I couldn't write to him. / Because I didn't know his address, I could not write to him. :: 주어를 되살리고 때를 couldn't에 맞춥니다.
+@w 수동태로 바꿔 쓰세요.\nMy sister took care of the baby. :: The baby was taken care of by my sister. :: take care of를 한 동사로 보아 of를 빠뜨리지 않습니다.
+@c 짝지어진 두 문장의 뜻이 같은 것끼리 묶은 것은?\nⓐ He got up early to catch the train. = He got up early so that he could catch the train.\nⓑ I remember to lock the door. = I remember that I locked the door.\nⓒ Hardly had he left when it rained. = As soon as he left, it rained.\nⓓ You must not run. = You don't have to run. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓑ는 앞으로 잠글 일과 이미 잠근 일, ⓓ는 금지와 불필요로 뜻이 다릅니다.
+@c 다음 문장을 바꿔 쓴 것 가운데 뜻이 같지 않은 것은?\nThis is the most exciting game I have ever played. :: I have played as exciting a game as this many times. | I have never played a more exciting game than this. | No other game I have played is as exciting as this. | This is more exciting than any other game I have played. :: '이만큼 신나는 경기를 여러 번 했다'는 뜻이 됩니다.

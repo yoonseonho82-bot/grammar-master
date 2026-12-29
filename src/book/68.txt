@@ -1,0 +1,138 @@
+#U 68|서술형 1: 틀린 곳 고치고 까닭 쓰기
+#G 틀린 곳을 찾아 바르게 고치고, 그 까닭을 문법 낱말로 짧게 쓸 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? 밑줄 친 동사를 보면 물을 세 가지는? >> 수, 때, 태 :: 엔진 자리일 때 확인합니다.
+? One of the boys (is / are) tall. >> is :: 핵심은 One입니다.
+? She enjoys (to cook / cooking). >> cooking :: enjoy 뒤에는 동명사입니다.
+? the man (who / which) lives next door >> who :: 사람입니다.
+? 틀렸다고 할 근거가 없으면? >> 맞는 것으로 둔다 :: 느낌만으로 고치지 않습니다.
+## 먼저 보기: 의사처럼 진단하고 처방하기
+%doctor|아픈 곳을 찾고, 고치고, 까닭을 말한다|pan
+%+ v | 🔍🤒 | 어디가 틀렸나? | 찾기
+%+ o | 💊 | 무엇으로 바꾸나? | 고치기
+%+ s | 📝 | 왜 그런가? | 까닭 쓰기
+학교 시험의 서술형에는 '틀린 곳을 찾아 고치고 **까닭을 쓰시오**'가 자주 나옵니다. 고치기만 하고 까닭을 못 쓰면 점수가 깎입니다. 의사가 '여기가 아프네요, 이 약을 드세요, **왜냐하면**…' 하고 말하듯 세 가지를 다 써야 합니다.
+## 찾는 순서: 다섯 군데만 훑기
+처음부터 뜻만 읽으면 틀린 곳이 보이지 않습니다. 아래 차례로 **다섯 번** 훑으세요.
+|차례|볼 곳|흔한 잘못|
+|1|엔진과 주어|수가 안 맞음, 엔진이 없거나 둘임|
+|2|엔진의 때와 태|yesterday인데 현재형, 당하는데 능동|
+|3|엔진 뒤|enjoy to do, make him to go, 보어 자리에 부사|
+|4|고리|what과 that, which와 where, because와 because of|
+|5|작은 말|a와 an, 복수 -s, 대명사, 전치사|
+* She don't likes milk. → She doesn't like milk. = 그녀는 우유를 좋아하지 않는다.
+& **주·때·뒤·고·작.** 주어, 때와 태, 엔진 뒤, 고리, 작은 말.
+? He go to school yesterday.에서 먼저 볼 곳은? >> 엔진의 때 :: yesterday이므로 went입니다.
+? The cake was tasted sweet.에서 틀린 곳은? >> was tasted :: 맛이 난다는 뜻이면 tasted sweet입니다.
+? I look forward to meet you.에서 틀린 곳은? >> meet :: to가 전치사이므로 meeting입니다.
+## 고칠 때 지킬 것
+- **가장 적게** 고친다. 멀쩡한 곳은 건드리지 않는다.
+- 문제에서 '한 단어를', '밑줄 친 부분을'이라고 했으면 **그만큼만** 고친다.
+- 고친 문장을 **처음부터 끝까지** 다시 읽는다. 하나를 고치면 다른 곳이 어긋날 수 있다.
+|틀린 문장|너무 많이 고침|알맞게 고침|
+|He have a dog.|He is having the dogs.|He **has** a dog.|
+? 가장 적게 고친 것은? She want to sleep. (She wants to sleep. / She wanted sleeping.) >> She wants to sleep. :: -s 하나만 붙이면 됩니다.
+## 까닭 쓰는 틀
+까닭은 길지 않아도 됩니다. '**무엇이 어떠하므로, 무엇을 써야 한다**' 한 문장이면 충분합니다.
+%reason|까닭은 근거 + 규칙 + 고친 말|pan
+%+ s | 👀 | *주어가 One이므로* | 눈에 보이는 근거
+%+ c | 📏 | *단수 동사* | 규칙 이름
+%+ o | ✅ | *is*를 써야 한다 | 고친 말
+|나쁜 까닭|좋은 까닭|
+|어색해서|주어 The boxes가 복수이므로 are를 써야 한다|
+|is가 맞아서|뒤가 온전한 문장이므로 what이 아니라 접속사 that을 써야 한다|
+|문법에 안 맞아서|enjoy는 목적어로 동명사를 쓰므로 swimming으로 고쳐야 한다|
+? 까닭으로 더 좋은 것은? (외워서 안다 / 전치사 뒤이므로 동명사를 쓴다) >> 전치사 뒤이므로 동명사를 쓴다 :: 근거와 규칙이 모두 있습니다.
+## 까닭에 쓰는 문법 낱말
+시험지에는 '엔진', '짐' 대신 **학교에서 쓰는 이름**을 써야 합니다.
+|우리가 부른 이름|시험지에 쓸 이름|
+|엔진|동사 (서술어)|
+|가짜 엔진|준동사 (to부정사, 동명사, 분사)|
+|고리|접속사, 관계사|
+|짐|목적어|
+|빠진 문장 / 온전한 문장|불완전한 절 / 완전한 절|
+|하는 쪽 / 당하는 쪽|능동 / 수동|
+|앞의 명사|선행사|
+? '빠진 문장'을 시험지에 쓰면? >> 불완전한 절 :: 주어나 목적어가 빠진 절입니다.
+? '당하는 쪽'을 시험지에 쓰면? >> 수동 :: 수동의 관계라고 씁니다.
+## 자주 나오는 잘못과 까닭 열한 가지
+|고치기|까닭|
+|The number of cars **are → is**|주어가 The number(단수)이므로|
+|He suggested **to go → going**|suggest는 동명사를 목적어로 쓰므로|
+|She made me **to laugh → laugh**|사역동사 make의 목적격 보어는 동사원형이므로|
+|It looks **beautifully → beautiful**|감각동사 뒤의 보어 자리이므로 형용사|
+|the house **which → where** I live|뒤가 완전한 절이므로 관계부사|
+|I know **what → that** he is ill|뒤가 완전한 절이므로 접속사 that|
+|the **breaking → broken** window|창문은 깨진 것(수동)이므로 과거분사|
+|If it **will rain → rains** tomorrow|조건의 부사절에서는 현재형이 미래를 나타내므로|
+|I **have met → met** him yesterday|yesterday는 과거의 한때라 현재완료와 함께 쓸 수 없으므로|
+|**Because → Because of** the rain|뒤가 명사이므로 전치사|
+|Where **you are → are you** from?|의문문은 be동사가 주어 앞에 오므로|
+? She has lived here since three years. 까닭은? '기간 앞이므로 ___를 써야 한다.' >> for :: since는 시작한 때 앞에 씁니다.
+? 'He was seen enter the room.'의 까닭은? '지각동사의 수동태에서는 ___를 써야 한다.' >> to부정사(to enter) :: 숨었던 to가 나옵니다.
+## 틀린 곳이 없는 문장도 있습니다
+'틀린 문장을 **모두** 고르시오'에는 멀쩡한 문장이 섞여 있습니다. 다섯 군데를 훑어도 잘못이 없으면 **맞은 것**입니다. 겁이 나서 고치면 오히려 틀립니다.
+? 고칠 곳이 있나요? The news was surprising. >> 없다 :: news는 단수이고 놀라움을 주는 쪽입니다.
+? 고칠 곳이 있나요? The people in the room was quiet. >> 있다 (was → were) :: people은 복수입니다.
+## 자주 틀리는 것
+! **까닭에 고친 말만 다시 쓰지 마세요.** 'is가 맞기 때문에'는 까닭이 아닙니다.
+! **철자와 구두점**도 점수입니다. 문장의 첫 글자는 대문자, 끝에는 마침표나 물음표.
+! **두 군데 이상** 틀린 문제에서 하나만 찾고 멈추지 마세요. 문제에 몇 군데인지 써 있습니다.
+? 문장 전체를 다시 쓰라고 했을 때 빠뜨리기 쉬운 것은? >> 마침표 :: 첫 글자 대문자도 확인하세요.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|틀린 곳을 찾아 **바르게 고치시오.** (틀린 것 → 고친 것)|두 칸을 모두 채우기. 짧게|
+|고치고 **그 까닭을 쓰시오.**|근거 + 규칙 + 고친 말|
+|밑줄 친 ⓐ~ⓔ 가운데 **틀린 것 두 개**를 고치시오.|기호까지 쓰기|
+? 'ⓑ singing → sing, 사역동사의 목적격 보어이므로'에서 빠진 것이 있나요? >> 없다 :: 기호, 틀린 말과 고친 말, 까닭이 다 있습니다.
+? 'I am interesting in art.'를 고치고 까닭을 쓰면? >> interesting → interested, 내가 흥미를 느끼는 쪽이므로 :: 느끼면 -ed입니다.
+## 끊어 읽기
+/ Mistakes / are / the best teachers / if / you / look at / them / closely. = 실수는 / ~이다 / 가장 좋은 선생님 / ~하면 / 네가 / 본다 / 그것들을 / 자세히 = 자세히 들여다보면 실수는 가장 좋은 선생님이다.
+/ Read / your answer / again / before / you / hand / it / in. = 읽어라 / 네 답을 / 다시 / ~하기 전에 / 네가 / 내다 / 그것을 / (내다) = 답을 내기 전에 다시 읽어라.
+/ The student / who / checks / every verb / makes / fewer mistakes. = 학생은 / 그 사람은 / 확인한다 / 모든 동사를 / 한다 / 더 적은 실수를 = 동사를 하나하나 확인하는 학생은 실수를 덜 한다.
+## 한눈에 정리
+|걸음|하는 일|
+|찾기|주어와 동사, 때와 태, 동사 뒤, 연결어, 작은 말|
+|고치기|가장 적게, 시킨 만큼만|
+|까닭|눈에 보이는 근거 + 규칙 + 고친 말|
+~ '~이므로 ~를 써야 한다.' 느낌이 아니라 눈에 보이는 근거를 쓴다.
+=1
+@c 틀린 곳은? He [play] soccer every day. 알맞게 고친 것은? :: plays | playing | to play | played to :: 주어가 He이므로 -s를 붙입니다.
+@c 까닭으로 알맞은 것은? I enjoy to read. → reading :: enjoy는 동명사를 목적어로 쓰므로 | 주어가 단수이므로 | 과거의 일이므로 | 수동이므로 :: 동사가 뒤의 모양을 정합니다.
+@c 까닭으로 알맞은 것은? The door was open by Tom. → opened :: 문이 열리는 수동이므로 | 문이 여러 개이므로 | 형용사 자리이므로 | 앞으로의 일이므로 :: be + p.p.입니다.
+@c an useful book을 바르게 고친 것은? :: a useful book | an useful books | the a useful book | useful a book :: useful은 '유' 소리로 시작하므로 a입니다.
+@c 틀린 곳이 없는 문장은? :: She sings well. | She sing well. | She sings good a song. | She singing well. :: 부사 well이 sings를 꾸밉니다.
+@c '선행사'가 뜻하는 것은? :: 관계사가 꾸미는 앞의 명사 | 문장의 동사 | 뒤에 오는 목적어 | 문장의 첫 낱말 :: 앞선 명사라는 뜻입니다.
+@c 틀린 곳을 찾을 때 가장 먼저 볼 것은? :: 주어와 동사 | 쉼표 | 긴 낱말 | 마지막 낱말 :: 잘못이 가장 많이 나오는 곳입니다.
+@c '완전한 절'의 뜻은? :: 주어나 목적어가 빠지지 않은 절 | 가장 긴 절 | 마침표가 있는 절 | 동사가 없는 절 :: '온전한 문장'을 시험지에 쓰는 이름입니다.
+@c 까닭으로 알맞은 것은? He made me to wait. → wait :: 사역동사의 목적격 보어는 동사원형이므로 | 전치사 뒤이므로 | 과거이므로 | 주어가 3인칭이므로 :: make + 목적어 + 원형입니다.
+@c 틀린 곳을 고친 것은? I am [boring] with this game. :: bored | bore | to bore | boringly :: 내가 느끼는 쪽이므로 -ed입니다.
+=2
+@c 밑줄 친 ⓐ~ⓓ 가운데 틀린 것은? The children ⓐ[who] ⓑ[lives] in this town ⓒ[walk] to school ⓓ[together]. :: ⓑ | ⓐ | ⓒ | ⓓ :: 선행사 The children이 복수이므로 live입니다.
+@c 고친 까닭이 바르지 않은 것은? :: the city which I was born → where (뒤가 불완전한 절이므로) | He avoided to answer → answering (avoid는 동명사를 쓰므로) | She was seen cry → to cry (지각동사의 수동태이므로) | Each of us have → has (each는 단수 취급이므로) :: I was born은 완전한 절이므로 where를 씁니다.
+@c 틀린 곳이 두 군데인 문장은? :: She have lost hers keys. | He is good at swim. | They was playing outside. | I don't know where is he. :: has와 her로 고쳐야 합니다. 나머지는 swimming, were, he is 한 군데씩입니다.
+@c 'I haven't seen him since last week.'에 대한 설명으로 알맞은 것은? :: 고칠 곳이 없다 | since를 for로 고친다 | haven't를 didn't로 고친다 | seen을 saw로 고친다 :: last week은 시작한 때이므로 since가 맞습니다.
+@c 까닭으로 알맞은 것은? [Despite] he was sick, he came. → Although :: 뒤에 주어와 동사가 있는 절이므로 접속사를 써야 한다. | 뒤가 명사이므로 전치사를 써야 한다. | 주어가 단수이므로 | 과거이므로 :: despite는 전치사입니다.
+@c 가장 적게 바르게 고친 것은? My brother and I am students. :: My brother and I are students. | My brother and me am a student. | My brothers are students. | I am a student. :: 주어가 두 사람이므로 am만 are로 고칩니다.
+@c 까닭으로 알맞은 것은? the language [speaking] in Brazil → spoken :: 언어는 말해지는 것이므로 수동의 과거분사를 써야 한다. | 언어가 말하므로 현재분사를 써야 한다. | 동사 자리이므로 | 전치사 뒤이므로 :: 하는지 당하는지를 근거로 씁니다.
+@c 어법상 틀린 문장은? :: He asked me what did I want. | He asked me what I wanted. | He told me what he wanted. | What did he ask you? :: 간접의문문은 주어 + 동사 순서입니다.
+@c 고쳐야 할 곳을 바르게 찾은 것은? I am used to get up early now. ('익숙하다'의 뜻) :: get → getting | used → use | up → down | early → earlier :: be used to의 to는 전치사입니다.
+@c 까닭으로 알맞은 것은? She is one of the best [player]. → players :: one of 뒤에는 복수 명사를 쓰므로 | 주어가 복수이므로 | 최상급 뒤이므로 단수 | 셀 수 없는 명사이므로 :: '선수들 가운데 하나'입니다.
+=3
+@w 틀린 부분을 고쳐 다시 쓰세요. The information are very useful. :: The information is very useful. :: information은 셀 수 없는 명사이므로 단수로 받습니다.
+@w 까닭의 빈칸을 채우세요. She is good at draw. → drawing. 전치사 뒤이므로 ___를 써야 한다. (우리말 세 글자) :: 동명사 :: 전치사의 목적어는 명사나 동명사입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. There is many people in the park. :: There are many people in the park. :: 주어 many people이 복수입니다.
+@w 까닭의 빈칸을 채우세요. The book is written him. 'by'가 필요한 까닭은 이 문장이 ___태이기 때문이다. (우리말 두 글자) :: 수동 :: be + p.p. + by입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I'll call you when I will arrive. :: I'll call you when I arrive. :: 때를 나타내는 부사절에서는 현재형을 씁니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. He speaks English very good. :: He speaks English very well. :: 동사를 꾸미므로 부사입니다.
+@o 이 방에 있는 창문들은 모두 깨졌다. (상태) :: All the windows in this room are broken. :: 주어 windows가 복수이고 깨진 상태입니다.
+@o 나는 그가 정직하다는 것을 안다. :: I know that he is honest. :: 뒤가 완전한 절이므로 that입니다.
+@o 엄마는 내가 방을 치우게 하셨다. :: Mom made me clean my room. :: 사역동사 + 목적어 + 원형
+@o 그 소식은 우리를 행복하게 했다. :: The news made us happy. :: 목적격 보어는 형용사입니다.
+=4
+@w 어법상 틀린 두 곳을 고쳐 문장 전체를 다시 쓰세요.\nMy uncle, who live in Busan, enjoys to fish on weekends. :: My uncle, who lives in Busan, enjoys fishing on weekends. :: 선행사 My uncle이 단수이므로 lives, enjoy는 동명사를 쓰므로 fishing입니다.
+@w 틀린 한 단어를 찾아 바르게 고친 단어만 쓰세요.\nThe reason what he was late was that his bike broke down. :: why / that :: 선행사 The reason이 있고 뒤가 완전한 절이므로 관계부사 why입니다. that도 됩니다.
+@w 까닭을 완성하세요. (빈칸에 영어 한 단어)\nThe pictures on the wall was taken by my dad. → were\n까닭: 문장의 핵심 주어가 ___(으)로 복수이기 때문이다. :: pictures / The pictures :: 동사 바로 앞의 wall이 아니라 pictures입니다.
+@c 고친 것과 까닭이 모두 바른 것은?\nⓐ I found it difficultly to breathe. → difficult (목적격 보어 자리이므로 형용사)\nⓑ The girl whom sat next to me smiled. → who (뒤에 주어가 빠져 있으므로 주격)\nⓒ Let me to help you. → helping (let은 동명사를 쓰므로)\nⓓ He has gone to Paris last year. → went (last year는 과거의 한때이므로) :: ⓐ, ⓑ, ⓓ | ⓐ, ⓑ, ⓒ | ⓒ, ⓓ | ⓑ, ⓒ, ⓓ :: ⓒ는 사역동사 let의 목적격 보어이므로 동사원형 help로 고쳐야 합니다.
+@c 다음 글에서 어법상 틀린 문장의 개수는?\nⓐ Last summer my family visited a small island. ⓑ There was no cars there. ⓒ We rode bikes and swam in the sea. ⓓ One night we saw the sky full of stars. ⓔ It was the most beautiful sky I have never seen. :: 2개 | 1개 | 3개 | 4개 :: ⓑ There were no cars, ⓔ I had ever seen(또는 have ever seen)이 맞습니다.
