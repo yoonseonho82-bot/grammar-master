@@ -5,14 +5,11 @@ from xml.sax.saxutils import escape
 U=json.load(open('build/units.json'));X=json.load(open('build/exams.json'));A=json.load(open('src/appendix.json'))
 sys.path.insert(0,'.')
 from tools.cur import load,exams
-# 차례는 네 권 72단원. u['no'] = 단원 번호(강의가 둘이면 7-1, 7-2), u['part'] = 권
-BK,CU,MT=load();QX={e['id']:e['qs'] for e in X}
-for u in U:
-    c,i=MT[u['n']];two=len(c['m'])>1
-    u.update(no=f"{c['n']}-{i+1}" if two else str(c['n']),part=c['b']+1,title=c['p'][i] if two else c['title'])
-U.sort(key=lambda u:(MT[u['n']][0]['n'],MT[u['n']][1]))
+# 72단원: 본문은 build/book.json 하나씩, 문제는 그 단원의 묶음을 단계별로 모은다. u['part'] = 권
+BK,CU,MT=load();QX={e['id']:e['qs'] for e in X};QS={u['n']:u['qs'] for u in U};U=[]
+for k,c in zip(json.load(open('build/book.json')),CU): U.append({**k,'no':str(c['n']),'part':c['b']+1,'qs':sorted(sum((QS[m] for m in c['m']),[]),key=lambda q:q['l'])})
 X=[{**e,'qs':[QX[d][k] for d,k in e['l']]} for e in exams(X,MT)]
-PN=['']+[b['t'][3:] for b in BK];PD=['']+[b['d'] for b in BK];NQ=sum(len(u['qs']) for u in U);SOON=[c for c in CU if not c['m']]
+PN=['']+[b['t'][3:] for b in BK];PD=['']+[b['d'] for b in BK];NQ=sum(len(u['qs']) for u in U)
 BW=48190; GAP=2268; CW=(BW-GAP)//2
 NS=' '.join(f'xmlns:{k}="{v}"' for k,v in dict(ha='http://www.hancom.co.kr/hwpml/2011/app',hp='http://www.hancom.co.kr/hwpml/2011/paragraph',hp10='http://www.hancom.co.kr/hwpml/2016/paragraph',hs='http://www.hancom.co.kr/hwpml/2011/section',hc='http://www.hancom.co.kr/hwpml/2011/core',hh='http://www.hancom.co.kr/hwpml/2011/head',hhs='http://www.hancom.co.kr/hwpml/2011/history',hm='http://www.hancom.co.kr/hwpml/2011/master-page',hpf='http://www.hancom.co.kr/schema/2011/hpf',dc='http://purl.org/dc/elements/1.1/',opf='http://www.idpf.org/2007/opf/',ooxmlchart='http://www.hancom.co.kr/hwpml/2016/ooxmlchart',hwpunitchar='http://www.hancom.co.kr/hwpml/2016/HwpUnitChar',epub='http://www.idpf.org/2007/ops',config='urn:oasis:names:tc:opendocument:xmlns:config:1.0').items())
 HD='<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>'
@@ -273,7 +270,7 @@ def cover(b,sub,desc):
     for d in desc:h+=b.P([(b.c(11.5,0,DK),d)],b.p_(ls=170))
     return h
 def divider(b,k):
-    us=[(str(c['n']),c['title']+('' if c['m'] else ' (준비 중)')) for c in CU if c['b']+1==k]
+    us=[(str(c['n']),c['title']) for c in CU if c['b']+1==k]
     h=b.P([],b.p_())+''.join(b.P([],b.p_()) for _ in range(9 if len(us)<20 else 1))
     h+=b.P([(b.c(64,1,'#A6A6A6'),str(k))],b.p_(ls=100,nxt=600))+b.P([(b.c(28,1),f'{k}권 {PN[k]}')],b.p_(ls=120,nxt=900))
     h+=b.P([(b.c(11.5,0,DK),PD[k])],b.p_(ls=160,nxt=1800))
@@ -300,12 +297,11 @@ pages=lambda k:json.load(open(f'out/pages-{k}.json')) if os.path.exists(f'out/pa
 
 def main():
     b=Book();setup(b);pg=pages(1);P=lambda k:pg.get(k,'0')
-    b.sec(cover(b,'본책',[f'네 권 72단원 과정, 지금 {72-len(SOON)}단원과 문제 {NQ:,}문항','진단평가와 모의고사 5회 180문항','불규칙동사, 구동사, 전치사 숙어 암기표']),num=False)
+    b.sec(cover(b,'본책',[f'네 권 72단원, 문제 {NQ:,}문항','진단평가와 모의고사 5회 180문항','불규칙동사, 구동사, 전치사 숙어 암기표']),num=False)
     g=b.P([(b.c(18,1),'이 책을 공부하는 방법')],b.p_(nxt=900,ls=130))
-    for t,d in [('시작점을 찾는다','먼저 진단평가 30문항을 풉니다. 맞힌 문제가 열에 여덟보다 적은 권이 있으면 그 권의 첫 단원부터 시작합니다. 처음 배우는 사람은 1단원부터 차례로 봅니다.'),('설명을 읽고 예문을 소리 내어 읽는다','굵은 글씨와 예문을 먼저 봅니다. 주의 상자에는 우리말 때문에 자주 틀리는 점을, 정리 상자에는 그 단원에서 꼭 기억할 한 줄을 적었습니다.'),('세 단계로 문제를 푼다','기본 10문항은 개념 확인, 응용 10문항은 비슷한 것 구별하기, 실전 10문항은 직접 쓰기와 배열하기입니다. 24문항 이상 맞히면 다음 단원으로 넘어갑니다.'),('틀린 문제는 번호에 표시하고 다시 푼다','정답과 해설은 따로 묶었습니다. 틀린 까닭을 읽고, 사흘 뒤에 표시한 문제만 다시 풉니다.'),('정해진 단원까지 마치면 모의고사를 본다','1회는 14단원, 2회는 21단원, 3회는 2권, 4회는 3권, 5회는 4권의 수능 어법을 마친 뒤에 시간을 재고 풉니다.')]:
+    for t,d in [('시작점을 찾는다','먼저 진단평가 30문항을 풉니다. 맞힌 문제가 열에 여덟보다 적은 권이 있으면 그 권의 첫 단원부터 시작합니다. 처음 배우는 사람은 1단원부터 차례로 봅니다.'),('설명을 읽고 예문을 소리 내어 읽는다','굵은 글씨와 예문을 먼저 봅니다. 주의 상자에는 우리말 때문에 자주 틀리는 점을, 정리 상자에는 그 단원에서 꼭 기억할 한 줄을 적었습니다.'),('네 단계로 문제를 푼다','기본은 개념 확인, 응용은 비슷한 것 구별하기, 실전은 직접 쓰기와 배열하기, 마지막은 서술형과 도전 문제입니다. 열에 여덟 이상 맞히면 다음 단원으로 넘어갑니다.'),('틀린 문제는 번호에 표시하고 다시 푼다','정답과 해설은 따로 묶었습니다. 틀린 까닭을 읽고, 사흘 뒤에 표시한 문제만 다시 풉니다.'),('정해진 단원까지 마치면 모의고사를 본다','1회는 14단원, 2회는 21단원, 3회는 2권, 4회는 3권, 5회는 4권의 수능 어법을 마친 뒤에 시간을 재고 풉니다.')]:
         g+=heading(b,t)+b.P(b.rich(d,10.5),b.p_(ls=170))
     g+=heading(b,'네 권의 차례')+grid(b,[['권','단원','배울 때'],*[[b2['t'],f"{min(c['n'] for c in CU if c['b']==i)}~{max(c['n'] for c in CU if c['b']==i)}단원",b2['w']] for i,b2 in enumerate(BK)]],widths=[18000,14000,BW-32000])
-    g+=b.P(b.rich('권마다 첫 쪽에 "준비 중"이라고 적힌 단원은 아직 만들지 않은 단원입니다. 만들어지는 대로 넣습니다.',10.5),b.p_(ls=170,prev=600))
     b.sec(g)
     it=[]
     it.append(('진단평가',P('dx'),0))

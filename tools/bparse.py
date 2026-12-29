@@ -20,7 +20,7 @@ def book():
         if not any(h.startswith('먼저 보기') for h in H):e('먼저 보기 없음')
         if not any(b[0]=='i' for b in u['body']):e('그림 없음')
         if not any(b[0]=='s' for b in u['body']):e('~ 없음')
-        w=[0,0,0] if c['m'] else [10,10,10]
+        w=[0,0,0] if c['m'][0]<=60 else [10,10,10]
         if [k[i] for i in(1,2,3)]!=w or not 5<=k[4]<=10:e(f'문항 수 {dict(k)}')
         if sum(b[0]=='r' for b in u['body'])<3:e('끊어 읽기 3개 미만')
     return O

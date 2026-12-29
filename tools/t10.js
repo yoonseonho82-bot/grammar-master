@@ -1,6 +1,6 @@
 // 새 강의 화면: node t10.js 폭 높이 — 모든 장면의 넘침, 따라 말하기 표시, 끝까지 이동
 const{run,O}=require('./shot.js'),W=+process.argv[2],H=+process.argv[3];run(async(b,u)=>{const c=await b.newContext({viewport:{width:W,height:H}}),p=await c.newPage();let err=0;p.on('pageerror',e=>{err++;console.log('ERR',e.message)});
-for(const n of(process.env.U||"6,43").split(",").map(Number)){await p.goto(u+'?'+n+'#lecture-'+n);await p.waitForSelector('#pp');const d=await(await p.request.get(u+`lec/u${String(n).padStart(2,'0')}.json`)).json();let bad=0,rp=0,sc=0;
+for(const n of(process.env.U||"6,43").split(",").map(Number)){await p.goto(u+'?'+n+'#home');await p.waitForSelector('#go');await p.goto(u+'?'+n+'#lecture-'+await p.evaluate(n=>IDX[n-1].u+(IDX[n-1].p?'-'+IDX[n-1].p:''),n));await p.waitForSelector('#pp');const d=await(await p.request.get(u+`lec/u${String(n).padStart(2,'0')}.json`)).json();let bad=0,rp=0,sc=0;
  console.log(n,'길이',d.d,'토막',await p.locator('.ls h3').allTextContents());
  for(let j=0;j<d.l.length;j++){const l=d.l[j],last=!d.l[j+1]||d.l[j+1][2]!==l[2];if(!last&&!l[5])continue;
   await p.evaluate(j=>document.querySelector(`.sc [data-j="${j}"]`).click(),j);await p.waitForTimeout(120);

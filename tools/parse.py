@@ -89,11 +89,20 @@ def exam(f):
         else: errs.append(f'{w}: {l[:40]}')
     return d
 if __name__=='__main__':
-    U=[parse(f) for f in sorted(glob.glob(R+'src/u*.txt'))]
+    # 문제 묶음: 1~60은 src/uNN.txt의 30문항(본문은 옛 원고라 쓰지 않는다) + src/book의 =4, 61부터는 모두 src/book
+    sys.path.insert(0,R+'tools');sys.modules['parse']=sys.modules['__main__'];from bparse import book;from cur import load
+    U=[parse(f) for f in sorted(glob.glob(R+'src/u*.txt'))];K=book();assert len(K)==72
+    for u in U: u['qs']=[x for x in u['qs'] if x['l']<4]
+    for c in load()[1]:
+        m=c['m'][-1];x=K[c['n']]['qs']
+        if m<=60: U[m-1]['qs']+=x
+        else: U.append(dict(n=m,title=c['title'],goal=K[c['n']]['goal'],qs=x))
+    U.sort(key=lambda u:u['n'])
+    B=[{'n':n,**{k:u[k] for k in('title','goal','body')}} for n,u in book().items()]
     seen=collections.defaultdict(list)
     for u in U:
         c=collections.Counter(x['l'] for x in u['qs'])
-        if any(c[i]!=10 for i in (1,2,3)) or c[4] not in(0,5): errs.append(f"{u['n']}단원 문항 수 {dict(c)}")
+        if any(c[i]!=10 for i in (1,2,3)) or c[4]>10: errs.append(f"{u['n']}단원 문항 수 {dict(c)}")
         for i,x in enumerate(u['qs'],1): seen[(x['q'],str(sorted(x.get('o',x['a']))))].append((u['n'],i))
     for k,v in seen.items():
         if len(v)>1: errs.append(f'중복 {v} {k[0][:50]}')
@@ -105,5 +114,7 @@ if __name__=='__main__':
             if k in seen: errs.append(f"중복 {d['id']}-{i} {seen[k]}")
             seen[k].append((d['id'],i))
     json.dump(X,open(R+'build/exams.json','w'),ensure_ascii=False)
+    for u in U: u.pop('body',0)
+    json.dump(B,open(R+'build/book.json','w'),ensure_ascii=False)
     json.dump(U,open(R+'build/units.json','w'),ensure_ascii=False)
-    print(len(U),'단원',sum(len(u['qs']) for u in U),'문항 + 시험',sum(len(d['qs']) for d in X)); print('\n'.join(errs) or '오류 없음')
+    print(len(B),'단원 본문,',len(U),'묶음',sum(len(u['qs']) for u in U),'문항 + 시험',sum(len(d['qs']) for d in X)); print('\n'.join(errs) or '오류 없음')
