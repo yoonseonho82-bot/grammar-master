@@ -1,0 +1,134 @@
+#U 59|꾸미는 말이 겹친 문장
+#G 꾸미는 말이 두세 겹으로 붙은 문장을 차례로 풀어 읽을 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? I know the man is a doctor.에 숨은 말은? >> that :: know 뒤에 문장이 통째로 왔습니다.
+? 끊는 자리는? (전치사 앞 / 전치사 뒤) >> 전치사 앞 :: 전치사는 뒤의 명사와 한 칸입니다.
+? a sleeping baby의 sleeping은 무엇을 꾸미나요? >> baby :: 혼자일 때는 앞에서 꾸밉니다.
+? the pen I lost에 숨은 말은? >> which :: that도 됩니다.
+? 순서를 맞추면? something + to drink + cold >> something cold to drink :: 씽 형 투입니다.
+## 먼저 보기: 양파처럼 한 겹씩
+%onion|명사 뒤에 꾸미는 말이 겹겹이 붙는다|rows
+%+ 0겹 | the_book:o
+%+ 1겹 | the_book:o on_the_desk:m
+%+ 2겹 | the_book:o on_the_desk:m in_my_room:m
+%+ 3겹 | the_book:o on_the_desk:m in_my_room:m that_you_like:c
+영어는 꾸미는 말을 **명사 뒤에** 계속 이어 붙일 수 있습니다. 우리말은 '네가 좋아하는, 내 방의, 책상 위의 책'처럼 앞에 쌓지요. 겁먹지 말고 **앞에서부터 한 겹씩** 벗기면 됩니다.
+## 무엇을 꾸미는지 묻기
+꾸미는 말을 만날 때마다 '**무엇을 꾸미지?**' 하고 묻습니다. 대개 **바로 앞의 명사**입니다. 뜻이 이상하면 한 칸 더 앞으로 갑니다.
+|문장|꾸미는 말|꾸밈을 받는 말|
+|the girl **with** the dog **that** barks|that barks|the dog (짖는 것은 개)|
+|the girl **with** the dog **who** is smiling|who is smiling|the girl (웃는 것은 소녀, who)|
+who는 사람, which는 사물이라는 것과 **동사의 -s**가 길을 알려 줍니다.
+* The boys in the car that is parked outside are my friends. = 밖에 주차된 차 안의 소년들은 내 친구들이다. (is이므로 the car)
+& 꾸미는 말은 **이웃집**부터 찾아갑니다. 이웃이 아니면 그다음 집입니다.
+? the flowers in the vase that Mom bought last week, 뜻으로 보아 산 것이 꽃이면 that은 무엇을 꾸미나요? >> the flowers :: 바로 앞이 아닐 수도 있어 뜻을 봅니다.
+? the members of the club that meets on Friday에서 meets의 주인은? >> the club :: -s가 붙었으므로 하나인 the club입니다.
+? the members of the club who live here에서 live의 주인은? >> the members :: 여럿이고 사람입니다.
+## 앞에서도 꾸미고 뒤에서도 꾸미고
+명사 하나가 앞뒤로 꾸밈을 받기도 합니다.
+|앞|명사|뒤|
+|a small wooden|box|full of old coins|
+|the first Korean|player|to win the prize|
+* She opened a small wooden box full of old coins. = 그녀는 오래된 동전이 가득한 작은 나무 상자를 열었다.
+**명사를 먼저 찾고** 앞, 뒤 차례로 붙입니다. 관사(a, the)에서 시작해 처음 만나는 **진짜 명사**가 핵심입니다. a **highly successful** business에서는 부사 → 형용사 → 명사 차례로 꾸밉니다.
+? the newly opened Italian restaurant near the station의 핵심 명사는? >> restaurant :: 앞의 newly opened Italian과 뒤의 near the station이 꾸밉니다.
+? a carefully planned trip에서 carefully가 꾸미는 말은? >> planned :: 부사가 분사를 꾸밉니다.
+## 겹친 관계사
+관계사 덩어리가 둘 붙는 모양은 두 가지입니다.
+|모양|읽는 법|
+|명사 + who ~ **and** who ~|하나의 명사를 둘이 나란히 꾸밈|
+|명사 + who ~ 명사 + which ~|꾸미는 말 속의 명사를 또 꾸밈 (꼬리 물기)|
+* I met a man who has a dog which can dance. = 나는 춤출 수 있는 개를 기르는 남자를 만났다. (꼬리 물기)
+* I need a friend who listens and who keeps secrets. = 나는 내 말을 들어 주고 비밀을 지키는 친구가 필요하다. (나란히)
+? a teacher who wrote a book that changed my life에서 내 삶을 바꾼 것은? >> 책 :: that은 바로 앞의 a book을 꾸밉니다.
+## I think가 끼어든 관계사
+who, which 바로 뒤에 **I think, I believe, you know, they say**가 끼어들 때가 있습니다. **괄호로 묶어 버리세요.**
+%ithink|the man who I think is a spy에서 I think를 묶는다|rows
+%+ 원래 | the_man:o who:c is:v a_spy:o
+%+ 끼어듦 | the_man:o who:c I_think:m is:v a_spy:o
+* He is the man who I think is a spy. = 그는 내가 생각하기에 스파이인 사람이다.
+이때 who는 is의 **주어**이므로 whom이 아니라 **who**입니다.
+? She is the girl (who / whom) I believe will win. >> who :: I believe를 묶으면 who will win이 남습니다.
+? He is the boy (who / whom) I believe. >> whom :: 묶을 것이 없습니다. '내가 믿는 소년'입니다. 말할 때는 who도 씁니다.
+## 문장을 꾸미는 덧붙인 말
+명사가 아니라 **문장 전체**에 붙는 말도 겹칩니다. 언제, 어디서, 왜, 어떻게를 차례로 묻습니다.
+|칸|질문|
+|She got up early|왜?|
+|to catch the first bus|어디로 가는?|
+|to the airport|왜 공항에?|
+|where her sister was waiting.|아, 언니가 기다려서.|
+* She got up early to catch the first bus to the airport where her sister was waiting. = 그녀는 언니가 기다리는 공항으로 가는 첫 버스를 타려고 일찍 일어났다.
+? He hit the man with an umbrella.의 두 가지 뜻은? >> 우산으로 때렸다 / 우산을 든 남자를 때렸다 :: with an umbrella가 hit을 꾸밀 수도, the man을 꾸밀 수도 있습니다. 앞뒤 이야기로 정합니다.
+## 한 겹씩 벗기는 순서
+- 큰 줄기(주어 + 엔진 + 목적어)만 남긴다.
+- 명사마다 '**어떤?**' 하고 물어 첫 겹을 붙인다.
+- 붙인 겹 안의 명사에 다시 '**어떤?**' 하고 묻는다.
+|겹|Scientists found a fish that has a light which helps it hunt.|
+|줄기|과학자들은 물고기를 찾았다|
+|1겹|어떤 물고기? 빛을 가진|
+|2겹|어떤 빛? 사냥을 돕는|
+? The boy bought a bike that his dad had fixed with tools he borrowed.의 줄기는? >> The boy bought a bike :: 나머지는 모두 꾸미는 말입니다.
+## 자주 틀리는 것
+! **꾸미는 말 속의 엔진을 큰 줄기로 착각하지 마세요.** The girl who won the prize that everyone wanted **smiled**. 큰 줄기는 smiled입니다.
+! **who I think 다음의 동사를 빼먹지 마세요.** the man who I think **a spy**(X)
+! **-ing와 p.p.가 바로 앞의 명사를 꾸미지 않을 수도 있습니다.** I saw the mountains **flying** to Seoul.(산이 난다?) 이런 문장은 고쳐 써야 합니다.
+? The dog that chased the cat that ate the fish (was / were) mine. >> was :: 큰 줄기의 주어는 The dog입니다.
+? 엔진이 셋이고 고리가 둘인 문장은 바른가요? >> 바르다 :: 엔진 수 = 고리 수 + 1입니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|밑줄 친 관계사가 **꾸미는 말**은?|바로 앞 명사부터, 동사의 -s와 뜻으로 확인|
+|**who / whom** 고르기 (I think가 있을 때)|I think를 묶고 남은 문장 보기|
+|밑줄 친 부분의 **해석**은?|명사 먼저, 앞에서부터 한 겹씩|
+? 빈칸에 알맞은 말은? the actor who people say (is / are) very kind >> is :: people say를 묶으면 the actor is입니다.
+? the leaves of the tree that have turned red에서 that이 꾸미는 말은? >> the leaves :: have이므로 여럿입니다.
+## 끊어 읽기
+/ I / still have / the letter / written by the friend / who moved / to Canada. = 나는 / 아직 가지고 있다 / 편지를 / 친구가 쓴 / 이사한 / 캐나다로 = 나는 캐나다로 이사한 친구가 쓴 편지를 아직 가지고 있다.
+/ The café / we found / on the street / behind the museum / had / the best cake / I've ever eaten. = 카페에는 / 우리가 찾은 / 길에서 / 박물관 뒤의 / 있었다 / 최고의 케이크가 / 내가 먹어 본 = 우리가 박물관 뒷길에서 찾은 카페에는 내가 먹어 본 최고의 케이크가 있었다.
+/ She / invented / a small machine / that turns / dirty water / into water / people can drink. = 그녀는 / 발명했다 / 작은 기계를 / 바꾸는 / 더러운 물을 / 물로 / 사람들이 마실 수 있는 = 그녀는 더러운 물을 사람들이 마실 수 있는 물로 바꾸는 작은 기계를 발명했다.
+## 한눈에 정리
+|걸음|하는 일|
+|1|큰 줄기만 남긴다|
+|2|명사마다 '어떤?' 하고 묻는다|
+|3|꾸미는 말 속의 명사에 다시 묻는다|
+|4|헷갈리면 who/which, 동사의 -s, 뜻으로 주인을 정한다|
+~ 꾸미는 말은 바로 앞 명사부터. 앞에서 뒤로 한 겹씩 벗긴다.
+=1
+@c 밑줄 친 말이 꾸미는 것은? I like the picture [on the wall]. :: the picture | I | like | the wall :: '벽에 걸린 그림'입니다.
+@c 핵심 명사는? a big red box under the table :: box | big | red | table :: 앞뒤의 말이 모두 box를 꾸밉니다.
+@c 'a man who has a cat that sleeps all day'에서 온종일 자는 것은? :: a cat | a man | 둘 다 | 알 수 없음 :: that은 바로 앞의 a cat을 꾸밉니다.
+@c 다음의 뜻은? the key to the door of my house :: 우리 집 문의 열쇠 | 우리 집 열쇠의 문 | 문으로 가는 우리 집 | 열쇠로 연 우리 집 :: 뒤에서부터가 아니라 '열쇠 / 문의 / 우리 집의'로 읽습니다.
+@c 묶어서 빼도 되는 말은? the boy who I think is Tom :: I think | who | is Tom | the boy :: 끼어든 말입니다.
+@c 큰 줄기만 남긴 것은? I bought a hat made in Italy. :: I bought a hat. | I made a hat. | A hat is Italy. | I bought Italy. :: made in Italy는 a hat을 꾸밉니다.
+@c 'a well-known singer'에서 well이 꾸미는 말은? :: known | singer | a | 없음 :: 부사 well이 known을, 함께 singer를 꾸밉니다.
+@c 'the first person to arrive'의 뜻은? :: 처음 도착한 사람 | 사람이 도착한 처음 | 도착하기 위한 첫 사람 | 먼저 도착하려는 까닭 :: to arrive가 person을 꾸밉니다.
+@c 'the girl with long hair who sits in front of me'에서 who가 꾸미는 말은? :: the girl | long hair | me | front :: 앉는 것은 소녀입니다.
+@c 빈칸에 알맞은 말은? (인기 있는 것은 노래들) the songs on the list that ___ popular :: are | is | be | being :: 인기 있는 것이 노래들이면 the songs에 맞춥니다.
+=2
+@c that이 꾸미는 말이 the box인 것은? :: the toys in the box that is made of wood | the toys in the box that are made of wood | the toys that are in the box | the toys that he put in the box :: is이므로 하나인 the box입니다.
+@c 빈칸에 알맞은 말은? This is the player ___ everyone says is the best. :: who | whom | whose | which :: everyone says를 묶으면 who is the best입니다.
+@c 문장의 해석이 바른 것은? He gave me a map drawn by a man who lived in the forest. :: 그는 숲에 살던 남자가 그린 지도를 나에게 주었다. | 그는 숲에 살면서 나에게 지도를 그려 주었다. | 그는 숲에 사는 남자에게 지도를 주었다. | 숲에 살던 나는 그 남자에게 지도를 주었다. :: drawn by a man이 a map을, who가 a man을 꾸밉니다.
+@c 큰 줄기의 엔진은? The bird that built the nest I showed you came back. :: came back | built | showed | that :: 나머지 엔진은 모두 꾸미는 말 속에 있습니다.
+@c 어법상 바른 문장은? :: The man who they think stole the car is in jail. | The man whom they think stole the car is in jail. | The man who they think stealing the car is in jail. | The man who they think stole the car in jail. :: they think를 묶으면 who stole the car가 남습니다.
+@c 꾸미는 말이 가장 많이 겹친 명사 덩어리는? :: the cup of tea on the tray that he brought | the cup of tea | the cup on the tray | a hot cup :: of tea, on the tray, that he brought 세 겹입니다.
+@c 'I need someone to help me with the homework that is due tomorrow.'에서 내일까지인 것은? :: the homework | someone | me | help :: that은 바로 앞의 the homework를 꾸밉니다.
+@c 빈칸에 차례로 알맞은 말은? The stories in the book that my father ___ me ___ all true. (주다) :: gave - are | gives - is | giving - are | gave - is :: 꾸미는 말 속 엔진 gave, 큰 줄기 주어는 The stories입니다.
+@c 뜻이 두 가지로 읽힐 수 있는 문장은? :: She saw the boy with a telescope. | She saw the boy in a red cap. | She saw the boy who had a telescope. | She used a telescope to see the boy. :: '망원경으로 보았다'와 '망원경을 가진 소년'이 모두 됩니다.
+@c 밑줄 친 부분을 바르게 고친 것은? an [extreme] cold winter night :: extremely | extremes | more extreme | 고칠 필요 없음 :: 형용사 cold를 꾸미므로 부사입니다.
+=3
+@w that이 꾸미는 말을 찾아 쓰세요. (두 단어) The lid of the bottle that was full of water broke. '물이 가득했던 것' :: the bottle :: 물이 가득한 것은 병입니다.
+@w 끼어든 두 단어를 찾아 쓰세요. It was a mistake which I believe cost him the game. :: I believe :: 묶으면 which cost him the game입니다.
+@w 한 문장으로 쓰세요. (who와 which를 차례로 쓸 것) I know a woman. She runs a shop. It sells old toys. :: I know a woman who runs a shop which sells old toys. :: 꼬리 물기로 꾸밉니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The house with the windows that is broken belongs to him. (깨진 것은 창문들) :: The house with the windows that are broken belongs to him. :: that의 주인이 the windows이므로 are입니다.
+@w 큰 줄기만 다섯 단어로 쓰세요. The artist who painted the wall of our school sold a painting. :: The artist sold a painting. :: 주어, 엔진, 목적어만 남깁니다.
+@w 우리말로 옮기세요. a book full of stories my grandfather told me :: 할아버지가 나에게 들려주신 이야기로 가득한 책 / 할아버지가 나에게 해 주신 이야기로 가득한 책 / 우리 할아버지가 나에게 들려주신 이야기로 가득한 책 :: full of stories가 책을, my grandfather told me가 이야기를 꾸밉니다.
+@o 저 분은 내가 생각하기에 우리를 도울 수 있는 사람이다. :: That is the man who I think can help us. :: who 뒤에 I think가 끼어듭니다.
+@o 나는 창문이 큰 방을 원한다. :: I want a room with big windows. :: with big windows가 a room을 꾸밉니다.
+@o 이것은 유리로 만든 상자를 여는 열쇠이다. :: This is the key that opens the box made of glass. :: 두 겹으로 꾸밉니다.
+@o 그는 노래를 부르고 있는 소녀의 사진을 찍었다. :: He took a picture of a girl singing a song. :: of a girl, singing a song이 겹칩니다.
+=4
+@w 우리말로 옮기세요.\nThe movie that the director who won the prize last year made is about a family living on a boat. :: 지난해에 상을 받은 감독이 만든 영화는 배에서 사는 가족에 관한 것이다. / 작년에 상을 받은 감독이 만든 영화는 배에서 사는 가족에 관한 것이다. / 작년에 상을 탄 감독이 만든 영화는 배에서 사는 가족에 관한 것이다. / 지난해 상을 받은 감독이 만든 영화는 배에서 사는 가족에 관한 이야기이다. :: 줄기는 The movie is about a family입니다. 그 감독이 만든(the director ... made) 영화입니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nShe is the scientist whom many people believe will change the world. :: She is the scientist who many people believe will change the world. / She is the scientist that many people believe will change the world. :: many people believe를 묶으면 who will change가 남습니다.
+@w 조건에 맞게 영어로 쓰세요. '나는 네가 추천한 가수가 부른 노래를 듣고 있다.'\n조건: I am listening to a song으로 시작하고 sing, by, the singer, recommend를 쓰되 필요하면 모양을 바꿀 것 :: I am listening to a song sung by the singer you recommended. / I am listening to a song sung by the singer that you recommended. / I am listening to a song sung by the singer whom you recommended. / I am listening to a song sung by the singer who you recommended. :: 노래는 불린 것이므로 sung, 가수를 you recommended가 꾸밉니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nThe island has a kind of bird that (A)[live / lives] nowhere else. The people who take care of the birds, which (B)[is / are] easily scared, wear green clothes. A guide who we thought (C)[was / were] a tourist told us this. :: lives - are - was | live - is - was | lives - is - were | live - are - were :: (A) a kind of bird는 하나, (B) 겁이 많은 것은 the birds, (C) we thought를 묶으면 A guide who was입니다.
+@c 밑줄 친 관계사가 꾸미는 말이 바르게 짝지어진 것은? :: the roof of the house [that] was built in 1900 - the house | the students in the class [who] wear glasses - the class | the price of the shoes [which] are on sale - the price | a photo of my dad [who] is fishing - a photo :: 지어진 것은 집입니다. 차례로 the students, the shoes, my dad가 맞습니다.

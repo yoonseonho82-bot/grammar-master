@@ -1,0 +1,133 @@
+#U 60|끼어든 말과 동격
+#G 쉼표와 줄표 사이에 끼어든 말을 묶어 내고, 같은 것을 다시 풀어 주는 말을 알아볼 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? the man who I think is a spy에서 묶을 말은? >> I think :: 끼어든 말입니다.
+? Seoul, the capital of Korea, is big.의 주어는? >> Seoul :: 쉼표 사이는 덧붙인 설명입니다.
+? 쉼표 뒤에 쓸 수 없는 관계대명사는? >> that :: what도 못 씁니다.
+? the fact that he left의 that은? (~라는 / ~한) >> ~라는 :: 뒤가 온전한 동격입니다.
+? However는 문장 가운데에도 올 수 있나요? >> 있다 :: 쉼표 두 개로 감쌉니다.
+## 먼저 보기: 쉼표 두 개는 손잡이
+%comma2|쉼표 사이를 손잡이처럼 잡고 들어내면 큰 줄기가 남는다|rows
+%+ 끼어든 말 | My_uncle,:s a_pilot_from_Busan,:m loves:v dogs.:o
+%+ 들어내면 | My_uncle:s loves:v dogs.:o
+글쓴이는 말을 하다가 설명을 **툭 끼워 넣습니다.** 앞뒤에 쉼표(, ,)나 줄표(— —)나 괄호를 쳐서 '여기는 잠깐 덧붙이는 말이에요' 하고 알려 줍니다. 쉼표 두 개를 **손잡이**처럼 잡고 들어내면 큰 줄기가 드러납니다.
+## 끼어드는 말 네 가지
+|종류|예|
+|**같은 것을 다시 말하기** (동격)|Mr. Lee, **our coach**, is strict.|
+|**쉼표 관계사**|The cake, **which Mom made**, was gone.|
+|**분사 덩어리**|The boy, **seeing the dog**, ran away.|
+|**한마디 덧붙이기**|This plan, **however**, has a problem.|
+* Mr. Lee, our coach, is strict. = 우리 감독인 이 선생님은 엄격하시다.
+* The boy, seeing the dog, ran away. = 소년은 개를 보고 도망쳤다.
+& **쉼표를 하나 만나면 다음 쉼표를 찾으세요.** 짝이 있으면 그 사이를 묶습니다.
+? The hotel, built in 1920, is still open.에서 들어낼 말은? >> built in 1920 :: 쉼표 두 개 사이입니다.
+? Her brother, who lives in Jeju, called me.의 큰 줄기 엔진은? >> called :: who lives in Jeju를 들어냅니다.
+## 모든 쉼표가 손잡이는 아닙니다
+|쉼표가 하는 일|예|
+|끼어든 말 감싸기 (두 개)|Tom**,** my cousin**,** is ten.|
+|나란히 늘어놓기|I bought eggs**,** milk**,** and bread.|
+|곁가지와 큰 줄기 나누기 (하나)|When I woke up**,** it was noon.|
+? I like apples, pears, and grapes.의 쉼표는? >> 나란히 늘어놓기 :: 같은 모양의 말이 이어집니다.
+? After the rain, a rainbow appeared.의 쉼표는? >> 곁가지와 큰 줄기 나누기 :: 쉼표가 하나이고 뒤에 큰 줄기가 있습니다.
+## 동격: 같은 것을 한 번 더
+명사를 **다른 말로 한 번 더** 풀어 줍니다. '곧', '~인'을 넣어 읽습니다.
+|모양|예|읽는 법|
+|명사**,** 명사|Everest**,** the highest mountain|가장 높은 산인 에베레스트|
+|명사 **of** 명사|the city **of** Seoul, the idea **of** going alone|서울이라는 도시, 혼자 간다는 생각|
+|명사 **that** 문장|the news **that** he won|그가 이겼다는 소식|
+|명사 **to**부정사|a plan **to** build a school|학교를 지으려는 계획|
+|명사**,** or 명사|a biologist**, or** a scientist who studies life|생물학자, 곧 생명을 연구하는 과학자|
+* The idea of living on Mars excites many people. = 화성에서 산다는 생각은 많은 사람을 설레게 한다.
+* There is no proof that he was there. = 그가 거기 있었다는 증거는 없다.
+or가 '또는'이 아니라 '**곧, 다시 말해**'일 때는 앞에 쉼표가 있고, 뒤가 앞말의 풀이입니다. 모르는 낱말이 나와도 겁내지 마세요. **바로 뒤에 풀이가 붙어 있을 때가 많습니다.**
+? the habit of eating late의 뜻은? >> 늦게 먹는 습관 :: of 뒤가 습관의 내용입니다.
+? botany, or the study of plants에서 or의 뜻은? (또는 / 곧) >> 곧 :: 식물학을 풀어 줍니다.
+? the hope that peace will come에서 희망의 내용은? >> 평화가 오리라는 것 :: 동격의 that입니다.
+## 줄표와 콜론
+|기호|하는 일|예|
+|— ~ — (줄표 두 개)|힘주어 끼워 넣기|My dog — the laziest in town — hates walks.|
+|— (줄표 하나)|뒤에서 풀어 주기|He wanted one thing — time.|
+|**:** (콜론)|'다음과 같다'|I need three things: water, food, and sleep.|
+|**;** (세미콜론)|마침표보다 약하게 두 문장 잇기|It was late; we went home.|
+? She had only one dream — to fly.에서 꿈의 내용은? >> 나는 것 :: 줄표 뒤가 풀이입니다.
+? 콜론(:) 뒤에 오는 것은? (반대되는 내용 / 앞말의 자세한 내용) >> 앞말의 자세한 내용 :: '다음과 같다'입니다.
+## 문장 가운데 끼는 한마디
+|말|뜻|
+|however|그러나|
+|for example|예를 들어|
+|of course|물론|
+|in fact|사실|
+|I think, I believe, it seems|내 생각에, ~인 듯|
+|if any|있다 해도|
+연결어가 가운데 끼어 있어도 뜻은 **문장 맨 앞**에 있는 것처럼 읽습니다. This plan, **however**, has a problem. → **그러나** 이 계획에는 문제가 있다.
+? Cats, for example, sleep about 15 hours a day.를 읽을 때 먼저 읽을 말은? >> 예를 들어 :: 앞으로 옮겨 읽습니다.
+## 끼어든 말과 수 일치
+끼어든 말은 **동사의 수에 아무 힘이 없습니다.** 들어내고 맞추세요.
+* My sister, along with her two friends, is coming. = 언니가 친구 두 명과 함께 오고 있다.
+* These birds, unlike the penguin, are able to fly. = 이 새들은 펭귄과 달리 날 수 있다.
+? The players, especially the captain, (was / were) tired. >> were :: 핵심은 The players입니다.
+? The dog, not the cats, (make / makes) noise. >> makes :: not the cats를 들어냅니다.
+## 자주 틀리는 것
+! **쉼표 바로 뒤의 동사 모양에 조심하세요.** The man, **wearing** a hat, sat down. 끼어든 자리에는 엔진이 올 수 없습니다. (고리가 있으면 됩니다. The man, **who wore** a hat, sat down.)
+! **짝 쉼표 하나를 빠뜨리지 마세요.** 끼어든 말의 **앞뒤** 모두에 찍습니다.
+! **동격의 of를 '~의'로만 읽지 마세요.** the joy **of** reading은 '읽기의 기쁨', 곧 '읽는다**는** 기쁨'입니다.
+? The girl, (hold / holding) a balloon, laughed. >> holding :: 고리가 없는 끼어든 자리입니다.
+? Ms. Park, a doctor and mother of three, (work / works) at night. >> works :: 한 사람입니다. 쉼표 사이는 모두 박 선생님을 풀이합니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|수능 어법: 끼어든 말 뒤의 **동사**|쉼표 사이를 들어내고 엔진이 있는지, 수가 맞는지 보기|
+|밑줄 친 that의 **쓰임이 다른 것**은?|뒤가 온전하면 동격, 빠졌으면 관계대명사|
+|모르는 낱말의 **뜻 짐작**하기|쉼표, or, 줄표 뒤의 풀이 찾기|
+? The gecko, a small lizard, (climbs / climbing) walls easily. >> climbs :: 들어내면 엔진이 없으므로 엔진이 필요합니다.
+? gecko의 뜻은 위 문장에서 어디에 있나요? >> a small lizard :: 작은 도마뱀이라고 풀어 줍니다.
+## 끊어 읽기
+/ The Nile, / one of the longest rivers / in the world, / flows / through eleven countries. = 나일강은 / 가장 긴 강 가운데 하나인 / 세계에서 / 흐른다 / 열한 나라를 통과해 = 세계에서 가장 긴 강 가운데 하나인 나일강은 열한 나라를 지나 흐른다.
+/ The belief / that / money / brings / happiness / is / not always true. = 믿음은 / ~라는 / 돈이 / 가져다준다 / 행복을 / ~하다 / 늘 맞지는 않은 = 돈이 행복을 가져다준다는 믿음이 늘 맞는 것은 아니다.
+/ My grandmother, / who is / almost ninety, / still / grows / her own vegetables. = 우리 할머니는 / ~이신데 / 거의 아흔 / 아직도 / 기르신다 / 직접 드실 채소를 = 우리 할머니는 거의 아흔이신데 아직도 채소를 직접 기르신다.
+## 한눈에 정리
+|보이는 것|할 일|
+|쉼표 두 개, 줄표 두 개|손잡이로 잡고 들어내기|
+|명사, 명사 / 명사 of / 명사 that + 온전한 문장|'곧, ~라는'으로 읽기|
+|, or ~|'다시 말해'로 읽고 낱말 뜻 알아내기|
+|, however,|문장 맨 앞으로 옮겨 읽기|
+~ 쉼표 두 개는 손잡이. 들어내면 큰 줄기가 남는다. 풀이는 바로 뒤에 붙어 있다.
+=1
+@c 끼어든 말은? My friend, a good cook, made dinner. :: a good cook | My friend | made | dinner :: 쉼표 두 개 사이입니다.
+@c 큰 줄기만 남긴 것은? The train, full of people, left on time. :: The train left on time. | Full of people left. | The train full. | People left on time. :: 쉼표 사이를 들어냅니다.
+@c 'Jeju, the largest island in Korea'의 뜻은? :: 한국에서 가장 큰 섬인 제주도 | 제주도와 가장 큰 섬 | 제주도보다 큰 섬 | 제주도 또는 큰 섬 :: 같은 것을 다시 말한 동격입니다.
+@c 'the city of Paris'의 of와 쓰임이 같은 것은? :: the habit of smoking | a cup of tea | the leg of the table | one of them :: '파리라는 도시', '담배 피우는 습관'처럼 내용을 풀어 줍니다.
+@c 빈칸에 알맞은 말은? Mina, together with her brothers, ___ to school. :: walks | walk | walking | are walking :: 들어내면 Mina 한 명입니다.
+@c 콜론(:)의 쓰임으로 알맞은 것은? :: 뒤에서 자세히 늘어놓는다 | 질문을 만든다 | 반대되는 말을 잇는다 | 문장을 부정한다 :: '다음과 같다'입니다.
+@c 'the news that she passed'의 뜻은? :: 그녀가 합격했다는 소식 | 그녀가 전한 소식 | 소식이 그녀를 지나갔다 | 그녀가 들은 소식 :: 뒤가 온전한 동격입니다.
+@c 'This, of course, is a joke.'의 뜻은? :: 물론 이것은 농담이다. | 이것은 농담의 과정이다. | 이것은 농담이 아니다. | 이것이 농담인가? :: of course는 끼어든 말입니다.
+@c 쉼표가 나란히 늘어놓는 일을 하는 것은? :: I bought a pen, a book, and a bag. | Ben, my dog, is old. | When he came, I left. | Yes, I do. :: 같은 모양의 명사 셋을 이었습니다.
+@c 'a vet, or an animal doctor'에서 or의 뜻은? :: 다시 말해 | 또는 | 그렇지 않으면 | 그리고 :: vet을 풀어 줍니다.
+=2
+@c 어법상 바른 문장은? :: The boy, wearing a blue cap, waved at us. | The boy, wore a blue cap, waved at us. | The boy, who wearing a blue cap, waved at us. | The boy, wears a blue cap, waved at us. :: 고리가 없으면 엔진이 아닌 wearing이어야 합니다.
+@c 밑줄 친 that의 쓰임이 나머지와 다른 것은? :: The idea [that] you gave me was great. | The idea [that] we should share is good. | I had a feeling [that] he was lying. | There is a chance [that] it will rain. :: 뒤에 '무엇을'이 빠진 관계대명사입니다. 나머지는 동격입니다.
+@c 빈칸에 알맞은 말은? The teacher, as well as the students, ___ excited about the trip. :: was | were | being | are :: 앞의 The teacher에 맞춥니다.
+@c 문장의 해석이 바른 것은? The thought of flying alone made her nervous. :: 혼자 비행기를 탄다는 생각이 그녀를 긴장하게 했다. | 그녀는 혼자 날아가며 생각했다. | 생각이 혼자 날아가서 그녀는 긴장했다. | 그녀는 긴장해서 혼자 비행기를 탔다. :: of 뒤가 생각의 내용입니다.
+@c 'hibernation'의 뜻으로 알맞은 것은? Some animals survive winter by hibernation, or sleeping through the cold months. :: 겨울잠 | 먹이 모으기 | 따뜻한 곳으로 가기 | 겨울 사냥 :: or 뒤에서 '추운 달 내내 자는 것'이라고 풀어 줍니다.
+@c 쉼표의 쓰임이 나머지와 다른 것은? :: Although it was late, we kept talking. | Ms. Kim, my neighbor, has a parrot. | The house, painted yellow, looks pretty. | Rome, which I love, is very old. :: 곁가지와 큰 줄기를 나눈 쉼표입니다. 나머지는 끼어든 말을 감쌉니다.
+@c 빈칸에 알맞은 말은? This medicine, however, ___ people sleepy. :: makes | make | making | to make :: however를 들어내면 This medicine makes입니다.
+@c 어법상 틀린 문장은? :: The flowers, unlike the tree, needs water every day. | The flowers need water every day. | The tree, unlike the flowers, needs little water. | The flowers, which need water, are roses. :: 들어내면 The flowers need입니다.
+@c 줄표 뒤에 올 말로 알맞은 것은? He missed only one thing about home — ___. :: his mother's cooking | he was happy | but he left | however :: '한 가지'를 풀어 주는 명사가 와야 합니다.
+@c 다음 문장의 큰 줄기로 알맞은 것은? The library, which was closed for repairs for two years, will open again, according to the mayor, in May. :: The library will open again in May. | The library was closed in May. | The mayor will open the library for two years. | The mayor closed the library again. :: which ~ years와 according to the mayor를 들어냅니다.
+=3
+@w 끼어든 말을 빼고 다시 쓰세요. The river, cold and deep, was dangerous. :: The river was dangerous. :: 쉼표 두 개 사이를 들어냅니다.
+@w 두 문장을 동격을 써서 한 문장으로 쓰세요. Mr. Choi is our principal. Mr. Choi loves plants. :: Mr. Choi, our principal, loves plants. / Our principal, Mr. Choi, loves plants. :: 앞뒤에 쉼표를 찍어 끼워 넣습니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The singer, stood on the stage, began to cry. :: The singer, standing on the stage, began to cry. / The singer, who stood on the stage, began to cry. :: 끼어든 자리에는 고리 없이 엔진이 올 수 없습니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The box, along with two bags, are missing. :: The box, along with two bags, is missing. :: 핵심은 The box입니다.
+@w however를 문장 맨 앞으로 옮겨 다시 쓰세요. The second test, however, was easy. :: However, the second test was easy. :: 연결어 뒤에 쉼표를 찍습니다.
+@w 빈칸에 알맞은 한 단어를 쓰세요. '그가 살아 있다는 희망' the hope ___ he is alive :: that :: 뒤가 온전한 동격입니다.
+@o 우리 반장 유나는 매우 친절하다. :: Yuna, our class president, is very kind. :: 동격을 쉼표로 감쌉니다.
+@o 그녀는 의사가 되겠다는 꿈을 이루었다. :: She achieved her dream of becoming a doctor. :: 동격의 of + -ing
+@o 그가 도둑이라는 소문은 거짓이었다. :: The rumor that he was a thief was false. :: 동격의 that
+@o 그 배는 바다에서 사라졌는데 아직 발견되지 않았다. :: The ship, which disappeared at sea, has not been found. :: 쉼표 + which로 끼워 넣습니다.
+=4
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe polar bear, one of the largest animals on land, have thick white fur. :: The polar bear, one of the largest animals on land, has thick white fur. :: 끼어든 말을 들어내면 The polar bear 하나입니다.
+@w 우리말로 옮기세요.\nThe fact that whales, which live in the sea, are not fish surprises many children. :: 바다에 사는 고래가 물고기가 아니라는 사실은 많은 아이를 놀라게 한다. / 바다에 사는 고래가 물고기가 아니라는 사실은 많은 아이들을 놀라게 한다. :: 줄기는 The fact surprises many children입니다. that은 동격, which는 끼어든 말입니다.
+@w 두 문장을 관계대명사로 끼워 넣어 한 문장으로 쓰세요.\nThis old piano still sounds beautiful. My grandfather bought it in 1970.\n조건: This old piano로 시작할 것 :: This old piano, which my grandfather bought in 1970, still sounds beautiful. :: 이미 정해진 피아노이므로 쉼표로 감싸고 it을 지웁니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nOctopuses, smart animals with eight arms, (A)[has / have] three hearts. One species, (B)[known / knows] as the blue-ringed octopus, is very small. The idea (C)[that / which] such a tiny animal can kill a person is hard to believe. :: have - known - that | has - known - that | have - knows - which | has - knows - which :: (A) Octopuses가 여럿, (B) 끼어든 자리에서 '알려진', (C) 뒤가 온전한 동격입니다.
+@c 다음 글을 읽고 밑줄 친 말의 뜻으로 알맞은 것은?\nMy uncle is an [insomniac]. He often lies in bed for hours, unable to fall asleep, and gets up tired. :: 잠을 잘 이루지 못하는 사람 | 잠이 아주 많은 사람 | 침대를 만드는 사람 | 일찍 일어나는 사람 :: 뒤 문장과 끼어든 말 unable to fall asleep이 풀이해 줍니다.

@@ -38,7 +38,7 @@ be동사는 주어가 무엇이든 **were**를 씁니다. 말할 때는 was도 �
 ? If I knew her number, I could (call / called) her. >> call :: 조동사 뒤에는 원형입니다.
 ## 상상 뒤에 숨은 사실
 가정법을 읽으면 **진짜 사실**을 바로 떠올려야 합니다. 사실은 **반대**입니다.
-%realif|If I had time, I would help you의 진짜 사실은 As I don't have time, I can't help you|rows
+%realif|If I had time, I would help you의 진짜 사실은 As I don't have time, I won't help you|rows
 %+ 상상 | If:m I:s had:v time,:o I:s would_help:v you.:o
 %+ 사실 | As:m I:s don't_have:v time,:o I:s won't_help:v you.:o
 |바꿀 곳|상상 → 사실|
