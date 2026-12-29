@@ -32,11 +32,12 @@
 %+ m | 📺😆⏪ | I didn't study. | 그때 한 일
 %+ v | 📝😭 | I *should have studied*. | 공부했어야 했는데
 |표현|뜻|실제로는|
-|**should** have p.p.|~했어야 했는데|하지 **않았다**|
+|**should** have p.p. = **ought to** have p.p.|~했어야 했는데|하지 **않았다**|
 |**should not** have p.p.|~하지 말았어야 했는데|**했다**|
 |**could** have p.p.|~할 수도 있었는데|하지 **않았다**|
 |**need not** have p.p.|~할 필요가 없었는데|**했다**|
 * I should have studied harder. = 더 열심히 공부했어야 했는데. (하지 않았다)
+* She ought to have locked the door. = 그녀는 문을 잠갔어야 했는데. (잠그지 않았다)
 * You shouldn't have said that. = 그렇게 말하지 말았어야 했다. (말했다)
 * You could have called me. = 나에게 전화할 수도 있었잖아. (전화하지 않았다)
 should have p.p.는 **I wish + had p.p.**와 통합니다. I wish I had studied harder.
@@ -102,7 +103,7 @@ should have p.p.는 **I wish + had p.p.**와 통합니다. I wish I had studied 
 @c 빈칸에 차례대로 알맞은 말은?\nI failed the test. I ___ have studied more. Jiho got a perfect score. He ___ have studied a lot. :: should - must | must - should | can't - must | should - can't :: 앞은 후회, 뒤는 점수를 보고 하는 짐작입니다.
 @c 실제로 그 일을 한 문장은? :: I had to clean the kitchen. | I should have cleaned the kitchen. | I could have cleaned the kitchen. | I wish I had cleaned the kitchen. :: had to는 정말로 한 일입니다. 나머지는 하지 않은 일입니다.
 @c 다음 문장과 뜻이 같은 것은? I'm sure she wasn't angry. :: She can't have been angry. | She must have been angry. | She may have been angry. | She shouldn't have been angry. :: '화났을 리가 없다'는 강한 부정의 짐작입니다.
-@c 다음 문장과 뜻이 같은 것은? I regret not buying the shoes. :: I should have bought the shoes. | I must have bought the shoes. | I shouldn't have bought the shoes. | I needn't have bought the shoes. :: 사지 않은 것을 후회하므로 should have p.p.입니다.
+@c 다음 문장과 뜻이 같은 것은? He should have apologized to his friend. :: He ought to have apologized to his friend. | He must have apologized to his friend. | He had to apologize to his friend. | He may have apologized to his friend. :: should have p.p.와 ought to have p.p.는 둘 다 '~했어야 했는데'입니다.
 @c 대화의 빈칸에 알맞은 말은?\nA: Jun didn't answer the phone.\nB: He ___ asleep. He usually goes to bed at ten, and it was midnight. :: must have been | should have been | can't have been | need not have been :: 자정이었다는 까닭이 있으므로 확신하는 짐작입니다.
 @c 밑줄 친 must의 뜻이 나머지와 다른 것은? :: You [must] wash your hands first. | He [must] have been a soldier. | She [must] be his sister. | It [must] have been cold there. :: '~해야 한다'입니다. 나머지는 '틀림없다'라는 짐작입니다.
 @c 다음 문장의 뜻이 바른 것은? She may well be tired. :: 그녀가 피곤한 것도 당연하다. | 그녀는 피곤한 편이 낫다. | 그녀는 잘 피곤해한다. | 그녀는 피곤했을 리 없다. :: may well은 '~하는 것도 당연하다'입니다.

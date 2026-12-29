@@ -47,15 +47,18 @@
 |have to, has to|~해야 한다|사정이 그래서 해야 함|
 |had better|~하는 게 좋을 거야|센 충고, 안 하면 곤란함|
 |should|~하는 것이 좋다|부드러운 충고|
+|ought **to**|~하는 것이 좋다|should와 같은 뜻, to까지 한 덩어리|
 * You must wear a seat belt. = 안전벨트를 매야 한다.
 * She has to finish this today. = 그녀는 오늘 이것을 끝내야 한다.
 * You should see a doctor. = 병원에 가 보는 게 좋겠어.
+* You ought to eat more vegetables. = 채소를 더 먹는 게 좋다. (= You should eat ~)
 * You'd better take an umbrella. = 우산을 가져가는 게 좋을 거야.
 must에는 과거 모양이 없습니다. 그래서 과거와 미래에는 have to를 빌려 씁니다.
 * I had to wait for an hour. = 나는 한 시간을 기다려야 했다.
 * You will have to choose one. = 너는 하나를 골라야 할 것이다.
 have to는 일반동사처럼 **do**를 불러 바꿉니다. **Do** I have to go? He **doesn't** have to go.
 ? He (have to / has to) get up early. >> has to :: he이므로 has입니다.
+? You (should / ought) to say sorry. >> ought :: 뒤에 to가 있으므로 ought to입니다.
 ? 어제 일을 해야 했다면? I (must / had to) work yesterday. >> had to :: must의 과거는 had to를 빌려 씁니다.
 ## 부정하면 뜻이 갈라집니다
 긍정일 때는 비슷하던 must와 have to가 **부정에서는 완전히 달라집니다.** 시험에 가장 자주 나옵니다.
@@ -65,7 +68,7 @@ have to는 일반동사처럼 **do**를 불러 바꿉니다. **Do** I have to go
 |표현|뜻|
 |must not|~하면 **안 된다**|
 |don't have to = don't need to = need not|~할 **필요가 없다**|
-|should not|~하지 않는 게 좋다|
+|should not = ought **not to**|~하지 않는 게 좋다|
 |had better **not**|~하지 않는 게 좋을 거야|
 * You must not run here. = 여기서 뛰면 안 된다.
 * You don't have to run. We have time. = 뛰지 않아도 돼. 시간이 있어.
@@ -107,7 +110,7 @@ have to는 일반동사처럼 **do**를 불러 바꿉니다. **Do** I have to go
 |may|해도 된다, 할지도 모른다|may not 하면 안 된다, 안 할지도 모른다|
 |must|해야 한다, 틀림없다|must not **하면 안 된다**|
 |have to|해야 한다|don't have to **안 해도 된다**|
-|should|하는 게 좋다|shouldn't 안 하는 게 좋다|
+|should, ought to|하는 게 좋다|shouldn't, ought not to 안 하는 게 좋다|
 ~ 조동사 + 동사원형. must not은 금지, don't have to는 자유.
 =1
 @c 어법상 바른 문장은? :: She can drive a truck. | She cans drive a truck. | She can drives a truck. | She can to drive a truck. :: 조동사는 모양이 그대로이고 뒤에는 동사원형이 옵니다.
@@ -115,7 +118,7 @@ have to는 일반동사처럼 **do**를 불러 바꿉니다. **Do** I have to go
 @c 밑줄 친 can의 뜻은? You [can] use my umbrella. I have two. :: ~해도 된다 | ~할 수 없다 | ~해야 한다 | ~일 리 없다 :: 우산을 빌려 가도 된다는 허락입니다.
 @c 밑줄 친 may의 뜻은? Take a coat. It [may] be cold tonight. :: ~일지도 모른다 | ~해도 된다 | ~해야 한다 | ~할 수 있다 :: 날씨를 짐작하는 말입니다.
 @c 빈칸에 알맞은 말은? My sister ___ wear glasses. Her eyes are bad. :: has to | have to | must to | having to :: 주어가 한 명이므로 has to입니다.
-@c 빈칸에 알맞은 말은? You look tired. You ___ go to bed early. :: should | can't | may not | should to :: 부드럽게 충고할 때 should를 씁니다.
+@c 빈칸에 알맞은 말은? You look tired. You ___ to go to bed early. :: ought | should | must | can :: 뒤에 to가 있으므로 ought입니다. ought to는 should와 같은 부드러운 충고입니다.
 @c 다음 문장의 뜻은? You don't have to pay. It's free. :: 돈을 낼 필요가 없다. | 돈을 내면 안 된다. | 돈을 내야 한다. | 돈을 낼 수 없다. :: don't have to는 '~할 필요가 없다'입니다.
 @c 빈칸에 알맞은 말은? This is a library. You ___ talk loudly. :: must not | don't have to | have to | must :: 도서관에서 떠드는 것은 하면 안 되는 일입니다.
 @c 빈칸에 알맞은 말은? He just ate two pizzas. He ___ be hungry now. :: can't | must | should | has to :: 방금 많이 먹었으니 배고플 리 없습니다.
