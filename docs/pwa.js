@@ -22,7 +22,7 @@ let stop=null;
 pa.onclick=async()=>{if(stop){stop();return}
   let halt=false,done=0,bad=0;stop=()=>{halt=true};const{need}=await state();pa.textContent='저장 멈추기';navigator.storage?.persist?.().catch(()=>{});
   const tick=()=>{pm.textContent=`저장하는 중입니다. ${need.length}개 가운데 ${done}개`};tick();
-  try{const T=await Promise.all(['units.json','exams.json','appendix.json'].map(f=>fetch(f).then(r=>r.text()))),ch=[...new Set(T.join('')+document.body.textContent)].join('');await Promise.all(['400 16px Andika','700 16px Andika','400 16px "Gothic A1"','600 16px "Gothic A1"','800 16px "Gothic A1"','700 16px Gaegu','16px "Patrick Hand"'].map(f=>document.fonts.load(f,ch).catch(()=>{})))}catch{}
+  try{const T=await Promise.all(['units.json','exams.json','appendix.json'].map(f=>fetch(f).then(r=>r.text()))),ch=[...new Set(T.join('')+document.body.textContent)].join('');await Promise.all(['400 16px Andika','700 16px Andika','400 16px "Gothic A1"','600 16px "Gothic A1"','800 16px "Gothic A1"','700 16px Gaegu','16px Jua','16px "Patrick Hand"'].map(f=>document.fonts.load(f,ch).catch(()=>{})))}catch{}
   const q=[...need];await Promise.all([1,2,3].map(async()=>{while(q.length&&!halt){try{const r=await fetch(q.shift());if(!r.ok)throw 0;await r.arrayBuffer();done++}catch{bad++;if(bad>5)halt=true}tick()}}));
   await new Promise(r=>setTimeout(r,500));stop=null;await label();if(!pa.hidden)pm.textContent=bad?'저장하지 못한 것이 있습니다. 인터넷 연결과 남은 저장 공간을 확인하고 다시 누르세요.':'저장을 멈췄습니다. 다시 누르면 이어서 저장합니다.'};
 let turn=false;const had=!!navigator.serviceWorker.controller;

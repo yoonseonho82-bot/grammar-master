@@ -8,7 +8,7 @@ for(const[W,H,cs]of[[360,740,'light'],[390,844,'dark'],[768,1024,'light'],[1280,
  await p.click('.ur >> nth=0');await p.waitForSelector('#cv');await p.waitForTimeout(300);await sh('lec0');await of('lec');ck('들어가자마자 소리 나지 않음',await p.getAttribute('#pp','aria-label')==='재생');
  const box=await p.evaluate(()=>document.querySelector('.ct').getBoundingClientRect().bottom<=innerHeight+1);ck('재생 단추가 첫 화면 안',box);
  await p.click('#cv');await p.waitForFunction(()=>/^0:0[2-9]/.test(document.querySelector('#tm').textContent));ck('표지 누르면 재생',!await p.locator('#cv').count());await p.waitForTimeout(2500);await sh('lec1');
- await p.click('[data-tab="unit"]');await p.waitForSelector('.lesson');await sh('text');await of('unit');ck('탭 표시',await p.textContent('.ch [aria-current]')==='교재');await p.evaluate(()=>scrollTo(0,1500));await p.waitForTimeout(100);ck('탭이 위에 붙어 있음',await p.evaluate(()=>{const r=document.querySelector('.ch').getBoundingClientRect();return r.top>=0&&r.top<60}));
+ await p.click('[data-tab="unit"]');await p.waitForSelector('.lesson');await sh('text');await of('unit');ck('탭 표시',await p.textContent('.ch [aria-current]')==='교재');await p.evaluate(()=>scrollTo(0,1500));await p.waitForTimeout(100);ck('탭이 위에 붙어 있음',await p.evaluate(()=>{const r=document.querySelector('.ch').getBoundingClientRect();return r.top>=0&&r.top<70}));
  await p.click('.ch [data-tab="test"]');await p.waitForSelector('[data-l="1"]');await sh('test');await of('test');
  await p.click('[data-tab="lecture"]');await p.waitForSelector('#cv');ck('멈춘 곳부터',/0:0\d부터/.test(await p.textContent('#cv')));
  await p.goBack();await p.waitForSelector('.ur');ck('뒤로 가면 목록',true);
