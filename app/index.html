@@ -111,7 +111,9 @@ th{text-align:left;border-bottom:2px solid var(--ink);padding:8px 12px 8px 0;fon
 .qh{display:flex;gap:12px;align-items:center;justify-content:space-between;font-size:15px;color:var(--dim);flex-wrap:wrap}
 .clock{font-size:20px;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}.clock.low{color:var(--red)}
 .track{height:10px;border-radius:5px;overflow:hidden;background:light-dark(#d9e5f6,#303b55);margin:10px 0 20px}.track i{display:block;height:100%;border-radius:5px;background:#0c9a75}
-.q{font-size:19px;line-height:1.65;font-weight:600;white-space:pre-line}.q.long{font-size:17px;font-weight:400;line-height:1.85}
+.q .ask{display:block;font-size:16px;font-weight:600;color:var(--dim);margin-bottom:8px}
+.q{font-size:19px;line-height:1.65;font-weight:600;white-space:pre-line}.q:has(.ask),.q.long{font-weight:500}
+.q.long{font-size:17px;line-height:1.85}
 .q u,.o u{text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--blue)}
 .bl{display:inline-block;width:3.6em;border-bottom:2px solid currentColor;height:1em}
 .o{display:grid;gap:10px;margin:20px 0}

@@ -113,7 +113,7 @@ know, like, have(가지다)처럼 상태를 나타내는 동사는 -ing를 쓰�
 @w 괄호 안의 동사를 과거완료로 쓰세요. (두 단어) The ground was white because it ___ all night. (snow) :: had snowed :: 땅이 하얗던 때보다 눈이 온 것이 먼저입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. I found the ring that my sister has lost. :: I found the ring that my sister had lost. :: 찾은 것보다 잃어버린 것이 먼저입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. He was hungry because he hadn't ate lunch. :: He was hungry because he hadn't eaten lunch. :: had 뒤에는 p.p. eaten입니다.
-@w because를 써서 한 문장으로 쓰세요. (1) I forgot my umbrella. (2) I got wet. → I got wet because I ___ my umbrella. (과거완료로 두 단어) :: had forgotten :: 먼저 일어난 일에 had p.p.를 씁니다.
+@w 두 문장을 because로 이을 때 빈칸에 알맞은 두 단어를 쓰세요. (과거완료) I forgot my umbrella. I got wet. → I got wet because I ___ ___ my umbrella. :: had forgotten :: 먼저 일어난 일에 had p.p.를 씁니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. We have been playing for two hours when it got dark. :: We had been playing for two hours when it got dark. :: 어두워진 과거까지 이어진 일이므로 had been입니다.
 @w 괄호 안의 동사를 알맞은 모양으로 쓰세요. (세 단어) By six o'clock tomorrow, we ___ the work. (finish) :: will have finished :: 앞날의 한 때까지는 will have p.p.입니다.
 @o 그들이 도착했을 때 우리는 이미 저녁을 먹었다. :: We had already eaten dinner when they arrived. :: 먼저 일어난 일에 had p.p.를 씁니다.

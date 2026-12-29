@@ -223,7 +223,7 @@ CIR='①②③④⑤'
 def question(b,n,q):
     L=2050;qs=b.p_('LEFT',left=0,ind=-L,prev=820,nxt=150,keep=1,tabs=((L,'LEFT','NONE'),),ls=150)
     first,*rest=q['q'].split('\n')
-    if q['t']=='o': first='다음 뜻이 되도록 단어를 배열하세요. '+first
+    if q['t']=='o': rest=[first]+rest;first='다음 뜻이 되도록 단어를 배열하세요.'
     long=bool(rest)
     h=b.P([(b.c(10,1),f'{n}\t'),*b.rich(first,9.5,ul=True)],qs,3)
     for r in rest: h+=b.P(b.rich(r,9.5,ul=True),b.p_('LEFT',left=L,nxt=200,ls=165,keep=1,bf=None))

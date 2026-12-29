@@ -118,7 +118,7 @@
 @c 바르게 놓은 것은? (seen / such / I / never / a / movie / have / sad) :: I have never seen such a sad movie. | I have never seen a such sad movie. | I never have seen such sad a movie. | I have seen never such a sad movie. :: never는 have 뒤, such는 a 앞입니다.
 @c 배열했을 때 마지막에 오는 말은? (to / the / heavy / box / too / was / lift) :: lift | heavy | box | too :: The box was too heavy to lift.입니다.
 =3
-@w 바르게 배열하세요. (are / the flowers / smell / my garden / in / sweet)에서 필요 없는 한 단어를 빼세요. '우리 정원의 꽃들은 달콤한 향기가 난다.' :: The flowers in my garden smell sweet. :: 엔진은 smell이므로 are가 필요 없습니다.
+@w 필요 없는 한 단어를 빼고 배열하세요. '우리 정원의 꽃들은 달콤한 향기가 난다.' (are / the flowers / smell / my garden / in / sweet) :: The flowers in my garden smell sweet. :: 엔진은 smell이므로 are가 필요 없습니다.
 @w 바르게 배열하세요. (how / you / can / me / tell / to / get there / ?) :: Can you tell me how to get there? :: how to get there가 한 덩어리입니다.
 @w 한 단어를 더해 배열하세요. '그는 나를 웃게 했다.' (laugh / he / made) :: He made me laugh. :: '나를'에 해당하는 me가 필요합니다.
 @w 바르게 배열하세요. (was / that / tired / so / I / went / to bed / early / I) :: I was so tired that I went to bed early. :: so + 형용사 + that입니다.

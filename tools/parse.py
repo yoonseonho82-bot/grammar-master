@@ -37,6 +37,14 @@ def q(line,where):
         return d
     errs.append(f'{where}: 유형 {t}')
 KEEP={'I',"I'm","I've","I'd","I'll",'Tom','Jane','Minsu','Sora','Mr.','Ms.','Mina','Jinho','Korean','Seoul','Korea','English','Jiho','Yuna','Mike','Amy','Kate','Ben','Emma','Dad','Mom','Suji','Sam','Anna','Paul','Lisa','David','Mary','Hana'}
+KO='[가-힣]'
+def split(t):
+    """물음과 영어 문장을 다른 줄로 나눈다. 물음 바로 뒤 괄호(조건)는 물음 줄에 두고, 괄호만 있으면 나누지 않는다"""
+    a,*z=t.split('\n',1)
+    m=re.match(r"(.*?[가-힣)\]'’][?.](?: \((?![^()]* / [^()]* / )[^()]*\))?) (?=(?:['‘\"“]*(?:\d{4}|\[?[A-Za-z]|_{3})|[ⓐ<]|\[보기|\([^()]* / |['‘][^'’]*[가-힣]))(.+)$",a)
+    if m and re.search(KO,m[1][-14:]+m[1]) and re.search('[A-Za-z]',m[2]):
+        b=m[2];k=re.match(r"(['‘][^'’]*[가-힣][^'’]*['’])\s+(?=[A-Z_(\[])(.+)$",b);a=m[1]+'\n'+(k[1]+'\n'+k[2] if k else b)
+    return '\n'.join([a,*z])
 def parse(f):
     u=dict(body=[],qs=[]); lv=0
     for n,l in enumerate(open(f,encoding='utf8'),1):
@@ -47,7 +55,7 @@ def parse(f):
         elif re.match(r'=\d$',l): lv=int(l[1])
         elif l[0]=='@':
             x=q(l,w)
-            if x: x['l']=lv; u['qs'].append(x)
+            if x: x['l']=lv; x['q']=split(x['q']); u['qs'].append(x)
         elif lv: errs.append(f'{w}: 알 수 없는 줄 {l[:50]}')
         elif l[:3]=='## ': u['body'].append(['h',l[3:]])
         elif l[:2]=='- ': u['body'].append(['b',l[2:]])
@@ -85,7 +93,7 @@ def exam(f):
             m=re.search(r'\s#(\d+)$',l)
             if not m: errs.append(f'{w}: 단원 태그 없음'); continue
             x=q(l[:m.start()],w)
-            if x: x['u']=int(m[1]); d['qs'].append(x)
+            if x: x['q']=split(x['q']); x['u']=int(m[1]); d['qs'].append(x)
         else: errs.append(f'{w}: {l[:40]}')
     return d
 if __name__=='__main__':
