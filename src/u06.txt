@@ -1,5 +1,15 @@
 #U 6|일반동사 현재형|1
 #G 주어가 3인칭 단수일 때 동사에 -s/-es를 붙일 수 있다.
+## 되짚기
+앞 단원에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? be동사의 세 가지 모양은? >> am, are, is :: 나만 am, 하나는 is, you와 여럿은 are입니다.
+? My parents (is / are) at home. >> are :: 부모님은 두 분입니다.
+? You are busy.를 부정문으로 바꾸면? >> You are not busy. :: 엔진 뒤에 not. You aren't busy.도 맞습니다.
+? Is this your phone?에 '응'이라고 답하면? >> Yes, it is. :: this는 it으로 받고, 줄이지 않습니다.
+? 틀린 문장은? (I am like soccer. / I like soccer.) >> I am like soccer. :: 엔진이 두 개입니다.
+## 먼저 보기: 혼자이면 s 친구가 옵니다
+%sfriend|왼쪽은 혼자인 he, she, it에 s가 붙어 He likes pizza. 오른쪽은 여럿인 they라서 They like pizza.
+두 문장은 뜻이 거의 같은데 동사의 모양이 다릅니다. 한쪽에만 **s**가 붙었습니다. 언제, 왜 붙는지가 이 단원의 전부입니다.
 ## 매일 하는 일을 말하는 동사
 우리는 날마다 **일어나고**, **먹고**, 학교에 **갑니다**. 이렇게 움직임이나 상태를 알려 주는 말이 동사입니다.
 3단원에서 배운 am, are, is는 be동사였습니다. be동사와 조동사(can처럼 동사를 돕는 말, 12단원)를 뺀 나머지 동사를 **일반동사**라고 합니다. 이름은 어렵지만 '보통 동사'라는 뜻입니다.
@@ -8,6 +18,7 @@
 |마음이나 상태|like 좋아하다, want 원하다, know 알다, have 가지고 있다|
 ? 일반동사를 고르세요. (are / like / is) >> like :: are와 is는 be동사입니다.
 ## 현재형은 '늘 그래요'
+%habit|월요일부터 일요일까지 날마다 축구공이 있는 달력. I play soccer every day. 늘 하는 일은 현재형
 동사를 원래 모양 그대로 쓰면 **현재형**입니다. 그런데 이름과 달리 '지금 이 순간'을 말하는 것이 아닙니다. **날마다 하는 습관**이나 **늘 변하지 않는 사실**을 말할 때 씁니다.
 * I get up at seven every day. = 나는 매일 일곱 시에 일어난다. (습관)
 * We play soccer on Sundays. = 우리는 일요일마다 축구를 한다. (습관)
@@ -43,7 +54,7 @@ he가 오니까 like가 **likes**로 바뀌었습니다. 나(I)도 아니고 너
 ? My sister (sing / sings) well. >> sings :: my sister는 she로 바꿀 수 있습니다.
 ? The dogs (run / runs) fast. >> run :: 개가 여러 마리이므로 they입니다.
 ## -s를 붙이는 방법
-거의 모든 동사는 끝에 **-s**만 붙입니다. 바로 붙이면 소리 내기 힘든 말은 사이에 e를 넣어 **-es**를 붙입니다. y로 끝나는 말은 **y 바로 앞 글자**를 봅니다.
+거의 모든 동사는 끝에 **-s**만 붙입니다. 바로 붙이면 소리 내기 힘든 말은 사이에 e를 넣어 **-es**를 붙입니다. 그래서 watches는 '워치즈'처럼 소리가 하나 늘어납니다. y로 끝나는 말은 **y 바로 앞 글자**를 봅니다.
 |동사의 끝|붙이는 법|예|
 |대부분|-s|likes, plays, runs|
 |-s, -x, -ch, -sh|-es|passes, fixes, watches, washes|
@@ -63,7 +74,21 @@ he가 오니까 like가 **likes**로 바뀌었습니다. 나(I)도 아니고 너
 ## 자주 틀리는 것
 ! **-s는 보통 한쪽에만 붙습니다.** 소년이 한 명이면 The boy run**s**. 여러 명이면 The boy**s** run. s 스티커가 한 장뿐이라고 생각하세요.
 ! **중간에 낀 말에 속지 마세요.** The girl with two dogs **lives** here. 여기 사는 것은 개들이 아니라 소녀 한 명이므로 lives입니다.
+! **s를 붙인다고 is를 함께 쓰면 안 됩니다.** He **is likes** pizza.(X) → He **likes** pizza.(O) 엔진은 하나입니다.
+! **every와 everyone은 '모두'라는 뜻이어도 한 명으로 셉니다.** Everyone **likes** him. 한 사람 한 사람을 따로 보는 말이기 때문입니다.
 ? The man with three sons (work / works) here. >> works :: 주어의 핵심은 the man 한 명입니다.
+? Every child (need / needs) love. >> needs :: every가 붙으면 하나로 셉니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|동사의 모양이 **잘못된 것**은?|끝소리(스, 쉬, 치), y 앞 글자, have를 차례로 확인하기|
+|빈칸에 들어갈 수 **없는 주어**는?|동사에 s가 있으면 he, she, it으로 바뀌는 주어만 되기|
+|주어를 **바꿔 다시 쓰시오.**|동사에 s 붙이기 → 뒤에 있는 my도 his, her로 바꾸기|
+? ___ goes to bed early.에 들어갈 수 없는 주어는? (The baby / My grandparents) >> My grandparents :: 조부모님은 두 분이므로 go를 씁니다.
+? I love my dog.의 주어를 Tom으로 바꾸면? >> Tom loves his dog. :: loves로 바꾸고, my도 his로 바꿉니다.
+## 끊어 읽기
+/ My uncle / works / at a bank / in Busan. = 우리 삼촌은 / 일한다 / 은행에서 / 부산에 있는 = 우리 삼촌은 부산에 있는 은행에서 일한다.
+/ The students / in my class / wear / school uniforms. = 학생들은 / 우리 반 / 입는다 / 교복을 = 우리 반 학생들은 교복을 입는다.
+/ Every morning / my mother / makes / breakfast / for us. = 매일 아침 / 우리 엄마는 / 만든다 / 아침밥을 / 우리를 위해 = 매일 아침 우리 엄마는 우리에게 아침밥을 만들어 주신다.
 ## 한눈에 정리
 |주어|동사|예|
 |I, you, we, they, 여러 명|그대로|They **play** soccer.|
@@ -102,3 +127,9 @@ he가 오니까 like가 **likes**로 바뀌었습니다. 나(I)도 아니고 너
 @o 내 여동생은 피아노를 아주 잘 친다. :: My sister plays the piano very well. :: 주어 + 동사 + 목적어 + 부사
 @o 우리 삼촌은 큰 농장을 가지고 있다. :: My uncle has a big farm. :: have의 3인칭 단수형 has
 @o 그 가게는 아홉 시에 문을 연다. :: The store opens at nine. :: The store는 단수입니다.
+=4
+@w 주어를 My sister로 바꿔 문장 전체를 다시 쓰세요.\nI wash my face and have breakfast at eight. :: My sister washes her face and has breakfast at eight. :: 바꿀 곳이 세 군데입니다. wash → washes, my → her, have → has. and 뒤의 동사도 주어가 같습니다.
+@w 어법상 틀린 단어를 하나 고쳐 문장 전체를 다시 쓰세요.\nThe boy with blue glasses know my name. :: The boy with blue glasses knows my name. :: with blue glasses를 괄호로 묶으면 주어는 The boy 한 명입니다.
+@w 조건에 맞게 영어로 쓰세요. '그 아기는 밤에 많이 운다.'\n조건: cry, a lot, at night을 쓰되 필요하면 모양을 바꿀 것 :: The baby cries a lot at night. / At night the baby cries a lot. / At night, the baby cries a lot. :: 아기 한 명이므로 cry의 y를 i로 바꾸고 -es를 붙입니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nMy father (A)[teach / teaches] music. His students (B)[like / likes] him. He also (C)[have / has] a small band. :: teaches - like - has | teaches - likes - has | teach - like - have | teaches - like - have :: (A) 아버지 한 명, (B) 학생들은 여럿, (C) He이므로 has입니다. (B) 앞의 His에 속지 마세요.
+@c 어법상 바른 것끼리 묶은 것은?\nⓐ The girls in the park plays tennis.\nⓑ My brother fixes old bikes.\nⓒ Everyone in my family loves music.\nⓓ She buies milk every day. :: ⓑ, ⓒ | ⓐ, ⓑ | ⓐ, ⓓ | ⓒ, ⓓ :: ⓐ는 소녀들이므로 play, ⓓ는 y 앞이 모음 u이므로 buys입니다. ⓒ의 everyone은 한 명으로 셉니다.
