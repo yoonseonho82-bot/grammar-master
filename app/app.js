@@ -101,41 +101,85 @@ const openExam=()=>ses?.exam&&!ses.done?ses:ses?.held||null;
 const resume=()=>{
   const x=openExam();
   if(x)return`<p class="key res"><span>${esc(x.title)}${x.end>Date.now()?'를 풀던 중입니다. 시간이 계속 가고 있습니다.':'의 시간이 끝났습니다.'}</span><button class="pri" data-res="x">${x.end>Date.now()?'이어서 풀기':'채점 결과 보기'}</button></p>`;
-  if(ses&&!ses.done&&!ses.exam&&(ses.ok.length||ses.ans.some(has)))return`<p class="key res"><span>${esc(ses.title)}, ${ses.list.length}문항 중 ${ses.ok.filter(v=>v!=null).length}문항까지 풀었습니다.</span><button class="pri" data-res="p">이어서 풀기</button></p>`;
+  if(ses&&!ses.done&&!ses.exam&&(ses.ok.length||ses.ans.some(has)))return`<p class="key res"><span>${esc(ses.title)}: ${ses.list.length}문항 중 ${ses.ok.filter(v=>v!=null).length}문항까지 풀었습니다.</span><button class="pri" data-res="p">이어서 풀기</button></p>`;
   return''};
 app.addEventListener('click',e=>{const b=e.target.closest('[data-res]');if(!b)return;if(b.dataset.res==='x')ses=openExam();keep();location.hash='quiz'});
 const unitOf=(id,q)=>id[0]==='u'?+id.slice(1):q.u;
-const toUnit=n=>`<a class="lk" href="#unit-${n}">${n}단원 설명 보기</a>`;
+const toUnit=n=>`<a class="lk" href="#unit-${n}">${n}단원 교재 보기</a>`;
 
 /* ---------- 화면 ---------- */
 let view='';
-function nav(v){document.querySelectorAll('[data-v]').forEach(a=>{a.classList.toggle('on',a.dataset.v===v);a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')})}
+function nav(v,focus=false){document.body.classList.toggle('fo',focus);document.body.classList.toggle('set',v==='settings');
+  document.querySelectorAll('[data-v]').forEach(a=>{const on=a.dataset.v===v;a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+  const w=wrongs().length,b=$('#wn0');b.textContent=w>99?'99+':w;b.hidden=!w}
 const show=h=>{app.innerHTML=h};
 const top0=()=>scrollTo(0,0);
 const fail=()=>{show(`<div class="in"><h1>교재를 불러오지 못했습니다</h1><p>인터넷 연결을 확인한 뒤 다시 시도하세요.</p><button class="pri" id="again">다시 시도</button></div>`);$('#again').onclick=route};
 const wait=()=>show('<div class="in"><h1 id="load">교재를 불러오는 중입니다.</h1></div>');
 
+const PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>',PAUSE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';
+const SKIP=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"${d<0?' style="transform:scaleX(-1)"':''}><path d="M5 5v14l10-7zM16 5h3v14h-3z"/></svg>`;
+const TEACHER=`<svg class="tch" viewBox="0 0 90 120" aria-hidden="true"><path d="M20 34h50v72H20z" fill="#ffd23c"/><path d="M36 34h18v72H36z" fill="#ffe57f"/><path d="M20 34 45 4l25 30z" fill="#f3d3a8"/><path d="M37.500 13 45 4l7.500 9z" fill="#23252d"/><path d="M20 100h50v6H20z" fill="#aeb6c6"/><path d="M20 106h50v5a7 7 0 0 1-7 7H27a7 7 0 0 1-7-7z" fill="#f08a8a"/><g fill="none" stroke="#23252d" stroke-width="2.500"><circle cx="34" cy="56" r="9" fill="#fff"/><circle cx="56" cy="56" r="9" fill="#fff"/><path d="M43 56h4"/></g><g class="eye" fill="#23252d"><circle cx="35" cy="57" r="3.200"/><circle cx="55" cy="57" r="3.200"/></g><ellipse class="mou" cx="45" cy="78" rx="7" ry="6" fill="#8c2430"/><g fill="#f08a8a" opacity=".6"><circle cx="26" cy="70" r="4"/><circle cx="64" cy="70" r="4"/></g></svg>`;
+/* 다음에 할 일: 가장 최근에 공부한 단원에서 강의 → 기본 → 응용 → 실전 → 서술형 차례로 고른다 */
+const span=(n,l)=>[(l-1)*10,Math.min(l*10,IDX[n-1].c)];
+const tried=(n,l)=>{const q=rec['u'+n]?.q||{},[a,b]=span(n,l);let k=0;for(let i=a;i<b;i++)if(q[i])k++;return k};
+const heard=n=>!!rec['u'+n]?.l?.[2];
+const openLv=n=>[1,2,3,4].find(l=>{const[a,b]=span(n,l);return b>a&&tried(n,l)<b-a})||0;
+const fin=n=>!openLv(n)||got(n)>=IDX[n-1].c*.8;
+const last=n=>{const d=rec['u'+n];return d?Math.max(d.l?.[0]||0,...Object.values(d.q).map(v=>v[1])):0};
+function nextUnit(){let m=0,t=0;for(const u of IDX){const x=last(u.n);if(x>t){t=x;m=u.n}}
+  if(m&&!fin(m))return IDX[m-1];return IDX.find(u=>u.n>m&&!fin(u.n))||IDX.find(u=>!fin(u.n))||IDX[59]}
+function todo(n){const l=rec['u'+n]?.l,k=openLv(n);
+  if(!l?.[2]&&k<2&&k)return{lec:1,t:l?.[1]>3?`${clk(l[1])}부터 이어 보기`:'강의 보기'};
+  return k?{l:k,t:`${LV[k]} 문제 풀기`}:{t:'문제 다시 풀기'}}
+const NEXT='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const OK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.500 4.500 4.500L19 7.500" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const cover=(n,t,lec,id)=>`<button class="cv" id="${id}"><small>${n}단원${lec?` 강의, ${min(LEC[n-1])}`:''}</small><b>${esc(IDX[n-1].title)}</b><span class="pill">${lec?PLAY:NEXT}${esc(t)}</span>${SMILE}</button>`;
+const SMILE=TEACHER.replace(/<ellipse class="mou".*?\/>/,'<path d="M37 73a8 8 0 0 0 16 0z" fill="#8c2430"/>');
+const uRow=u=>{const g=got(u.n),l=rec['u'+u.n]?.l,done=fin(u.n)&&heard(u.n),any=g||l?.[1]||l?.[2];
+  return`<a class="ur ${done?'done':''}" href="#lecture-${u.n}" data-u="${u.n}"><i>${done?OK:u.n}</i><span><b>${esc(u.title)}</b><small><span class="${heard(u.n)?'g':''}">강의 ${heard(u.n)?'들음':l?.[1]>3?clk(l[1])+' / '+clk(LEC[u.n-1]):min(LEC[u.n-1])}</span><span class="${g===u.c?'g':''}">문제 ${any?g+' / '+u.c:u.c+'개'}</span></small></span>${NEXT}</a>`};
+const pct=(a,b)=>Math.round(a/b*100);
+let cpart=null;
 function home(){
-  nav('units');
-  const done=IDX.reduce((s,u)=>s+got(u.n),0), next=IDX.find(u=>got(u.n)<24)||IDX[59], w=wrongs().length, dx=rec.dx?.runs?.length;
-  show(`<div class="hero"><div class="in"><div><h1>영어 문법 마스터</h1>
-  <p>${done?`${TOTAL.toLocaleString()}문항 가운데 ${done.toLocaleString()}문항을 맞혔습니다.${w?` 오답노트에 ${w}문항이 있습니다.`:''}`:'문장의 뼈대부터 수능 어법까지 차례로 공부합니다. 한 단원은 해설강의와 설명, 문제입니다.'}</p>
-  <button class="go" id="go">${done?`${next.n}단원 이어서 하기`:'1단원부터 시작하기'}</button><button class="dx" id="lgo">${next.n}단원 강의 보기</button>${dx?'':'<button class="dx" id="dx">진단평가로 시작점 찾기</button>'}</div>
-  <div class="page"><small>${done?'이어서 할 단원':'첫 단원'}</small><b>${next.n}. ${esc(next.title)}</b><p class="pen"><span lang="en">${esc(next.x[0])}</span></p><small>${esc(next.x[1])}</small><p style="margin:12px 0 0"><span class="sum">${esc(next.s)}</span></p></div></div></div>
-  <div class="in">${resume()}<div class="find"><input id="find" type="search" placeholder="단원 찾기: 현재완료, that, 비교급" aria-label="단원 찾기" autocomplete="off"></div>
-  <div id="list"></div></div>`);
-  const list=f=>{
-    const h=PARTS.map(p=>{const us=IDX.filter(u=>u.part===p&&(!f||(u.n+' '+u.title+' '+u.k).toLowerCase().includes(f)));
-      return us.length?`<section class="part"><div><h2>${esc(p)}</h2><p>${us[0].n}~${us[us.length-1].n}단원</p></div><div class="units">${us.map(u=>{const g=got(u.n);return`<a href="#unit-${u.n}" class="${u===next?'now':g===u.c?'full':''}"><i>${u.n}</i><span>${esc(u.title)}</span><em>${g===u.c?'완료':g?g+' / '+u.c:''}</em>${g?`<span class="bar"><u style="width:${g/u.c*100}%"></u></span>`:''}</a>`}).join('')}</div></section>`:''}).join('');
-    $('#list').innerHTML=h||'<p>맞는 단원이 없습니다. 다른 낱말로 찾아보세요.</p>'};
-  list('');$('#find').oninput=e=>list(e.target.value.trim().toLowerCase());
-  $('#go').onclick=()=>{location.hash='unit-'+next.n};$('#lgo').onclick=()=>openLec(next.n);if($('#dx'))$('#dx').onclick=()=>{location.hash='exams'}}
+  nav('home');
+  const right=IDX.reduce((s,u)=>s+got(u.n),0),hn=IDX.filter(u=>heard(u.n)).length,w=wrongs().length,u=nextUnit(),n=u.n,d=todo(n),dx=rec.dx?.runs?.length,fresh=!right&&!hn&&!w&&!rec['u'+n]?.l;
+  const l=rec['u'+n]?.l;
+  show(`<div class="hero"><div class="in"><div class="ht"><h1>${fresh?'1단원부터 시작해요':'이어서 공부해요'}</h1><p>${fresh?'강의를 보고, 교재로 확인하고, 문제를 풀면 한 단원이 끝나요.':esc(u.s)}</p></div>
+  ${cover(n,d.t,d.lec,'go')}
+  <nav class="st" aria-label="${n}단원에서 할 일"><a href="#lecture-${n}" class="${l?.[2]?'ok':''}"><b>강의</b><small>${l?.[2]?'들음':min(LEC[n-1])}</small></a><a href="#unit-${n}"><b>교재</b><small>읽기</small></a><a href="#test-${n}" class="${got(n)===u.c?'ok':''}"><b>문제</b><small>${got(n)} / ${u.c}</small></a></nav></div></div>
+  <div class="in hm">${resume()}
+  <section class="sum3" aria-label="내 학습"><a href="#units"><b>${hn}<small> / 60</small></b>들은 강의</a><a href="#units"><b>${right.toLocaleString()}<small> / ${TOTAL.toLocaleString()}</small></b>맞힌 문제</a><a href="#review"><b class="${w?'r':''}">${w}</b>복습할 문제</a></section>
+  ${dx||right||hn||w?'':`<a class="dxb" href="#exams"><span><b>어디서부터 할지 모르겠나요?</b><small>진단평가 30문항으로 시작할 곳을 찾아 줍니다.</small></span>${NEXT}</a>`}
+  <div class="two"><section><h2>다음 단원</h2><div class="ul">${(n<60?IDX.slice(n,n+3):IDX.slice(56,59)).map(uRow).join('')}</div></section>
+  <section><h2>전체 과정</h2><div class="pl0">${PARTS.map((p,i)=>{const us=IDX.filter(u=>u.part===p),k=us.reduce((s,u)=>s+got(u.n),0),c=us.reduce((s,u)=>s+u.c,0);return`<a href="#units" data-p="${i}"><b>${esc(p)}</b><small>${pct(k,c)}%</small><span class="bar"><u style="width:${k/c*100}%"></u></span></a>`}).join('')}</div></section></div></div>`);
+  $('#go').onclick=()=>d.lec?openLec(n):d.l?units().then(U=>drill(n,U[n-1],d.l)).catch(fail):location.hash='test-'+n;
+  app.querySelectorAll('[data-p]').forEach(a=>a.onclick=()=>{cpart=+a.dataset.p})}
+
+function course(){
+  nav('units');const n=nextUnit().n;cpart??=PARTS.indexOf(IDX[n-1].part);
+  show(`<div class="in cs"><h1>강의실</h1><div class="find"><input id="find" type="search" placeholder="단원 찾기: 현재완료, that, 비교급" aria-label="단원 찾기" autocomplete="off"></div>
+  <div class="chs" role="group" aria-label="과정 고르기">${PARTS.map((p,i)=>`<button data-p="${i}">${esc(p)}</button>`).join('')}</div><div id="list"></div></div>`);
+  const list=()=>{const f=$('#find').value.trim().toLowerCase();
+    app.querySelectorAll('.chs button').forEach(b=>{const on=!f&&+b.dataset.p===cpart;b.setAttribute('aria-pressed',on);if(on)b.parentNode.scrollLeft=b.offsetLeft-b.parentNode.offsetLeft-60});
+    const us=IDX.filter(u=>f?(u.n+' '+u.title+' '+u.k).toLowerCase().includes(f):u.part===PARTS[cpart]),k=us.reduce((s,u)=>s+got(u.n),0),c=us.reduce((s,u)=>s+u.c,0),h=us.filter(u=>heard(u.n)).length;
+    $('#list').innerHTML=(f?`<p class="cp1" role="status">${us.length?`${us.length}개 단원을 찾았습니다.`:'맞는 단원이 없습니다. 다른 낱말로 찾아보세요.'}</p>`:`<p class="cp1">강의 ${us.length}개 중 ${h}개 들음, 문제 ${c}개 중 ${k}개 맞힘</p>`)+`<div class="ul">${us.map(uRow).join('')}</div>`;
+    $('#list').querySelector(`[data-u="${n}"]`)?.classList.add('now')};
+  list();$('#find').oninput=list;app.querySelectorAll('.chs button').forEach(b=>b.onclick=()=>{cpart=+b.dataset.p;$('#find').value='';list()})}
+
+/* 단원 하나 = 위에 붙어 있는 제목과 [강의 | 교재 | 문제] 탭 */
+const BACK=NEXT.replace('<svg','<svg style="transform:scaleX(-1)"');
+function cls(n,tab){const u=IDX[n-1];cpart=PARTS.indexOf(u.part);
+  const T=[['lecture','강의',heard(n)?OK:min(LEC[n-1])],['unit','교재',''],['test','문제',got(n)===u.c?OK:`${got(n)} / ${u.c}`]];
+  return`<div class="ch"><div class="in"><a class="bk" href="#units" aria-label="강의실로 돌아가기">${BACK}</a><h1>${n}. ${esc(u.title)}</h1><nav aria-label="${n}단원">${T.map(([h,t,x])=>`<a href="#${h}-${n}" data-tab="${h}" ${h===tab?'aria-current="page"':''}>${t}${x?`<small>${x}</small>`:''}</a>`).join('')}</nav></div></div>`}
+// 탭끼리는 방문 기록을 쌓지 않는다. 뒤로 가기를 누르면 바로 목록으로 간다
+app.addEventListener('click',e=>{const a=e.target.closest('[data-tab]');if(!a||e.metaKey||e.ctrlKey)return;e.preventDefault();if(location.hash!==a.getAttribute('href'))location.replace(a.getAttribute('href'))});
+const around=(n,h)=>`<nav class="pn" aria-label="다른 단원">${n>1?`<a href="#${h}-${n-1}"><small>이전 단원</small>${n-1}. ${esc(IDX[n-2].title)}</a>`:'<span></span>'}${n<60?`<a href="#${h}-${n+1}"><small>다음 단원</small>${n+1}. ${esc(IDX[n].title)}</a>`:''}</nav>`;
 
 // '-es'가 줄 끝에서 '-'와 'es'로 갈라지지 않게 한다
 const nb=t=>bold(t).replace(/(^|[\s(>\/])-(?=[a-z])/g,'$1-\u2060');
 const table=(r,c='')=>`<div class="scroll"><table class="${c}"><thead><tr>${r[0].map(x=>`<th>${bold(x)}</th>`).join('')}</tr></thead><tbody>${r.slice(1).map(a=>`<tr>${a.map(x=>`<td>${nb(x).replace(/\/(?!strong)/g,'/<wbr>')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 async function unit(n){
-  nav('units');wait();const u=(await units())[n-1];if(view!=='unit-'+n)return;
+  nav('units',true);wait();const u=(await units())[n-1];if(view!=='unit-'+n)return;
   let ul=false,h='',cn=0;
   for(const b of u.body){
     if(b[0]==='b'&&!ul){h+='<ul>';ul=true}if(b[0]!=='b'&&ul){h+='</ul>';ul=false}
@@ -144,20 +188,19 @@ async function unit(n){
      :b[0]==='i'?`<figure class="art">${ART[b[1]]}</figure>`:b[0]==='r'?`<div class="cut"><div>${b[1].map((e,i)=>`<q><span><b lang="en">${bold(e)}</b><small>${bold(b[2][i])}</small></span>${i<b[1].length-1?'<i>/</i></q>':'</q>'}`).join('')}</div><p>${bold(b[3])}</p>${sayBtn(b[1].join(' '))}</div>`
      :b[0]==='t'?table(b[1]):b[0]==='m'?`<p class="memo"><strong>외우는 방법</strong>${nb(b[1])}</p>`:b[0]==='c'?`<details class="chk"><summary><small>바로 확인 ${++cn}</small><span>${nb(b[1])}</span><em></em></summary><p><b>${nb(b[2])}</b> ${nb(b[3])}</p></details>`:b[0]==='n'?`<p class="note"><strong>주의</strong> ${nb(b[1])}</p>`:`<p class="key">${nb(b[1])}</p>`}
   if(ul)h+='</ul>';
-  const lv=l=>u.qs.map((q,i)=>q.l===l?i:-1).filter(i=>i>=0), g=l=>lv(l).filter(i=>rec['u'+n]?.q[i]?.[0]===1).length;
-  show(`<div class="top"><div class="in"><a href="#units">단원 목록</a><h1>${n}. ${esc(u.title)}</h1><p>${bold(u.goal)}</p><button class="pri lecgo" id="lecgo">${PLAY}<span>${rec['u'+n]?.l?.[2]?'해설강의 다시 보기':'해설강의 보기'}</span><small>${min(LEC[n-1])}</small></button><button class="sec jump" id="jump">문제로 바로 가기</button></div></div>
-  <div class="in"><article class="lesson">${resume()}${h}</article></div>
-  <div class="levels" id="lv"><div class="in"><h2>문제 풀기</h2><div class="lv">${[1,2,3,4].filter(l=>lv(l).length).map(l=>`<button data-l="${l}"><b>${LV[l]} ${lv(l).length}문항</b><small>${['','개념을 바로 확인합니다.','비슷한 것을 구별합니다.','직접 쓰고 배열합니다.','시험처럼 쓰고, 한 단계 어려운 문제에 도전합니다.'][l]}<br>${g(l)?`${lv(l).length}문항 중 ${g(l)}문항 맞힘`:'아직 풀지 않음'}</small></button>`).join('')}</div>
-  <nav class="pn" aria-label="다른 단원">${n>1?`<a href="#unit-${n-1}"><small>이전 단원</small>${n-1}. ${esc(IDX[n-2].title)}</a>`:'<span></span>'}${n<60?`<a href="#unit-${n+1}"><small>다음 단원</small>${n+1}. ${esc(IDX[n].title)}</a>`:''}</nav></div></div>`);
-  $('#lecgo').onclick=()=>openLec(n);$('#jump').onclick=()=>$('#lv').scrollIntoView();
+  show(`${cls(n,'unit')}<div class="in"><article class="lesson"><p class="goal">${bold(u.goal)}</p>${h}<div class="fwd"><p>여기까지 읽었으면 문제로 확인해 보세요.</p><a class="pri" href="#test-${n}" data-tab="test">문제 풀러 가기${NEXT}</a></div>${around(n,'unit')}</article></div>`)}
+async function test(n){
+  nav('units',true);wait();const u=(await units())[n-1];if(view!=='test-'+n)return;
+  const lv=l=>u.qs.map((q,i)=>q.l===l?i:-1).filter(i=>i>=0), g=l=>lv(l).filter(i=>rec['u'+n]?.q[i]?.[0]===1).length,k=openLv(n),bad=Object.entries(rec['u'+n]?.q||{}).filter(x=>x[1][0]<0).map(x=>['u'+n,+x[0]]);
+  show(`${cls(n,'test')}<div class="in tv">${resume()}<h2>한 단계씩 풀어 보세요</h2>
+  <div class="lv">${[1,2,3,4].filter(l=>lv(l).length).map(l=>{const c=lv(l).length,t=tried(n,l);return`<button data-l="${l}" class="${l===k?'now':t===c?'done':''}"><i>${t===c&&g(l)===c?OK:l}</i><span><b>${LV[l]} ${c}문항</b><small>${['','개념을 바로 확인합니다.','비슷한 것을 구별합니다.','직접 쓰고 배열합니다.','시험처럼 쓰고, 한 단계 어려운 문제에 도전합니다.'][l]}</small>${t?`<small class="g">${c}문항 중 ${g(l)}문항 맞힘</small>`:''}</span><em>${t===c?'다시 풀기':t?'이어서 풀기':'풀기'}${NEXT}</em></button>`}).join('')}</div>
+  ${bad.length?`<p class="act"><button class="sec" id="ub">이 단원에서 틀린 ${bad.length}문항만 다시 풀기</button></p>`:''}${around(n,'test')}</div>`);
+  if($('#ub'))$('#ub').onclick=()=>start({title:`${n}단원 틀린 문제`,back:'test-'+n,review:true,list:bad});
   document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>drill(n,u,+b.dataset.l))}
-const drill=(n,u,l)=>start({title:`${n}단원 ${LV[l]}`,back:'unit-'+n,n,l,list:u.qs.map((q,i)=>q.l===l?i:-1).filter(i=>i>=0).map(i=>['u'+n,i])});
+const drill=(n,u,l)=>start({title:`${n}단원 ${LV[l]}`,back:'test-'+n,n,l,list:u.qs.map((q,i)=>q.l===l?i:-1).filter(i=>i>=0).map(i=>['u'+n,i])});
 
 /* ---------- 해설강의 ----------
    lec/uNN.json = {d:길이, s:[{t:제목, i:[[종류, 내용, (답이 나오는 줄,) 나타나는 줄]]}], l:[[종류, 말, 장면, 시작, 끝]]} */
-const PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>',PAUSE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';
-const SKIP=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"${d<0?' style="transform:scaleX(-1)"':''}><path d="M5 5v14l10-7zM16 5h3v14h-3z"/></svg>`;
-const TEACHER=`<svg class="tch" viewBox="0 0 90 120" aria-hidden="true"><path d="M20 34h50v72H20z" fill="#ffd23c"/><path d="M36 34h18v72H36z" fill="#ffe57f"/><path d="M20 34 45 4l25 30z" fill="#f3d3a8"/><path d="M37.500 13 45 4l7.500 9z" fill="#23252d"/><path d="M20 100h50v6H20z" fill="#aeb6c6"/><path d="M20 106h50v5a7 7 0 0 1-7 7H27a7 7 0 0 1-7-7z" fill="#f08a8a"/><g fill="none" stroke="#23252d" stroke-width="2.500"><circle cx="34" cy="56" r="9" fill="#fff"/><circle cx="56" cy="56" r="9" fill="#fff"/><path d="M43 56h4"/></g><g class="eye" fill="#23252d"><circle cx="35" cy="57" r="3.200"/><circle cx="55" cy="57" r="3.200"/></g><ellipse class="mou" cx="45" cy="78" rx="7" ry="6" fill="#8c2430"/><g fill="#f08a8a" opacity=".6"><circle cx="26" cy="70" r="4"/><circle cx="64" cy="70" r="4"/></g></svg>`;
 const min=d=>`${Math.max(1,Math.round(d/60))}분`, clk=t=>`${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
 const hand=s=>bold(s).replace(/~~(.+?)~~/g,'<s>$1</s>');
 let L=null, wantPlay=false;
@@ -170,15 +213,6 @@ function lecSave(end){
   L.saved=Math.round(t);o.l=[Date.now(),end?0:Math.round(t),end?1:was];touch('u'+L.n)}
 function lecStop(){if(!L)return;const a=L.a;if(a){for(const k of['loadedmetadata','play','pause','error','ended'])a['on'+k]=null;if(L.ready&&!a.ended)lecSave();a.pause();if(L.url)URL.revokeObjectURL(L.url)}cancelAnimationFrame(L.raf);L=null}
 
-function lectures(){
-  nav('lectures');const tot=LEC.reduce((a,b)=>a+b,0),fin=IDX.filter(u=>rec['u'+u.n]?.l?.[2]).length,
-   next=IDX.find(u=>{const l=rec['u'+u.n]?.l;return l&&!l[2]&&l[1]})||IDX.find(u=>!rec['u'+u.n]?.l?.[2])||IDX[0];
-  show(`<div class="in"><h1>해설강의</h1><p>단원마다 강의가 하나씩 있습니다. 연필 선생님이 칠판에 쓰면서 쉬운 말로 풀어 줍니다. 모두 ${Math.floor(tot/3600)}시간 ${Math.round(tot%3600/60)}분입니다.${fin?` 지금까지 ${fin}강을 들었습니다.`:''}</p>
-  <div class="act"><button class="pri lecgo" id="lgo">${PLAY}<span>${next.n}강 ${esc(next.title)}</span><small>${min(LEC[next.n-1])}</small></button></div>
-  ${PARTS.map(p=>{const us=IDX.filter(u=>u.part===p);return`<section class="part"><div><h2>${esc(p)}</h2><p>${us[0].n}~${us[us.length-1].n}강</p></div><div class="units">${us.map(u=>{const l=rec['u'+u.n]?.l,d=LEC[u.n-1];return`<a href="#lecture-${u.n}" data-lec="${u.n}" class="${u===next?'now':l?.[2]?'full':''}"><i>${u.n}</i><span>${esc(u.title)}</span><em>${l?.[2]?'들음':min(d)}</em>${l&&!l[2]&&l[1]?`<span class="bar"><u style="width:${Math.min(100,l[1]/d*100)}%"></u></span>`:''}</a>`}).join('')}</div></section>`}).join('')}</div>`);
-  $('#lgo').onclick=()=>openLec(next.n);
-  app.querySelectorAll('[data-lec]').forEach(a=>a.onclick=wake)}
-
 const lit=(i,d,big)=>{const[k,v]=i;
   return k==='n'?`<div class="mem"><small>외우는 방법</small><p class="w">${hand(v)}</p></div>`:k==='b'?`<p class="w">${hand(v)}</p>`:k==='m'?`<p class="m">${hand(v)}</p>`
   :k==='x'||k==='o'?`<p class="ox ${k}"><i role="img" aria-label="${k==='x'?'틀린 표현':'맞는 표현'}">${k==='x'?'✕':'○'}</i><span>${hand(v)}</span></p>`
@@ -187,21 +221,20 @@ const lit=(i,d,big)=>{const[k,v]=i;
   :`<div class="ck"><small>확인 문제</small><p class="w">${hand(v)}</p><p class="an" data-a="${i[3]}">${hand(i[2])}</p><p class="th"><i></i>잠깐 생각해 보세요</p></div>`};
 
 async function lecture(n){
-  nav('lectures');wait();const go=wantPlay;wantPlay=false;const me=L={};
+  nav('units',true);wait();const go=wantPlay;wantPlay=false;const me=L={};
   const id='lec/u'+String(n).padStart(2,'0'),d=await load(id);if(L!==me)return;
   const old=rec['u'+n]?.l,from=old&&!old[2]&&old[1]<d.d-8?old[1]:0;
   const a=AU;a.pause();
   Object.assign(L,{n,d,a,line:-2,sc:-1,raf:0});
   let sp=1;try{sp=+localStorage.getItem(KEY+'-sp')||1}catch{}
   const start=d.s.map((_,i)=>d.l.find(l=>l[2]===i)[3]);
-  show(`<div class="lecw"><section class="pl" aria-label="강의 화면">
-  <div class="lh"><a href="#unit-${n}">${n}단원</a><h1>${esc(IDX[n-1].title)}</h1></div>
-  <div class="bd" id="bd" tabindex="0" aria-label="칠판"></div>
+  show(`${cls(n,'lecture')}<div class="lecw"><section class="pl" aria-label="강의 화면">
+  <div class="bd" id="bd" tabindex="0" aria-label="칠판"></div>${go?'':cover(n,from?`${clk(from)}부터 이어 보기`:heard(n)?'다시 보기':'강의 시작',1,'cv')}
   <div class="cp">${TEACHER}<p id="cp"></p><div class="rp" id="rp"><i></i>따라 말해 보세요</div></div>
   <div class="ct"><input type="range" id="sk" min="0" max="${Math.floor(d.d)}" step="1" value="0" aria-label="강의 위치">
   <div class="cr"><span id="tm"></span><span class="mid"><button id="pv" aria-label="앞의 말 다시 듣기">${SKIP(-1)}</button><button class="pri" id="pp" aria-label="재생">${PLAY}</button><button id="nx" aria-label="다음 말로">${SKIP(1)}</button></span><button class="sec" id="sp"></button></div></div>
   </section><aside class="ls"><h2>강의 차례</h2><ol>${d.s.map((s,i)=>`<li>${s.p?`<h3>${esc(s.p)}</h3>`:''}<button data-s="${i}"><span>${esc(s.t)}</span><small>${clk(start[i])}</small></button></li>`).join('')}</ol>
-  <div class="ln"><button class="pri" id="bs">기본 문제 풀기</button><a href="#unit-${n}">단원 설명 읽기</a>${n>1?`<a href="#lecture-${n-1}">이전 강의</a>`:''}${n<60?`<a href="#lecture-${n+1}">다음 강의</a>`:''}</div></aside>
+  <div class="ln">${n>1?`<a href="#lecture-${n-1}">이전 강의</a>`:''}${n<60?`<a href="#lecture-${n+1}">다음 강의</a>`:''}</div></aside>
   <details class="sc"><summary>강의 내용 글로 보기</summary>${d.s.map((s,i)=>`<h3>${esc(s.t)}</h3>${d.l.map((l,j)=>l[2]===i?`<p><button data-j="${j}" ${l[0]==='e'?'lang="en" class="en"':''}>${esc(l[1])}</button></p>`:'').join('')}`).join('')}</details>
   <p class="ai">강의 음성은 AI가 읽은 것입니다.</p></div>`);
   const bd=$('#bd'),cp=$('#cp'),pl=app.querySelector('.pl'),sk=$('#sk'),pp=$('#pp');
@@ -229,9 +262,10 @@ async function lecture(n){
     $('#tm').textContent=clk(t)+' / '+clk(d.d)}
   const now=()=>pending??(L.ready?a.currentTime:0);
   const loop=()=>{if(L!==me)return;paint(now());if(!a.paused)L.raf=requestAnimationFrame(loop)};
-  const seek=t=>{t=Math.max(0,Math.min(t,d.d-.1));ended=false;pl.classList.remove('fin');bd.querySelector('.end')?.remove();if((L.ready&&a.readyState)){a.currentTime=t;pending=null}else pending=t;L.line=-2;paint(t)};
+  const seek=t=>{bare();t=Math.max(0,Math.min(t,d.d-.1));ended=false;pl.classList.remove('fin');bd.querySelector('.end')?.remove();if((L.ready&&a.readyState)){a.currentTime=t;pending=null}else pending=t;L.line=-2;paint(t)};
   const fetchA=async()=>{L.err=false;try{const q=await fetch(id+'.mp3');if(!q.ok)throw Error(q.status);const f=new Blob([await q.arrayBuffer()],{type:'audio/mpeg'});if(L!==me)return;pending??=0;a.src=L.url=URL.createObjectURL(f);L.ready=true;a.playbackRate=sp;if(L.want){L.want=false;L.line=-2;paint(pending);play()}}catch{if(L===me)bad()}};
-  const play=()=>{if(ended)seek(0);if(!L.ready){L.want=true;cp.className='';cp.lang='ko';cp.textContent='음성을 불러오는 중입니다.';if(L.err)fetchA();return}if(pending!=null&&(L.ready&&a.readyState)){a.currentTime=pending;pending=null}
+  const bare=()=>$('#cv')?.remove();
+  const play=()=>{bare();if(ended)seek(0);if(!L.ready){L.want=true;cp.className='';cp.lang='ko';cp.textContent='음성을 불러오는 중입니다.';if(L.err)fetchA();return}if(pending!=null&&(L.ready&&a.readyState)){a.currentTime=pending;pending=null}
     return a.play().catch(e=>{if(L!==me)return;if(e.name==='NotAllowedError')cp.textContent='가운데 파란 단추를 누르면 강의가 시작됩니다.';else if(e.name!=='AbortError')bad()})};
   const bad=()=>{cp.className='';cp.lang='ko';cp.textContent='음성을 불러오지 못했습니다. 인터넷 연결을 확인하고 재생을 다시 누르세요. 강의 내용은 아래에서 글로도 볼 수 있습니다.';L.err=true};
   const tog=()=>{if(L.err&&L.ready){pending=now();URL.revokeObjectURL(L.url);L.ready=false}a.paused?play():a.pause()};
@@ -243,18 +277,18 @@ async function lecture(n){
   a.onpause=()=>{if(L!==me||!L.ready)return;state();paint(now());if(!a.ended)lecSave()};
   a.onerror=()=>{if(L===me&&L.ready)bad()};
   a.onended=()=>{if(L!==me||!L.ready)return;ended=true;state();lecSave(true);pl.classList.add('fin');
-    bd.insertAdjacentHTML('beforeend',`<div class="end"><h2>${n}강을 마쳤습니다</h2><p>바로 문제를 풀면 오래 기억에 남습니다.</p><div class="act"><button class="pri" id="e1">기본 문제 풀기</button>${n<60?'<button class="sec" id="e2">다음 강의</button>':''}<button class="sec" id="e3">다시 보기</button></div></div>`);
+    bd.insertAdjacentHTML('beforeend',`<div class="end"><h2>${n}단원 강의를 마쳤습니다</h2><p>바로 문제를 풀면 오래 기억에 남습니다.</p><div class="act"><button class="pri" id="e1">기본 문제 풀기</button>${n<60?'<button class="sec" id="e2">다음 강의</button>':''}<button class="sec" id="e3">다시 보기</button></div></div>`);
     $('#e1').onclick=basic;if($('#e2'))$('#e2').onclick=()=>openLec(n+1);$('#e3').onclick=()=>{seek(0);play()}};
   const basic=async()=>{const u=(await units())[n-1];drill(n,u,1)};
-  pp.onclick=tog;$('#pv').onclick=()=>step(-1);$('#nx').onclick=()=>step(1);$('#bs').onclick=basic;
+  pp.onclick=tog;$('#pv').onclick=()=>step(-1);$('#nx').onclick=()=>step(1);if($('#cv'))$('#cv').onclick=()=>play();
   sk.oninput=()=>{drag=true;seek(+sk.value);sk.style.setProperty('--p',sk.value/d.d*100+'%')};sk.onchange=()=>{drag=false};
   const SP=[1,1.2,1.5,.8],spb=$('#sp'),spt=()=>{spb.textContent=sp+'배속';spb.setAttribute('aria-label',`말하기 속도 ${sp}배, 누르면 바뀜`)};
   spb.onclick=()=>{sp=SP[(SP.indexOf(sp)+1)%4];a.defaultPlaybackRate=a.playbackRate=sp;spt();try{localStorage.setItem(KEY+'-sp',sp)}catch{}};a.defaultPlaybackRate=sp;spt();
   app.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{seek(start[b.dataset.s]);play();if(innerWidth<900)top0()});
   app.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>{seek(d.l[b.dataset.j][3]);play()});
   app.querySelectorAll('.ln a[href^="#lecture"]').forEach(x=>x.onclick=()=>{lecStop();wake()});
-  if('mediaSession'in navigator)try{navigator.mediaSession.metadata=new MediaMetadata({title:`${n}강 ${IDX[n-1].title}`,artist:'영어 문법 마스터'});navigator.mediaSession.setActionHandler('previoustrack',()=>L===me&&step(-1));navigator.mediaSession.setActionHandler('nexttrack',()=>L===me&&step(1))}catch{}
-  paint(from);fetchA();if(go)play();else cp.textContent=from?'재생을 누르면 멈춘 곳부터 이어집니다.':'재생을 누르면 강의가 시작됩니다.'}
+  if('mediaSession'in navigator)try{navigator.mediaSession.metadata=new MediaMetadata({title:`${n}단원 ${IDX[n-1].title}`,artist:'영어 문법 마스터'});navigator.mediaSession.setActionHandler('previoustrack',()=>L===me&&step(-1));navigator.mediaSession.setActionHandler('nexttrack',()=>L===me&&step(1))}catch{}
+  paint(from);fetchA();if(go)play();else cp.textContent=from?'멈춘 곳부터 이어서 볼 수 있습니다.':'재생을 누르면 강의가 시작됩니다.'}
 function lecKey(e){
   if(!L?.tog||e.metaKey||e.ctrlKey||e.altKey)return;const g=e.target.tagName;
   if(e.key===' '&&!/BUTTON|INPUT|SUMMARY|A/.test(g)){e.preventDefault();L.tog()}
@@ -267,8 +301,8 @@ function lecKey(e){
 function start(o){const x=o.exam?null:openExam();ses={i:0,ans:[],ok:[],...o};if(x)ses.held=x;keep();location.hash==='#quiz'?route():location.hash='quiz'}
 let tick=0;
 async function quiz(){
-  nav('');clearInterval(tick);
-  if(!ses){location.replace('#units');return}
+  nav('',true);clearInterval(tick);
+  if(!ses){location.replace('#home');return}
   if(!app.querySelector('.quiz'))wait();
   const s=ses,qs=await Promise.all(s.list.map(([a,b])=>item(a,b)));if(view!=='quiz'||ses!==s)return;
   if(s.done)return result(s,qs);
@@ -277,7 +311,7 @@ async function quiz(){
   const body=q.t==='c'?`<div class="o">${q.o.map((o,i)=>`<button data-i="${i}" ${graded?'disabled':''} class="${graded?(i===q.a?'ok':i===a?'no':''):i===a?'pick':''}"><i>${CIR[i]}</i><span>${CIR.includes(o)?'번 밑줄':mark(o)}</span>${graded&&i===q.a?'<small>정답</small>':graded&&i===a?'<small>내 답</small>':''}</button>`).join('')}</div>`
    :q.t==='w'?`<input class="type" id="ans" lang="en" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="답을 영어로 쓰세요" aria-label="답" ${graded?'disabled':''}>`
    :`<div class="tray" aria-label="내가 만든 문장"></div><div class="chips"></div>${graded?'':'<button class="sec clr" id="clr">모두 빼기</button>'}`;
-  show(`<div class="in quiz"><div class="qh"><span>${esc(s.title)}</span>${s.exam?`<span class="clock" role="timer"></span>`:`<button class="sec" id="quit">그만하기</button>`}</div>
+  show(`<div class="in quiz"><div class="qh"><span>${esc(s.title)}</span>${s.exam?`<span class="clock" role="timer"></span>`:''}<button class="sec" id="quit">${s.exam?'나가기':'그만하기'}</button></div>
   <div class="track"><i style="width:${(s.i+(graded?1:0))/n*100}%"></i></div>
   <div class="qh"><span>${s.i+1} / ${n}${s.exam?'':q.t==='o'?' · 단어를 눌러 문장을 만드세요':''}</span></div>
   <div class="q ${long?'long':''}">${mark(q.q)}</div>${s.exam&&q.t==='o'?'<p>단어를 눌러 문장을 만드세요.</p>':''}${body}<div id="fb" aria-live="polite"></div>
@@ -293,7 +327,7 @@ async function quiz(){
     if($('#clr'))$('#clr').onclick=()=>{a=[];set(a);draw()};
     app.querySelector('.quiz').onclick=e=>{const w=e.target.closest('[data-w]'),k=e.target.closest('[data-k]');if(graded||!(w||k))return;a=w?[...a,+w.dataset.w]:a.filter((_,i)=>i!==+k.dataset.k);set(a);draw()};
     draw()}
-  const act=$('#act');
+  const act=$('#act');$('#quit').onclick=()=>{location.hash=s.back};
   if(s.exam){
     act.innerHTML=`<button class="sec" id="pv" ${s.i?'':'disabled'}>이전 문제</button><button class="pri" id="nx">${s.i<n-1?'다음 문제':'제출하기'}</button>`;
     $('#pv').onclick=()=>go(s.i-1);$('#nx').onclick=()=>s.i<n-1?go(s.i+1):ask();$('#end').onclick=ask;
@@ -302,7 +336,6 @@ async function quiz(){
     const clock=()=>{const l=Math.max(0,Math.round((s.end-Date.now())/1000)),c=app.querySelector('.clock');if(!c||view!=='quiz')return clearInterval(tick);c.textContent=`남은 시간 ${Math.floor(l/60)}:${String(l%60).padStart(2,'0')}`;c.classList.toggle('low',l<300);if(!l){clearInterval(tick);finish(s,qs)}};
     clock();tick=setInterval(clock,1000)
   }else{
-    $('#quit').onclick=()=>{location.hash=s.back};
     if(graded){const ok=s.ok[s.i];
       $('#fb').innerHTML=`<div class="fb ${ok?'':'x'}"><h3>${ok?'맞았습니다':'틀렸습니다'}</h3>${q.t!=='c'?`<p><b lang="en">${esc(answer(q))}</b></p>`:''}<p>${bold(q.e)}</p>${!ok&&q.t!=='c'&&has(s.ans[s.i])?'<button class="sec" id="mine">내 답도 맞는 문장이면 정답으로 처리</button>':''}${q.t==='o'?sayBtn(q.a[0]):''}${ok?'':`<p>${toUnit(unitOf(s.list[s.i][0],q))}</p>`}</div>`;
       if($('#mine'))$('#mine').onclick=()=>{s.ok[s.i]=true;note(...s.list[s.i],true,!s.review);keep();quiz()};
@@ -335,10 +368,10 @@ function result(s,qs){
   const full=!s.exam&&s.n&&(!s.review||g===n),pass=g/n>=.7,nx=s.exam==='dx'?(k=>k<0?53:IDX.find(u=>u.part===PARTS[k]).n)(dxWeak(s,qs)):0;
   const fwd=nx?`${nx}단원으로 가기`:full?(s.l<(s.n&&IDX[s.n-1].c>30?4:3)?`${LV[s.l+1]} ${s.l===3?IDX[s.n-1].c-30:10}문항 풀기`:s.n<60?`다음 ${s.n+1}단원으로 가기`:''):'',re=g<n&&!s.exam;
   show(`<div class="in quiz"><div class="qh"><span>${esc(s.title)}</span></div><p class="score">${g}<small> / ${n}</small></p>${extra}
-  ${full&&!pass?`<p class="key">7문항보다 적게 맞혔습니다. 설명이나 강의를 한 번 더 보고 다시 풀면 훨씬 쉬워집니다.</p>`:''}<div class="act">${fwd?`<button class="${pass||nx?'pri':'sec'}" id="fw">${fwd}</button>`:''}${re?`<button class="${fwd&&pass?'sec':'pri'}" id="re">틀린 문제 다시 풀기</button>`:''}<button class="${fwd||re?'sec':'pri'}" id="bk">${s.back.startsWith('unit')?'단원으로 돌아가기':s.back==='review'?'오답노트로 돌아가기':'시험 목록으로 돌아가기'}</button></div>
+  ${full&&!pass?`<p class="key">7문항보다 적게 맞혔습니다. 강의나 교재를 한 번 더 보고 다시 풀면 훨씬 쉬워집니다.</p>`:''}<div class="act">${fwd?`<button class="${pass||nx?'pri':'sec'}" id="fw">${fwd}</button>`:''}${re?`<button class="${fwd&&pass?'sec':'pri'}" id="re">틀린 문제 다시 풀기</button>`:''}<button class="${fwd||re?'sec':'pri'}" id="bk">${/^(unit|test)/.test(s.back)?'단원으로 돌아가기':s.back==='review'?'오답노트로 돌아가기':'시험 목록으로 돌아가기'}</button></div>
   ${g<n?`<h2 style="margin:34px 0 12px;font-size:22px">틀린 문제</h2>${qs.map((q,i)=>s.ok[i]?'':card(q,s.ans[i],i,s.exam?i+1+'. ':'',s.exam&&q.t!=='c'&&has(s.ans[i]),s.n&&!s.review?0:unitOf(s.list[i][0],q))).join('')}`:''}</div>`);
   $('#bk').onclick=()=>{location.hash=s.back};
-  if($('#fw'))$('#fw').onclick=async()=>{if(nx||s.l===(s.n&&IDX[s.n-1].c>30?4:3))location.hash='unit-'+(nx||s.n+1);else drill(s.n,(await units())[s.n-1],s.l+1)};
+  if($('#fw'))$('#fw').onclick=async()=>{if(nx||s.l===(s.n&&IDX[s.n-1].c>30?4:3))location.hash='lecture-'+(nx||s.n+1);else drill(s.n,(await units())[s.n-1],s.l+1)};
   if($('#re'))$('#re').onclick=()=>start({title:s.title.replace(/ 다시$/,'')+' 다시',back:s.back,review:true,n:s.n,l:s.l,list:s.list.filter((_,i)=>!s.ok[i])});
   app.querySelectorAll('[data-fix]').forEach(b=>b.onclick=()=>{const i=+b.dataset.fix;s.ok[i]=true;note(...s.list[i],true,true);saveRun(s,qs);keep();const y=scrollY;result(s,qs);scrollTo(0,y)})}
 const card=(q,a,i,no,fix,un)=>`<div class="rev"><div class="q ${q.q.includes('\n')?'long':''}">${no}${mark(q.q)}</div>${a!==undefined?`<p><span class="r">내 답</span> ${mark(said(q,a))}</p>`:''}<p><span class="g">정답</span> ${mark(answer(q))}</p><p>${bold(q.e)}</p>${fix?`<button class="sec" data-fix="${i}">내 답도 맞는 문장이면 정답으로 처리</button>`:''}${un?`<p>${toUnit(un)}</p>`:''}</div>`;
@@ -348,7 +381,7 @@ const quizCard=(q,un,once)=>`<div class="rev"><div class="q ${q.q.includes('\n')
 
 async function review(){
   nav('review');const w=wrongs();
-  if(!w.length)return show(`<div class="in"><h1>오답노트</h1><p>아직 틀린 문제가 없습니다. 문제를 풀다가 틀리면 여기에 모입니다. 다시 풀어 두 번 맞히면 지워집니다.</p><p><a href="#units">단원 목록으로 가기</a></p></div>`);
+  if(!w.length)return show(`<div class="in"><h1>오답노트</h1><p>아직 틀린 문제가 없습니다. 문제를 풀다가 틀리면 여기에 모입니다. 다시 풀어 두 번 맞히면 지워집니다.</p><p><a href="#units">강의실로 가기</a></p></div>`);
   if(!app.querySelector('.rv'))wait();const by={};
   const qs=await Promise.all(w.slice(0,40).map(x=>item(x[0],x[1])));if(view!=='review')return;
   w.forEach(x=>{(by[x[0]]=by[x[0]]||[]).push(x)});
@@ -379,6 +412,8 @@ async function tables(){
   $('#tf').oninput=draw;$('#hide').onclick=e=>{hide=!hide;e.target.setAttribute('aria-pressed',hide);e.target.textContent=hide?'모두 보기':'가리고 외우기';draw()};
   app.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{tab=b.dataset.k;tables()});draw()}
 
+function settings(){nav('settings');show('<div class="in"><h1>설정</h1></div>')}
+
 // 방문마다 번호를 붙여 두고, 뒤로 가기로 돌아오면 보던 위치를 되살린다
 let vis=0,cur=0;const pos={};
 try{history.scrollRestoration='manual'}catch{}
@@ -386,8 +421,8 @@ addEventListener('scroll',()=>{if(cur)pos[cur]=scrollY},{passive:true});
 function visit(){let k=0;try{k=history.state?.gm||0;if(!k||!(k in pos)&&k!==cur){k=Date.now()+(vis++);history.replaceState({gm:k},'')}}catch{k=0}
   const y=k!==cur&&pos[k]||0;cur=k;return y}
 function route(){
-  const h=location.hash.slice(1),m=/^unit-(\d+)$/.exec(h),lc=/^lecture-(\d+)$/.exec(h),moved=h!==view;clearInterval(tick);const y=moved?(cur=cur||0,visit()):0;if(moved){lecStop();hush()}view=h;
-  const p=m&&m[1]>=1&&m[1]<=60?unit(+m[1]):lc&&lc[1]>=1&&lc[1]<=60?lecture(+lc[1]):h==='lectures'?lectures():h==='quiz'?quiz():h==='review'?review():h==='exams'?examsView():h==='tables'?tables():home();
+  const h=location.hash.slice(1),m=/^unit-(\d+)$/.exec(h),lc=/^lecture-(\d+)$/.exec(h),tm=/^test-(\d+)$/.exec(h),moved=h!==view;clearInterval(tick);const y=moved?(cur=cur||0,visit()):0;if(moved){lecStop();hush()}view=h;
+  const p=m&&m[1]>=1&&m[1]<=60?unit(+m[1]):lc&&lc[1]>=1&&lc[1]<=60?lecture(+lc[1]):tm&&tm[1]>=1&&tm[1]<=60?test(+tm[1]):h==='units'||h==='lectures'?course():h==='settings'?settings():h==='quiz'?quiz():h==='review'?review():h==='exams'?examsView():h==='tables'?tables():home();
   const back=()=>{if(moved&&view===h)scrollTo(0,y)};back();Promise.resolve(p).then(()=>{if(y)back()}).catch(fail)}
 addEventListener('hashchange',route);
 addEventListener('keydown',lecKey);
@@ -398,7 +433,7 @@ addEventListener('keydown',e=>{if(view!=='quiz'||e.target.tagName==='TEXTAREA'||
   if(e.key==='Enter'&&!/BUTTON|A|SUMMARY/.test(e.target.tagName)&&!e.isComposing){const b=$('#chk')||$('#nx');if(b&&!b.disabled){e.preventDefault();b.click()}}});
 function wipe(){const w=$('#wipe');w.innerHTML='<button id="wipeAsk">학습 기록 모두 지우기</button>';
   $('#wipeAsk').onclick=()=>{w.innerHTML='푼 문제, 오답노트, 시험 점수, 강의 기록이 모두 지워지고 되돌릴 수 없습니다. <button id="wy">지우기</button><button id="wn" style="color:inherit">취소</button>';$('#wn').onclick=wipe;
-    $('#wy').onclick=()=>{const z=Date.now();for(const id in rec){rec[id]={q:{},z};touch(id)}ses=null;keep();wipe();location.hash==='#units'?route():location.hash='units'}}}
+    $('#wy').onclick=()=>{const z=Date.now();for(const id in rec){rec[id]={q:{},z};touch(id)}ses=null;keep();wipe();cpart=null;location.hash='home'}}}
 wipe();
 /* 기록 옮기기: 기록을 글자로 바꿔 복사하고, 다른 곳에서 붙여 넣으면 합친다 */
 const pipe=async(b,T,k)=>new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(new T(k))).arrayBuffer());
