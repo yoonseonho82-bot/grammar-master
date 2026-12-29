@@ -38,7 +38,7 @@ want와 to go 사이에 **you** 한 단어가 들어갔을 뿐인데, 가는 사
 목적어가 **어떤 일을 하기를** 바라거나 시킬 때, 목적어 뒤에 **to부정사**를 붙입니다.
 |무리|동사|
 |바라다|want 원하다, expect 기대하다, would like ~하면 좋겠다|
-|말로 시키다|ask 부탁하다, tell 말하다, order 명령하다, advise 충고하다|
+|말로 시키다|ask 부탁하다, tell 말하다, order 명령하다, advise 충고하다, persuade 설득하다|
 |하게 해 주다|allow 허락하다, enable 할 수 있게 하다, encourage 격려하다|
 * My mom wants me to study more. = 엄마는 내가 더 공부하기를 원하신다.
 * He asked me to help him. = 그는 나에게 도와 달라고 부탁했다.
