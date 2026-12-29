@@ -129,5 +129,5 @@ be동사 바로 뒤의 to부정사가 '~하는 것'으로 해석되지 않으면
 @w in order to를 써서 한 문장으로 쓰세요.\nI turned on the light. I wanted to find my phone. :: I turned on the light in order to find my phone. :: '전화기를 찾기 위해'가 불을 켠 까닭입니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe children need a yard to play. :: The children need a yard to play in. :: 원래 play in a yard이므로 전치사 in을 남깁니다.
 @w 조건에 맞게 영어로 쓰세요. '너에게 말할 중요한 것이 있어.'\n조건: I have로 시작하고 something, important, tell을 쓸 것 :: I have something important to tell you. :: something + 형용사 + to부정사 순서입니다.
-@c 밑줄 친 to부정사의 쓰임이 [보기]와 같은 것은?\n[보기] He bought some flowers [to give] to his mother. :: She sat down [to take] a rest. | I have some work [to finish]. | My plan is [to travel] alone. | They decided [to move] to Daejeon. :: 보기와 이 문장은 '~하기 위해'입니다. 나머지는 차례로 ~할, ~하는 것, ~하기를입니다.
+@c 밑줄 친 to부정사의 쓰임이 [보기]와 같은 것은?\n[보기] He went to the market [to buy] some flowers. :: She sat down [to take] a rest. | I have some work [to finish]. | My plan is [to travel] alone. | They decided [to move] to Daejeon. :: 보기와 이 문장은 '~하기 위해'입니다. 나머지는 차례로 ~할, ~하는 것, ~하기를입니다.
 @c 어법상 바른 것끼리 묶은 것은?\nⓐ I need a spoon to eat with.\nⓑ She was glad to finds her ring.\nⓒ He practiced every day not to lose the game.\nⓓ Do you have warm anything to wear? :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓑ는 to find, ⓓ는 anything warm to wear가 맞습니다.

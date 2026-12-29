@@ -133,7 +133,7 @@
 @o 내가 원하는 것은 바로 너의 시간이다. :: It is your time that I want. :: 힘줄 말 your time을 It is와 that 사이에 끼웁니다.
 @o 나는 정말 네 이름을 기억한다. :: I do remember your name. :: 힘주는 do 뒤에 동사원형입니다.
 @o 우리는 한국의 수도인 서울에 산다. :: We live in Seoul, the capital of Korea. :: 쉼표 뒤의 동격이 Seoul을 풀어 줍니다.
-@o 그는 거의 화를 내지 않는다. :: Rarely does he get angry. :: 부정어 Rarely가 앞에 왔으므로 의문문 순서입니다.
+@o 그는 거의 화를 내지 않는다. (Rarely로 시작) :: Rarely does he get angry. :: 부정어 Rarely가 앞에 왔으므로 의문문 순서입니다.
 =4
 @w Never로 시작하여 다시 쓰세요.\nI have never heard such a beautiful voice. :: Never have I heard such a beautiful voice. :: 부정어가 앞에 오면 의문문 순서입니다.
 @w It was ~ that을 써서 밑줄 친 말을 힘주어 다시 쓰세요.\nMy uncle gave me [this watch]. :: It was this watch that my uncle gave me. :: 힘줄 말을 It was와 that 사이에 끼웁니다.

@@ -118,6 +118,6 @@ have가 '**먹다, 시간을 보내다**'라는 뜻이면 움직임이므로 쓸
 =4
 @w 주어진 말을 넣어 진행형 문장으로 바꿔 쓰세요.\nJina writes a letter. (now) :: Jina is writing a letter now. :: 지금 하는 일이므로 is + -ing, write는 e를 빼고 writing입니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nWhat did you doing at ten last night? :: What were you doing at ten last night? :: doing이 있으므로 엔진은 be동사, 지난밤이므로 were입니다.
-@w 조건에 맞게 영어로 쓰세요. '그 소녀들은 지금 수영하고 있지 않다.'\n조건: 줄임말을 쓰고, 여섯 단어 이내로 쓸 것 :: The girls aren't swimming now. / The girls aren't swimming right now. / The girls are not swimming now. :: 소녀들은 여럿이므로 aren't, swim은 m을 한 번 더 써서 swimming입니다.
+@w 조건에 맞게 영어로 쓰세요. '그 소녀들은 지금 수영하고 있지 않다.'\n조건: 줄임말을 쓰고, 여섯 단어 이내로 쓸 것 :: The girls aren't swimming now. / The girls aren't swimming right now. :: 소녀들은 여럿이므로 aren't, swim은 m을 한 번 더 써서 swimming입니다.
 @c 밑줄 친 현재진행형이 가까운 미래를 나타내는 것은? :: We [are leaving] for Busan tomorrow morning. | Be quiet. The baby [is sleeping]. | Look! It [is snowing]. | I [am looking] for my glasses now. :: tomorrow morning은 앞으로의 일입니다. 정해 둔 계획을 진행형으로 말했습니다.
 @c 어법상 바른 것끼리 묶은 것은?\nⓐ I'm knowing his name.\nⓑ She is tying her shoes.\nⓒ They were having dinner at seven.\nⓓ He is having two brothers. :: ⓑ, ⓒ | ⓐ, ⓑ | ⓐ, ⓓ | ⓒ, ⓓ :: ⓐ의 know와 ⓓ의 '형제가 있다'는 상태이므로 진행형으로 쓰지 않습니다. ⓒ의 have는 '먹다'입니다.

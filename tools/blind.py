@@ -17,7 +17,7 @@ else:
     N=0
     for l in sys.stdin:
         if not l.strip():continue
-        n,a=l.split();c=[(i,x) for i,x in enumerate(qs(n),1) if x[0]=='c']
+        n,*a=l.split();a=''.join(a);c=[(i,x) for i,x in enumerate(qs(n),1) if x[0]=='c']
         if len(a)!=len(c):print(n,'수',len(a),len(c))
         for (i,x),y in zip(c,a):
             N+=1
