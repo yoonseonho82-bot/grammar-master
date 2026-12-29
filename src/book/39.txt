@@ -1,0 +1,95 @@
+#U 39|분사구문 1: 접속사와 주어 지우기
+#G 곁가지 문장을 -ing 하나로 줄이고, 줄어든 문장의 뜻을 되살려 읽을 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? I was tired, (however / but) I finished it. >> but :: 쉼표 뒤에서 묶는 것은 접속사입니다.
+? When I was young, I lived here.에서 큰 줄기는? >> I lived here :: When이 붙은 쪽은 곁가지입니다.
+? the girl (singing / sung) on the stage >> singing :: 소녀가 노래합니다.
+? make에 -ing를 붙이면? >> making :: e를 빼고 -ing입니다.
+? While의 두 가지 뜻은? >> ~하는 동안, ~하는 반면에 :: 앞뒤를 견주면 '반면에'입니다.
+## 먼저 보기: 짐을 줄여 가볍게
+%partc|When I opened the door를 Opening the door로 줄인다|rows
+%+ 원래 | When:m I:s opened:v the_door,:o I:s saw:v a_cat.:o
+%+ 줄이면 | Opening_the_door,:m I:s saw:v a_cat.:o
+곁가지에 있는 I와 큰 줄기에 있는 I는 **같은 사람**입니다. 같은 말을 두 번 하지 않으려고 접속사와 주어를 지우고, 남은 동사에 **-ing**를 붙입니다. 이것이 **분사구문**입니다. 소설과 수능 지문에 아주 많이 나옵니다.
+## 만드는 세 걸음
+|걸음|하는 일|문장|
+|0|원래 문장|When I opened the door, I saw a cat.|
+|1|**접속사** 지우기|(When) I opened the door, ...|
+|2|같은 **주어** 지우기|(I) opened the door, ...|
+|3|동사를 **-ing**로|**Opening** the door, I saw a cat.|
+* Opening the door, I saw a cat. = 문을 열었을 때 나는 고양이를 보았다.
+* Feeling tired, she went to bed. = 피곤해서 그녀는 잠자리에 들었다. (= Because she felt tired)
+& **접·주·동.** 접속사 지우고, 주어 지우고, 동사에 -ing. '접주동!' 하고 손가락 세 개를 접으세요.
+원래 동사가 과거형이든 현재형이든 -ing 하나로 바뀝니다. **때는 큰 줄기의 엔진**이 알려 줍니다.
+? When he heard the news, he cried. → ___ the news, he cried. >> Hearing :: 접속사와 주어를 지우고 동사에 -ing입니다.
+? Because I live near the school, I walk. → ___ near the school, I walk. >> Living :: e를 빼고 -ing입니다.
+? 지울 수 있는 주어는? (큰 줄기의 주어와 같을 때 / 다를 때) >> 큰 줄기의 주어와 같을 때 :: 다르면 누가 하는지 알 수 없습니다.
+## 뜻은 앞뒤를 보고 되살리기
+접속사를 지웠으니 읽는 사람이 **어울리는 접속사를 되살려야** 합니다.
+|뜻|예|숨은 접속사|
+|때, 동안|**Walking** home, I met Tom.|when, while|
+|까닭|**Feeling** tired, she went to bed.|because|
+|조건|**Turning** left, you'll see it.|if|
+|~지만|**Living** near the sea, he can't swim.|though|
+|동시에|He read a book, **listening** to music.|~하면서|
+|이어서|The train left at six, **arriving** at nine.|그리고 ~했다|
+* Walking home, I met Tom. = 집에 걸어가다가 나는 톰을 만났다.
+* Turning left, you'll see the bank. = 왼쪽으로 돌면 은행이 보일 것이다.
+* He read a book, listening to music. = 그는 음악을 들으면서 책을 읽었다.
+& 헷갈리면 먼저 '**~하면서, ~해서**'로 읽으세요. 거의 다 통합니다. 그래도 어색하면 '~하면, ~하지만'을 넣습니다.
+? Being sick, he stayed home.에 숨은 접속사는? (because / if) >> because :: 아파서 집에 있었습니다.
+? She sat on the bench, eating an apple.의 뜻은? (사과를 먹으면서 / 사과를 먹지만) >> 사과를 먹으면서 :: 두 가지를 동시에 합니다.
+## '~하지 않아서': not은 맨 앞
+부정은 분사 **바로 앞**에 not을 붙입니다. don't나 didn't를 남기지 않습니다.
+* Not knowing what to say, I kept silent. = 무슨 말을 해야 할지 몰라서 나는 조용히 있었다. (= Because I didn't know)
+? Because she didn't have money, she couldn't buy it. → (Not having / Not have) money, she couldn't buy it. >> Not having :: not + -ing입니다.
+? (Knowing not / Not knowing) his name, I just smiled. >> Not knowing :: not은 분사 앞에 옵니다.
+## 접속사를 남기기도 합니다
+뜻이 헷갈릴 것 같으면 접속사는 두고 **주어만** 지웁니다. while, when, after, before가 자주 남습니다.
+* While cooking dinner, she sang a song. = 저녁을 요리하면서 그녀는 노래를 불렀다.
+* Be careful when crossing the street. = 길을 건널 때 조심해라.
+? While (walk / walking) in the park, I found a wallet. >> walking :: 주어가 없으므로 -ing입니다.
+## 큰 줄기의 주어가 주인입니다
+분사구문을 하는 사람은 언제나 **큰 줄기의 주어**입니다. 주인이 맞는지 꼭 확인하세요.
+|문장|누가 걸었나|판단|
+|Walking down the street, **I** saw a big tree.|나|맞음|
+|Walking down the street, **a big tree** fell.|나무(?)|**틀림**|
+? Looking out of the window, (the rain started / I saw the rain). >> I saw the rain :: 창밖을 보는 것은 나입니다.
+## -ing로 시작하는 문장 읽는 법
+문장이 -ing로 시작하면 두 가지 가운데 하나입니다. **쉼표**를 찾으세요.
+|모양|정체|예|
+|-ing ~ + **동사**|동명사 주어 '~하는 것은'|**Walking** every day **is** good.|
+|-ing ~**, 주어 + 동사**|분사구문 '~하면서, ~해서'|**Walking** home**, I met** Tom.|
+? Reading books makes you smart.의 Reading은? (동명사 / 분사구문) >> 동명사 :: 바로 뒤에 동사 makes가 나옵니다.
+? Reading the letter, she cried.의 Reading은? >> 분사구문 :: 쉼표 뒤에 주어 + 동사가 있습니다.
+## 자주 틀리는 것
+! **동사원형으로 시작하지 마세요.** **Open** the door, I saw a cat.(X) 엔진이 둘이 됩니다. → **Opening** the door,(O)
+! **접속사 없이 엔진을 둘 쓰지 마세요.** He sat on the sofa, **watched** TV.(X) → He sat on the sofa, **watching** TV.(O)
+! **주인이 다르면 줄일 수 없습니다.** When I got home, my mom was cooking.은 주어가 서로 달라서 Getting home,으로 줄이면 엄마가 집에 온 것이 됩니다.
+? She walked in, (smiled / smiling) at everyone. >> smiling :: 접속사가 없으므로 엔진은 walked 하나입니다.
+? 바른 문장은? (Being hot, I opened the window. / Feeling hot, I opened the window.) >> Feeling hot, I opened the window. :: '날씨가 더워서'라면 주어가 it이라 지울 수 없습니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|분사구문으로 **바꿔 쓰시오.**|접주동. 부정이면 맨 앞에 not|
+|밑줄 친 부분을 **부사절로** 바르게 바꾼 것은?|어울리는 접속사 + 큰 줄기의 주어 + 때를 맞춘 동사|
+|밑줄 친 -ing의 **쓰임이 다른 것**은?|쉼표가 있는지, 바로 뒤에 동사가 오는지 보기|
+? Arriving late, he missed the show.를 되살리면? Because he ___ late, he missed the show. >> arrived :: 큰 줄기가 과거 missed이므로 과거형입니다.
+? 쓰임이 다른 하나는? (Swimming is fun. / Swimming in the lake, he saw a fish. / Swimming makes me hungry.) >> Swimming in the lake, he saw a fish. :: 쉼표 뒤에 주어 + 동사가 있는 분사구문입니다.
+## 끊어 읽기
+/ Hearing / the loud noise, / the baby / started / to cry. = 듣고 / 큰 소리를 / 아기는 / 시작했다 / 울기를 = 큰 소리를 듣고 아기는 울기 시작했다.
+/ The dog / ran / toward us, / wagging / its tail. = 개는 / 달려왔다 / 우리를 향해 / 흔들면서 / 꼬리를 = 개는 꼬리를 흔들면서 우리에게 달려왔다.
+/ Not wanting / to wake up his parents, / he / closed / the door / quietly. = 원하지 않아서 / 부모님을 깨우기를 / 그는 / 닫았다 / 문을 / 조용히 = 부모님을 깨우고 싶지 않아서 그는 문을 조용히 닫았다.
+## 한눈에 정리
+|걸음|하는 일|
+|접|접속사를 지운다 (남기기도 함)|
+|주|큰 줄기와 같은 주어를 지운다|
+|동|동사에 -ing를 붙인다. 부정은 앞에 not|
+읽을 때는 큰 줄기의 주어를 주인으로 놓고 '~하면서, ~해서'부터 넣어 봅니다.
+~ 접주동! 접속사 빼고, 같은 주어 빼고, 동사에 -ing.
+=4
+@w 분사구문으로 바꿔 쓰세요.\nAs she didn't understand the question, she raised her hand. :: Not understanding the question, she raised her hand. :: 접속사와 주어를 지우고, 부정은 not + -ing로 씁니다.
+@w 밑줄 친 부분을 접속사 because를 써서 절로 바꿔 쓰세요.\n[Being a vegetarian], he doesn't eat meat. :: Because he is a vegetarian, he doesn't eat meat. / Because he is a vegetarian :: 큰 줄기가 현재이므로 is입니다.
+@w 조건에 맞게 영어로 쓰세요. '그녀는 손을 흔들면서 버스에 탔다.'\n조건: She got on the bus로 시작하고 wave, hand를 쓸 것. 접속사는 쓰지 말 것 :: She got on the bus, waving her hand. / She got on the bus waving her hand. :: 동시에 하는 일은 -ing로 덧붙입니다.
+@c 어법상 바른 것끼리 묶은 것은?\nⓐ Turning on the TV, the news was on.\nⓑ Having no money, I couldn't take a taxi.\nⓒ He fell asleep, held a book in his hand.\nⓓ Not feeling well, she left early. :: ⓑ, ⓓ | ⓐ, ⓑ | ⓐ, ⓒ | ⓒ, ⓓ :: ⓐ는 TV를 켠 것이 뉴스가 되어 틀리고, ⓒ는 접속사가 없으므로 holding이 맞습니다.
+@c 밑줄 친 부분을 바르게 되살린 것은?\n[Living next door], we hardly see each other. :: Though we live next door | If we live next door | Because we live next door | Though we lived next door :: 옆집에 살지만 거의 못 본다는 반대 관계이고 큰 줄기가 현재입니다.

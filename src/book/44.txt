@@ -1,0 +1,98 @@
+#U 44|복합관계사
+#G whoever, whatever, however 같은 말을 '누구든지'와 '~하더라도'로 가려 쓸 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? 쉼표 뒤에 쓸 수 없는 것은? (which / that) >> that :: 전치사 뒤에도 못 갑니다.
+? (What / That) you said is right. >> What :: '~하는 것'이고 뒤가 빠졌습니다.
+? the room in (which / that) I sleep >> which :: 전치사 뒤입니다.
+? I know how old (you are / are you). >> you are :: 주어 + 동사입니다.
+? 떼어도 문장이 되는 절은? (명사절 / 부사절) >> 부사절 :: 덧붙인 곁가지입니다.
+## 먼저 보기: ever를 붙이면 문이 활짝
+%ever|who는 누구 한 사람, whoever는 누구든지|pan
+%+ s | 🧍 | *who* | 누구
+%+ o | 🧍🧍🧍🚪 | who*ever* | 누구든지 다
+who, what, when, where, how 뒤에 **-ever**를 붙이면 '**~든지**'가 됩니다. 문이 활짝 열려서 **아무나, 아무거나** 다 들어올 수 있다는 느낌입니다. 이런 말을 **복합관계사**라고 합니다.
+## 두 가지 뜻
+같은 말이 자리에 따라 두 가지로 해석됩니다.
+|자리|뜻|예|
+|주어, 목적어 **칸**에 앉음 (명사절)|~하는 사람은 **누구든지**, ~하는 것은 **무엇이든지**|**Whoever comes** is welcome.|
+|쉼표로 **떨어져** 덧붙음 (부사절)|누가, 무엇을 **~하더라도**|**Whoever comes,** don't open the door.|
+* Whoever comes first can choose. = 먼저 오는 사람은 누구든지 고를 수 있다. (주어 칸)
+* Whoever comes, don't open the door. = 누가 오더라도 문을 열지 마라. (덧붙인 말)
+& **칸에 앉으면 '든지', 쉼표로 떨어지면 '더라도'.** 지워 보고 문장이 남으면 '더라도'입니다.
+? You can take whatever you want.의 whatever는? (~든지 / ~더라도) >> ~든지 :: take의 목적어 칸입니다.
+? Whatever happens, stay calm.의 whatever는? >> ~더라도 :: 지워도 Stay calm.이 남습니다.
+## whoever, whatever, whichever
+|말|칸에 앉으면|덧붙으면 (= no matter ~)|
+|whoever|~하는 사람은 누구든지 (= anyone who)|누가 ~하더라도 (= no matter who)|
+|whomever|~하는 사람은 누구든지 (목적어)|누구를 ~하더라도|
+|whatever|~하는 것은 무엇이든지 (= anything that)|무엇을 ~하더라도 (= no matter what)|
+|whichever|~하는 것은 어느 것이든지|어느 것을 ~하더라도 (= no matter which)|
+* You can eat whatever you like. = 좋아하는 것은 무엇이든지 먹어도 된다.
+* Whatever you say, I won't believe you. = 네가 무슨 말을 해도 나는 믿지 않을 것이다.
+* Take whichever you like, the red one or the blue one. = 빨간 것과 파란 것 가운데 마음에 드는 것을 가져라.
+정해진 몇 개 가운데 고르면 **whichever**, 정해지지 않았으면 **whatever**입니다.
+? (Whoever / Whatever) wins will get a prize. >> Whoever :: 이기는 사람입니다.
+? No matter what you do, do your best. = ___ you do, do your best. >> Whatever :: no matter what = whatever입니다.
+## 앞의 전치사에 속지 마세요
+who인지 whom인지는 **자기 절 안에서** 정합니다. 앞에 전치사가 있어도 바로 뒤가 동사이면 **whoever**입니다.
+* Give it to whoever needs it. = 그것이 필요한 사람 누구에게든지 주어라. (needs의 주어)
+* Give it to whomever you like. = 네가 좋아하는 누구에게든지 주어라. (like의 목적어)
+? I'll help (whoever / whomever) asks me. >> whoever :: 바로 뒤에 동사 asks가 있습니다.
+## whenever, wherever, however
+|말|뜻|
+|whenever|~할 때마다 / 언제 ~하더라도|
+|wherever|~하는 곳은 어디든지 / 어디에서 ~하더라도|
+|however|**아무리** ~하더라도|
+* Whenever I see him, he is reading. = 내가 그를 볼 때마다 그는 책을 읽고 있다.
+* I will follow you wherever you go. = 네가 어디를 가든지 나는 너를 따라갈 것이다.
+? (Whenever / Whoever) it rains, my knee hurts. >> Whenever :: '비가 올 때마다'입니다.
+? Sit (wherever / whatever) you like. >> wherever :: '어디든지'입니다.
+## however의 자리 순서
+%however|however 바로 뒤에 형용사나 부사를 데려온다|rows
+%+ 원래 | it:s is:v hard:c
+%+ 아무리 어려워도 | However_hard:c it:s is,:v I_will_finish.:m
+**however + 형용사, 부사 + 주어 + 동사.** how old처럼 형용사를 데리고 다니는 습관이 그대로 남아 있습니다.
+* However hard it is, I will finish it. = 아무리 어려워도 나는 끝낼 것이다. (However it is hard는 틀림)
+* However fast you run, you can't catch the train. = 아무리 빨리 달려도 그 기차를 잡을 수 없다.
+no matter how로 바꿔 쓸 수 있습니다. **No matter how** hard it is, ...
+'그러나'의 However는 뒤에 **쉼표**가 있습니다.
+? However (tired she is / she is tired), she smiles. >> tired she is :: 형용사가 however 바로 뒤에 옵니다.
+? However, it was too late.의 However는? (아무리 / 그러나) >> 그러나 :: 뒤에 쉼표가 있습니다.
+## 뒤 문장이 빠졌는지 보기
+원래 식구의 성질을 그대로 물려받습니다.
+|말|뒤 문장|
+|whoever, whatever, whichever (대명사 식구)|**빠짐**|
+|whenever, wherever, however (부사 식구)|**온전함**|
+? (Whatever / However) you choose, I'll support you. >> Whatever :: choose의 목적어가 빠졌습니다.
+? (Whatever / Wherever) you live, you need friends. >> Wherever :: '너는 산다'는 온전합니다.
+## 자주 틀리는 것
+! **whoever가 주어이면 단수입니다.** Whoever **want** it(X) → Whoever **wants** it(O)
+! **anyone whoever**(X). whoever 안에 anyone이 들어 있습니다. anyone **who** 또는 **whoever** 하나만 쓰세요.
+! **however 뒤에 형용사와 부사 가르기.** However **careful** he is(보어, 형용사) / However **carefully** he drives(동사를 꾸밈, 부사)
+? However (quick / quickly) he runs, he is always last. >> quickly :: runs를 꾸미므로 부사입니다.
+? Whoever (break / breaks) the rule must leave. >> breaks :: 단수로 봅니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|**no matter ~로** 바꿔 쓸 수 있는 것은?|쉼표로 떨어진 '~더라도' 찾기|
+|however의 **어순**이 바른 것은?|바로 뒤에 형용사나 부사가 오는지 보기|
+|빈칸 whoever / whomever|바로 뒤가 동사인지 보기|
+? no matter로 바꿀 수 없는 것은? (Whatever you do, be careful. / Do whatever you want.) >> Do whatever you want. :: 목적어 칸에 앉은 '~든지'입니다.
+? No matter how rich he is = ___ rich he is >> However :: no matter how = however입니다.
+## 끊어 읽기
+/ Whoever / knows / the answer / should raise / their hand. = 누구든지 / 아는 / 답을 / 들어야 한다 / 손을 = 답을 아는 사람은 누구든지 손을 들어야 한다.
+/ However busy / she / is, / she / calls / her parents / every night. = 아무리 바빠도 / 그녀가 / ~하다 / 그녀는 / 전화한다 / 부모님께 / 매일 밤 = 그녀는 아무리 바빠도 매일 밤 부모님께 전화한다.
+/ My cat / follows / me / wherever / I / go. = 내 고양이는 / 따라온다 / 나를 / 어디든지 / 내가 / 가는 = 내 고양이는 내가 가는 곳은 어디든지 따라온다.
+## 한눈에 정리
+|말|칸에 앉으면|덧붙으면|
+|whoever|누구든지|누가 ~하더라도|
+|whatever|무엇이든지|무엇을 ~하더라도|
+|whenever, wherever|-|~할 때마다, 어디든지|
+|however + 형용사, 부사|-|아무리 ~하더라도|
+~ 칸에 앉으면 '~든지', 쉼표로 떨어지면 '~더라도'. however 바로 뒤에는 형용사나 부사.
+=4
+@w 복합관계사를 써서 같은 뜻의 문장으로 바꿔 쓰세요.\nAnyone who breaks a window has to pay for it. :: Whoever breaks a window has to pay for it. :: anyone who = whoever입니다.
+@w 조건에 맞게 영어로 쓰세요. '아무리 비싸도 나는 그 카메라를 살 것이다.'\n조건: However로 시작하고 expensive, will, the camera를 쓸 것 :: However expensive it is, I will buy the camera. / However expensive it may be, I will buy the camera. / However expensive the camera is, I will buy it. :: however 바로 뒤에 형용사 expensive를 놓습니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nYou may invite whomever wants to come. :: You may invite whoever wants to come. :: 바로 뒤에 동사 wants가 있으므로 주어 노릇을 하는 whoever입니다.
+@c 밑줄 친 부분의 뜻이 '~하더라도'인 것끼리 묶은 것은?\nⓐ [Whatever she wears], she looks great.\nⓑ I'll cook [whatever you want].\nⓒ [Whoever calls], tell them I'm out.\nⓓ [Whoever made this soup] is a good cook. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓐ와 ⓒ는 쉼표로 떨어져 덧붙은 말입니다. ⓑ는 목적어, ⓓ는 주어 칸에 앉았습니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\n(A)[Whenever / Whatever] I visit my grandma, she gives me food. (B)[However / Whatever] full I am, I can't say no. She smiles at (C)[whoever / whomever] eats a lot. :: Whenever - However - whoever | Whatever - However - whomever | Whenever - Whatever - whoever | Whatever - Whatever - whomever :: (A) 뒤가 온전함, (B) 바로 뒤에 형용사 full, (C) 바로 뒤에 동사 eats가 있습니다.
