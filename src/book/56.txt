@@ -9,8 +9,8 @@
 ? to go, going, gone 가운데 혼자 엔진이 될 수 있는 것은? >> 없다 :: 모두 준동사입니다.
 ## 먼저 보기: 긴 기차도 엔진부터 찾습니다
 %trainlong|긴 문장도 엔진을 찾으면 칸이 보인다|rows
-%+ 긴 문장 | The_old_man:s who_lives_next_door:m grows:v tomatoes:o to_share_with_us.:m
-%+ 큰 줄기 | The_old_man:s grows:v tomatoes.:o
+%+ 긴 문장 | The_man:s who_lives_here:m grows:v tomatoes:o to_share.:m
+%+ 큰 줄기 | The_man:s grows:v tomatoes.:o
 낱말을 하나하나 다 해석하면 앞의 내용을 잊어버립니다. 긴 문장은 **엔진(동사)을 먼저 찾고**, 엔진을 기준으로 앞뒤 칸을 나눕니다. 큰 줄기는 언제나 짧습니다.
 ## 엔진과 가짜 엔진 가려내기
 |진짜 엔진|가짜 엔진 (준동사)|

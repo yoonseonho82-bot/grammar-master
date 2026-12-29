@@ -1,0 +1,111 @@
+#U 65|수능 어법 2: 접속사, 전치사, 관계사
+#G 뒤에 오는 말이 문장인지 명사인지, 온전한지 빠졌는지 보고 알맞은 연결어를 고를 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? 쉼표만으로 두 문장을 이을 수 있나요? >> 없다 :: 고리가 필요합니다.
+? 앞에 명사가 없고 뒤가 빠졌으면? >> what :: 상자를 품은 관계대명사입니다.
+? the city (which / where) I was born >> where :: 뒤가 온전합니다.
+? (While / During) the class >> During :: 뒤가 명사입니다.
+? the news that he won의 that은? >> 동격 접속사 :: 뒤가 온전합니다.
+## 먼저 보기: 뒤를 보면 답이 있습니다
+%behind|뒤에 문장이면 접속사, 명사면 전치사, 빠진 문장이면 관계대명사|pan
+%+ s | 🚂✅ | 온전한 문장 | 접속사, 관계부사
+%+ o | 📦 | 명사만 | 전치사
+%+ c | 🚂🕳️ | 빠진 문장 | 관계대명사, what
+연결어 문제는 뜻보다 **뒤의 모양**이 먼저입니다. 네모 안의 두 말은 뜻이 비슷하게 만들어져 있어서 뜻으로는 고를 수 없습니다. **뒤에 무엇이 있는지** 보세요.
+## 접속사와 전치사 짝
+|뜻|접속사 + 문장|전치사 + 명사|
+|~하는 동안|while|during|
+|~ 때문에|because, since, as|because of, due to|
+|비록 ~지만|though, although|despite, in spite of|
+|~할 때까지|until|until, by|
+|~하자마자|as soon as|on, upon + -ing|
+|~하는 대로, ~처럼|as|like|
+|~에 따르면|(없음)|according to|
+* Although it rained, we went out. = 비가 왔지만 우리는 나갔다.
+* Despite the rain, we went out. = 비에도 불구하고 우리는 나갔다.
+**꾸미는 말이 붙은 명사**에 속기 쉽습니다. the fact **that he was sick**은 길어도 명사입니다.
+? (Although / Despite) the fact that he was sick, he came. >> Despite :: 뒤의 핵심은 명사 the fact입니다.
+? (Because / Because of) the snow that fell last night, the road is closed. >> Because of :: the snow가 명사이고 that ~은 꾸미는 말입니다.
+? (During / While) staying in Rome, I met him. >> While :: 분사 앞에는 접속사를 남길 수 있습니다. during 뒤에는 -ing를 쓰지 않습니다.
+? Do (as / like) I say. >> as :: 뒤에 I say라는 문장이 있습니다.
+## that의 네 얼굴
+|얼굴|앞|뒤|예|
+|관계대명사|명사|**빠짐**|the book **that** I bought|
+|명사절 접속사|동사, be, 형용사|온전함|I know **that** he left.|
+|동격 접속사|fact, news, idea|온전함|the fact **that** he left|
+|so ~ that|so, such|온전함|so hot **that** I slept|
+* the fact that he left = 그가 떠났다는 사실
+? the idea that she suggested의 that은? (동격 / 관계대명사) >> 관계대명사 :: suggested의 목적어가 빠졌습니다.
+? the idea that we suggest a new rule의 that은? (동격 / 관계대명사) >> 동격 :: 뒤가 온전합니다.
+## 결정표: 앞과 뒤 두 번만 봅니다
+|앞에 명사가|뒤가|고를 것|
+|**있다**|**빠졌다**|which, who, that|
+|**있다**|**온전하다**|where, when, why, 전치사 + which, whose + 명사, 동격 that|
+|**없다**|**빠졌다**|**what**|
+|**없다**|**온전하다**|**that**, whether, if, how, when 들|
+%decide|앞에 명사가 있는지, 뒤가 온전한지 두 번 묻는다|rows
+%+ what | I_know:m what:c he:s wants.:v
+%+ that | I_know:m that:c he:s wants:v money.:o
+& 앞을 보고 **'명사 있어?'**, 뒤를 보고 **'빠졌어?'** 두 번이면 끝입니다.
+? This is the reason (which / why) he left. >> why :: he left가 온전합니다.
+? She gave me (that / what) I needed. >> what :: 앞의 me는 꾸밈을 받는 말이 아니고 needed의 목적어가 빠졌습니다.
+? The problem is (that / what) we have no time. >> that :: 뒤가 온전합니다.
+? a house (which / whose) roof is red >> whose :: roof 앞에 '그 집의'가 필요합니다.
+## 뒤가 빠졌는지 확인하는 순서
+- **주어**가 있나? (엔진 바로 앞)
+- 엔진이 **목적어**를 부르는데 있나?
+- **전치사** 뒤에 명사가 있나?
+셋 가운데 하나라도 비면 '빠진' 문장입니다. 자동사(live, sleep, arrive)는 목적어가 없어도 온전합니다. 수동태도 목적어가 없어야 온전합니다.
+? the place (which / where) we stayed in >> which :: 전치사 in 뒤가 비었습니다.
+? the place (which / where) we stayed >> where :: stayed는 목적어가 필요 없어 온전합니다.
+? the museum (which / where) was built in 1900 >> which :: 주어가 빠졌습니다.
+? the hall (which / where) the concert was held >> where :: 수동태이고 주어가 있으므로 온전합니다.
+## 전치사 + 관계대명사
+**전치사 + which, whom** 뒤는 언제나 **온전합니다.** 전치사를 뒤로 돌려 넣어 뜻을 확인하세요.
+* the chair on which she sat = 그녀가 앉은 의자
+? the way (which / in which) he speaks >> in which :: he speaks가 온전합니다.
+? the friend with (who / whom) I went >> whom :: 전치사 뒤이므로 목적격입니다.
+## 의문사, whether, 복합관계사
+|고를 것|기준|
+|if / whether|주어 자리, 전치사 뒤, or not 바로 앞에는 **whether**만|
+|that / whether|정해진 사실이면 that, 아직 모르면 whether|
+|whatever / however|뒤가 빠졌으면 whatever, 온전하거나 형용사가 붙으면 however|
+|whoever / whomever|뒤에 주어가 빠졌으면 whoever|
+? I wonder (that / whether) he will come. >> whether :: 아직 모르는 일입니다.
+? (However / Whatever) busy you are, eat lunch. >> However :: 바로 뒤에 형용사 busy가 있습니다.
+? It depends on (if / whether) it rains. >> whether :: 전치사 on 뒤입니다.
+## 연결 부사는 고리가 아닙니다
+however, therefore, moreover, then은 부사입니다. 두 문장을 잇지 못하므로 **마침표, 세미콜론, and** 가 함께 있어야 합니다.
+? He was tired, (however / but) he went on. >> but :: 쉼표만 있으므로 접속사가 필요합니다.
+? He was tired; (however / although), he went on. >> however :: 세미콜론이 이미 이었습니다.
+## 자주 틀리는 것
+! **where를 보고 장소만 떠올리지 마세요.** a situation **where**, a case **where**처럼 상황에도 씁니다. 뒤가 온전한지가 기준입니다.
+! **쉼표 뒤와 전치사 뒤에는 that을 쓰지 못합니다.** in **that** I live(X)
+! **what 앞에 명사가 있어도** 그것이 what의 짝이 아닐 때가 있습니다. Tell **me what** you want.(me와 what은 남남)
+? The hotel, (that / which) opened last month, is full. >> which :: 쉼표 뒤에는 that을 쓰지 않습니다.
+? We reached a point (which / where) we had to choose. >> where :: 뒤가 온전합니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|네모 안 (**that / what**), (**which / where**)|앞에 명사? 뒤가 빠졌나?|
+|네모 안 (**because / because of**)|뒤의 핵심이 명사인지, 주어 + 엔진인지|
+|밑줄 친 that, what이 **바른가**|결정표에 넣어 보기|
+? 틀린 곳은? I believe what honesty is important. >> what :: 뒤가 온전하므로 that입니다.
+? 틀린 곳은? Though the heavy traffic, we arrived on time. >> Though :: 뒤가 명사이므로 Despite입니다.
+## 끊어 읽기
+/ What / we / remember / is / not always / what / really happened. = ~하는 것은 / 우리가 / 기억한다 / ~이다 / 늘 ~은 아닌 / ~한 것 / 정말 일어났다 = 우리가 기억하는 것이 늘 정말 일어난 일은 아니다.
+/ Despite / the warnings / that / they / heard, / some hikers / kept climbing. = ~에도 불구하고 / 경고 / 그것을 / 그들이 / 들었다 / 몇몇 등산객은 / 계속 올랐다 = 경고를 들었는데도 몇몇 등산객은 계속 올랐다.
+/ She / explained / the way / in which / the brain / stores / new information. = 그녀는 / 설명했다 / 방식을 / 그 방식으로 / 뇌가 / 저장한다 / 새 정보를 = 그녀는 뇌가 새 정보를 저장하는 방식을 설명했다.
+## 한눈에 정리
+|앞의 명사|뒤|고를 것|
+|있다|빠졌다|which, who, that|
+|있다|온전하다|where, when, 전치사 + which, 동격 that|
+|없다|빠졌다|what|
+|없다|온전하다|that, whether|
+~ 앞에 명사가 있나, 뒤가 빠졌나. 문장 앞은 접속사, 명사 앞은 전치사.
+=4
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe village which my grandparents still live has only ten houses. :: The village where my grandparents still live has only ten houses. / The village in which my grandparents still live has only ten houses. / The village which my grandparents still live in has only ten houses. :: live는 목적어가 필요 없어 뒤가 온전합니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nBecause the strong wind, that we did not expect, the show was canceled. (두 곳) :: Because of the strong wind, which we did not expect, the show was canceled. :: 뒤의 핵심이 명사이므로 Because of, 쉼표 뒤이므로 which입니다.
+@w 빈칸에 알맞은 한 단어를 쓰고 까닭을 떠올려 보세요.\nThe teacher asked us to write down ___ we had learned that day. :: what :: 앞에 꾸밈을 받는 명사가 없고 learned의 목적어가 빠졌습니다.
+@c 다음 글의 밑줄 친 부분 가운데 어법상 틀린 것은?\nSome people believe ①[that] goldfish forget everything in three seconds. ②[However], scientists have found that this is not true. Goldfish can learn ③[where] food appears and remember it for months. ④[What] surprised the scientists more was ⑤[what] the fish could also tell time. :: ⑤ | ① | ③ | ④ :: 뒤의 the fish could also tell time이 온전하므로 that이 맞습니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\n(A)[During / While] the 1920s, many families bought their first radio. It changed the way (B)[which / in which] people spent their evenings. The fact (C)[that / what] a voice could travel through the air seemed like magic. :: During - in which - that | During - which - what | While - in which - what | While - which - that :: (A) 뒤가 명사, (B) 뒤가 온전, (C) 앞에 명사 The fact, 뒤가 온전한 동격입니다.

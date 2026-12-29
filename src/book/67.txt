@@ -1,0 +1,110 @@
+#U 67|수능 어법 4: 섞어 풀기와 전략
+#G 밑줄의 모양만 보고 무엇을 묻는지 알아채고, 근거를 들어 정해진 시간 안에 풀 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? 밑줄이 -ing이면 가장 먼저 셀 것은? >> 엔진과 고리 :: 엔진 자리인지부터 정합니다.
+? 밑줄이 what이면 볼 두 곳은? >> 앞의 명사, 뒤가 빠졌는지 :: 결정표를 씁니다.
+? find의 목적어 뒤에는? (easy / easily) '쉽다고 여기다'면 >> easy :: 목적어를 설명하는 보어입니다.
+? He runs faster than I (am / do). >> do :: 일반동사를 받습니다.
+? and 바로 뒤의 동사는 무엇을 확인하나요? >> 앞의 짝 :: 병렬입니다.
+## 먼저 보기: 밑줄은 번호표입니다
+%ticket|밑줄 친 말의 모양을 보면 물어볼 것이 정해진다|pan
+%+ v | 🚂 | is, *are*, has | 수, 때, 태
+%+ s | 🏃 | *-ing*, p.p. | 하나, 당하나?
+%+ c | 🧲 | that, *what* | 뒤가 빠졌나?
+%+ o | 👉 | it, *them* | 무엇을 가리키나?
+어법 문제는 다섯 개의 밑줄이 저마다 **다른 것**을 묻습니다. 그런데 밑줄 친 말의 **모양**을 보면 무엇을 묻는지 거의 정해져 있습니다. 모양을 보고 **점검표**를 떠올리면 됩니다.
+## 밑줄 모양별 점검표
+|밑줄의 모양|물어볼 것|다시 볼 단원|
+|동사 (is, have, makes)|엔진 자리? 주어의 수? 하는지 당하는지?|54, 64, 14, 47|
+|-ing, p.p.|엔진이 이미 있나? 하면 -ing, 당하면 p.p.|64, 31, 39, 40|
+|to + 원형|동사가 부르는 짝? 목적? 가주어, 가목적어?|17, 24, 32, 34|
+|동사원형|make, let, see의 짝? suggest that 뒤? 명령문?|26, 45|
+|that, what|앞의 명사, 뒤가 빠졌나|41, 45, 65|
+|which, where, whom|뒤가 빠졌나, 앞에 전치사가 있나|42, 43, 65|
+|it, them, -self, that, those|가리키는 말의 수, 주어와 같은가|36, 66|
+|형용사, 부사|명사나 보어면 형용사|66|
+|and, or 뒤의 말|앞의 짝과 같은 모양인가|61|
+|do, does, be, have|앞에서 대신하는 동사의 종류|66|
+& 단원 번호는 외우지 마세요. 틀렸을 때 **돌아갈 곳**을 알려 주는 표입니다.
+? 밑줄이 themselves이면 확인할 것은? >> 주어와 같은 사람들인가 :: 준동사가 있으면 그 의미상 주어를 봅니다.
+? 밑줄이 where이면 확인할 것은? >> 뒤가 온전한가 :: 빠졌으면 which입니다.
+? 밑줄이 easily이면 확인할 것은? >> 보어 자리가 아닌가 :: 보어 자리면 easy입니다.
+## 다섯 걸음 풀이법
+- 밑줄의 **모양**을 보고 점검표에서 물을 것을 고른다.
+- 밑줄이 든 문장의 **엔진과 고리**를 센다.
+- 물을 것에 답한다. (주어, 앞의 명사, 짝 찾기)
+- **근거를 한 문장으로** 말해 본다.
+- 확실한 것은 지우고, 남은 것끼리 견준다.
+네 번째가 가장 중요합니다. '느낌이 이상해서'는 근거가 아닙니다. '**주어가 The number라서 has**'처럼 말할 수 있어야 합니다.
+? 근거로 알맞은 것은? (읽어 보니 어색해서 / 앞에 명사가 없고 뒤가 빠져서) >> 앞에 명사가 없고 뒤가 빠져서 :: 눈으로 확인할 수 있는 것이 근거입니다.
+? 다섯 개 가운데 확실히 맞는 것이 셋이면? >> 남은 둘만 견준다 :: 다시 처음부터 보지 않습니다.
+## 섞어 풀기 연습 1
+**The amount of water people (A) [use / uses] every day is much larger than (B) [it / they] think, because (C) [most / almost] everything we eat needs water to grow.**
+|칸|물을 것|답과 근거|
+|(A)|엔진의 수|**use**. people이 주어 (숨은 which 뒤)|
+|(B)|가리키는 말|**they**. people이 생각함|
+|(C)|무엇을 꾸미나|**almost**. everything 앞에서는 부사 almost|
+* The amount of water people use every day is much larger than they think. = 사람들이 매일 쓰는 물의 양은 그들이 생각하는 것보다 훨씬 많다.
+? 위 문장에서 큰 줄기의 엔진은? >> is :: The amount ~ is ~ larger입니다.
+? is를 are로 바꾸면 왜 틀리나요? >> 핵심 주어가 The amount라서 :: 하나로 셉니다.
+## 섞어 풀기 연습 2
+**Trees talk to each other through fungi (A) [live / living] in the soil. When one tree is attacked by insects, it sends a warning, and (B) [other / the other] trees nearby start making chemicals that (C) [protect / protects] them.**
+|칸|물을 것|답과 근거|
+|(A)|엔진이 필요한가|**living**. 고리가 없고 talk가 이미 엔진|
+|(B)|몇 개 가운데|**other**. 정해지지 않은 여러 나무|
+|(C)|that의 앞 명사|**protect**. chemicals가 여럿|
+? (C)의 them은 무엇을 가리키나요? >> 근처의 다른 나무들 :: 보호받는 것은 나무입니다.
+? is attacked가 맞는 까닭은? >> 나무가 공격을 당하기 때문 :: be + p.p.입니다.
+## 함정 다섯
+|함정|벗어나는 법|
+|엔진 바로 앞의 명사|괄호로 묶고 핵심 명사 보기|
+|긴 끼어든 말 뒤의 -ing|들어내고 엔진이 있는지 보기|
+|우리말 '~하게'|보어 자리면 형용사|
+|that이 있으면 늘 맞을 것 같음|쉼표 뒤, 전치사 뒤, 뒤가 빠졌는데 앞에 명사가 없을 때는 틀림|
+|p.p.와 과거형이 같은 모양|뒤에 목적어가 있는지 보기|
+? The boy, along with his friends, (play / plays) here.의 함정은? >> 바로 앞의 friends :: 들어내면 The boy이므로 plays입니다.
+? The food looked (delicious / deliciously).의 함정은? >> 우리말 '맛있게' :: 보어 자리입니다.
+## 시간 관리
+어법 한 문제에 **1분 30초**를 잡습니다.
+|시간|할 일|
+|처음 20초|글의 첫 문장을 읽고 무엇에 관한 글인지 잡기|
+|다음 50초|밑줄마다 10초씩 점검표로 확인하기|
+|남은 20초|헷갈리는 두 개만 근거 견주기|
+1분 30초가 지나면 표시해 두고 다음 문제로 갑니다. 다시 볼 때는 **적어 둔 근거**부터 봅니다.
+? 다섯 개를 다 보았는데 둘이 남았고 시간이 지났다면? >> 표시하고 넘어간다 :: 남은 시간에 돌아옵니다.
+## 틀린 문제 다루는 법
+- 틀린 밑줄의 **모양**과 **물어야 했던 것**을 적는다.
+- 점검표의 **단원으로 돌아가** 표 하나를 다시 읽는다.
+- 같은 문장을 **사흘 뒤, 일주일 뒤**에 다시 푼다.
+## 자주 틀리는 것
+! **다섯 개를 다 보지 않고 고르지 마세요.** ②가 이상해 보여도 ⑤까지 확인합니다.
+! **모르는 낱말 때문에 멈추지 마세요.** 어법은 낱말 뜻을 몰라도 구조로 풀 수 있는 것이 많습니다.
+! **맞는 것을 틀렸다고 고치는 실수**가 가장 많습니다. 근거가 없으면 맞은 것으로 두고 넘어갑니다.
+? The scientists (whose / who) work changed medicine won a prize. >> whose :: work가 '그들의 연구'라는 명사입니다.
+? Not only did he (win / won), but he also broke the record. >> win :: did 뒤에는 원형입니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|밑줄 다섯 개 가운데 **틀린 것** 하나|모양 → 점검표 → 근거|
+|네모 셋의 **짝** 고르기|쉬운 칸부터 정해 보기를 지우기|
+|**고쳐 쓰고 까닭** 쓰기|근거를 '주어가 ~이므로', '뒤가 온전하므로'처럼 쓰기|
+? 네모 셋 문제에서 (B)가 가장 쉽다면? >> (B)부터 정해 보기를 지운다 :: 차례대로 풀 필요가 없습니다.
+? 틀린 곳은? One of the things that makes him special is his voice. >> makes :: things가 여럿이므로 make입니다. 핵심이 One인 is는 맞습니다.
+## 끊어 읽기
+/ What / separates / good readers / from others / is / the questions / they / ask themselves. = ~하는 것은 / 갈라놓는다 / 잘 읽는 사람들을 / 다른 사람들과 / ~이다 / 질문들 / 그들이 / 자신에게 던지는 = 잘 읽는 사람을 다른 사람과 갈라놓는 것은 자신에게 던지는 질문이다.
+/ Not surprisingly, / children / whose parents / read / to them / learn / words / faster. = 놀랄 것도 없이 / 아이들은 / 부모가 / 읽어 준다 / 그들에게 / 배운다 / 낱말을 / 더 빨리 = 놀랄 것도 없이, 부모가 책을 읽어 주는 아이들은 낱말을 더 빨리 배운다.
+/ The bridge, / damaged / by the flood, / had to be / rebuilt / completely. = 그 다리는 / 부서져서 / 홍수로 / ~해야 했다 / 다시 지어지다 / 완전히 = 홍수로 부서진 그 다리는 완전히 다시 지어야 했다.
+## 한눈에 정리
+|걸음|하는 일|
+|1|밑줄의 모양 보기|
+|2|엔진과 고리 세기|
+|3|점검표의 질문에 답하기|
+|4|근거 한 문장 말하기|
+|5|지우고 남은 것 견주기|
+~ 모양을 보면 물을 것이 정해진다. 근거를 말할 수 있으면 답, 느낌뿐이면 아직 아니다.
+=4
+@w 어법상 틀린 부분 하나를 찾아 바르게 고쳐 문장 전체를 다시 쓰세요.\nScientists who study sharks say that these animals, fearing by many people, rarely attack humans. :: Scientists who study sharks say that these animals, feared by many people, rarely attack humans. :: 상어는 두려움을 받는 쪽이므로 p.p.입니다.
+@w 어법상 틀린 부분 하나를 찾아 바르게 고쳐 문장 전체를 다시 쓰세요.\nThe museum lets visitors touch the old machines and to try them out. :: The museum lets visitors touch the old machines and try them out. :: lets가 touch와 try를 함께 거느립니다. 모두 원형입니다.
+@w 틀린 곳을 고친 한 단어를 쓰세요.\nIt was so a hot day that the road began to melt. :: such :: a + 형용사 + 명사 앞에는 such입니다. such a hot day가 됩니다.
+@c 다음 글의 밑줄 친 부분 가운데 어법상 틀린 것은?\nHoney is one of the few foods that ①[never go] bad. Jars of honey ②[found] in old Egyptian tombs were still ③[safely] to eat after 3,000 years. The reason is ④[that] honey has very little water in it, so tiny living things cannot grow there. :: ③ | ① | ② | ④ :: were의 보어 자리이므로 형용사 safe입니다. ①은 foods, ②는 '발견된', ④는 뒤가 온전합니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nIn 1968, a chemist (A)[tried / trying] to make a strong glue made a very weak one instead. Nobody knew (B)[that / what] to do with it. Years later, a friend used it to keep his bookmarks in place. That is (C)[how / which] sticky notes were born. :: trying - what - how | tried - what - which | trying - that - how | tried - that - how :: (A) 엔진 made가 이미 있음, (B) do의 목적어가 빠짐, (C) 뒤가 온전하고 방법입니다.

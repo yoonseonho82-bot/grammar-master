@@ -1,0 +1,137 @@
+#U 62|순서가 바뀌거나 생략된 문장 읽기
+#G 자리가 바뀐 문장은 제자리로 돌리고, 빠진 말은 채워 읽을 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? He likes singing and (dances / dancing). '춤추는 것도 좋아한다'면? >> dancing :: singing과 짝입니다.
+? Never did I see it.을 되돌리면? I ___ ___ it. >> never saw :: did와 see가 saw로 합쳐집니다.
+? When young, he was poor.에 빠진 말은? >> he was :: 주어 + be동사입니다.
+? Had I known, ...에 빠진 말은? >> If :: If I had known입니다.
+? On the hill stands a tree.의 주어는? >> a tree :: 장소가 앞에 나왔습니다.
+## 먼저 보기: 흩어진 퍼즐
+%puzzle|자리가 바뀐 문장을 제자리로 돌린다|rows
+%+ 보이는 순서 | Among_the_trees:m stood:v a_small_house.:s
+%+ 제자리 | A_small_house:s stood:v among_the_trees.:m
+영어는 자리가 정해진 언어입니다. 그런데도 글쓴이가 자리를 바꾸거나 말을 빼는 데는 까닭이 있습니다. **힘주려고, 앞말과 부드럽게 이으려고, 되풀이를 피하려고.** 55단원에서 만드는 법을 배웠으니, 여기서는 **읽는 법**을 익힙니다.
+## 문장의 첫 칸이 주어가 아닐 때
+|첫 칸|다음에 할 일|
+|전치사 덩어리 + **쉼표**|쉼표 뒤가 주어|
+|전치사 덩어리 + **엔진**|엔진 뒤가 주어 (도치)|
+|부정어 + do, have, be|그 뒤가 주어 (도치)|
+|형용사, 분사 + **be**|be 뒤가 주어 (도치)|
+|명사 + **주어 + 엔진**|명사는 앞으로 나온 목적어|
+* In the box, he found a letter. = 상자 안에서 그는 편지를 발견했다. (쉼표)
+* In the box was a letter. = 상자 안에 편지가 있었다. (도치)
+& 첫 칸이 전치사로 시작하면 **주어가 아닙니다.** 전치사 뒤의 명사는 절대로 주어가 될 수 없습니다.
+? Behind the curtain hid a little boy.의 주어는? >> a little boy :: the curtain은 전치사 뒤입니다.
+? At noon the bell rang.의 주어는? >> the bell :: 쉼표 없이도 뒤에 주어 + 엔진이 올 수 있습니다.
+? Rarely does she complain.의 뜻은? >> 그녀는 좀처럼 불평하지 않는다. :: rarely를 제자리로 돌려 읽습니다.
+## 형용사나 분사가 앞에 나온 문장
+보어가 앞으로 나오면 **보어 + be + 주어** 순서입니다. 앞 문장과 이어지는 말이거나, 주어가 길 때 이렇게 씁니다.
+* Happy are those who love their work. = 자기 일을 사랑하는 사람들은 행복하다.
+* Attached is a photo of my family. = 우리 가족사진을 붙였습니다. (붙어 있는 것은 사진)
+? Gone are the days when we wrote letters.의 주어는? >> the days :: '편지를 쓰던 시절은 가 버렸다'입니다.
+? More important (is / are) your health and family. >> are :: 주어는 뒤의 두 가지입니다.
+## 목적어가 앞에 나온 문장
+**명사 + 주어 + 엔진**인데 이어지는 큰 엔진이 없으면, 앞의 명사는 **목적어**입니다.
+|모양|판단|
+|The man I met **was** kind.|큰 엔진이 있음 → The man은 주어|
+|This secret I will never tell.|큰 엔진이 없음 → This secret은 목적어|
+* What he meant I didn't know. = 그가 무슨 뜻으로 말했는지 나는 알지 못했다.
+? That story I have heard before.의 뜻은? >> 그 이야기는 내가 전에 들어 본 적이 있다. :: That story가 heard의 목적어입니다.
+## 긴 목적어가 뒤로 밀린 문장
+목적어가 너무 길면 **뒤로 밀립니다.** 엔진 바로 뒤에 엉뚱한 말이 있으면 목적어를 더 뒤에서 찾으세요.
+%shifted|make possible 뒤로 긴 목적어가 밀려났다|rows
+%+ 보통 | He:s made:v the_plan:o possible.:c
+%+ 뒤로 밀림 | He:s made:v possible:c the_plan_we_all_wanted.:o
+* The machine made possible what we had only dreamed of. = 그 기계는 우리가 꿈만 꾸던 일을 가능하게 했다.
+? She kept secret the fact that she was sick.에서 kept의 목적어는? >> the fact that she was sick :: secret은 목적어를 설명하는 말입니다.
+? He explained to us how it worked.에서 explained의 목적어는? >> how it worked :: to us 뒤로 밀렸습니다.
+## 빠진 말 채우기 1: 되풀이
+**and, but, than, as** 뒤에서는 앞에 나온 말을 자주 뺍니다. **앞 문장을 그대로 겹쳐** 보고 빈 곳을 채웁니다.
+|보이는 문장|채우면|
+|Tom likes math, and Jane **science**.|Jane **likes** science|
+|I can go, but he **can't**.|he can't **go**|
+|She is taller than **I am**.|than I am **tall**|
+|Some were happy, others **sad**.|others **were** sad|
+* Tom likes math, and Jane science. = 톰은 수학을, 제인은 과학을 좋아한다.
+? My brother plays the piano, and I the violin.에서 빠진 말은? >> play :: I play the violin입니다.
+? He said he would help, but he didn't.에서 빠진 말은? >> help :: he didn't help입니다.
+? One boy was from Korea, the other from Japan.에 빠진 말은? >> was :: the other was from Japan입니다.
+## 빠진 말 채우기 2: 주어 + be
+|보이는 모양|채우면|
+|when, while, if, though, as + 분사, 형용사, 전치사|**주어 + be**|
+|명사 + 분사, 형용사 덩어리|**who, which + be**|
+|if necessary, if any, if possible|if **it is** necessary, if **there is** any|
+* Heated, ice turns into water. = 열을 받으면 얼음은 물이 된다. (= When it is heated)
+* He made few mistakes, if any. = 그는 실수가 있다 해도 거의 하지 않았다.
+? While in Paris, she studied art.를 채우면? While ___ ___ in Paris >> she was :: 큰 줄기의 주어와 때를 씁니다.
+? the people (absent from class)에 채울 말은? the people ___ ___ absent >> who were :: 지금이면 who are입니다.
+## 빠진 말 채우기 3: that, 관계사
+**명사 + 주어 + 엔진**이면 which, that을 채우고, **엔진 + 주어 + 엔진**이면 접속사 that을 채웁니다.
+* The man you said you knew has left. = 네가 안다고 말한 그 남자는 떠났다.
+? I'm glad (that) you came.에서 that은 어디에 있나요? (glad 뒤 / you 뒤) >> glad 뒤 :: 감정 형용사 뒤에서도 자주 빠집니다.
+? The reason I called is this.에 빠진 말은? >> why :: The reason 뒤에서 why나 that이 빠집니다.
+## 자주 틀리는 것
+! **문장 첫 명사를 무조건 주어로 읽지 마세요.** 전치사가 있는지, 뒤에 또 주어가 있는지 봅니다.
+! **do, did가 남아 있으면 앞의 동사 자리**입니다. She works harder than he **does**. (= works)
+! **빠진 말은 앞에 나온 말**입니다. 앞에 없는 말을 지어내지 마세요.
+? Not a word did he say.의 뜻은? >> 그는 한마디도 하지 않았다. :: Not a word가 say의 목적어입니다.
+? Though tired, she kept going.에서 피곤한 사람은? >> she :: 빠진 주어는 큰 줄기의 주어입니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|도치된 문장의 **수 일치**|뒤에서 진짜 주어 찾기|
+|**생략된 말**을 쓰시오.|앞 문장을 겹쳐 보기|
+|밑줄 친 문장의 **해석**|제자리로 돌려 놓고 읽기|
+? On either side of the river (is / are) tall buildings. >> are :: 주어는 tall buildings입니다.
+? You may leave now if you want to.에 빠진 말은? >> leave :: to 뒤에 leave가 빠졌습니다.
+## 끊어 읽기
+/ Only when / we / lose / something / do / we / know / its worth. = ~할 때에야 / 우리가 / 잃다 / 무언가를 / (부른 엔진) / 우리는 / 안다 / 그 가치를 = 우리는 무언가를 잃을 때에야 그 가치를 안다.
+/ Above the fireplace / hung / a portrait / of an old sailor. = 벽난로 위에 / 걸려 있었다 / 초상화가 / 늙은 선원의 = 벽난로 위에는 늙은 선원의 초상화가 걸려 있었다.
+/ Some people / learn best / by listening, / others / by doing. = 어떤 사람들은 / 가장 잘 배운다 / 들음으로써 / 다른 사람들은 / 해 봄으로써 = 어떤 사람들은 들을 때 가장 잘 배우고, 다른 사람들은 해 볼 때 가장 잘 배운다.
+## 한눈에 정리
+|보이는 모양|읽는 법|
+|전치사 덩어리 + 엔진 + 명사|뒤의 명사가 주어|
+|부정어 + do + 주어 + 원형|부정어를 제자리로|
+|명사 + 주어 + 엔진 (큰 엔진 없음)|앞의 명사가 목적어|
+|접속사 + 분사, 형용사|주어 + be 채우기|
+|and, than 뒤의 빈 곳|앞 문장을 겹쳐 채우기|
+~ 자리가 바뀌면 제자리로, 빠졌으면 앞에서 찾아 채운다. 전치사 뒤 명사는 주어가 아니다.
+=1
+@c 주어는? Under the chair slept a cat. :: a cat | the chair | Under | slept :: 전치사 뒤의 명사는 주어가 될 수 없습니다.
+@c 주어는? In the morning, birds sing. :: birds | the morning | sing | In :: 쉼표 뒤가 주어입니다.
+@c 빠진 말은? When tired, I drink tea. When ___ tired :: I am | tea is | drink | it :: 주어 + be동사가 빠졌습니다.
+@c 'I have a dog, and she a cat.'에서 빠진 말은? :: has | is | a dog | have been :: she has a cat입니다.
+@c 'Never will I forget you.'의 뜻은? :: 나는 너를 절대 잊지 않을 것이다. | 너는 나를 잊지 않을 것이다. | 나는 너를 잊을 것이다. | 절대로 나를 잊지 마라. :: Never를 제자리로 돌립니다.
+@c 'The song you like'에서 빠진 말은? :: which | and | is | what :: The song which you like입니다.
+@c 제자리로 돌린 것은? Down fell the apple. :: The apple fell down. | Fell the apple down. | Down the apple. | The apple down. :: 주어 + 엔진 순서로 돌립니다.
+@c 'If possible, come early.'에서 possible 앞에 빠진 말은? :: it is | you are | I am | there :: If it is possible입니다.
+@c 빈칸에 알맞은 말은? Here ___ your keys. :: are | is | be | do :: 주어는 your keys입니다.
+@c 'She runs faster than he does.'에서 does가 대신하는 말은? :: runs | faster | she | than :: than he runs입니다.
+=2
+@c 앞의 명사가 주어가 아닌 것은? :: That book I have already read. | The book I read was long. | The book on the desk is mine. | The book written by him sold well. :: 큰 엔진이 따로 없으므로 That book은 read의 목적어입니다.
+@c 어법상 바른 문장은? :: Among the crowd were my old friends. | Among the crowd did my old friends be. | Among the crowd my old friends was. | Among the crowd is my old friends. :: 주어 my old friends가 여럿이므로 were입니다.
+@c 생략된 말을 바르게 채운 것은? The boy, though hurt, didn't cry. :: though he was hurt | though it hurt | though he hurts | though hurting him :: 주어 + be동사를 채웁니다.
+@c 문장의 해석이 바른 것은? Not until the rain stopped did they leave. :: 비가 그치고 나서야 그들은 떠났다. | 비가 그치기 전에 그들은 떠났다. | 그들이 떠나자 비가 그쳤다. | 비가 그쳤지만 그들은 떠나지 않았다. :: Not until을 제자리로 돌리면 They didn't leave until the rain stopped입니다.
+@c 빈칸에 알맞은 말은? Inside the cave ___ hundreds of bats. :: live | lives | living | do live :: 주어 hundreds of bats가 여럿이고 장소 도치에서는 do를 부르지 않습니다.
+@c 'He left open the door to the garden.'에서 left의 목적어는? :: the door to the garden | open | the garden | He :: open 뒤로 목적어가 밀렸습니다.
+@c 'I will do it if you want me to.'에서 to 뒤에 빠진 말은? :: do it | want me | will | want to :: to do it입니다.
+@c 'Blessed are the poor.'의 주어는? :: the poor | Blessed | are | 없음 :: '가난한 사람들'이 주어이고 Blessed가 보어입니다.
+@c 말이 빠진 곳이 없는 문장은? :: She opened the box and closed it. | He is older than I. | I know he lied. | Ask him if necessary. :: 나머지는 am, that, it is가 빠져 있습니다.
+@c 'So loud was the music that I couldn't sleep.'을 제자리로 돌린 것은? :: The music was so loud that I couldn't sleep. | The music so loud was that I couldn't sleep. | I couldn't sleep so the music was loud. | So the music was loud that I couldn't sleep. :: 보어 so loud를 be동사 뒤로 돌립니다.
+=3
+@w 제자리로 돌려 다시 쓰세요. Behind the door stood my father. :: My father stood behind the door. :: 주어 + 엔진 + 장소입니다.
+@w 빠진 두 단어를 넣어 다시 쓰세요. While walking home, I found a coin. :: While I was walking home, I found a coin. :: 주어 + be동사입니다.
+@w 빠진 말을 넣어 다시 쓰세요. My mom ordered pasta, and my dad steak. :: My mom ordered pasta, and my dad ordered steak. :: 앞의 엔진을 채웁니다.
+@w 제자리로 돌려 다시 쓰세요. Seldom does he eat meat. :: He seldom eats meat. :: does와 eat이 합쳐져 eats가 됩니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. (현재형) In front of the school stands two statues. :: In front of the school stand two statues. :: 주어는 two statues입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. No sooner I had arrived than it began to rain. :: No sooner had I arrived than it began to rain. :: No sooner가 앞에 오면 의문문 순서입니다. '도착하자마자'라는 뜻입니다.
+@o 나무 아래에 한 노인이 앉아 있었다. (Under로 시작) :: Under the tree sat an old man. :: 장소 + 동사 + 주어
+@o 나는 그를 다시는 만나지 않았다. (Never로 시작) :: Never did I meet him again. :: 부정어 + did + 주어 + 원형
+@o 어떤 새들은 남쪽으로 날아가고 다른 새들은 머무른다. :: Some birds fly south and others stay. :: some과 others가 짝입니다.
+@o 필요하면 내 우산을 써라. :: If necessary, use my umbrella. :: it is가 빠진 모양입니다.
+=4
+@w 우리말로 옮기세요.\nOnly after the storm had passed did the villagers come out of their houses. :: 폭풍이 지나간 뒤에야 마을 사람들은 집에서 나왔다. / 폭풍이 지나간 후에야 마을 사람들은 집에서 나왔다. / 폭풍이 지나가고 나서야 마을 사람들은 집에서 나왔다. :: Only ~가 앞에 와서 did the villagers come으로 뒤집혔습니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nBetween the two mountains lie a village that few people have visited. :: Between the two mountains lies a village that few people have visited. :: 주어는 뒤에 있는 a village입니다.
+@w 밑줄 친 부분에서 생략된 말을 모두 넣어 다시 쓰세요.\nWater is a liquid, but [when frozen], it becomes a solid. :: when it is frozen / when water is frozen :: 주어 + be동사를 채웁니다. 변하지 않는 사실이므로 현재형입니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nOn the top shelf (A)[was / were] some old toys. Never (B)[I had / had I] seen them before. My sister wanted to throw them away, but I didn't want (C)[to / it]. :: were - had I - to | were - I had - it | was - had I - it | was - I had - to :: (A) 주어는 some old toys, (B) 부정어 뒤 의문문 순서, (C) to throw them away를 줄인 to입니다.
+@c 다음 문장에 대한 설명으로 바르지 않은 것은?\nHidden behind the picture was a small key my grandfather had lost. :: 주어는 the picture이다. | 제자리로 돌리면 A small key ... was hidden behind the picture이다. | my 앞에 which가 빠져 있다. | 잃어버린 일이 먼저 일어났다. :: the picture는 전치사 behind 뒤에 있으므로 주어가 아닙니다. 주어는 a small key입니다.
