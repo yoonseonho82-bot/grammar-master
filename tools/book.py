@@ -3,8 +3,16 @@
 import json,re,zipfile,os,sys
 from xml.sax.saxutils import escape
 U=json.load(open('build/units.json'));X=json.load(open('build/exams.json'));A=json.load(open('src/appendix.json'))
-PN=['','첫걸음','기본 다지기','문장 확장','준동사, 완료, 수동태','절','수능 어법']
-PD=['','단어의 종류와 문장의 뼈대를 익히고, be동사와 일반동사로 문장을 만듭니다.','과거, 진행, 미래를 말하고 의문사와 조동사로 표현을 넓힙니다.','문장의 다섯 가지 형식을 알고 비교, 전치사, 접속사로 문장을 늘립니다.','동사를 명사, 형용사, 부사처럼 바꿔 쓰고 완료와 수동태를 익힙니다.','관계사, 명사절, 가정법으로 문장 안에 문장을 넣습니다.','앞에서 배운 문법을 수능 어법 문제에 맞춰 다시 정리합니다.']
+sys.path.insert(0,'.')
+from tools.cur import load,exams
+# 차례는 네 권 72단원. u['no'] = 단원 번호(강의가 둘이면 7-1, 7-2), u['part'] = 권
+BK,CU,MT=load();QX={e['id']:e['qs'] for e in X}
+for u in U:
+    c,i=MT[u['n']];two=len(c['m'])>1
+    u.update(no=f"{c['n']}-{i+1}" if two else str(c['n']),part=c['b']+1,title=c['p'][i] if two else c['title'])
+U.sort(key=lambda u:(MT[u['n']][0]['n'],MT[u['n']][1]))
+X=[{**e,'qs':[QX[d][k] for d,k in e['l']]} for e in exams(X,MT)]
+PN=['']+[b['t'][3:] for b in BK];PD=['']+[b['d'] for b in BK];NQ=sum(len(u['qs']) for u in U);SOON=[c for c in CU if not c['m']]
 BW=48190; GAP=2268; CW=(BW-GAP)//2
 NS=' '.join(f'xmlns:{k}="{v}"' for k,v in dict(ha='http://www.hancom.co.kr/hwpml/2011/app',hp='http://www.hancom.co.kr/hwpml/2011/paragraph',hp10='http://www.hancom.co.kr/hwpml/2016/paragraph',hs='http://www.hancom.co.kr/hwpml/2011/section',hc='http://www.hancom.co.kr/hwpml/2011/core',hh='http://www.hancom.co.kr/hwpml/2011/head',hhs='http://www.hancom.co.kr/hwpml/2011/history',hm='http://www.hancom.co.kr/hwpml/2011/master-page',hpf='http://www.hancom.co.kr/schema/2011/hpf',dc='http://purl.org/dc/elements/1.1/',opf='http://www.idpf.org/2007/opf/',ooxmlchart='http://www.hancom.co.kr/hwpml/2016/ooxmlchart',hwpunitchar='http://www.hancom.co.kr/hwpml/2016/HwpUnitChar',epub='http://www.idpf.org/2007/ops',config='urn:oasis:names:tc:opendocument:xmlns:config:1.0').items())
 HD='<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>'
@@ -184,7 +192,7 @@ def lesson(b,u):
     finally: b.lv=0
 def lesson_(b,u,two):
     hs=[i for i,k in enumerate(u['body']) if k[0]=='h'];cut=hs[max(1,round(len(hs)*.6))] if two else -1
-    h=band(b,u['n'],u['title'],u['goal']);i=0;B=u['body'];A=[]
+    h=band(b,u['no'],u['title'],u['goal']);i=0;B=u['body'];A=[]
     while i<len(B):
         k=B[i]
         if k[0]=='x':
@@ -265,17 +273,17 @@ def cover(b,sub,desc):
     for d in desc:h+=b.P([(b.c(11.5,0,DK),d)],b.p_(ls=170))
     return h
 def divider(b,k):
-    us=[u for u in U if u['part']==k]
-    h=b.P([],b.p_())+''.join(b.P([],b.p_()) for _ in range(9))
-    h+=b.P([(b.c(64,1,'#A6A6A6'),str(k))],b.p_(ls=100,nxt=600))+b.P([(b.c(28,1),f'{k}부 {PN[k]}')],b.p_(ls=120,nxt=900))
+    us=[(str(c['n']),c['title']+('' if c['m'] else ' (준비 중)')) for c in CU if c['b']+1==k]
+    h=b.P([],b.p_())+''.join(b.P([],b.p_()) for _ in range(9 if len(us)<20 else 1))
+    h+=b.P([(b.c(64,1,'#A6A6A6'),str(k))],b.p_(ls=100,nxt=600))+b.P([(b.c(28,1),f'{k}권 {PN[k]}')],b.p_(ls=120,nxt=900))
     h+=b.P([(b.c(11.5,0,DK),PD[k])],b.p_(ls=160,nxt=1800))
     r=b.bf(0,0,0,.12,None,'#A6A6A6')
-    return h+b.T([[(b.P([(b.c(10.5,1),str(u['n']))],b.p_('CENTER',ls=120)),r,'CENTER'),(b.P([(b.c(10.5),u['title'])],b.p_(ls=120)),r,'CENTER')] for u in us],[4000,BW-4000],pad=(300,300,330,330))
+    return h+b.T([[(b.P([(b.c(10.5,1),u[0])],b.p_('CENTER',ls=120)),r,'CENTER'),(b.P([(b.c(10.5),u[1])],b.p_(ls=120)),r,'CENTER')] for u in us],[4000,BW-4000],pad=(300,300,*(170,170)))
 def toc(b,items,cols):
     w=CW if cols==2 else BW
     h=''
     for i,(t,p,lv) in enumerate(items):
-        pp=b.p_('LEFT',left=0,ind=-1800 if lv else 0,prev=900 if not lv else 0,ls=150 if lv else 150,tabs=((w,'RIGHT','DOT'),),keep=int(not lv))
+        pp=b.p_('LEFT',left=0,ind=-1800 if lv else 0,prev=900 if not lv else 0,ls=138 if lv else 145,tabs=((w,'RIGHT','DOT'),),keep=int(not lv))
         h+=b.P([(b.c(9 if lv else 11,0 if lv else 1),f'{t}\x01{p}')],pp)
     return h
 def exam(b,e):
@@ -284,7 +292,7 @@ def exam(b,e):
 def answers(b,qs,ref=0):
     def one(i,q):
         a=CIR[q['a']]+(''if q['o'][q['a']] in CIR or len(q['o'][q['a']])>26 else ' '+re.sub(r'\*\*|[\[\]]','',q['o'][q['a']])) if q['t']=='c' else ' / '.join(q['a'][:3])
-        e=q['e']+(f" ({q['u']}단원)" if ref else '')
+        e=q['e']+(f" ({MT[q['u']][0]['n']}단원)" if ref else '')
         return b.P([(b.c(9,1),f'{i}\t{a}  '),*b.rich(e,8.5,0,DK)],b.p_('LEFT',left=0,ind=-1950,ls=140,nxt=170,tabs=((1950,'LEFT','NONE'),)))
     return [(lambda i=i,q=q:one(i,q),0) for i,q in enumerate(qs,1)]
 bars=lambda b,t,first:[(lambda:bar(b,t,first),1)]
@@ -292,25 +300,26 @@ pages=lambda k:json.load(open(f'out/pages-{k}.json')) if os.path.exists(f'out/pa
 
 def main():
     b=Book();setup(b);pg=pages(1);P=lambda k:pg.get(k,'0')
-    b.sec(cover(b,'본책',['60단원 설명과 단원별 문제 1,810문항','진단평가와 모의고사 5회 180문항','불규칙동사, 구동사, 전치사 숙어 암기표']),num=False)
+    b.sec(cover(b,'본책',[f'네 권 72단원 과정, 지금 {72-len(SOON)}단원과 문제 {NQ:,}문항','진단평가와 모의고사 5회 180문항','불규칙동사, 구동사, 전치사 숙어 암기표']),num=False)
     g=b.P([(b.c(18,1),'이 책을 공부하는 방법')],b.p_(nxt=900,ls=130))
-    for t,d in [('시작점을 찾는다','먼저 진단평가 30문항을 풉니다. 한 부에 5문항씩 들어 있습니다. 3개 이하로 맞힌 부가 있으면 그 부의 첫 단원부터 시작합니다. 처음 배우는 사람은 1단원부터 차례로 봅니다.'),('설명을 읽고 예문을 소리 내어 읽는다','굵은 글씨와 예문을 먼저 봅니다. 주의 상자에는 우리말 때문에 자주 틀리는 점을, 정리 상자에는 그 단원에서 꼭 기억할 한 줄을 적었습니다.'),('세 단계로 문제를 푼다','기본 10문항은 개념 확인, 응용 10문항은 비슷한 것 구별하기, 실전 10문항은 직접 쓰기와 배열하기입니다. 24문항 이상 맞히면 다음 단원으로 넘어갑니다.'),('틀린 문제는 번호에 표시하고 다시 푼다','정답과 해설은 따로 묶었습니다. 틀린 까닭을 읽고, 사흘 뒤에 표시한 문제만 다시 풉니다.'),('부가 끝날 때마다 모의고사를 본다','1회는 1·2부, 2회는 3부, 3회는 4부, 4회는 5부, 5회는 6부를 마친 뒤에 시간을 재고 풉니다.')]:
+    for t,d in [('시작점을 찾는다','먼저 진단평가 30문항을 풉니다. 맞힌 문제가 열에 여덟보다 적은 권이 있으면 그 권의 첫 단원부터 시작합니다. 처음 배우는 사람은 1단원부터 차례로 봅니다.'),('설명을 읽고 예문을 소리 내어 읽는다','굵은 글씨와 예문을 먼저 봅니다. 주의 상자에는 우리말 때문에 자주 틀리는 점을, 정리 상자에는 그 단원에서 꼭 기억할 한 줄을 적었습니다.'),('세 단계로 문제를 푼다','기본 10문항은 개념 확인, 응용 10문항은 비슷한 것 구별하기, 실전 10문항은 직접 쓰기와 배열하기입니다. 24문항 이상 맞히면 다음 단원으로 넘어갑니다.'),('틀린 문제는 번호에 표시하고 다시 푼다','정답과 해설은 따로 묶었습니다. 틀린 까닭을 읽고, 사흘 뒤에 표시한 문제만 다시 풉니다.'),('정해진 단원까지 마치면 모의고사를 본다','1회는 14단원, 2회는 21단원, 3회는 2권, 4회는 3권, 5회는 4권의 수능 어법을 마친 뒤에 시간을 재고 풉니다.')]:
         g+=heading(b,t)+b.P(b.rich(d,10.5),b.p_(ls=170))
-    g+=heading(b,'하루 한 단원으로 공부할 때')+grid(b,[['기간','범위','할 일'],['1~3주','1~20단원','하루 한 단원, 끝나면 모의고사 1회'],['4~5주','21~30단원','하루 한 단원, 끝나면 모의고사 2회'],['6~7주','31~42단원','하루 한 단원, 끝나면 모의고사 3회'],['8~9주','43~52단원','하루 한 단원, 끝나면 모의고사 4회'],['10주','53~60단원','하루 한 단원, 끝나면 모의고사 5회']],widths=[9000,11000,BW-20000])
+    g+=heading(b,'네 권의 차례')+grid(b,[['권','단원','배울 때'],*[[b2['t'],f"{min(c['n'] for c in CU if c['b']==i)}~{max(c['n'] for c in CU if c['b']==i)}단원",b2['w']] for i,b2 in enumerate(BK)]],widths=[18000,14000,BW-32000])
+    g+=b.P(b.rich('권마다 첫 쪽에 "준비 중"이라고 적힌 단원은 아직 만들지 않은 단원입니다. 만들어지는 대로 넣습니다.',10.5),b.p_(ls=170,prev=600))
     b.sec(g)
     it=[]
     it.append(('진단평가',P('dx'),0))
-    for k in range(1,7):
-        it.append((f'{k}부 {PN[k]}',P(f'part{k}'),0));it+=[(f"{u['n']}  {u['title']}",P(f"u{u['n']}"),1) for u in U if u['part']==k]
+    for k in range(1,5):
+        it.append((f'{k}권 {PN[k]}',P(f'part{k}'),0));it+=[(f"{u['no']}  {u['title']}",P(f"u{u['n']}"),1) for u in U if u['part']==k]
     it.append(('모의고사',P('m1'),0));it+=[(e['title'].replace('모의고사 ',''),P(e['id']),1) for e in X[1:]]
     it.append(('부록',P('irregular'),0));it+=[(t,P(k),1) for k,t in(('irregular','불규칙동사'),('phrasal','구동사'),('prep','전치사 숙어'),('confuse','헷갈리는 단어'))]
     b.sec(b.P([(b.c(18,1),'차례')],b.p_(nxt=500,ls=130))+toc(b,it,2),2,mark='toc')
     b.sec(exam(b,X[0]),2,'진단평가',mark='dx')
-    for k in range(1,7):
+    for k in range(1,5):
         b.sec(divider(b,k),num=False,mark=f'part{k}')
         for u in U:
             if u['part']!=k: continue
-            n=f"{u['n']}. {u['title']}"
+            n=f"{u['no']}. {u['title']}"
             b.sec(lesson(b,u),1,n,mark=f"u{u['n']}")
             h=[];i=0
             for l,t in((1,'기본 문제'),(2,'응용 문제'),(3,'실전 문제'),(4,'서술형과 도전 문제')):
@@ -325,20 +334,20 @@ def main():
         if k=='irregular': w=[4700,6000,6000,CW-16700]
         elif k!='confuse': w=[11000,CW-11000]
         b.sec(band(b,'표',t,w=w1)+grid(b,[hd]+[[c.replace('/',' / ') if k=='irregular' else c for c in x] for x in A[k]],w1,keep=0,sz=9,widths=w),2 if k!='confuse' else 1,'부록 '+t,mark=k)
-    b.save('out/영어문법마스터_본책.hwpx','영어 문법 마스터 본책','영어 문법 마스터 본책\r\n60단원 설명과 문제 1,990문항\r\n')
+    b.save('out/영어문법마스터_본책.hwpx','영어 문법 마스터 본책','영어 문법 마스터 본책\r\n네 권 72단원 과정\r\n')
     json.dump(b.marks,open('out/marks-1.json','w'))
     b=Book();setup(b);pg=pages(2);P=lambda k:pg.get(k,'0')
     b.sec(cover(b,'정답과 해설',['단원별 문제, 진단평가, 모의고사 전 문항 해설']),num=False)
     it=[('진단평가',P('dx'),0)]
-    for k in range(1,7): it.append((f'{k}부 {PN[k]}',P(f"part{k}"),0))
+    for k in range(1,5): it.append((f'{k}권 {PN[k]}',P(f"part{k}"),0))
     it.append(('모의고사',P('m1'),0))
     note='쓰기 문제에서는 뜻과 문법이 맞으면 다른 답도 정답입니다. 줄임말(do not과 don\'t)은 같은 답으로 봅니다. 빗금(/)으로 나눈 답은 모두 맞습니다.'
     b.sec(b.P([(b.c(18,1),'차례')],b.p_(nxt=500,ls=130))+toc(b,it,1)+box(b,'채점',note,LT,0),1)
     b.sec(flow(b,bars(b,'진단평가',1)+answers(b,X[0]['qs'],1)),2,'진단평가 해설',mark='dx')
-    for k in range(1,7):
+    for k in range(1,5):
         h=[]
-        for j,u in enumerate([u for u in U if u['part']==k]): h+=bars(b,f"{u['n']}. {u['title']}",j==0)+answers(b,u['qs'])
-        b.sec(flow(b,h),2,f'{k}부 {PN[k]} 해설',mark=f'part{k}')
+        for j,u in enumerate([u for u in U if u['part']==k]): h+=bars(b,f"{u['no']}. {u['title']}",j==0)+answers(b,u['qs'])
+        b.sec(flow(b,h),2,f'{k}권 {PN[k]} 해설',mark=f'part{k}')
     b.sec(flow(b,sum((bars(b,e['title'],j==0)+answers(b,e['qs'],1) for j,e in enumerate(X[1:])),[])),2,'모의고사 해설',mark='m1')
     b.save('out/영어문법마스터_정답과해설.hwpx','영어 문법 마스터 정답과 해설','영어 문법 마스터 정답과 해설\r\n')
     json.dump(b.marks,open('out/marks-2.json','w'))

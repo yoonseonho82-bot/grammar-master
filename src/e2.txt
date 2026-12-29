@@ -29,3 +29,7 @@
 @o 우리는 그 방이 비어 있다는 것을 알게 되었다. :: We found the room empty. :: find + 목적어 + 형용사 #23
 @o 한국에서 제주도보다 더 큰 섬은 없다. :: No island in Korea is larger than Jejudo. :: 최상급의 의미를 나타내는 비교급 #25
 @o 너무 시끄러워서 나는 잠을 잘 수 없었다. :: It was so noisy that I couldn't sleep. :: so + 형용사 + that #30
+@c 빈칸에 차례로 알맞은 말은? I hope ___ a vet someday, so I enjoy ___ books about animals. :: to be - reading | being - to read | to be - to read | be - reading :: hope 뒤에는 to부정사, enjoy 뒤에는 동명사가 옵니다. #34
+@c 밑줄 친 It의 쓰임이 나머지와 다른 것은? :: [It] is my sister's umbrella. | [It] is fun to bake cookies. | [It] is hard to say goodbye. | [It] is important to drink enough water. :: '그것'이라는 뜻의 대명사입니다. 나머지는 뒤에 오는 to부정사 대신 주어 자리에 앉은 가주어입니다. #31
+@w 틀린 부분을 고쳐 문장을 다시 쓰세요. Taking pictures are my favorite hobby. :: Taking pictures is my favorite hobby. / To take pictures is my favorite hobby. :: 주어는 '사진 찍기' 하나입니다. 동명사 주어는 단수로 봅니다. #34
+@o 우리는 내일 일찍 일어나기로 결정했다. :: We decided to get up early tomorrow. :: decide + to부정사 #31

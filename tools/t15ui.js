@@ -3,7 +3,7 @@ const{run}=require('./shot.js');run(async(b,u)=>{let bad=0;const ck=(n,v,x)=>{if
 for(const[W,H,cs]of[[360,740,'light'],[390,844,'dark'],[768,1024,'light'],[1280,800,'light']]){const c=await b.newContext({viewport:{width:W,height:H},colorScheme:cs}),p=await c.newPage();p.on('pageerror',e=>{bad++;console.log('ERR',e.message)});
  const sh=n=>p.screenshot({path:`/tmp/ui-${W}-${n}.png`}),of=async n=>{const o=await p.evaluate(()=>document.documentElement.scrollWidth-innerWidth);if(o>0)ck(`${W} ${n} 넘침`,false,o)};
  await p.goto(u);await p.waitForSelector('#go');await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(300);await sh('home0');await of('home');
- await p.click('header nav [data-v="units"]');await p.waitForSelector('.cs .ur');ck(W+' 강의실은 한 과정만',await p.locator('.ur').count()===10);await sh('course');await of('course');
+ await p.click('header nav [data-v="units"]');await p.waitForSelector('.cs .ur');ck(W+' 강의실은 한 과정만',await p.locator('.ur').count()===21);await sh('course');await of('course');
  await p.fill('#find','현재완료');ck('찾기',await p.locator('.ur').count()>1);await p.fill('#find','');
  await p.click('.ur >> nth=0');await p.waitForSelector('#cv');await p.waitForTimeout(300);await sh('lec0');await of('lec');ck('들어가자마자 소리 나지 않음',await p.getAttribute('#pp','aria-label')==='재생');
  const box=await p.evaluate(()=>document.querySelector('.ct').getBoundingClientRect().bottom<=innerHeight+1);ck('재생 단추가 첫 화면 안',box);

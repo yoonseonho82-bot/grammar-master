@@ -81,6 +81,7 @@
 |(happy / happily) 중 **알맞은 것**은?|꾸미는 말에 화살표 긋기. 명사를 꾸미거나 등호(=)가 되면 형용사, 나머지는 부사|
 |밑줄 친 단어의 **쓰임이 다른 것**은?|어느 칸에 앉았는지 보기. 엔진 칸이면 동사|
 ? 관계가 다른 하나는? (slow - slowly / love - lovely) >> love - lovely :: love는 명사라서 lovely는 형용사가 됩니다. 앞의 것은 형용사 - 부사입니다.
+? water가 동사로 쓰인 문장은? (The water is cold. / We water the trees.) >> We water the trees. :: 엔진 칸에 앉은 water는 '물을 주다'라는 동사입니다. 앞 문장의 water는 주어 칸에 앉은 명사입니다.
 ## 끊어 읽기
 / The little boy / runs / very fast. = 그 어린 소년은 / 달린다 / 매우 빨리 = 그 어린 소년은 매우 빨리 달린다.
 / Tom and Amy / live / in a small house. = 톰과 에이미는 / 산다 / 작은 집에 = 톰과 에이미는 작은 집에 산다.

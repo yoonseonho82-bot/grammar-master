@@ -99,7 +99,7 @@ if __name__=='__main__':
         if len(v)>1: errs.append(f'중복 {v} {k[0][:50]}')
     X=[exam(f) for f in sorted(glob.glob(R+'src/e*.txt'))]
     for d in X:
-        if len(d['qs'])!=30: errs.append(f"{d['title']} 문항 {len(d['qs'])}")
+        if len(d['qs'])!=(34 if d['id']=='m2' else 30): errs.append(f"{d['title']} 문항 {len(d['qs'])}")
         for i,x in enumerate(d['qs'],1):
             k=(x['q'],str(sorted(x.get('o',x['a']))))
             if k in seen: errs.append(f"중복 {d['id']}-{i} {seen[k]}")

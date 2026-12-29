@@ -43,7 +43,7 @@
 ? the woman (whom / whose) we like >> whom :: 뒤에 '우리가 좋아한다'가 있고 '누구를'이 빠졌습니다.
 ? the woman (whom / whose) son is a singer >> whose :: 뒤에 명사 son이 있습니다. '그녀의 아들'입니다.
 ## 뒤의 동사는 선행사에 맞추기
-who 바로 뒤의 동사에 -s를 붙일지는 **who 앞의 명사**를 보고 정합니다. 6단원에서 배운 규칙 그대로입니다.
+who 바로 뒤의 동사에 -s를 붙일지는 **who 앞의 명사**를 보고 정합니다. 4단원에서 배운 규칙 그대로입니다.
 * I have a friend who **speaks** French. = 나는 프랑스어를 하는 친구가 한 명 있다. (한 명이므로 speaks)
 * I have friends who **speak** French. = 나는 프랑스어를 하는 친구들이 있다. (여럿이므로 speak)
 ? the girls who (sing / sings) on the stage >> sing :: 앞의 명사 the girls가 여럿입니다.
