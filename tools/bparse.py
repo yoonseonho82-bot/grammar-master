@@ -6,7 +6,7 @@ from cur import load
 NEED=['자주 틀리는 것','시험에는 이렇게 나옵니다','끊어 읽기','한눈에 정리']
 nm=lambda s:' '.join(re.findall(r"[a-z']+",re.sub(r'\*\*|[\[\]]','',s).lower()))
 def book():
-    B,CU,M=load();O={};P.errs.clear()
+    B,CU=load();O={};P.errs.clear()
     for c in CU:
         f=f"src/book/{c['n']:02d}.txt"
         if not os.path.exists(f):continue

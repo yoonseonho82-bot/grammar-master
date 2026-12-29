@@ -9,10 +9,10 @@ const mark=s=>bold(s).replace(/\[([^\]]+)\]/g,'<u>$1</u>').replace(/_{3,}/g,'<sp
 const CIR='①②③④⑤', LV=['','기본','응용','실전','서술형·도전'], TOTAL=CUR.reduce((s,u)=>s+u.c,0);
 const PARTS=BOOK.map((b,i)=>`${i+1}권 ${b.t.replace(/^\d권 /,'')}`);
 /* 단원(CUR, 72개) 하나 = 교재 하나 + 강의 하나 + 문제 35개(기본 10, 응용 10, 실전 10, 서술형·도전 5).
-   N = 단원 번호. n = 강의 번호(IDX)로 강의 파일을 찾을 때만 쓴다: 새 강의는 100 + 단원 번호, 60 아래는 옛 강의. 새 강의가 나오기 전까지 강의가 둘인 단원은 앞부분, 뒷부분으로 이어 본다.
-   학습 기록의 이름은 문제 'q'+N, 강의 'l'+n, 시험 dx와 m1~m5, 공부한 날 day */
-const N_=n=>IDX[n].u, U_=N=>CUR[N-1], adr=n=>N_(n)+(IDX[n].p>1?'-'+IDX[n].p:''), lecN=n=>IDX[n].p?'강의 '+['','앞','뒷'][IDX[n].p]+'부분':'강의', hasL=n=>LEC[n]>0;
-const ORD=CUR.flatMap(u=>u.m).filter(hasL), near=(n,k)=>ORD[ORD.indexOf(n)+k];
+   N, n = 단원 번호. 교재, 문제, 강의 모두 이 번호 하나를 쓴다. LEC = 강의가 있는 단원과 길이(초).
+   학습 기록의 이름은 문제 'q'+N, 강의 'v'+n, 시험 dx와 m1~m5, 공부한 날 day */
+const U_=N=>CUR[N-1], hasL=n=>LEC[n]>0;
+const ORD=CUR.map(u=>u.n).filter(hasL), near=(n,k)=>ORD[ORD.indexOf(n)+k];
 const sum=(a,f)=>a.reduce((s,x)=>s+f(x),0);
 
 /* ---------- 학습 기록 ----------
@@ -22,8 +22,9 @@ const sum=(a,f)=>a.reduce((s,x)=>s+f(x),0);
 const KEY='grammar-master-v1';
 let rec={}, ses=null;
 try{rec=JSON.parse(localStorage.getItem(KEY))||{};ses=JSON.parse(localStorage.getItem(KEY+'-s'))}catch{}
-const ID=/^(q([1-9]|[1-6]\d|7[0-2])|l([1-9]|[1-5]\d|60|10[1-9]|1[1-6]\d|17[0-2])|dx|m[1-5]|day)$/;
+const ID=/^(q([1-9]|[1-6]\d|7[0-2])|v([1-9]|[1-6]\d|7[0-2])|dx|m[1-5]|day)$/;
 // 문제를 새로 쓰기 전의 기록은 번호가 달라서 버린다
+for(const[a,b]of[['l1','v1'],['l2','v2'],['l103','v3'],['l104','v4'],['l105','v5']])if(rec[a]?.l&&!rec[b])rec[b]=rec[a]; // 새 강의를 옛 이름으로 들은 기록
 for(const id in rec)if(!ID.test(id))delete rec[id];if([ses,ses?.held].some(s=>s?.list?.some(x=>!ID.test(x[0]))))ses=null;
 const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify(rec));localStorage.setItem(KEY+'-s',JSON.stringify(ses))}catch{}};
 const doc=id=>rec[id]||(rec[id]={q:{}});
@@ -139,22 +140,22 @@ const TEACHER=owl('point','tch');
 const LQ=(N,l)=>Array.from({length:l<4?10:U_(N).c-30},(_,i)=>['q'+N,(l-1)*10+i]);
 const st1=([id,i])=>rec[id]?.q?.[i]?.[0]||0;
 const tried=(N,l)=>LQ(N,l).filter(st1).length;
-const heard=n=>!!rec['l'+n]?.l?.[2];
+const heard=n=>!!rec['v'+n]?.l?.[2];
 const openLv=N=>[1,2,3,4].find(l=>tried(N,l)<LQ(N,l).length)||0;
 // 단원 전체로 본 진도
-const lecs=N=>U_(N).m.filter(hasL),cntU=N=>U_(N).c,heardU=N=>lecs(N).every(heard),minU=N=>min(sum(lecs(N),n=>LEC[n])),nextL=N=>lecs(N).find(n=>!heard(n));
+const cntU=N=>U_(N).c,heardU=N=>!hasL(N)||heard(N),minU=N=>min(LEC[N]);
 const fin=N=>!openLv(N)||gotU(N)>=cntU(N)*.8,doneU=N=>fin(N)&&heardU(N);
-const last=N=>Math.max(0,...['q'+N,...U_(N).m.map(n=>'l'+n)].map(id=>rec[id]).filter(Boolean).flatMap(d=>[d.l?.[0]||0,...Object.values(d.q).map(v=>v[1])]));
+const last=N=>Math.max(0,...['q'+N,'v'+N].map(id=>rec[id]).filter(Boolean).flatMap(d=>[d.l?.[0]||0,...Object.values(d.q).map(v=>v[1])]));
 function nextUnit(){let m=0,t=0;for(const u of CUR){const x=last(u.n);if(x>t){t=x;m=u.n}}
   if(m&&!fin(m))return m;return(CUR.slice(m).find(u=>!fin(u.n))||CUR.find(u=>!fin(u.n))||CUR.at(-1)).n}
-function todo(N){const k=openLv(N),n=nextL(N),l=rec['l'+n]?.l;
-  if(n&&k<2&&k)return{lec:n,t:l?.[1]>3?`${clk(l[1])}부터 이어 보기`:lecN(n)+' 보기'};
+function todo(N){const k=openLv(N),n=heardU(N)?0:N,l=rec['v'+N]?.l;
+  if(n&&k<2&&k)return{lec:n,t:l?.[1]>3?`${clk(l[1])}부터 이어 보기`:'강의 보기'};
   if(!n&&k===1&&!tried(N,1))return{bk:1,t:'교재 읽기'};
   return k?{l:k,t:`${LV[k]} 문제 풀기`}:{t:'문제 다시 풀기'}}
 const NEXT='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const OK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.500 4.500 4.500L19 7.500" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 // 강의 표지: 칠판 앞에 선 부엉이 선생님
-const cover=(n,t)=>`<button class="cv" id="cv">${owl('point','tch')}<span class="grb"><small>${N_(n)}단원${IDX[n].p?' '+lecN(n):''}</small><b>${esc(IDX[n].title)}</b><span class="pill">${PLAY}${esc(t)}</span></span></button>`;
+const cover=(n,t)=>`<button class="cv" id="cv">${owl('point','tch')}<span class="grb"><small>${n}단원</small><b>${esc(U_(n).title)}</b><span class="pill">${PLAY}${esc(t)}</span></span></button>`;
 // 공부한 날: 새 기록은 rec.day에 남기고, 그 전 날짜는 남아 있는 기록에서 찾는다
 const dkey=t=>{const d=new Date(t);return d.getFullYear()*1e4+(d.getMonth()+1)*100+d.getDate()};
 const stamp=()=>{const k=dkey(Date.now()),q=doc('day').q;if(!q[k]){q[k]=[1,Date.now()];touch('day')}};
@@ -163,24 +164,24 @@ const shift=n=>{const d=new Date;d.setHours(12,0,0,0);d.setDate(d.getDate()+n);r
 function week(){const s=days(),w=(new Date().getDay()+6)%7;let run=0,i=s.has(dkey(shift(0)))?0:-1;while(s.has(dkey(shift(i)))){run++;i--}
   const on=[...'월화수목금토일'].map((t,k)=>[t,s.has(dkey(shift(k-w))),k-w]);return{on,run,cnt:on.filter(x=>x[1]).length}}
 // 단원 진도: 강의 하나와 문제 단계들
-const steps=N=>[...(lecs(N).length?[heardU(N)]:[]),...[1,2,3,4].filter(l=>LQ(N,l).length).map(l=>tried(N,l)>=LQ(N,l).length)];
+const steps=N=>[...(hasL(N)?[heardU(N)]:[]),...[1,2,3,4].filter(l=>LQ(N,l).length).map(l=>tried(N,l)>=LQ(N,l).length)];
 const prog=N=>{const a=steps(N);return pct(a.filter(Boolean).length,a.length)};
 const ring=p=>`<span class="ring" style="--p:${p}"><b>${p}%</b></span>`;
 const HUE=['#c96a00','#1267ee','#8a45dd','#0c8562','#d0305f','#0a7d9f'],hue=n=>`--h:${HUE[(n-1)%6]}`;
 const band=(k,t,s,p,x='')=>`<div class="band">${scene('',1)}<div class="in"><div class="bt"><h1>${TILE[k]||''}${t}</h1><p>${s}</p>${x}</div>${owl(p)}</div></div>`;
-const uRow=u=>{const N=u.n,g=gotU(N),c=cntU(N),h=heardU(N),k=lecs(N).length,l=rec['l'+nextL(N)]?.l,done=doneU(N),any=last(N),p=prog(N);
+const uRow=u=>{const N=u.n,g=gotU(N),c=cntU(N),h=heardU(N),k=hasL(N),l=rec['v'+N]?.l,done=doneU(N),any=last(N),p=prog(N);
   return`<a class="ur ${done?'done':''}" href="#${k?'lecture':'unit'}-${N}" data-u="${N}" style="${hue(N)}"><i>${done?OK:N}</i><b>${esc(u.title)}</b>${NEXT}<small><span class="${k&&h?'g':''}">${!k?'교재':'강의 '+(h?'들음':l?.[1]>3?clk(l[1])+'까지':minU(N))}</span><span class="${g===c?'g':''}">문제 ${any?g+' / '+c:c+'개'}</span></small><span class="bar" role="img" aria-label="진도 ${p}%"><u style="width:${p}%"></u></span></a>`};
 const pct=(a,b)=>Math.round(a/b*100);
 let cpart=null;
 function home(){
   nav('home');
-  const right=sum(CUR,u=>gotU(u.n)),hn=Object.values(IDX).filter(u=>heard(u.n)).length,dn=CUR.filter(u=>doneU(u.n)).length,w=wrongs().length,N=nextUnit(),u=U_(N),d=todo(N),dx=rec.dx?.runs?.length,fresh=!right&&!hn&&!w&&!last(N);
+  const right=sum(CUR,u=>gotU(u.n)),hn=ORD.filter(heard).length,dn=CUR.filter(u=>doneU(u.n)).length,w=wrongs().length,N=nextUnit(),u=U_(N),d=todo(N),dx=rec.dx?.runs?.length,fresh=!right&&!hn&&!w&&!last(N);
   const st=steps(N),ok=st.filter(Boolean).length,W=week(),ex=[...EX].flatMap(e=>(rec[e.id]?.runs||[])).sort((a,b)=>b.t-a.t)[0];
   show(`<div class="hero">${scene()}<div class="in"><div class="ht"><h1>${fresh?'안녕하세요!<br>같이 시작해요':W.on.find(x=>!x[2])[1]?'오늘도 공부했네요!<br>참 잘했어요':'안녕하세요!<br>오늘도 공부해요'}</h1><p>${fresh?'강의를 보고, 교재로 확인하고, 문제를 풀면 한 단원이 끝나요.':'하루에 조금씩, 꾸준히 하면 만점이 가까워져요.'}</p></div>
   ${owl('wave','big')}
   <section class="tdy" aria-label="오늘의 학습"><h2>오늘의 학습</h2><div class="tr">${ring(pct(ok,st.length))}<p><b>${N}. ${esc(u.title)}</b><small>${st.length}단계 중 ${ok}단계를 마쳤어요</small></p></div>
   <button class="pri" id="go">${d.lec?PLAY:''}${esc(d.t)}${d.lec?'':NEXT}</button>
-  <nav class="st" aria-label="${N}단원에서 할 일">${lecs(N).length?`<a href="#lecture-${N}" class="${heardU(N)?'ok':''}">${heardU(N)?OK:''}강의<small>${heardU(N)?'':minU(N)}</small></a>`:''}<a href="#unit-${N}">교재</a><a href="#test-${N}" class="${gotU(N)===cntU(N)?'ok':''}">${gotU(N)===cntU(N)?OK:''}문제<small>${gotU(N)} / ${cntU(N)}</small></a></nav></section></div></div>
+  <nav class="st" aria-label="${N}단원에서 할 일">${hasL(N)?`<a href="#lecture-${N}" class="${heardU(N)?'ok':''}">${heardU(N)?OK:''}강의<small>${heardU(N)?'':minU(N)}</small></a>`:''}<a href="#unit-${N}">교재</a><a href="#test-${N}" class="${gotU(N)===cntU(N)?'ok':''}">${gotU(N)===cntU(N)?OK:''}문제<small>${gotU(N)} / ${cntU(N)}</small></a></nav></section></div></div>
   <div class="in hm">${resume()}
   <div class="duo"><section class="cd wk"><div class="hd"><h2>이번 주 공부</h2><span>${W.run>1?`${W.run}일 연속 공부 중`:W.cnt?`${W.cnt}일 공부했어요`:'첫 도장을 찍어 보세요'}</span></div><ol>${W.on.map(([t,v,k])=>`<li class="${v?'on':''} ${k?'':'td'}"><i>${v?OK:''}</i><span>${k?t:'오늘'}</span><em class="vh">${v?'공부함':k>0?'':'쉼'}</em></li>`).join('')}</ol></section>
   <nav class="cd tl" aria-label="바로 가기">${[['units','강의실',`${dn} / 72단원 마침`],['review','오답노트',w?`복습할 문제 ${w}개`:'틀린 문제 없음'],['exams','시험',ex?`최근 ${ex.score}점`:'진단, 모의고사'],['tables','암기표','동사, 숙어']].map(([k,t,s])=>`<a href="#${k}">${TILE[k]}<b>${t}</b><small>${s}</small></a>`).join('')}</nav></div>
@@ -204,7 +205,7 @@ function course(){
 /* 단원 하나 = 위에 붙어 있는 제목과 [강의 | 교재 | 문제] 탭 */
 const BACK=NEXT.replace('<svg','<svg style="transform:scaleX(-1)"');
 function cls(N,tab){const u=U_(N),k=gotU(N),c=cntU(N);cpart=u.b;
-  const T=[['lecture','lecture-'+N,'강의',lecs(N).length?heardU(N)?OK:minU(N):'준비 중'],['unit','unit-'+N,'교재',''],['test','test-'+N,'문제',k===c?OK:`${k} / ${c}`]];
+  const T=[['lecture','lecture-'+N,'강의',hasL(N)?heardU(N)?OK:minU(N):'준비 중'],['unit','unit-'+N,'교재',''],['test','test-'+N,'문제',k===c?OK:`${k} / ${c}`]];
   return`<div class="ch"><div class="in"><a class="bk" href="#units" aria-label="강의실로 돌아가기">${BACK}</a><h1>${N}. ${esc(u.title)}</h1><nav aria-label="${N}단원" >${T.map(([h,a,t,x])=>`<a href="#${a}" data-tab="${h}" ${h===tab?'aria-current="page"':''}>${t}${x?`<small>${x}</small>`:''}</a>`).join('')}</nav></div></div>`}
 // 탭끼리는 방문 기록을 쌓지 않는다. 뒤로 가기를 누르면 바로 목록으로 간다
 app.addEventListener('click',e=>{const a=e.target.closest('[data-tab]');if(!a||e.metaKey||e.ctrlKey)return;e.preventDefault();if(location.hash!==a.getAttribute('href'))location.replace(a.getAttribute('href'))});
@@ -252,10 +253,10 @@ let L=null, wantPlay=false;
 // 재생기는 하나만 쓴다. 누른 순간 소리 없는 음성을 한 번 틀어 두면 아이폰에서도 자료를 받은 뒤 바로 재생된다.
 const AU=new Audio(), MUTE='data:audio/wav;base64,UklGRiwAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQgAAAAAAAAAAAAAAA==';
 const wake=()=>{wantPlay=true;if(!L)AU.src=MUTE;AU.play().catch(()=>{})};
-const openLec=n=>{lecStop();wake();{const h='lecture-'+adr(n);location.hash==='#'+h?route():location.hash=h}};
+const openLec=n=>{lecStop();wake();{const h='lecture-'+n;location.hash==='#'+h?route():location.hash=h}};
 function lecSave(end){
-  if(!L||!L.n||!L.ready)return;const t=L.a.currentTime,o=doc('l'+L.n),was=o.l?.[2]?1:0;if(!end&&(t<3||L.saved===Math.round(t)))return;
-  L.saved=Math.round(t);o.l=[Date.now(),end?0:Math.round(t),end?1:was];touch('l'+L.n);stamp()}
+  if(!L||!L.n||!L.ready)return;const t=L.a.currentTime,o=doc('v'+L.n),was=o.l?.[2]?1:0;if(!end&&(t<3||L.saved===Math.round(t)))return;
+  L.saved=Math.round(t);o.l=[Date.now(),end?0:Math.round(t),end?1:was];touch('v'+L.n);stamp()}
 function lecStop(){if(!L)return;const a=L.a;if(a){for(const k of['loadedmetadata','play','pause','error','ended'])a['on'+k]=null;if(L.ready&&!a.ended)lecSave();a.pause();if(L.url)URL.revokeObjectURL(L.url)}cancelAnimationFrame(L.raf);L=null}
 
 const lit=(i,d,big)=>{const[k,v]=i;
@@ -268,18 +269,18 @@ const lit=(i,d,big)=>{const[k,v]=i;
 async function lecture(n){
   nav('units',true);wait();const go=wantPlay;wantPlay=false;const me=L={};
   const id='lec/u'+String(n).padStart(2,'0'),d=await load(id);if(L!==me)return;
-  const old=rec['l'+n]?.l,from=old&&!old[2]&&old[1]<d.d-8?old[1]:0;
+  const old=rec['v'+n]?.l,from=old&&!old[2]&&old[1]<d.d-8?old[1]:0;
   const a=AU;a.pause();
   Object.assign(L,{n,d,a,line:-2,sc:-1,raf:0});
   let sp=1;try{sp=+localStorage.getItem(KEY+'-sp')||1}catch{}
   const start=d.s.map((_,i)=>d.l.find(l=>l[2]===i)[3]);
-  show(`${cls(N_(n),'lecture')}<div class="lecw"><section class="pl" aria-label="강의 화면">
+  show(`${cls(n,'lecture')}<div class="lecw"><section class="pl" aria-label="강의 화면">
   <div class="bd" id="bd" tabindex="0" aria-label="칠판"></div>${go?'':cover(n,from?`${clk(from)}부터 이어 보기`:heard(n)?'다시 보기':'강의 시작')}
   <div class="cp">${TEACHER}<p id="cp"></p><div class="rp" id="rp"><i></i>따라 말해 보세요</div></div>
   <div class="ct"><input type="range" id="sk" min="0" max="${Math.floor(d.d)}" step="1" value="0" aria-label="강의 위치">
   <div class="cr"><span id="tm"></span><span class="mid"><button id="pv" aria-label="앞의 말 다시 듣기">${SKIP(-1)}</button><button class="pri" id="pp" aria-label="재생">${PLAY}</button><button id="nx" aria-label="다음 말로">${SKIP(1)}</button></span><button class="sec" id="sp"></button></div></div>
   </section><aside class="ls"><h2>강의 차례</h2><ol>${d.s.map((s,i)=>`<li>${s.p?`<h3>${esc(s.p)}</h3>`:''}<button data-s="${i}"><span>${esc(s.t)}</span><small>${clk(start[i])}</small></button></li>`).join('')}</ol>
-  <div class="ln">${near(n,-1)?`<a href="#lecture-${adr(near(n,-1))}">${N_(near(n,-1))===N_(n)?'앞부분 보기':'이전 강의'}</a>`:''}${near(n,1)?`<a href="#lecture-${adr(near(n,1))}">${N_(near(n,1))===N_(n)?'뒷부분 보기':'다음 강의'}</a>`:''}</div></aside>
+  <div class="ln">${near(n,-1)?`<a href="#lecture-${near(n,-1)}">이전 강의</a>`:''}${near(n,1)?`<a href="#lecture-${near(n,1)}">다음 강의</a>`:''}</div></aside>
   <details class="sc"><summary>강의 내용 글로 보기</summary>${d.s.map((s,i)=>`<h3>${esc(s.t)}</h3>${d.l.map((l,j)=>l[2]===i?`<p><button data-j="${j}" ${l[0]==='e'?'lang="en" class="en"':''}>${esc(l[1])}</button></p>`:'').join('')}`).join('')}</details>
   <p class="ai">강의 음성은 AI가 읽은 것입니다.</p></div>`);
   const bd=$('#bd'),cp=$('#cp'),pl=app.querySelector('.pl'),sk=$('#sk'),pp=$('#pp');
@@ -321,10 +322,10 @@ async function lecture(n){
   a.onplay=()=>{if(!L.ready)return;L.line=-2;state();cancelAnimationFrame(L.raf);loop()};
   a.onpause=()=>{if(L!==me||!L.ready)return;state();paint(now());if(!a.ended)lecSave()};
   a.onerror=()=>{if(L===me&&L.ready)bad()};
-  a.onended=()=>{if(L!==me||!L.ready)return;ended=true;state();lecSave(true);pl.classList.add('fin');const more=near(n,1)&&N_(near(n,1))===N_(n);
-    bd.insertAdjacentHTML('beforeend',`<div class="end">${owl('cheer')}<h2>${N_(n)}단원 ${lecN(n)}${IDX[n].p?'을':'를'} 마쳤습니다</h2><p>${more?'뒷부분까지 보면 이 단원 강의가 끝납니다.':'바로 문제를 풀면 오래 기억에 남습니다.'}</p><div class="act"><button class="${more?'sec':'pri'}" id="e1">기본 문제 풀기</button>${near(n,1)?`<button class="${more?'pri':'sec'}" id="e2">${more?'뒷부분 보기':'다음 강의'}</button>`:''}<button class="sec" id="e3">다시 보기</button></div></div>`);
+  a.onended=()=>{if(L!==me||!L.ready)return;ended=true;state();lecSave(true);pl.classList.add('fin');
+    bd.insertAdjacentHTML('beforeend',`<div class="end">${owl('cheer')}<h2>${n}단원 강의를 마쳤습니다</h2><p>바로 문제를 풀면 오래 기억에 남습니다.</p><div class="act"><button class="pri" id="e1">기본 문제 풀기</button>${near(n,1)?`<button class="sec" id="e2">다음 강의</button>`:''}<button class="sec" id="e3">다시 보기</button></div></div>`);
     $('#e1').onclick=basic;if($('#e2'))$('#e2').onclick=()=>openLec(near(n,1));$('#e3').onclick=()=>{seek(0);play()}};
-  const basic=()=>drill(N_(n),1);
+  const basic=()=>drill(n,1);
   pp.onclick=tog;$('#pv').onclick=()=>step(-1);$('#nx').onclick=()=>step(1);if($('#cv'))$('#cv').onclick=()=>play();
   sk.oninput=()=>{drag=true;seek(+sk.value);sk.style.setProperty('--p',sk.value/d.d*100+'%')};sk.onchange=()=>{drag=false};
   const SP=[1,1.2,1.5,.8],spb=$('#sp'),spt=()=>{spb.textContent=sp+'배속';spb.setAttribute('aria-label',`말하기 속도 ${sp}배, 누르면 바뀜`)};
@@ -332,7 +333,7 @@ async function lecture(n){
   app.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{seek(start[b.dataset.s]);play();if(innerWidth<900)top0()});
   app.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>{seek(d.l[b.dataset.j][3]);play()});
   app.querySelectorAll('.ln a[href^="#lecture"]').forEach(x=>x.onclick=()=>{lecStop();wake()});
-  if('mediaSession'in navigator)try{navigator.mediaSession.metadata=new MediaMetadata({title:`${N_(n)}단원 ${IDX[n].title}`,artist:'영어 문법 마스터'});navigator.mediaSession.setActionHandler('previoustrack',()=>L===me&&step(-1));navigator.mediaSession.setActionHandler('nexttrack',()=>L===me&&step(1))}catch{}
+  if('mediaSession'in navigator)try{navigator.mediaSession.metadata=new MediaMetadata({title:`${n}단원 ${U_(n).title}`,artist:'영어 문법 마스터'});navigator.mediaSession.setActionHandler('previoustrack',()=>L===me&&step(-1));navigator.mediaSession.setActionHandler('nexttrack',()=>L===me&&step(1))}catch{}
   paint(from);fetchA();if(go)play();else cp.textContent=from?'멈춘 곳부터 이어서 볼 수 있습니다.':'재생을 누르면 강의가 시작됩니다.'}
 function lecKey(e){
   if(!L?.tog||e.metaKey||e.ctrlKey||e.altKey)return;const g=e.target.tagName;
@@ -472,7 +473,7 @@ function visit(){let k=0;try{k=history.state?.gm||0;if(!k||!(k in pos)&&k!==cur)
   const y=k!==cur&&pos[k]||0;cur=k;return y}
 function route(){
   const h=location.hash.slice(1),m=/^(unit|lecture|test)-(\d+)(?:-(\d))?$/.exec(h),u=m&&U_(+m[2]),moved=h!==view;clearInterval(tick);const y=moved?(cur=cur||0,visit()):0;if(moved){lecStop();hush()}view=h;
-  const p=u?m[1]==='unit'?unit(u.n):m[1]==='test'?test(u.n):!lecs(u.n).length?soon(u.n):lecture(m[3]?u.m[m[3]-1]||u.m[0]:nextL(u.n)||u.m[0]):h==='units'||h==='lectures'?course():h==='settings'?settings():h==='quiz'?quiz():h==='review'?review():h==='exams'?examsView():h==='tables'?tables():home();
+  const p=u?m[1]==='unit'?unit(u.n):m[1]==='test'?test(u.n):!hasL(u.n)?soon(u.n):lecture(u.n):h==='units'||h==='lectures'?course():h==='settings'?settings():h==='quiz'?quiz():h==='review'?review():h==='exams'?examsView():h==='tables'?tables():home();
   const back=()=>{if(moved&&view===h)scrollTo(0,y)};back();Promise.resolve(p).then(()=>{if(y)back()}).catch(fail)}
 addEventListener('hashchange',route);
 addEventListener('keydown',lecKey);

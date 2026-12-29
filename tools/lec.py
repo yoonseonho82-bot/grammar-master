@@ -1,10 +1,9 @@
 import re,json,glob
 from pron import ko,miss
 def units(root='/home/user/grammar-master/lec/'):
-    B=[(0,b) for x in 'abc' for b in re.split(r'^#(?=\d)',open(root+x+'.txt').read(),flags=re.M)[1:]];R={}
-    B+=[(1,b) for b in re.split(r'^#(?=\d)',open(root+'v2.txt').read(),flags=re.M)[1:]]
-    for v2,b in B:
-        n,b=b.split('\n',1);S=[];L=[];part=None;q=None
+    R={}
+    for f in sorted(glob.glob(root+'[0-9][0-9].txt')):
+        n=int(f[-6:-4]);b=open(f).read();S=[];L=[];part=None;q=None
         for x in b.split('\n'):
             x=x.rstrip()
             if not x:continue
@@ -38,8 +37,7 @@ def units(root='/home/user/grammar-master/lec/'):
                 else: it.append(['t',[r],[k],k])
             else: it.append([{'@':'b','@@':'m','@x':'x','@o':'o','@n':'n','@p':'p'}[ty],v,k])
         assert q is None,n
-        R[int(n)]={'s':S,'l':L}
-        if v2:R[int(n)]['slow']=1
+        R[n]={'s':S,'l':L,'slow':1}
     return R
 if __name__=='__main__':
     U=units();print(len(U),sum(len(u['l']) for u in U.values()),sum(len(l[1]) for u in U.values() for l in u['l']))

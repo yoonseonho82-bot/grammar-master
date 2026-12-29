@@ -1,0 +1,137 @@
+= 틀린 문장 하나
+- 안녕하세요. 오늘도 틀린 문장 하나로 시작할게요.
+@x She doesn't **has** a car.
+- '그녀는 차가 없다'예요. she 뒤니까 has. 지난 시간에 배운 대로 썼는데 틀렸대요. 중학교 시험에서 가장 많이 나오는 함정이에요. 오늘 확실히 잡을게요.
+=# 되짚기
+= 지난 시간 떠올리기
+@? He ___ his room on Saturdays. (clean) >> cleans
+- 지난 시간 내용부터 꺼내 볼게요. 그는 토요일마다 방을 청소해요. clean을 알맞게 바꿔 보세요.
+! 혼자인 he니까 친구 s를 붙여서 cleans예요. 오늘은 이 s가 다른 데로 이사 가는 이야기예요.
+=# 먼저 보기: 일반동사는 도우미를 부릅니다
+= 도우미 do
+@p dohelp
+- be동사는 힘이 세서 혼자 not을 달고, 혼자 맨 앞으로 나갔어요. 일반동사는 그렇게 못 해요. 그래서 도우미를 불러요. 이름은 do.
+- '안 한다'고 할 때도 do가 오고, '하니?'라고 물을 때도 do가 와요. 이때 do는 아무 뜻이 없어요. 돕기만 해요.
+=# 부정문: don't와 doesn't
+= 동사 앞에 don't
+@ I **don't** like carrots.
+"" I don't like carrots.
+- 나는 당근을 좋아하지 않아요. like 앞에 don't를 놓으면 끝이에요. do와 not을 줄인 말이에요.
+@ My parents **don't** drink coffee.
+"" My parents don't drink coffee.
+- 우리 부모님은 커피를 안 드세요. 두 분이니까 don't예요.
+= he, she, it이면 doesn't
+@ She **doesn't** eat meat.
+"" She doesn't eat meat.
+- 그녀는 고기를 먹지 않아요. 혼자인 she에게는 does가 와요. 줄여서 doesn't.
+- 뒤에 있는 eat을 보세요. s가 없죠? 이렇게 아무것도 안 붙인 원래 모양을 동사원형이라고 해요.
+=# does가 s를 가져갑니다
+= s 스티커는 한 장뿐
+@ He play**s** tennis.
+" He plays tennis.
+@ He do**es**n't **play** tennis.
+"" He doesn't play tennis.
+- 그는 테니스를 쳐요. 그는 테니스를 안 쳐요. plays의 s가 어디로 갔을까요? does가 가져갔어요.
+@ Tom **has** a bike.
+" Tom has a bike.
+@ Tom doesn't **have** a bike.
+"" Tom doesn't have a bike.
+- 톰은 자전거가 있어요. 톰은 자전거가 없어요. has도 원래 모양 have로 돌아가요.
+@n does가 나오면 뒤의 동사는 **옷을 벗는다**
+- 이렇게 외워요. does가 나오면 뒤의 동사는 옷을 벗는다! s도 벗고, es도 벗고, has도 have로 돌아가요.
+@x She doesn't **has** a car.
+@o She doesn't **have** a car.
+"" She doesn't have a car.
+- 처음 문장이에요. 이제 어디가 틀렸는지 보이죠? 옷을 안 벗었어요.
+=# 의문문: Do와 Does를 맨 앞에
+= 도우미가 앞장서요
+@ **Do** you need help?
+"" Do you need help?
+- 너는 도움이 필요하니? 원래 문장은 그대로 두고, 맨 앞에 Do만 놓았어요.
+@ **Does** he play tennis?
+"" Does he play tennis?
+- 그는 테니스를 치니? 혼자인 he니까 Does. 그리고 뒤의 동사는 옷을 벗었어요.
+@ **Does** your school **have** a pool?
+"" Does your school have a pool?
+- 너희 학교에는 수영장이 있니? 학교는 하나, '그것'이죠? 그래서 Does, 그리고 have예요.
+=# 대답하기
+= 첫 단어를 그대로 쓰기
+@s Do you like math?=너는 수학을 좋아하니? / Yes, I do.=응, 좋아해
+" Do you like math?
+"" Yes, I do.
+- do로 물으면 do로 답해요. 질문의 첫 단어를 그대로 가져다 쓰면 돼요.
+@s Does Sora have a pet?=소라는 반려동물이 있니? / No, she doesn't.=아니, 없어
+" Does Sora have a pet?
+"" No, she doesn't.
+- does로 물으면 does로. 소라는 '그녀'로 바꿔서 답해요.
+=# be와 do, 무엇을 쓸까
+= 엔진이 벌써 있나요?
+@t 우리말|엔진 찾기|질문
+@t 너는 배고프니?|hungry는 '배고픈' → 엔진 없음|**Are** you hungry?
+@t 너는 점심을 먹니?|eat이 엔진|**Do** you eat lunch?
+- 오늘 가장 중요한 부분이에요. be를 쓸지, do를 쓸지 헷갈리죠? 한 가지만 물어보세요. 엔진이 벌써 있나?
+- hungry는 '배고픈'이에요. 엔진이 없으니까 be동사를 엔진으로 써요. eat은 그 자체가 엔진이에요. 그래서 도우미 do만 불러요.
+@n 일반동사가 **있으면 do**, **없으면 be**
+- 있으면 do, 없으면 be. 세 번 말해 보세요. 있으면 do, 없으면 be.
+@? (Are / Do) you know the answer? >> Do
+- 너는 답을 아니? 문장 안에 엔진이 있는지 찾아보세요.
+! know, '알다'라는 엔진이 있죠? 있으면 do. 그래서 Do예요.
+@? (Is / Does) your teacher angry? >> Is
+- 하나 더 볼게요. 너희 선생님은 화가 나셨니? angry는 '화난'이에요.
+! '화난'은 형용사, 엔진이 아니에요. 없으면 be. 그래서 Is예요.
+=# do의 세 얼굴
+= 도우미일까, '하다'일까?
+@s Do you know him?=도우미 / I do my homework.='하다'
+" Do you know him?
+" I do my homework.
+- do는 얼굴이 여러 개예요. 앞의 do는 뜻이 없는 도우미. 뒤의 do는 '하다'라는 진짜 동사예요.
+@ She **does** the dishes after dinner.
+"" She does the dishes after dinner.
+- 그녀는 저녁 식사 후에 설거지를 해요. '한다'는 뜻이 있죠? 진짜 동사예요.
+@ I **don't do** my homework at night.
+"" I don't do my homework at night.
+- 나는 밤에 숙제를 하지 않아요. 앞은 도우미, 뒤는 '하다'. 둘이 함께 나올 때도 있어요.
+=# 자주 틀리는 것
+= be와 do를 섞지 마세요
+@x **Are** you like it?
+@o **Do** you like it?
+"" Do you like it?
+- like라는 엔진이 있는데 are까지 쓰면 엔진이 두 개예요.
+@x I**'m not** like it.
+@o I **don't** like it.
+"" I don't like it.
+- 싫다고 할 때도 똑같아요. am not이 아니라 don't예요.
+= '하다'를 빠뜨리지 마세요
+@x I don't my homework.
+@o I don't **do** my homework.
+"" I don't do my homework.
+- 숙제를 안 한다고 할 때는 '하다'인 do가 꼭 있어야 해요. don't만 쓰면 엔진이 없어요.
+=# 시험에는 이렇게 나옵니다
+= 시험 문제 풀어 보기
+@? 다른 말이 들어가는 것은? (1) ___ you play chess? (2) ___ you from Canada? (3) ___ you have a map? >> (2) Are
+- 빈칸에 다른 말이 들어가는 것 고르기예요. 문장마다 엔진이 있는지 찾아보세요.
+! play와 have는 엔진이에요. 그래서 Do. 두 번째는 엔진이 없으니까 Are예요.
+@? 쓰임이 다른 do는? (1) They **do** yoga. (2) They **do** not swim. (3) **Do** they sing? >> (1) 하다
+- 밑줄 친 do의 쓰임이 다른 것 고르기예요. '하다'로 읽히는 것은 어느 것일까요?
+! 요가를 한다. 첫 번째만 '하다'예요. 나머지는 부정문과 의문문을 만드는 도우미예요.
+@? 부정문으로 바꾸면? Mr. Lee teaches music. >> Mr. Lee doesn't teach music.
+- 마지막은 서술형이에요. 이 선생님은 음악을 가르치세요. 부정문으로 바꿔 보세요.
+! 한 분이니까 doesn't. 그다음 꼭 할 일! 뒤의 동사 옷 벗기기. teaches가 teach로 돌아가요.
+"" Mr. Lee doesn't teach music.
+=# 끊어 읽기
+= 앞에서부터 차례로
+@s Do=~하니 / the students=학생들은 / in your class=너희 반 / wear=입다 / uniforms?=교복을
+"" Do the students in your class wear uniforms?
+- Do가 먼저 나오면 묻는 말이에요. 학생들은, 너희 반, 입니, 교복을? 진짜 엔진은 뒤에 나오는 wear예요.
+@s The shop=그 가게는 / on the corner=모퉁이에 있는 / doesn't sell=팔지 않는다 / milk=우유를
+"" The shop on the corner doesn't sell milk.
+- 모퉁이에 있는 그 가게는 우유를 팔지 않아요.
+=# 한눈에 정리
+= 삼십 초 정리
+@t 문장|be동사가 엔진|일반동사가 엔진
+@t 부정문|be + **not**|**don't, doesn't** + 원형
+@t 의문문|**be**를 맨 앞으로|**Do, Does**를 맨 앞에
+- 삼십 초 정리예요. 엔진이 있으면 do, 없으면 be. 부정문은 동사 앞에 don't, 의문문은 맨 앞에 Do예요.
+@@ **does가 나오면 뒤의 동사는 옷을 벗는다**
+- 그리고 does가 나오면 뒤의 동사는 옷을 벗는다. 이 두 가지만 기억하고 문제를 풀어 보세요.
+- 다음 시간에는 이름을 나타내는 말, 명사와 그 앞에 붙는 a, the를 배울게요.

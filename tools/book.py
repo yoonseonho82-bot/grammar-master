@@ -6,7 +6,7 @@ U=json.load(open('build/units.json'));X=json.load(open('build/exams.json'));A=js
 sys.path.insert(0,'.')
 from tools.cur import load,exams
 # 72단원: 본문은 build/book.json 하나씩, 문제는 그 단원의 묶음을 단계별로 모은다. u['part'] = 권
-BK,CU,MT=load();QS={u['n']:u['qs'] for u in U};U=[]
+BK,CU=load();QS={u['n']:u['qs'] for u in U};U=[]
 for k,c in zip(json.load(open('build/book.json')),CU): U.append({**k,'no':str(c['n']),'part':c['b']+1,'qs':QS[c['n']]})
 X=[{**e,'qs':x['qs']} for e,x in zip(exams(X,CU),X)]
 PN=['']+[b['t'][3:] for b in BK];PD=['']+[b['d'] for b in BK];NQ=sum(len(u['qs']) for u in U)
