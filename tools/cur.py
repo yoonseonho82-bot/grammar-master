@@ -1,7 +1,7 @@
 """src/curriculum.txt → 권, 단원, 자료의 짝. 앱(app.py)과 교재(book.py)가 함께 쓴다"""
 import collections
 def load(f='src/curriculum.txt'):
-    """B 권, C 72단원(m = 옛 강의 번호들, p = 앞뒤 강의 이름), M 강의 번호 → (단원, 몇 번째)"""
+    """B 권, C 72단원(m = 옛 강의 번호들, p = 앞뒤 강의 이름), M 강의 번호 → (단원, 몇 번째). 새 강의 번호는 100 + 단원, 60 아래는 옛 번호"""
     B=[];C=[]
     for l in open(f,encoding='utf8'):
         l=l.strip()
@@ -14,7 +14,7 @@ def load(f='src/curriculum.txt'):
             if len(P)>1:u['p']=[p[1] for p in P]
         C.append(u)
     M={m:(u,i) for u in C for i,m in enumerate(u['m'])}
-    assert len(C)==72 and sorted(M)==list(range(1,61))
+    assert len(C)==72 and sum(len(u['m']) for u in C)==len(M) and all(m<=60 or m==100+M[m][0]['n'] for m in M)
     return B,C,M
 def exams(X,C):
     """시험 목록. 진단평가 소개에는 권마다 몇 문항인지 덧붙인다"""

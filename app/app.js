@@ -9,9 +9,9 @@ const mark=s=>bold(s).replace(/\[([^\]]+)\]/g,'<u>$1</u>').replace(/_{3,}/g,'<sp
 const CIR='①②③④⑤', LV=['','기본','응용','실전','서술형·도전'], TOTAL=CUR.reduce((s,u)=>s+u.c,0);
 const PARTS=BOOK.map((b,i)=>`${i+1}권 ${b.t.replace(/^\d권 /,'')}`);
 /* 단원(CUR, 72개) 하나 = 교재 하나 + 강의 하나 + 문제 35개(기본 10, 응용 10, 실전 10, 서술형·도전 5).
-   N = 단원 번호. n = 옛 강의 번호(IDX, 60개)로 강의 파일을 찾을 때만 쓴다. 새 강의가 나오기 전까지 강의가 둘인 단원은 앞부분, 뒷부분으로 이어 본다.
+   N = 단원 번호. n = 강의 번호(IDX)로 강의 파일을 찾을 때만 쓴다: 새 강의는 100 + 단원 번호, 60 아래는 옛 강의. 새 강의가 나오기 전까지 강의가 둘인 단원은 앞부분, 뒷부분으로 이어 본다.
    학습 기록의 이름은 문제 'q'+N, 강의 'l'+n, 시험 dx와 m1~m5, 공부한 날 day */
-const N_=n=>IDX[n-1].u, U_=N=>CUR[N-1], adr=n=>N_(n)+(IDX[n-1].p>1?'-'+IDX[n-1].p:''), lecN=n=>IDX[n-1].p?'강의 '+['','앞','뒷'][IDX[n-1].p]+'부분':'강의', hasL=n=>LEC[n-1]>0;
+const N_=n=>IDX[n].u, U_=N=>CUR[N-1], adr=n=>N_(n)+(IDX[n].p>1?'-'+IDX[n].p:''), lecN=n=>IDX[n].p?'강의 '+['','앞','뒷'][IDX[n].p]+'부분':'강의', hasL=n=>LEC[n]>0;
 const ORD=CUR.flatMap(u=>u.m).filter(hasL), near=(n,k)=>ORD[ORD.indexOf(n)+k];
 const sum=(a,f)=>a.reduce((s,x)=>s+f(x),0);
 
@@ -142,7 +142,7 @@ const tried=(N,l)=>LQ(N,l).filter(st1).length;
 const heard=n=>!!rec['l'+n]?.l?.[2];
 const openLv=N=>[1,2,3,4].find(l=>tried(N,l)<LQ(N,l).length)||0;
 // 단원 전체로 본 진도
-const lecs=N=>U_(N).m.filter(hasL),cntU=N=>U_(N).c,heardU=N=>lecs(N).every(heard),minU=N=>min(sum(lecs(N),n=>LEC[n-1])),nextL=N=>lecs(N).find(n=>!heard(n));
+const lecs=N=>U_(N).m.filter(hasL),cntU=N=>U_(N).c,heardU=N=>lecs(N).every(heard),minU=N=>min(sum(lecs(N),n=>LEC[n])),nextL=N=>lecs(N).find(n=>!heard(n));
 const fin=N=>!openLv(N)||gotU(N)>=cntU(N)*.8,doneU=N=>fin(N)&&heardU(N);
 const last=N=>Math.max(0,...['q'+N,...U_(N).m.map(n=>'l'+n)].map(id=>rec[id]).filter(Boolean).flatMap(d=>[d.l?.[0]||0,...Object.values(d.q).map(v=>v[1])]));
 function nextUnit(){let m=0,t=0;for(const u of CUR){const x=last(u.n);if(x>t){t=x;m=u.n}}
@@ -154,7 +154,7 @@ function todo(N){const k=openLv(N),n=nextL(N),l=rec['l'+n]?.l;
 const NEXT='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const OK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.500 4.500 4.500L19 7.500" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 // 강의 표지: 칠판 앞에 선 부엉이 선생님
-const cover=(n,t)=>`<button class="cv" id="cv">${owl('point','tch')}<span class="grb"><small>${N_(n)}단원${IDX[n-1].p?' '+lecN(n):''}</small><b>${esc(IDX[n-1].title)}</b><span class="pill">${PLAY}${esc(t)}</span></span></button>`;
+const cover=(n,t)=>`<button class="cv" id="cv">${owl('point','tch')}<span class="grb"><small>${N_(n)}단원${IDX[n].p?' '+lecN(n):''}</small><b>${esc(IDX[n].title)}</b><span class="pill">${PLAY}${esc(t)}</span></span></button>`;
 // 공부한 날: 새 기록은 rec.day에 남기고, 그 전 날짜는 남아 있는 기록에서 찾는다
 const dkey=t=>{const d=new Date(t);return d.getFullYear()*1e4+(d.getMonth()+1)*100+d.getDate()};
 const stamp=()=>{const k=dkey(Date.now()),q=doc('day').q;if(!q[k]){q[k]=[1,Date.now()];touch('day')}};
@@ -174,7 +174,7 @@ const pct=(a,b)=>Math.round(a/b*100);
 let cpart=null;
 function home(){
   nav('home');
-  const right=sum(CUR,u=>gotU(u.n)),hn=IDX.filter(u=>heard(u.n)).length,dn=CUR.filter(u=>doneU(u.n)).length,w=wrongs().length,N=nextUnit(),u=U_(N),d=todo(N),dx=rec.dx?.runs?.length,fresh=!right&&!hn&&!w&&!last(N);
+  const right=sum(CUR,u=>gotU(u.n)),hn=Object.values(IDX).filter(u=>heard(u.n)).length,dn=CUR.filter(u=>doneU(u.n)).length,w=wrongs().length,N=nextUnit(),u=U_(N),d=todo(N),dx=rec.dx?.runs?.length,fresh=!right&&!hn&&!w&&!last(N);
   const st=steps(N),ok=st.filter(Boolean).length,W=week(),ex=[...EX].flatMap(e=>(rec[e.id]?.runs||[])).sort((a,b)=>b.t-a.t)[0];
   show(`<div class="hero">${scene()}<div class="in"><div class="ht"><h1>${fresh?'안녕하세요!<br>같이 시작해요':W.on.find(x=>!x[2])[1]?'오늘도 공부했네요!<br>참 잘했어요':'안녕하세요!<br>오늘도 공부해요'}</h1><p>${fresh?'강의를 보고, 교재로 확인하고, 문제를 풀면 한 단원이 끝나요.':'하루에 조금씩, 꾸준히 하면 만점이 가까워져요.'}</p></div>
   ${owl('wave','big')}
@@ -322,7 +322,7 @@ async function lecture(n){
   a.onpause=()=>{if(L!==me||!L.ready)return;state();paint(now());if(!a.ended)lecSave()};
   a.onerror=()=>{if(L===me&&L.ready)bad()};
   a.onended=()=>{if(L!==me||!L.ready)return;ended=true;state();lecSave(true);pl.classList.add('fin');const more=near(n,1)&&N_(near(n,1))===N_(n);
-    bd.insertAdjacentHTML('beforeend',`<div class="end">${owl('cheer')}<h2>${N_(n)}단원 ${lecN(n)}${IDX[n-1].p?'을':'를'} 마쳤습니다</h2><p>${more?'뒷부분까지 보면 이 단원 강의가 끝납니다.':'바로 문제를 풀면 오래 기억에 남습니다.'}</p><div class="act"><button class="${more?'sec':'pri'}" id="e1">기본 문제 풀기</button>${near(n,1)?`<button class="${more?'pri':'sec'}" id="e2">${more?'뒷부분 보기':'다음 강의'}</button>`:''}<button class="sec" id="e3">다시 보기</button></div></div>`);
+    bd.insertAdjacentHTML('beforeend',`<div class="end">${owl('cheer')}<h2>${N_(n)}단원 ${lecN(n)}${IDX[n].p?'을':'를'} 마쳤습니다</h2><p>${more?'뒷부분까지 보면 이 단원 강의가 끝납니다.':'바로 문제를 풀면 오래 기억에 남습니다.'}</p><div class="act"><button class="${more?'sec':'pri'}" id="e1">기본 문제 풀기</button>${near(n,1)?`<button class="${more?'pri':'sec'}" id="e2">${more?'뒷부분 보기':'다음 강의'}</button>`:''}<button class="sec" id="e3">다시 보기</button></div></div>`);
     $('#e1').onclick=basic;if($('#e2'))$('#e2').onclick=()=>openLec(near(n,1));$('#e3').onclick=()=>{seek(0);play()}};
   const basic=()=>drill(N_(n),1);
   pp.onclick=tog;$('#pv').onclick=()=>step(-1);$('#nx').onclick=()=>step(1);if($('#cv'))$('#cv').onclick=()=>play();
@@ -332,7 +332,7 @@ async function lecture(n){
   app.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{seek(start[b.dataset.s]);play();if(innerWidth<900)top0()});
   app.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>{seek(d.l[b.dataset.j][3]);play()});
   app.querySelectorAll('.ln a[href^="#lecture"]').forEach(x=>x.onclick=()=>{lecStop();wake()});
-  if('mediaSession'in navigator)try{navigator.mediaSession.metadata=new MediaMetadata({title:`${N_(n)}단원 ${IDX[n-1].title}`,artist:'영어 문법 마스터'});navigator.mediaSession.setActionHandler('previoustrack',()=>L===me&&step(-1));navigator.mediaSession.setActionHandler('nexttrack',()=>L===me&&step(1))}catch{}
+  if('mediaSession'in navigator)try{navigator.mediaSession.metadata=new MediaMetadata({title:`${N_(n)}단원 ${IDX[n].title}`,artist:'영어 문법 마스터'});navigator.mediaSession.setActionHandler('previoustrack',()=>L===me&&step(-1));navigator.mediaSession.setActionHandler('nexttrack',()=>L===me&&step(1))}catch{}
   paint(from);fetchA();if(go)play();else cp.textContent=from?'멈춘 곳부터 이어서 볼 수 있습니다.':'재생을 누르면 강의가 시작됩니다.'}
 function lecKey(e){
   if(!L?.tog||e.metaKey||e.ctrlKey||e.altKey)return;const g=e.target.tagName;

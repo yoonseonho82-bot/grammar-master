@@ -45,9 +45,9 @@ def do(n):
     json.dump({'d':round(pos/SR,2),'s':U['s'],'l':T},open(f+'.json','w'),ensure_ascii=False,separators=(',',':'))
     return n,pos/SR
 if __name__=='__main__':
-    os.makedirs(OUT,exist_ok=True);N=[int(x) for x in sys.argv[1:]] or range(1,61)
+    os.makedirs(OUT,exist_ok=True);N=[int(x) for x in sys.argv[1:]] or list(units())
     with ProcessPoolExecutor(4) as p:D=dict(p.map(do,N))
     s=open('../app/index-data.js').read()
-    old=[round(json.load(open(f'{OUT}u{n:02d}.json'))['d']) if os.path.exists(f'{OUT}u{n:02d}.json') else 180 for n in range(1,61)]
+    old={n:round(json.load(open(f'{OUT}u{n:02d}.json'))['d']) for n in units()}
     open('../app/index-data.js','w').write(re.sub(r'const LEC=.*?;\n',lambda m:'const LEC='+json.dumps(old)+';\n',s))
-    print(sum(old)/3600,'시간',min(old),max(old),subprocess.run('du -ch ../app/lec/*.mp3|tail -1',shell=True,capture_output=True,text=True).stdout)
+    old=old.values();print(len(old),sum(old)/3600,'시간',min(old),max(old),subprocess.run('du -ch ../app/lec/*.mp3|tail -1',shell=True,capture_output=True,text=True).stdout)
