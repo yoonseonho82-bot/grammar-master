@@ -10,6 +10,7 @@ def em(t):return sum(1 if '가'<=c<='힣' else .34 if c in " .,'!il" else .92 if
 esc=lambda t:t.replace('&','&amp;').replace('<','&lt;')
 def rich(t):return re.sub(r'\*(.+?)\*',r'<tspan fill="#c9281a">\1</tspan>',esc(t))
 def fit(t,z,w):return min(z,int(w/max(em(t.replace('*','')),.1)))
+cnt=lambda e:sum(.4 if c==' ' else 0 if c in '\ufe0f\u200d♂♀' else 1 for c in e)
 def rows(L):
     R=[]
     for l in L:
@@ -33,7 +34,7 @@ def pan(L):
     for i,l in enumerate(L):
         k,e,s,c=[x.strip() for x in l.split(' | ')];x=8+i*(w+16);f,q=C[k];m=x+w/2
         o+=f'<rect x="{x:.0f}" y="8" width="{w:.0f}" height="262" rx="18" fill="{f}" stroke="{q}" stroke-width="4"/>'
-        o+=f'<text x="{m:.0f}" y="112" font-size="{84 if len(e)<4 else 64}" text-anchor="middle">{e}</text>' if not re.search('[가-힣A-Za-z]',e) else T(round(m),108,esc(e),fit(e,56,w-30),q)
+        o+=f'<text x="{m:.0f}" y="112" font-size="{min(84,int((w-24)/(1.3*max(1,cnt(e)))))}" text-anchor="middle">{e}</text>' if not re.search('[가-힣A-Za-z]',e) else T(round(m),108,esc(e),fit(e,56,w-30),q)
         o+=T(round(m),182,rich(s),fit(s,34,w-26))+T(round(m),236,esc(c),fit(c,28,w-26),q)
     return o,278
 def time(L):

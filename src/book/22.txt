@@ -1,0 +1,97 @@
+#U 22|관계대명사 1: who, which, that
+#G 두 문장을 관계대명사로 이어 명사를 뒤에서 꾸밀 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? I know where (does he live / he lives). >> he lives :: 문장 안에서는 주어 + 동사 순서입니다.
+? The boy with a red cap (is / are) my friend. >> is :: with a red cap을 묶으면 The boy 한 명입니다.
+? 명사를 꾸미는 말의 품사는? >> 형용사 :: a tall boy의 tall입니다.
+? His brother (have / has) a dog. >> has :: 한 명입니다.
+? 이음말 없이 한 문장에 넣을 수 있는 엔진은 몇 개? >> 하나 :: 둘을 넣으려면 고리가 필요합니다.
+## 먼저 보기: 어떤 애? 하고 물으면
+%rel|I know a girl 뒤에 who dances well을 붙여 a girl을 꾸민다|rows
+%+ 문장 둘 | I:s know:v a_girl.:o She:s dances:v well.:m
+%+ 풀로 붙임 | I:s know:v a_girl:o who:c dances:v well.:m
+친구에게 '나 어떤 애를 알아'라고 하면 친구는 '어떤 애?' 하고 묻습니다. 그때 '**춤을 잘 추는** 애'라고 설명을 붙입니다. 영어에서 이런 설명을 명사에 붙여 주는 풀이 **관계대명사**입니다. 고리(접속사) 노릇도 하므로 엔진이 하나 더 늘어나도 됩니다.
+## 두 문장을 하나로
+* I know a girl. = 나는 소녀를 안다.
+* She dances well. = 그녀는 춤을 잘 춘다.
+* I know a girl who dances well. = 나는 춤을 잘 추는 소녀를 안다.
+만드는 순서는 이렇습니다.
+- **같은 사람**을 찾습니다. a girl과 She가 같은 사람입니다.
+- 뒤 문장의 She를 지우고 그 자리에 **who**를 씁니다.
+- who부터 끝까지를 a girl **바로 뒤**에 붙입니다.
+우리말은 설명이 명사 **앞**에, 영어는 명사 **뒤**에 옵니다.
+|우리말|영어|
+|**춤을 잘 추는** 소녀|a girl **who dances well**|
+설명을 받는 앞의 명사(a girl)를 **선행사**라고 합니다. '앞에 가는 말'이라는 뜻입니다.
+& who는 **풀**입니다. 두 문장을 붙여 주면서 '그 사람'이라는 뜻도 합니다. 그래서 She를 또 쓰지 않습니다.
+& 읽다가 who를 만나면 '**그런데 그 사람은**' 하고 이어 읽으세요. '나는 소녀를 안다. 그런데 그 사람은 춤을 잘 춘다.'
+? I have a friend. He lives in Busan. → I have a friend (he / who) lives in Busan. >> who :: He를 지우고 who를 씁니다.
+? the boy who won the game에서 선행사는? >> the boy :: who 앞에서 설명을 받는 명사입니다.
+## 사람은 who, 나머지는 which
+선행사가 **사람**이면 who, **물건이나 동물**이면 which를 씁니다. **that**은 둘 다에 쓸 수 있습니다.
+* I have a dog which runs fast. = 나는 빨리 달리는 개가 있다.
+* This is a book which has many pictures. = 이것은 그림이 많은 책이다.
+* The man that lives upstairs is a singer. = 위층에 사는 남자는 가수이다. (who 대신 that)
+& that은 사람에게도 물건에게도 맞는 **만능 열쇠**입니다. 단, 뒤에 배울 whose 자리에는 쓸 수 없습니다.
+? a teacher (who / which) loves music >> who :: 선생님은 사람입니다.
+? a bird (who / which) can talk >> which :: 새는 사람이 아닙니다.
+## 바로 뒤에 동사가 오면 주인 노릇
+who 자리에 있던 말은 She, 곧 **주어**였습니다. 이렇게 뒤 문장의 주어 노릇을 하는 관계대명사를 **주격 관계대명사**라고 합니다. 알아보는 법은 간단합니다. **바로 뒤에 동사가 오면 주격**입니다.
+* The man who lives next door is a doctor. = 옆집에 사는 남자는 의사이다. (뒤에 동사 lives)
+* I like movies which make me laugh. = 나는 나를 웃게 하는 영화를 좋아한다. (뒤에 동사 make)
+? the girl who sits next to me에서 who 바로 뒤에 온 말은? (주어 / 동사) >> 동사 :: sits입니다. 그래서 주격입니다.
+? 관계대명사를 넣을 자리는? the cat (①) sleeps (②) on my bed >> ① :: 명사 the cat과 동사 sleeps 사이입니다.
+## 뒤의 동사는 앞의 명사에 맞추기
+who는 한 명도, 여럿도 될 수 있어서 혼자서는 수를 알 수 없습니다. **who 앞의 명사**를 보고 동사의 -s를 정합니다.
+* I have a friend who speaks French. = 나는 프랑스어를 하는 친구가 한 명 있다. (한 명 → speaks)
+* I have friends who speak French. = 나는 프랑스어를 하는 친구들이 있다. (여럿 → speak)
+? the girls who (sing / sings) on the stage >> sing :: the girls가 여럿입니다.
+? a machine which (make / makes) ice >> makes :: 기계 하나입니다.
+## whose와 whom도 있습니다
+사람을 꾸미는 풀은 세 가지입니다. **바로 뒤**를 보고 고릅니다.
+|바로 뒤에 오는 말|빠진 자리|쓰는 말|이름|
+|동사|'누가'|who|주격|
+|주어 + 동사|'누구를'|who**m** (또는 who)|목적격|
+|명사|'누구의'|who**se**|소유격|
+* The man whom I met was kind. = 내가 만난 남자는 친절했다. (뒤에 I met)
+* The man whose car is red is my uncle. = 차가 빨간 남자는 우리 삼촌이다. (뒤에 명사 car, 그 남자의 차)
+물건은 주격과 목적격이 모두 which이고, 소유격은 물건에도 whose를 씁니다. 목적격은 다음 단원에서 자세히 배웁니다.
+& hi**m**과 who**m**은 **m** 짝꿍, hi**s**와 who**s**e는 **s** 짝꿍입니다. '그를' 자리면 whom, '그의' 자리면 whose.
+? the woman (who / whose) teaches us >> who :: 바로 뒤에 동사 teaches가 있습니다.
+? the woman (whom / whose) we like >> whom :: 뒤에 '우리가 좋아한다'가 있고 '누구를'이 빠졌습니다.
+? the woman (whom / whose) son is a singer >> whose :: 뒤에 명사 son이 있습니다. '그녀의 아들'입니다.
+## who is를 함께 빼기
+주격 관계대명사는 혼자 뺄 수 없습니다. 그러나 뒤에 be동사가 있으면 **who + be동사**를 함께 뺄 수 있습니다.
+* The girl who is singing is Mina. = 노래하고 있는 소녀는 미나이다.
+* The girl singing is Mina. = 노래하고 있는 소녀는 미나이다. (who is를 뺌)
+? 뺄 수 있는 것은? the bag (which is) on the desk / the man (who) helped me >> which is :: '주격 + be동사'만 함께 뺄 수 있습니다.
+## 자주 틀리는 것
+! **같은 말을 두 번 쓰지 마세요.** a girl who **she** dances well(X) who가 이미 '그 사람은'입니다.
+! **사람이라고 모두 who는 아닙니다.** 뒤에 명사가 바로 붙으면 whose입니다. the boy **who bag** is blue(X) → the boy **whose bag** is blue(O)
+! **진짜 엔진을 잊지 마세요.** The man who lives next door **a doctor**.(X) lives는 설명 속의 엔진입니다. 큰 줄기의 엔진 **is**가 따로 필요합니다.
+? The dog which barks at night (is / it is) ours. >> is :: The dog가 이미 주어입니다.
+? 문장인 것은? (The boy who broke the window. / The boy who broke the window ran away.) >> The boy who broke the window ran away. :: 설명을 묶으면 The boy ran away.가 남습니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|빈칸에 알맞은 **관계대명사**는?|앞이 사람인지, 바로 뒤가 동사인지 명사인지 보기|
+|밑줄 친 who의 **쓰임이 다른 것**은?|'누구'로 물으면 의문사, 앞 명사를 꾸미면 관계대명사|
+|두 문장을 **한 문장으로** 쓰시오.|같은 말 찾기 → 뒤의 것 지우기 → 명사 바로 뒤에 붙이기|
+? who의 쓰임이 다른 하나는? (I know who he is. / I know a boy who can cook.) 가운데 관계대명사는? >> I know a boy who can cook. :: a boy를 꾸밉니다. 앞 문장은 '누구인지'라는 의문사입니다.
+? The bus is late. It goes to the zoo.를 합치면? (The bus which goes to the zoo is late. / The bus is late which goes to the zoo.) >> The bus which goes to the zoo is late. :: 설명은 The bus 바로 뒤에 붙입니다.
+## 끊어 읽기
+/ The boy / who sits / behind me / is / from Canada. = 그 소년은 / 앉는 / 내 뒤에 / ~이다 / 캐나다 출신 = 내 뒤에 앉는 소년은 캐나다 출신이다.
+/ I / need / a bag / which has / many pockets. = 나는 / 필요하다 / 가방이 / 있는 / 주머니가 많이 = 나는 주머니가 많은 가방이 필요하다.
+/ People / who exercise / every day / usually sleep / well. = 사람들은 / 운동하는 / 매일 / 보통 잔다 / 잘 = 매일 운동하는 사람들은 보통 잘 잔다.
+## 한눈에 정리
+|선행사|뒤에 동사 (주격)|뒤에 주어 + 동사 (목적격)|뒤에 명사 (소유격)|
+|사람|who|who(m)|whose|
+|사물, 동물|which|which|whose|
+|둘 다|that|that|없음|
+~ 사람은 who, 나머지는 which. 바로 뒤가 동사면 주격, 동사의 -s는 앞의 명사를 보고.
+=4
+@w 관계대명사를 써서 한 문장으로 쓰세요.\nThe woman is my teacher. She is wearing a blue scarf. :: The woman who is wearing a blue scarf is my teacher. / The woman that is wearing a blue scarf is my teacher. / The woman wearing a blue scarf is my teacher. :: 설명은 The woman 바로 뒤에 붙이고, 큰 줄기의 엔진 is를 남깁니다.
+@w 어법상 틀린 단어를 하나 고쳐 문장 전체를 다시 쓰세요.\nI like stories which has happy endings. :: I like stories which have happy endings. :: which 앞의 stories가 여럿이므로 have입니다.
+@w 조건에 맞게 영어로 쓰세요. '나는 동물을 돌보는 사람들을 존경한다.'\n조건: respect, people, take care of와 관계대명사 who를 쓸 것 :: I respect people who take care of animals. :: people은 여럿이므로 take에 s를 붙이지 않습니다.
+@c 밑줄 친 who가 관계대명사인 것끼리 묶은 것은?\nⓐ Do you know [who] made this?\nⓑ The girl [who] won first prize is my cousin.\nⓒ I wonder [who] called me.\nⓓ He is the doctor [who] saved my dog. :: ⓑ, ⓓ | ⓐ, ⓑ | ⓐ, ⓒ | ⓒ, ⓓ :: ⓑ와 ⓓ는 바로 앞의 명사를 꾸밉니다. ⓐ와 ⓒ는 앞에 명사가 없고 '누가'라는 의문사입니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nI have a neighbor (A)[who / whose] hobby is fishing. The fish (B)[who / which] he caught last week was huge. People who (C)[see / sees] his photos are always surprised. :: whose - which - see | who - which - see | whose - who - sees | whose - which - sees :: (A) 뒤에 명사 hobby, (B) 물고기는 사람이 아님, (C) People이 여럿입니다.

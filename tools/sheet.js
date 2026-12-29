@@ -1,0 +1,2 @@
+// 그림 모아 보기: node tools/sheet.js 이름,이름 out.png
+const{chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1400,height:800}});await p.setContent('<body style="margin:8px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;background:#bbb">'+process.argv[2].split(',').map(f=>'<div style="background:#fff">'+f+fs.readFileSync('src/art/'+f+'.svg','utf8')+'</div>').join(''));await p.screenshot({path:process.argv[3],fullPage:true});await b.close()})()

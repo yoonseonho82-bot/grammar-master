@@ -1,0 +1,121 @@
+#U 21|명령문, 감탄문, 부가의문문
+#G 시키고, 제안하고, 감탄하고, '그렇지?' 하고 확인하는 문장을 만들 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? She is (more kind / kinder) than you. >> kinder :: 짧은 단어에는 -er을 붙입니다.
+? He is (very / much) taller than me. >> much :: 비교급 앞에는 much입니다.
+? is, am, are의 원형은? >> be :: be동사의 원래 모양입니다.
+? She doesn't like it. Does she? No, she ___. >> doesn't :: does로 물으면 does로 답합니다.
+? Where (you live / do you live)? >> do you live :: 의조주동 순서입니다.
+## 먼저 보기: 같은 말, 다른 말투
+%tone|사실을 말하기, 시키기, 감탄하기, 확인하기|pan
+%+ m | 🙂 | You are quiet. | 말하기
+%+ v | 🤫 | *Be* quiet. | 시키기
+%+ c | 😮 | *How* quiet! | 감탄하기
+%+ s | 😉 | ..., *aren't you?* | 확인하기
+같은 내용도 말투에 따라 문장의 모양이 바뀝니다. 이 단원에서는 네 가지 말투를 배웁니다.
+## 명령문: 동사원형으로 시작하기
+눈앞에 있는 '너'에게 하는 말이라 주어 You를 뺍니다. 그래서 **동사원형**이 맨 앞에 옵니다.
+|종류|모양|예|
+|~해라|동사원형|**Open** the window. / **Be** quiet.|
+|~하지 마라|Don't + 동사원형|**Don't run**. / **Don't be** late.|
+|절대 ~하지 마라|Never + 동사원형|**Never give** up.|
+* Wash your hands first. = 먼저 손을 씻어라.
+* Don't be late for school. = 학교에 늦지 마라.
+형용사는 엔진이 아니므로 앞에 **Be**를 붙입니다. 앞이나 뒤에 please를 붙이면 부드러워집니다.
+? (Kind / Be kind) to your sister. >> Be kind :: kind는 형용사이므로 Be가 필요합니다.
+? (Don't / Doesn't) touch it. >> Don't :: 명령문의 부정은 언제나 Don't입니다.
+## 명령문 뒤의 and와 or
+%andor|and 뒤는 좋은 결과, or 뒤는 나쁜 결과|pan
+%+ o | 😀 | Hurry up, *and* ... | 그러면 (좋은 결과)
+%+ v | 😱 | Hurry up, *or* ... | 안 그러면 (나쁜 결과)
+* Study hard, and you will pass. = 열심히 공부해라, 그러면 합격할 것이다. (= If you study hard, you will pass.)
+* Hurry up, or you will be late. = 서둘러라, 그렇지 않으면 늦을 것이다. (= Unless you hurry up, you will be late.)
+? Take an umbrella, (and / or) you will get wet. >> or :: 안 가져가면 젖습니다.
+? Turn left, (and / or) you will see the bank. >> and :: '그러면 보일 것이다'입니다.
+## 제안하기: 우리 ~하자
+|모양|예|
+|Let's + 동사원형|**Let's** play tennis.|
+|Let's not + 동사원형|**Let's not** go.|
+|Shall we + 동사원형?|**Shall we** dance?|
+|Why don't we + 동사원형?|**Why don't we** take a break?|
+|How about, What about + **-ing**?|**How about** eating out?|
+* Let's meet at six. = 여섯 시에 만나자.
+* How about eating out tonight? = 오늘 밤에 외식하는 게 어때?
+Why don't **you** ~?는 '너 ~하는 게 어때?' 하고 **상대에게** 권하는 말입니다.
+? How about (go / going) to the movies? >> going :: about은 전치사이므로 -ing입니다.
+? '가지 말자'는? (Let's not go. / Don't let's go.) >> Let's not go. :: Let's 바로 뒤에 not입니다.
+## 감탄문: What과 How
+|종류|순서|예|
+|What|What + (a, an) + 형용사 + **명사** + (주어 + 동사)!|What a pretty dress it is!|
+|How|How + **형용사, 부사** + (주어 + 동사)!|How pretty the dress is!|
+* What a pretty dress it is! = 그것은 정말 예쁜 드레스구나!
+* What nice shoes these are! = 이것은 정말 멋진 신발이구나! (여럿이므로 a가 없음)
+* How fast he runs! = 그는 정말 빨리 달리는구나!
+& 끝에 있는 **주어 + 동사를 손으로 가리세요.** 남은 말에 **명사가 있으면 What, 없으면 How**입니다.
+? (What / How) a big house it is! >> What :: it is를 가리면 a big house, 명사가 남습니다.
+? (What / How) beautiful the sky is! >> How :: the sky is를 가리면 beautiful, 형용사만 남습니다.
+## 부가의문문: 그렇지?
+말끝에 붙이는 짧은 꼬리 질문입니다. 규칙은 세 가지입니다.
+- 앞이 긍정이면 꼬리는 **부정**, 앞이 부정이면 꼬리는 **긍정**
+- 꼬리의 엔진은 앞 문장에 맞추기 (be / do, does, did / 조동사)
+- 꼬리의 부정은 **줄임말**, 주어는 **대명사**
+|앞 문장|꼬리|예|
+|be동사|be동사|Tom is kind, **isn't he**?|
+|일반동사|do, does, did|You like tea, **don't you**?|
+|조동사|조동사|She can't swim, **can she**?|
+|명령문|will you?|Open the door, **will you**?|
+|Let's|shall we?|Let's go, **shall we**?|
+* Your sister lives here, doesn't she? = 네 언니는 여기 살지, 그렇지 않니?
+* You didn't eat lunch, did you? = 너 점심 안 먹었지, 그렇지?
+* I am late, aren't I? = 나 늦었지, 그렇지? (amn't라는 말이 없어서 aren't를 빌림)
+& 앞과 꼬리는 **반대편에 앉습니다.** 시소처럼 한쪽이 긍정이면 다른 쪽은 부정입니다.
+? You are hungry, ___? >> aren't you :: be동사, 앞이 긍정이므로 꼬리는 부정입니다.
+? Mina went home, ___? >> didn't she :: went는 일반동사 과거형이므로 did, 미나는 she입니다.
+## 부정으로 물을 때 대답하기
+우리말은 질문에 맞춰 '응, 안 좋아해'라고 답합니다. 영어는 질문이 어떻든 **사실이 긍정이면 Yes, 부정이면 No**입니다.
+* Don't you like fish? - No, I don't. = 너 생선 안 좋아하니? - **응**, 안 좋아해.
+* Aren't you hungry? - Yes, I am. = 배고프지 않니? - **아니**, 배고파.
+? Isn't he your brother? 내 형이 맞으면? >> Yes, he is. :: 사실이 긍정이므로 Yes입니다.
+## 문장 속으로 들어간 질문
+질문이 다른 문장 **안으로** 들어가면 질문의 순서가 풀려 **주어 + 동사**로 돌아갑니다. 이런 문장을 **간접의문문**이라고 합니다. (33단원에서 더 배웁니다.)
+|종류|순서|예|
+|의문사가 있을 때|의문사 + 주어 + 동사|I know **where he lives**.|
+|의문사가 없을 때|if, whether + 주어 + 동사|I wonder **if she is** busy.|
+|의문사가 주어일 때|의문사 + 동사|Tell me **who broke** it.|
+* Do you know what time it is? = 지금 몇 시인지 아니? (what time is it이 아님)
+* I don't know where she went. = 그녀가 어디로 갔는지 모른다. (did가 사라지고 went)
+do you **think**가 들어간 질문에서는 의문사를 **맨 앞**으로 보냅니다. **Who** do you think he is?
+? I don't know where (is he / he is). >> he is :: 문장 안에서는 주어 + 동사 순서입니다.
+? I wonder (if / that) it is true. >> if :: 의문사가 없는 질문은 if로 잇습니다.
+## 자주 틀리는 것
+! **How about go**(X) → How about **going**(O) Why don't we 뒤에는 원형, How about 뒤에는 -ing입니다.
+! **꼬리의 주어에 이름을 쓰지 마세요.** Tom is kind, isn't **Tom**?(X) → isn't **he**?(O)
+! **What 뒤 여럿에는 a를 쓰지 않습니다.** What **a** cute puppies!(X) → What cute puppies!(O)
+! **never, hardly가 있으면 부정문입니다.** He never lies, **does he**?(O)
+? Your parents aren't home, are ___? >> they :: 부모님은 they로 받습니다.
+? Let's order pizza, ___? >> shall we :: Let's의 꼬리는 shall we입니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|빈칸에 **What / How** 넣기|주어 + 동사를 가리고 명사가 남는지 보기|
+|명령문을 **If 문장으로** 바꿔 쓰시오.|and는 If you ~, or는 If you don't ~ 또는 Unless|
+|부가의문문이 **틀린 것**은?|긍정과 부정, 엔진, 대명사 차례로 확인하기|
+? 꼬리가 틀린 것은? (She can dance, can't she? / He likes math, isn't he?) >> He likes math, isn't he? :: likes는 일반동사이므로 doesn't he입니다.
+? Hurry up, or you'll miss it.과 같은 뜻은? (If you hurry up, you'll miss it. / If you don't hurry up, you'll miss it.) >> If you don't hurry up, you'll miss it. :: or는 '그렇지 않으면'입니다.
+## 끊어 읽기
+/ Don't open / the box / before your birthday. = 열지 마라 / 그 상자를 / 네 생일 전에 = 네 생일 전에는 그 상자를 열지 마라.
+/ What / a beautiful song / your sister / wrote! = 정말 / 아름다운 노래를 / 네 언니가 / 썼구나 = 네 언니가 정말 아름다운 노래를 썼구나!
+/ I / don't remember / where / I put / my glasses. = 나는 / 기억나지 않는다 / 어디에 / 내가 두었는지 / 내 안경을 = 내 안경을 어디에 두었는지 기억나지 않는다.
+## 한눈에 정리
+|말투|모양|
+|시키기|동사원형 ~. / Don't + 동사원형 ~.|
+|제안하기|Let's + 동사원형 / How about + -ing?|
+|감탄하기|명사가 있으면 What, 없으면 How|
+|확인하기|긍정이면 부정 꼬리, 부정이면 긍정 꼬리|
+~ 명령은 동사원형, 감탄은 명사가 있으면 What, 꼬리는 시소처럼 반대로.
+=4
+@w How로 시작하는 감탄문으로 바꿔 쓰세요.\nWhat a tall building that is! :: How tall that building is! :: 명사 building을 주어로 옮기고 형용사 tall만 How 뒤에 남깁니다.
+@w If로 시작하는 같은 뜻의 문장으로 바꿔 쓰세요.\nPut on your coat, or you will catch a cold. :: If you don't put on your coat, you will catch a cold. / If you do not put on your coat, you will catch a cold. :: 명령문 뒤의 or는 '그렇지 않으면'이므로 If you don't로 바꿉니다.
+@w 두 문장을 한 문장으로 이어 쓰세요.\nI don't know. + Why did she leave early? :: I don't know why she left early. :: 문장 안으로 들어가면 did가 사라지고 leave가 과거형 left로 돌아갑니다.
+@c 부가의문문이 바른 것끼리 묶은 것은?\nⓐ You have never been late, have you?\nⓑ Jane doesn't eat meat, does she?\nⓒ Your brother can drive, can he?\nⓓ They were at home, didn't they? :: ⓐ, ⓑ | ⓐ, ⓒ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓐ는 never가 있어 부정문이므로 꼬리는 긍정입니다. ⓒ는 can't he, ⓓ는 weren't they가 맞습니다.
+@c 대화의 빈칸에 알맞은 것은?\nA: Didn't you do your homework?\nB: ___ I'm going to do it after dinner. :: No, I didn't. | Yes, I did. | No, I did. | Yes, I didn't. :: 저녁 먹고 할 예정이니 아직 안 했습니다. 사실이 부정이면 No입니다.

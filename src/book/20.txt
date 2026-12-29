@@ -1,0 +1,83 @@
+#U 20|비교급과 최상급
+#G '더 ~한'과 '가장 ~한'을 만들어 둘 또는 여럿을 견줄 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? Because I was tired, (so I / I) went home. >> I :: 고리는 하나면 됩니다.
+? happy의 부사는? >> happily :: y를 i로 바꾸고 -ly입니다.
+? stop의 과거형은? >> stopped :: 짧은 모음 하나와 자음 하나로 끝납니다.
+? good의 부사는? >> well :: 모양이 아주 다릅니다.
+? If it (will be / is) sunny, we will go out. >> is :: 조건의 곁가지에는 will을 쓰지 않습니다.
+## 먼저 보기: 둘은 -er, 여럿은 -est
+%comp|tall, taller, the tallest|pan
+%+ m | 🌱 | *tall* | 큰
+%+ s | 🌿 | tall*er* | 더 큰 (둘 가운데)
+%+ c | 🌳 | *the* tall*est* | 가장 큰 (셋 이상)
+우리말은 앞에 '더', '가장'을 붙입니다. 영어는 단어 **끝**에 **-er**, **-est**를 붙입니다. '더 ~한'을 **비교급**, '가장 ~한'을 **최상급**이라고 합니다.
+## 만드는 법
+|단어|비교급 - 최상급|
+|대부분: -er, -est|small - smaller - smallest|
+|-e로 끝남: -r, -st|large - larger - largest|
+|자음 + y: -ier, -iest|happ**y** - happ**ier** - happ**iest**|
+|짧은 모음 하나 + 자음 하나: 한 번 더|big - big**g**er - big**g**est, hot - hot**t**er - hot**t**est|
+|긴 단어: 앞에 more, most|beautiful - **more** beautiful - **most** beautiful|
+famous, useful, difficult처럼 두 마디가 넘는 단어는 대개 more, most를 씁니다. 다만 happy, easy, pretty처럼 y로 끝나면 -ier입니다. -ly로 끝난 부사는 more를 씁니다. more slowly
+제멋대로 바뀌는 단어도 있습니다.
+|원래|더|가장|
+|good 좋은, well 잘|better|best|
+|bad 나쁜, ill 아픈|worse|worst|
+|many, much 많은|more|most|
+|little 적은|less|least|
+& -er을 붙이는 법은 **-ed를 붙이는 법과 같습니다.** e, y, 자음 하나 더. 이미 아는 규칙입니다.
+? heavy(무거운)의 비교급은? >> heavier :: y를 i로 바꿉니다.
+? thin(마른)의 비교급은? >> thinner :: n을 한 번 더 씁니다.
+? interesting의 최상급은? >> most interesting :: 긴 단어입니다.
+## 비교급 + than: ~보다 더
+**than**은 '~보다'입니다.
+* I am taller than my brother. = 나는 형보다 키가 크다.
+* This question is more difficult than that one. = 이 문제는 저 문제보다 더 어렵다.
+* He runs faster than me. = 그는 나보다 더 빨리 달린다. (부사도 비교할 수 있음)
+'**훨씬** 더'라고 세게 말하려면 비교급 앞에 **much, even, still, far, a lot**을 씁니다. **very는 쓸 수 없습니다.**
+* Seoul is much bigger than my town. = 서울은 우리 동네보다 훨씬 더 크다.
+& **머치 이븐 스틸 파 얼랏.** '훨씬' 다섯 형제입니다. very는 이 집 식구가 아닙니다. very는 원래 모양 앞에만 옵니다. very big
+? My bag is heavier (that / than) yours. >> than :: '~보다'입니다.
+? This movie is (very / much) better. >> much :: 비교급 앞이므로 '훨씬'입니다.
+## the + 최상급: 가장 ~한
+가장 큰 것은 **하나뿐이라** 앞에 **the**를 붙입니다. 뒤에는 어디에서 견주는지 밝힙니다.
+|말|뒤에 오는 것|예|
+|in|장소, 무리|the tallest boy **in** my class|
+|of|견주는 여럿, 기간|the tallest **of** the three|
+* Jeju is the largest island in Korea. = 제주도는 한국에서 가장 큰 섬이다.
+* February is the shortest month of the year. = 2월은 일 년 가운데 가장 짧은 달이다.
+**one of the + 최상급 + 여럿**은 '가장 ~한 것들 **가운데 하나**'입니다.
+* He is one of the most popular singers in Korea. = 그는 한국에서 가장 인기 있는 가수 가운데 한 명이다.
+? She is the smartest student (in / of) our school. >> in :: 학교는 장소입니다.
+? one of the best (movie / movies) >> movies :: 여럿 가운데 하나이므로 여럿입니다.
+## 자주 틀리는 것
+! **두 번 표시하지 마세요.** **more** tall**er**(X), the **most** big**gest**(X) more나 -er 가운데 하나만 씁니다.
+! **one of ~가 주어이면 동사는 단수입니다.** One of the oldest trees **is** here. 여럿 가운데 **하나**가 주어입니다.
+! **견주는 것끼리 짝을 맞추세요.** My hair is longer than **you**.(X) 머리카락과 사람을 견줄 수 없습니다. → than **yours**(너의 것)(O)
+? One of my best friends (live / lives) in Canada. >> lives :: 한 명입니다.
+? His room is cleaner than (me / mine). >> mine :: 방과 방을 견줍니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|빈칸에 들어갈 수 **없는 말**은? (___ bigger)|비교급 앞의 very 찾기|
+|표를 보고 **내용과 다른** 문장은?|주어가 than 뒤보다 정말 더 ~한지 보기|
+|비교급, 최상급이 **잘못된 것**은?|y, 자음 하나 더, 긴 단어, 제멋대로 순서로 보기|
+? 잘못된 것은? (easy - easyer / nice - nicer) >> easy - easyer :: easier가 맞습니다.
+? 톰은 열 살, 벤은 열두 살, 샘은 열네 살입니다. 맞는 문장은? (Ben is older than Sam. / Tom is the youngest of the three.) >> Tom is the youngest of the three. :: 톰이 가장 어립니다.
+## 끊어 읽기
+/ The new library / is / much bigger / than the old one. = 새 도서관은 / ~하다 / 훨씬 더 큰 / 옛날 것보다 = 새 도서관은 옛날 도서관보다 훨씬 더 크다.
+/ Health / is / more important / than money. = 건강은 / ~하다 / 더 중요한 / 돈보다 = 건강은 돈보다 더 중요하다.
+/ One of the oldest buildings / in this city / is / our school. = 가장 오래된 건물 가운데 하나는 / 이 도시에서 / ~이다 / 우리 학교 = 이 도시에서 가장 오래된 건물 가운데 하나는 우리 학교이다.
+## 한눈에 정리
+|단계|모양|함께 쓰는 말|
+|~한|tall|very tall|
+|더 ~한|taller, more beautiful|than, 앞에는 much|
+|가장 ~한|the tallest, the most beautiful|in + 장소, of + 여럿|
+~ 비교급 + than, the + 최상급 + in/of, '훨씬'은 much.
+=4
+@w 두 문장을 비교급을 써서 한 문장으로 쓰세요.\nThe red box is 3 kg. The blue box is 5 kg.\n조건: The blue box로 시작하고 heavy를 쓸 것 :: The blue box is heavier than the red box. / The blue box is heavier than the red one. :: heavy는 y를 i로 바꾸고 -er, '~보다'는 than입니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nSoccer is one of the most popular sport in the world. :: Soccer is one of the most popular sports in the world. :: 여럿 가운데 하나이므로 one of the 최상급 뒤에는 여럿을 나타내는 명사가 옵니다.
+@w 조건에 맞게 영어로 쓰세요. '이 가방은 내 것보다 훨씬 더 비싸다.'\n조건: much, expensive, mine을 쓸 것 :: This bag is much more expensive than mine. :: 긴 단어이므로 more expensive, 그 앞에 '훨씬' much를 놓습니다.
+@c 표의 내용과 맞는 문장은? (Mina 150cm, Yuna 155cm, Sora 160cm) :: Yuna is taller than Mina, but shorter than Sora. | Mina is taller than Yuna. | Sora is the shortest of the three. | Yuna is the tallest of the three. :: 유나는 미나보다 크고 소라보다 작습니다.
+@c 어법상 바른 것끼리 묶은 것은?\nⓐ His voice is louder than her.\nⓑ This is the worst storm in ten years.\nⓒ She speaks English more fluently than I do.\nⓓ Today is very colder than yesterday. :: ⓑ, ⓒ | ⓐ, ⓑ | ⓐ, ⓓ | ⓒ, ⓓ :: ⓐ는 목소리끼리 견주므로 hers, ⓓ는 비교급 앞이므로 much가 맞습니다.

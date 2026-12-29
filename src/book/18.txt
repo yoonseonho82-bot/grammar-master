@@ -1,0 +1,109 @@
+#U 18|동명사: ~하는 것
+#G 동사에 -ing를 붙여 '~하는 것'을 만들고, 진행형의 -ing와 구별할 수 있다.
+## 되짚기
+앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
+? I want (go / to go) home. >> to go :: want가 엔진이므로 go에는 to를 씌웁니다.
+? He decided (not to / to not) buy it. >> not to :: not은 to 앞에 옵니다.
+? It is fun to dance.에서 진짜 주어는? >> to dance :: It은 자리만 채운 가짜 주어입니다.
+? Thank you for (help / helping) me. >> helping :: 전치사 for 뒤입니다.
+? swim에 -ing를 붙이면? >> swimming :: m을 한 번 더 씁니다.
+## 먼저 보기: 동사에 -ing를 붙이면 이름이 됩니다
+%ger|swim은 수영하다, swimming은 수영하는 것, 곧 수영이라는 이름|pan
+%+ v | 🏊 | I *swim*. | 수영하다 (엔진)
+%+ s | 🏅 | *Swimming* is fun. | 수영하는 것 (이름)
+'수영하다'는 움직임이지만 '수영'은 이름입니다. 영어는 동사 끝에 **-ing**를 붙여 이름, 곧 명사로 만듭니다. **동**사가 **명사**가 되었다고 **동명사**라고 부릅니다.
+## 동명사가 앉는 칸
+명사가 앉는 칸이면 어디든 앉습니다.
+|칸|예|뜻|
+|주어|**Swimming** is good for you.|수영하는 것은|
+|보어|My hobby is **taking** pictures.|사진 찍는 것|
+|목적어|I enjoy **cooking**.|요리하는 것을|
+|전치사 뒤|He is good at **drawing**.|그리는 것을|
+* Swimming is good for you. = 수영하는 것은 너에게 좋다.
+* My hobby is taking pictures. = 내 취미는 사진 찍는 것이다.
+* I enjoy cooking. = 나는 요리하는 것을 즐긴다.
+* He is good at drawing. = 그는 그림을 잘 그린다.
+주어 칸의 동명사는 바로 앞 단어가 여럿이어도 **하나로** 셉니다. '언어들'이 아니라 '배우는 것' 하나가 주어이기 때문입니다.
+* Learning languages is fun. = 언어를 배우는 것은 재미있다.
+'~하지 않는 것'은 바로 앞에 **not**을 붙입니다.
+* I'm sorry for not calling you. = 전화하지 않아서 미안해.
+? Playing games (is / are) my hobby. >> is :: 주어는 '하는 것' 하나입니다.
+? She is interested in (learn / learning) Chinese. >> learning :: 전치사 in 뒤입니다.
+## 동명사를 좋아하는 동사
+want 뒤에 to가 오듯이, 뒤에 **-ing만** 오는 동사가 있습니다. 우선 다섯 개를 외우세요. (더 많은 동사는 34단원에서 배웁니다.)
+|동사|뜻|예|
+|enjoy|즐기다|enjoy danc**ing**|
+|finish|끝내다|finish read**ing**|
+|mind|꺼리다, 싫어하다|mind wait**ing**|
+|avoid|피하다|avoid eat**ing** sweets|
+|give up|포기하다|give up smok**ing**|
+* We finished cleaning the room. = 우리는 방 청소를 끝냈다.
+* Do you mind opening the window? = 창문을 열어도 괜찮을까요?
+& **to는 앞으로 할 일, -ing는 하고 있거나 해 본 일.** 해 본 일이라야 즐기고, 하던 일이라야 끝내거나 포기할 수 있습니다.
+? I enjoy (to listen / listening) to music. >> listening :: enjoy는 -ing를 좋아합니다.
+? She finished (writing / to write) the letter. >> writing :: 쓰던 일을 끝냈습니다.
+## 진행형의 -ing와 어떻게 다를까
+모양은 같지만 하는 일이 다릅니다. **등호(=)**를 넣어 보세요.
+%ingtwo|My job is teaching math는 일 = 가르치는 것, She is teaching math는 가르치는 중|pan
+%+ s | 💼 = 📐 | My job is *teaching* math. | 일 = 가르치는 것 (동명사)
+%+ v | 👩‍🏫 | She is *teaching* math. | 가르치는 중 (진행형)
+* My job is teaching math. = 내 일은 수학을 가르치는 것이다. (일 = 가르치는 것)
+* She is teaching math. = 그녀는 수학을 가르치고 있다. (그녀 ≠ 가르치는 것)
+명사 앞에 붙은 -ing도 두 가지입니다.
+|모양|뜻|종류|
+|a **sleeping** bag|잠**자기 위한** 가방, 침낭|동명사|
+|a **sleeping** baby|**자고 있는** 아기|진행의 뜻(현재분사)|
+? My dream is becoming a chef.의 becoming은? (동명사 / 진행형) >> 동명사 :: 꿈 = 되는 것, 등호가 됩니다.
+? a waiting room의 waiting은? (기다리기 위한 / 기다리고 있는) >> 기다리기 위한 :: 방이 기다리는 것이 아닙니다.
+## 통째로 외우는 표현
+|표현|뜻|
+|go -ing|~하러 가다|
+|be busy -ing|~하느라 바쁘다|
+|feel like -ing|~하고 싶다|
+|spend 시간, 돈 -ing|~하는 데 시간, 돈을 쓰다|
+|look forward **to** -ing|~하기를 손꼽아 기다리다|
+|be used **to** -ing|~하는 데 익숙하다|
+|cannot help -ing|~하지 않을 수 없다|
+|be worth -ing|~할 가치가 있다|
+|It is no use -ing|~해도 소용없다|
+|on -ing / by -ing|~하자마자 / ~함으로써|
+* Let's go fishing. = 낚시하러 가자.
+* I feel like eating pizza. = 나는 피자가 먹고 싶다.
+* I'm looking forward to seeing you. = 너를 만나기를 손꼽아 기다리고 있어.
+? Mom is busy (to cook / cooking). >> cooking :: be busy -ing입니다.
+? He spent an hour (doing / to do) his homework. >> doing :: spend 시간 -ing입니다.
+## 누가 하는지 밝힐 때
+동명사가 나타내는 일을 **다른 사람**이 하면 동명사 앞에 '~의'(소유격)를 씁니다.
+* I don't like his singing at night. = 나는 그가 밤에 노래하는 것이 싫다. (노래하는 사람은 그)
+문장의 엔진보다 **더 먼저 일어난 일**은 **having p.p.**로 씁니다. He is proud of **having won** the prize.(상을 받았던 것) 이 모양은 52단원에서 자세히 배웁니다.
+? Do you mind (I / my) sitting here? >> my :: 앉는 사람은 나이므로 '나의'를 씁니다.
+## 자주 틀리는 것
+! **look forward to의 to는 전치사입니다.** I look forward to **see** you.(X) → I look forward to **seeing** you.(O)
+! **used to 세 가지를 구별하세요.** used to **play** 예전에 하곤 했다 / be used to **playing** 하는 데 익숙하다 / be used to **make** 만드는 데 쓰이다.
+! **동사를 그대로 주어 칸에 앉히지 마세요.** **Read** books is fun.(X) → **Reading** books is fun.(O)
+? I'm used to (get / getting) up early. >> getting :: '익숙하다'의 to는 전치사입니다.
+? 바른 문장은? (Eat fast is not good. / Eating fast is not good.) >> Eating fast is not good. :: 주어 칸에는 이름이 앉습니다.
+## 시험에는 이렇게 나옵니다
+|시험에서 묻는 말|푸는 방법|
+|밑줄 친 -ing의 **쓰임이 다른 것**은?|be 뒤이면 등호를 넣어 보기. 되면 동명사, 안 되면 진행형|
+|빈칸에 들어갈 수 **없는 동사**는? (I ___ reading.)|뒤가 -ing이면 want, hope, decide는 안 됨|
+|동사의 모양을 **알맞게 고치시오.**|앞이 전치사, enjoy, finish이면 -ing|
+? 쓰임이 다른 하나는? (I like singing. / He is singing. / Singing is fun.) >> He is singing. :: '노래하고 있다'는 진행형입니다.
+? I ___ reading comics.에 들어갈 수 없는 것은? (enjoy / want) >> want :: want 뒤에는 to부정사가 옵니다.
+## 끊어 읽기
+/ Drinking / enough water / is / good for your health. = 마시는 것은 / 충분한 물을 / ~하다 / 건강에 좋은 = 충분한 물을 마시는 것은 건강에 좋다.
+/ My brother / gave up / learning / the piano. = 우리 형은 / 포기했다 / 배우는 것을 / 피아노를 = 우리 형은 피아노 배우기를 포기했다.
+/ She / left / the room / without saying / goodbye. = 그녀는 / 떠났다 / 방을 / 말하지 않고 / 잘 있으라고 = 그녀는 인사도 없이 방을 나갔다.
+## 한눈에 정리
+|자리|예|기억할 것|
+|주어|Swimming is fun.|하나로 셈|
+|보어|My hobby is cooking.|주어 = -ing|
+|목적어|I enjoy cooking.|enjoy, finish, mind, avoid, give up|
+|전치사 뒤|good at cooking|전치사 뒤에는 늘 -ing|
+~ -ing가 '~하는 것'이면 동명사. 주어 칸에서는 하나로 센다.
+=4
+@w 동명사가 주어인 문장으로 바꿔 쓰세요.\nIt is dangerous to swim in this river. :: Swimming in this river is dangerous. :: to swim in this river를 Swimming in this river로 바꿔 주어 칸에 앉힙니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nWe are looking forward to visit your country. :: We are looking forward to visiting your country. :: look forward to의 to는 전치사이므로 뒤에 -ing가 옵니다.
+@w 조건에 맞게 영어로 쓰세요. '사람들을 돕는 것은 나를 행복하게 한다.'\n조건: Helping으로 시작하고 make를 쓰되 필요하면 모양을 바꿀 것 :: Helping people makes me happy. :: 주어는 '돕는 것' 하나이므로 makes입니다. 바로 앞의 people에 속지 마세요.
+@c 밑줄 친 -ing가 동명사인 것끼리 묶은 것은?\nⓐ His job is [driving] a bus.\nⓑ He is [driving] a bus now.\nⓒ They avoid [driving] at night.\nⓓ Who is [driving] the car? :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓐ는 그의 일 = 운전하는 것, ⓒ는 avoid의 목적어입니다. ⓑ와 ⓓ는 '운전하고 있다'는 진행형입니다.
+@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nI feel like (A)[to go / going] out today. My sister wants (B)[to stay / staying] home. She is busy (C)[to draw / drawing] a comic. :: going - to stay - drawing | going - staying - drawing | to go - to stay - drawing | going - to stay - to draw :: (A) feel like -ing, (B) want to, (C) be busy -ing입니다.
