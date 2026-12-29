@@ -97,6 +97,39 @@
 |접속사|말을 이어 줌|칸과 칸 사이|and, but|
 |감탄사|느낌을 나타냄|기차 밖|wow, oh|
 ~ 명사를 꾸미거나 등호가 되면 형용사, 나머지를 꾸미면 부사.
+=1
+@c 명사가 아닌 것은? :: listen | water | friendship | hospital :: listen은 '듣다'라는 움직임이므로 동사입니다. 우정(friendship)처럼 만질 수 없는 것도 명사입니다.
+@c 다음 문장에서 동사는? Birds build nests in spring. :: build | Birds | nests | spring :: '짓는다'라는 움직임입니다.
+@c 다음 문장에서 형용사는? The old man walks slowly. :: old | man | walks | slowly :: 명사 man이 어떤지 알려 줍니다.
+@c 다음 문장에서 부사는? My brother eats breakfast quickly. :: quickly | brother | eats | breakfast :: 어떻게 먹는지 알려 주는 말로, 동사 eats를 꾸밉니다.
+@c 부사로 바르게 바꾼 것은? :: heavy - heavily | easy - easyly | slow - slowily | good - goodly :: 자음 + y는 y를 i로 바꾸고 -ly를 붙입니다. easy는 easily, slow는 slowly, good은 well입니다.
+@c 다음 문장에서 대명사는? He has a new bike. :: He | has | new | bike :: 사람 이름 대신 쓴 말입니다.
+@c 다음 문장에서 전치사는? The ball is under the table. :: under | ball | is | table :: 명사 the table 앞에서 위치를 나타냅니다.
+@c 빈칸에 알맞은 접속사는? I like summer, ___ my sister likes winter. :: but | in | very | it :: '나는 여름을 좋아하지만 여동생은 겨울을 좋아한다'로 두 말을 잇습니다.
+@c 다음 문장에서 밑줄 친 말의 품사는? My mother is a [nurse]. :: 명사 | 보어 | 주어 | 형용사 :: nurse는 '간호사'라는 이름이므로 명사입니다. 보어는 앉은 칸의 이름입니다.
+@c 빈칸에 알맞은 말은? The cake smells ___. :: sweet | sweetly | sweetness | badly :: 케이크 = 달콤한 상태이므로 보어 칸에 형용사가 옵니다.
+=2
+@c 두 단어의 관계가 나머지와 다른 것은? :: friend - friendly | kind - kindly | quick - quickly | loud - loudly :: friend는 명사라서 friendly는 형용사입니다. 나머지는 형용사와 부사입니다.
+@c 어법상 틀린 문장은? :: He sings beautiful. | He sings well. | He is a good singer. | His song is beautiful. :: 동사 sings를 꾸미므로 부사 beautifully를 써야 합니다.
+@c 어법상 바른 문장은? :: The boy is very quiet. | The boy very quiet. | The boy is very quietly. | The boy quiet. :: quiet는 '조용한'이라는 형용사이므로 엔진 is가 있어야 합니다.
+@c 밑줄 친 play의 품사가 나머지와 다른 것은? :: The school [play] is on Friday. | We [play] tennis after school. | They [play] the piano. | Children [play] in the park. :: 첫 문장의 play는 주어 칸에 앉은 '연극'이라는 명사입니다. 나머지는 동사입니다.
+@c (A), (B)에 알맞은 말은?\nShe is a (A)[careful / carefully] driver. She drives (B)[careful / carefully]. :: careful - carefully | careful - careful | carefully - careful | carefully - carefully :: 명형 동부! 명사 driver는 형용사가, 동사 drives는 부사가 꾸밉니다.
+@c 밑줄 친 말이 형용사인 것은? :: She has a [lovely] voice. | She sings [softly]. | She practices [hard]. | She sings very [well]. :: 명사 voice를 꾸밉니다. love라는 명사에 ly가 붙으면 형용사입니다.
+@c 밑줄 친 말의 뜻이 바른 것은? He [hardly] studies. :: 거의 ~않는다 | 열심히 | 매우 많이 | 힘들게 :: hardly는 '거의 ~않다', '열심히'는 hard입니다.
+@c 빈칸에 들어갈 수 없는 말은? You look ___ today. :: happily | tired | great | different :: look 뒤는 보어 칸이므로 부사는 탈 수 없습니다.
+@c 밑줄 친 단어의 품사와 문장 성분이 바르게 짝지어진 것은? We love [music]. :: 명사 - 목적어 | 명사 - 주어 | 동사 - 목적어 | 형용사 - 보어 :: 신분은 명사이고, '무엇을' 칸에 앉았으므로 목적어입니다.
+@c 다음 문장의 동사와 그것을 꾸미는 부사를 차례대로 쓴 것은? The tall girl by the door speaks very clearly. :: speaks - clearly | tall - very | speaks - very | is - clearly :: by the door를 묶으면 엔진은 speaks입니다. clearly가 speaks를 꾸미고, very는 clearly를 꾸밉니다.
+=3
+@w 괄호 안의 말을 알맞은 모양으로 바꿔 빈칸에 쓰세요. The snail moves very ___. (slow) :: slowly :: 동사 moves를 꾸미므로 부사입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The library very quiet. :: The library is very quiet. :: quiet는 형용사라서 엔진이 될 수 없습니다. is를 넣습니다.
+@w 다음 문장에서 전치사를 찾아 쓰세요. My grandparents live near the sea. :: near :: 명사 the sea 앞에서 위치를 나타냅니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The flowers smell nicely. :: The flowers smell nice. :: 꽃 = 좋은 상태이므로 보어 칸에는 형용사가 옵니다.
+@w 두 문장이 같은 뜻이 되도록 빈칸에 한 단어를 쓰세요. He is a good swimmer. = He swims ___. :: well :: good의 부사는 모양이 완전히 다른 well입니다.
+@w 다음 문장에서 형용사를 찾아 쓰세요. My friendly neighbor always helps us. :: friendly :: 명사 neighbor를 꾸밉니다. friend + ly는 형용사입니다.
+@o 그 작은 소녀는 조용히 말한다. :: The little girl speaks quietly. :: 형용사 little은 명사 앞에, 부사 quietly는 동사 뒤에 놓습니다.
+@o 이 수프는 맛있어 보인다. :: This soup looks delicious. :: looks 뒤 보어 칸에 형용사가 옵니다.
+@o 우리 삼촌은 작은 마을에 산다. :: My uncle lives in a small town. :: 전치사 in + 명사 a small town이 한 덩어리입니다.
+@o 그 문제는 어렵지만 재미있다. :: The question is difficult but interesting. :: 접속사 but이 두 형용사를 잇습니다.
 =4
 @w 두 문장이 같은 뜻이 되도록 빈칸에 한 단어를 쓰세요.\nShe is a careful driver. = She drives ___. :: carefully :: '조심스러운 운전자'가 '조심스럽게 운전한다'로 바뀌었습니다. 동사 drives를 꾸미므로 부사입니다.
 @w 어법상 틀린 단어를 하나 고쳐 문장 전체를 다시 쓰세요.\nMy math teacher always speaks kind to us. :: My math teacher always speaks kindly to us. :: 동사 speaks를 꾸미므로 부사 kindly가 맞습니다.

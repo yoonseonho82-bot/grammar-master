@@ -6,7 +6,7 @@
 ? will not을 줄이면? >> won't :: 모양이 많이 바뀝니다.
 ? We (is / are) going to leave. >> are :: be동사는 주어에 맞춥니다.
 ? It will (cold / be cold) tomorrow. >> be cold :: cold는 형용사이므로 be가 필요합니다.
-? I'm going to the bank.의 뜻은? (은행에 가는 중 / 은행을 할 예정) >> 은행에 가는 중 :: to 뒤에 장소가 왔습니다.
+? I'm going to the bank.의 뜻은? (은행에 가는 중 / 은행에서 일할 예정) >> 은행에 가는 중 :: to 뒤에 장소가 왔습니다.
 ## 먼저 보기: 엔진에 붙이는 양념
 %modal|I swim에 can, may, must, should를 붙이면 뜻이 달라진다|rows
 %+ 수영할 수 있다 | I:s can:c swim.:v
@@ -109,6 +109,39 @@ have to는 일반동사처럼 **do**를 불러 바꿉니다. **Do** I have to go
 |have to|해야 한다|don't have to **안 해도 된다**|
 |should|하는 게 좋다|shouldn't 안 하는 게 좋다|
 ~ 조동사 + 동사원형. must not은 금지, don't have to는 자유.
+=1
+@c 어법상 바른 문장은? :: She can drive a truck. | She cans drive a truck. | She can drives a truck. | She can to drive a truck. :: 조동사는 모양이 그대로이고 뒤에는 동사원형이 옵니다.
+@c 의문문으로 바르게 바꾼 것은? He can play the drums. :: Can he play the drums? | Does he can play the drums? | Can he plays the drums? | Do he can play the drums? :: 조동사를 맨 앞으로 보냅니다.
+@c 밑줄 친 can의 뜻은? You [can] use my umbrella. I have two. :: ~해도 된다 | ~할 수 없다 | ~해야 한다 | ~일 리 없다 :: 우산을 빌려 가도 된다는 허락입니다.
+@c 밑줄 친 may의 뜻은? Take a coat. It [may] be cold tonight. :: ~일지도 모른다 | ~해도 된다 | ~해야 한다 | ~할 수 있다 :: 날씨를 짐작하는 말입니다.
+@c 빈칸에 알맞은 말은? My sister ___ wear glasses. Her eyes are bad. :: has to | have to | must to | having to :: 주어가 한 명이므로 has to입니다.
+@c 빈칸에 알맞은 말은? You look tired. You ___ go to bed early. :: should | can't | may not | should to :: 부드럽게 충고할 때 should를 씁니다.
+@c 다음 문장의 뜻은? You don't have to pay. It's free. :: 돈을 낼 필요가 없다. | 돈을 내면 안 된다. | 돈을 내야 한다. | 돈을 낼 수 없다. :: don't have to는 '~할 필요가 없다'입니다.
+@c 빈칸에 알맞은 말은? This is a library. You ___ talk loudly. :: must not | don't have to | have to | must :: 도서관에서 떠드는 것은 하면 안 되는 일입니다.
+@c 빈칸에 알맞은 말은? He just ate two pizzas. He ___ be hungry now. :: can't | must | should | has to :: 방금 많이 먹었으니 배고플 리 없습니다.
+@c 빈칸에 알맞은 말은? You had better ___ the doctor. :: see | saw | to see | seeing :: had better 뒤에는 동사원형이 옵니다.
+=2
+@c 밑줄 친 must의 뜻이 나머지와 다른 것은? :: You ran ten kilometers! You [must] be thirsty. | You [must] stop at the red light. | We [must] be on time. | Students [must] bring their books. :: '목마른 것이 틀림없다'입니다. 나머지는 '~해야 한다'입니다.
+@c 두 문장의 뜻이 같지 않은 것은? :: You must not go. / You don't have to go. | You can swim. / You are able to swim. | You need not hurry. / You don't have to hurry. | May I come in? / Can I come in? :: must not은 '하면 안 된다', don't have to는 '할 필요가 없다'입니다.
+@c 어법상 틀린 문장은? :: I will can help you tomorrow. | I will be able to help you tomorrow. | I can help you tomorrow. | I'm able to help you now. :: 조동사 will과 can은 나란히 쓸 수 없습니다.
+@c 밑줄 친 may의 뜻이 나머지와 다른 것은? :: You [may] eat my cookies. | She [may] be at home. | It [may] snow tomorrow. | They [may] not know the way. :: '먹어도 된다'라는 허락입니다. 나머지는 '~일지도 모른다'입니다.
+@c 어법상 바른 문장은? :: You had better not eat this. | You had not better eat this. | You had better not ate this. | You had better don't eat this. :: not은 better 뒤, 동사원형 앞에 놓습니다.
+@c 어법상 틀린 문장은? :: He have to leave now. | He has to leave now. | He must leave now. | He doesn't have to leave now. :: he이므로 has to입니다.
+@c 대화의 빈칸에 알맞은 말은?\nA: Is that Mr. Kang over there?\nB: It ___ be him. He is in Canada now. :: can't | must | should | can :: 캐나다에 있으니 그 사람일 리 없습니다.
+@c 다음 표지판의 뜻을 바르게 쓴 것은? 수영 금지 :: You must not swim here. | You don't have to swim here. | You may swim here. | You should swim here. :: 금지는 must not으로 말합니다.
+@c 빈칸에 차례대로 알맞은 말은?\nLast night I ___ finish my report, so I ___ go to bed early. :: had to - couldn't | must - can't | had to - can't | must - couldn't :: 지난밤 일이므로 must 대신 had to, can의 과거 could를 씁니다.
+@c 밑줄 친 부분을 바르게 고친 것은? You must [careful] with the knife. :: be careful | are careful | carefully | 고칠 필요 없음 :: 조동사 뒤에 형용사가 오려면 원형 be가 필요합니다.
+=3
+@w be able to를 써서 바꿔 쓰세요. My little brother can count to one hundred. :: My little brother is able to count to one hundred. :: 한 명이므로 is able to입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. She shoulds eat more vegetables. :: She should eat more vegetables. :: 조동사는 누가 와도 모양이 그대로입니다.
+@w 부정문으로 바꾸세요. (줄임말 사용) He has to work on Sunday. :: He doesn't have to work on Sunday. :: have to는 일반동사처럼 do를 불러 부정합니다.
+@w 빈칸에 알맞은 한 단어를 쓰세요. '아마도 그들은 집에 있을 거야.' ___ they are at home. :: Maybe / Perhaps :: 뒤에 주어와 동사가 있으므로 한 단어 '아마도'입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Are you have to wear a uniform? :: Do you have to wear a uniform? :: have to는 do로 묻습니다.
+@w 과거 문장으로 바꾸세요. We have to wait outside. :: We had to wait outside. :: have to의 과거는 had to입니다.
+@o 너는 늦은 밤에 뛰면 안 된다. :: You must not run late at night. :: 금지이므로 must not + 원형 run입니다.
+@o 그 가방은 비쌀지도 모른다. :: The bag may be expensive. :: 짐작하는 may 뒤에 be + 형용사를 씁니다.
+@o 우리는 오늘 그 방을 청소할 필요가 없다. :: We don't have to clean the room today. :: don't have to는 '~할 필요가 없다'입니다.
+@o 제가 당신의 전화기를 써도 될까요? :: May I use your phone? :: 허락을 구할 때 May를 맨 앞에 놓습니다.
 =4
 @w 두 문장이 같은 뜻이 되도록 don't have to를 써서 바꿔 쓰세요.\nYou need not bring your lunch. :: You don't have to bring your lunch. / You do not have to bring your lunch. :: need not = don't have to, '~할 필요가 없다'입니다.
 @w 주어진 말을 넣어 문장 전체를 다시 쓰세요.\nI must clean my room. (yesterday) :: I had to clean my room yesterday. / Yesterday I had to clean my room. :: must에는 과거 모양이 없으므로 had to를 씁니다.

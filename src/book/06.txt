@@ -103,6 +103,39 @@
 |셀 수 없음|그대로 (a 없음)|a cup of처럼 그릇을 세기|
 |서로 아는 것|the + 명사|the + 명사|
 ~ 셀 수 있으면 a나 -s, 못 세면 둘 다 금지. 처음은 a, 아는 것은 the.
+=1
+@c 여럿을 나타내는 모양이 바른 것은? :: dish - dishes | baby - babys | day - daies | potato - potatos :: 쉬 소리로 끝나므로 -es입니다. 나머지는 babies, days, potatoes입니다.
+@c 빈칸에 알맞은 말은? The dentist looks at my ___. :: teeth | tooths | teeths | toothes :: tooth는 oo가 ee로 바뀝니다.
+@c 여럿을 나타내는 모양이 잘못된 것은? :: deer - deers | knife - knives | woman - women | mouse - mice :: deer는 하나든 여럿이든 모양이 같습니다.
+@c 셀 수 없는 명사는? :: homework | question | orange | child :: homework에는 a도 -s도 붙이지 않습니다.
+@c 빈칸에 알맞은 말은? I need two ___ for my drawing. :: pieces of paper | piece of papers | papers | piece of paper :: 종이는 못 세고 조각(piece)을 셉니다. -s는 piece에 붙습니다.
+@c 빈칸에 알맞은 말은? The bread ___ still warm. :: is | are | am | be :: 셀 수 없는 명사는 하나로 생각합니다.
+@c 빈칸에 알맞은 말은? She works as ___ engineer. :: an | a | two | 필요 없음 :: engineer의 첫소리가 '에'이므로 an입니다.
+@c 빈칸에 알맞은 말은? He goes to ___ university in Seoul. :: a | an | two | 필요 없음 :: university는 '유'로 시작하므로 a입니다.
+@c 빈칸에 알맞은 말은? I have a bag. ___ bag is very old. :: The | A | An | 필요 없음 :: 앞에서 말한 바로 그 가방이므로 The입니다.
+@c 빈칸에 관사가 필요 없는 것은? :: We go there by ___ subway. | Look at ___ moon. | Open ___ window, please. | She plays ___ violin. :: by + 교통수단에는 관사를 쓰지 않습니다. 나머지는 모두 the가 들어갑니다.
+=2
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? (a 또는 an) :: ___ useful book | ___ interesting book | ___ empty box | ___ old man :: useful은 '유'로 시작하므로 a이고, 나머지는 an입니다.
+@c 어법상 틀린 문장은? :: He gives me an advice. | He gives me some advice. | He gives me a piece of advice. | His advice is good. :: advice는 셀 수 없으므로 an을 붙이지 않습니다.
+@c 어법상 바른 문장은? :: Three sheep are on the hill. | Three sheeps are on the hill. | Three sheep is on the hill. | A sheep are on the hill. :: sheep은 모양이 그대로이고, 세 마리이므로 are입니다.
+@c 짝지은 단위가 어색한 것은? :: a loaf of water | a cup of tea | a slice of pizza | a pair of pants :: loaf는 빵 한 덩이를 셀 때 씁니다. 물은 a glass of water입니다.
+@c 어법상 틀린 문장은? :: We play the tennis on Saturdays. | We play tennis on Saturdays. | He plays the piano well. | They have lunch at noon. :: 운동 앞에는 관사를 쓰지 않습니다.
+@c 밑줄 친 the를 쓴 까닭이 '하나뿐이기 때문'인 것은? :: [The] sun is very bright. | I have a cat. [The] cat is small. | [The] book on my desk is yours. | She plays [the] guitar. :: 해는 하나뿐입니다. 나머지는 앞에서 말한 것, 뒤에서 꾸며 정해진 것, 악기입니다.
+@c '우유 세 잔'을 바르게 쓴 것은? :: three glasses of milk | three glass of milk | three glass of milks | three milks of glass :: 우유는 못 세고 잔을 셉니다. glass는 스 소리로 끝나므로 -es를 붙입니다.
+@c 빈칸에 차례대로 알맞은 말은?\nThe news ___ good, and my parents ___ happy. :: is - are | are - is | is - is | are - are :: news는 셀 수 없어서 is, 부모님은 두 분이므로 are입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? The [leafs] on the tree are red. :: leaves | leaf | leafes | 고칠 필요 없음 :: -f로 끝나는 leaf는 leaves로 바뀝니다.
+@c 밑줄 친 부분의 뜻이 바른 것은? She goes to the gym twice [a week]. :: 일주일마다 | 어떤 한 주에 | 일주일 동안 | 지난주에 :: a에는 '~마다'라는 뜻도 있습니다. twice a week는 일주일에 두 번입니다.
+=3
+@w 괄호 안의 말을 여럿을 나타내는 모양으로 쓰세요. There are five ___ in the photo. (woman) :: women :: 가운데 소리가 바뀌어 women이 됩니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I want an cup of hot tea. :: I want a cup of hot tea. :: cup의 첫소리가 '아, 에, 이, 오, 우'가 아니므로 a입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The furnitures in this room are old. :: The furniture in this room is old. :: furniture는 셀 수 없으므로 -s를 빼고 is를 씁니다.
+@w 빈칸에 a, an, the 가운데 알맞은 것을 쓰세요. My brother is ___ honest student. :: an :: honest는 h가 소리 나지 않아 '아'로 시작합니다.
+@w 괄호 안의 말을 써서 빈칸을 채우세요. '빵 네 조각' four ___ bread (slice) :: slices of :: 빵은 못 세고 조각을 셉니다. slice에 -s를 붙입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. She plays piano every evening. :: She plays the piano every evening. :: 악기 앞에는 the를 씁니다.
+@o 우리 언니는 작은 사무실에서 일한다. :: My sister works in a small office. :: 셀 수 있는 명사 office가 하나이므로 a를 붙입니다.
+@o 그 쥐들은 부엌에 있다. :: The mice are in the kitchen. :: mouse가 여럿이면 mice이므로 are입니다.
+@o 그는 버스를 타고 학교에 간다. :: He goes to school by bus. :: go to school과 by bus에는 관사를 쓰지 않습니다.
+@o 나는 물 한 잔이 필요하다. :: I need a glass of water. :: 물은 못 세고 잔을 셉니다.
 =4
 @w 어법상 틀린 곳을 두 군데 고쳐 문장 전체를 다시 쓰세요.\nThe childs have a lot of homeworks today. :: The children have a lot of homework today. :: child의 여럿은 children, homework는 셀 수 없으므로 -s를 붙이지 않습니다.
 @w 조건에 맞게 영어로 쓰세요. '나는 하루에 물 여섯 잔을 마신다.'\n조건: glass와 day를 쓰되 필요하면 모양을 바꿀 것 :: I drink six glasses of water a day. / I drink six glasses of water every day. :: 물은 셀 수 없으므로 잔을 셉니다. a day는 '하루에'입니다.

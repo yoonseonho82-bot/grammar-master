@@ -1,9 +1,10 @@
-"""src/book/NN.txt 72개를 읽어 검사한다. 문제: 옛 자료(src/uNN.txt)의 30개 + 이 파일의 =4. 새 단원은 =1~=4가 모두 이 파일에 있다."""
+"""src/book/NN.txt 72개를 읽어 검사한다. 문제는 단원마다 =1 =2 =3 =4 모두 이 파일에 있고 10, 10, 10, 5개다(제작기준.md)."""
 import re,glob,sys,os,collections,tempfile
 sys.path.insert(0,'tools')
 import parse as P
 from cur import load
 NEED=['자주 틀리는 것','시험에는 이렇게 나옵니다','끊어 읽기','한눈에 정리']
+nm=lambda s:' '.join(re.findall(r"[a-z']+",re.sub(r'\*\*|[\[\]]','',s).lower()))
 def book():
     B,CU,M=load();O={};P.errs.clear()
     for c in CU:
@@ -20,17 +21,20 @@ def book():
         if not any(h.startswith('먼저 보기') for h in H):e('먼저 보기 없음')
         if not any(b[0]=='i' for b in u['body']):e('그림 없음')
         if not any(b[0]=='s' for b in u['body']):e('~ 없음')
-        w=[0,0,0] if c['m'][0]<=60 else [10,10,10]
-        if [k[i] for i in(1,2,3)]!=w or not 5<=k[4]<=10:e(f'문항 수 {dict(k)}')
+        T=''.join(q['t'] for q in u['qs'])
+        if T!='c'*20+'w'*6+'o'*4+'www'+'cc':e(f'문제 구성 {dict(k)} {T}')
+        X={nm(b[1]) for b in u['body'] if b[0]=='x'}|{nm(y) for b in u['body'] if b[0]=='c' for y in re.split(r' / |[()]',b[1])}
+        for i,q in enumerate(u['qs'],1):
+            for y in re.split(r'\n| / | :: ',q['q'])+(q['o'] if q['t']=='c' else q['a']):
+                if len(nm(y).split())>3 and nm(y) in X:e(f'{i}번 본문과 같은 문장: {y[:60]}')
+            if not re.search(r'[다요까]\.\)?$',q['e']):e(f'{i}번 해설 끝: {q["e"][-20:]}')
         if sum(b[0]=='r' for b in u['body'])<3:e('끊어 읽기 3개 미만')
     return O
 if __name__=='__main__':
     import art2;art2.run();O=book();S={}
-    for f in sorted(glob.glob('src/u*.txt')):
-        for q in P.parse(f)['qs']:S[(q['q'],str(sorted(q.get('o',q['a']))))]=f[-7:]
     for n,u in O.items():
         for q in u['qs']:
             k=(q['q'],str(sorted(q.get('o',q['a']))))
-            if k in S and not(n<3):P.errs.append(f'중복 {n}단원 {S[k]} {q["q"][:40]}')
+            if k in S :P.errs.append(f'중복 {n}단원 {S[k]} {q["q"][:40]}')
             S[k]=f'{n}단원'
     print('쓴 단원',len(O),'새 문제',sum(len(u['qs']) for u in O.values()));print('\n'.join(P.errs) or '오류 없음')

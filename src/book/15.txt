@@ -99,6 +99,39 @@
 |in 안|월, 계절, 연도|안쪽, 넓은 곳|
 숫자 기간은 for, 이름 있는 기간은 during. 끝내면 by, 계속하면 until.
 ~ 시각은 at, 하루는 on, 길면 in. 전치사 뒤에는 명사.
+=1
+@c 빈칸에 알맞은 말은? The movie begins ___ 7:30. :: at | on | in | during :: 시각은 콕 집은 점이므로 at입니다.
+@c 빈칸에 알맞은 말은? We don't go to school ___ Saturdays. :: on | at | in | until :: 요일은 하루이므로 on입니다.
+@c 빈칸에 알맞은 말은? The new library will open ___ October. :: in | on | at | by the :: 월은 긴 시간이므로 in입니다.
+@c 빈칸에 알맞은 말은? She lived in China ___ six years. :: for | during | until | by :: 6이라는 숫자로 센 기간이므로 for입니다.
+@c 빈칸에 알맞은 말은? I'll wait here ___ you come back. :: until | by | for | at :: 돌아올 때까지 쭉 기다리는 것이므로 until입니다.
+@c 빈칸에 알맞은 말은? My room is ___ the third floor. :: on | in | at | into :: 층은 닿아 있는 면이므로 on입니다.
+@c 빈칸에 알맞은 말은? The house stands ___ two tall trees. :: between | among | through | into :: 나무 둘 사이이므로 between입니다.
+@c 빈칸에 알맞은 말은? The cat jumped ___ the box and hid there. :: into | across | along | out :: 상자 안으로 들어가 숨었습니다.
+@c 빈칸에 알맞은 말은? He eats noodles ___ chopsticks. :: with | by | like | as :: 도구를 가지고 하는 일이므로 with입니다.
+@c 빈칸에 알맞은 말은? She left without ___ her coat. :: taking | take | to take | took :: 전치사 뒤에 동사를 쓰려면 -ing를 붙입니다.
+=2
+@c 빈칸에 들어갈 전치사가 나머지와 다른 것은? :: ___ my birthday | ___ 2030 | ___ the evening | ___ spring :: 특별한 하루는 on이고, 나머지는 in입니다.
+@c 어법상 틀린 문장은? :: I'll see you on next Friday. | I'll see you next Friday. | I'll see you on Friday. | I'll see you in the afternoon. :: next 앞에는 전치사를 붙이지 않습니다.
+@c 빈칸에 공통으로 알맞은 말은?\nThe hotel is ___ the sea. / Send it to me ___ tomorrow. :: by | at | on | until :: '바다 옆에'와 '내일까지'에 모두 쓰는 말은 by입니다.
+@c 어법상 바른 문장은? :: We watched TV during dinner. | We watched TV for dinner time. | We watched TV during two hours. | We watched TV for the vacation. :: during 뒤에는 이름 있는 기간, for 뒤에는 숫자로 센 기간이 옵니다.
+@c 밑줄 친 like의 쓰임이 나머지와 다른 것은? :: I [like] rainy days. | He runs [like] the wind. | Your bag looks [like] mine. | She acts [like] a baby. :: 엔진 칸에 앉은 '좋아한다'라는 동사입니다. 나머지는 '~처럼, ~ 같은'이라는 전치사입니다.
+@c 어법상 틀린 문장은? :: I went to home early. | I went home early. | I went to the park early. | I came here early. :: home은 '집으로'라는 부사이므로 to를 붙이지 않습니다.
+@c 문장과 뜻이 바르게 짝지어진 것은? :: He spoke as a doctor. (의사로서 말했다) | He spoke like a doctor. (의사로서 말했다) | Come by six. (여섯 시까지 계속 와라) | Wait until six. (여섯 시 전에 끝내라) :: as는 진짜 그 신분으로, like는 흉내나 비슷함입니다. by는 끝내는 때, until은 계속하는 때입니다.
+@c 빈칸에 차례대로 알맞은 말은?\nThe sun came ___ the window, and I walked ___ the street to the store. :: through - across | across - through | among - into | through - between :: 창을 통과하여, 길을 가로질러입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? He is interested in [cook] Korean food. :: cooking | to cook | cooks | 고칠 필요 없음 :: 전치사 in 뒤에는 동사-ing가 옵니다.
+@c 빈칸에 알맞은 말은? ___ the concert, all the people were quiet. :: During | While | For | Until to :: 뒤에 명사 the concert만 있으므로 전치사 During입니다. while 뒤에는 주어 + 동사가 옵니다.
+=3
+@w 빈칸에 알맞은 전치사를 쓰세요. My mom was born ___ July 7th, 1980. :: on :: 날짜는 하루이므로 on입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. We talked during three hours. :: We talked for three hours. :: 숫자로 센 기간 앞에는 for를 씁니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. You must hand in your report until Monday. :: You must hand in your report by Monday. :: 한 번 내면 끝나는 일이므로 by입니다.
+@w 빈칸에 알맞은 한 단어를 쓰세요. '그 가게는 우체국 뒤에 있다.' The store is ___ the post office. :: behind :: '~ 뒤에'는 behind입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. My father goes to work by the car. :: My father goes to work by car. :: by + 교통수단에는 관사를 쓰지 않습니다.
+@w 괄호 안의 말을 알맞은 모양으로 쓰세요. I am sorry for ___ late. (be) :: being :: 전치사 for 뒤이므로 be에 -ing를 붙입니다.
+@o 우리는 바닷가를 따라 걸었다. :: We walked along the beach. :: '~을 따라서'는 along입니다.
+@o 그녀는 세 시까지 도서관에서 공부했다. :: She studied in the library until three. :: 쭉 계속한 일이므로 until입니다.
+@o 그 열쇠는 문 앞에 있었다. :: The key was in front of the door. :: '~ 앞에'는 in front of입니다.
+@o 그 새는 창문 밖으로 날아갔다. :: The bird flew out of the window. :: '~ 밖으로'는 out of입니다.
 =4
 @w 빈칸에 알맞은 전치사를 차례대로 쓰세요. (예: at, on, in)\nThe concert starts ___ seven ___ Friday. It will last ___ two hours. :: at, on, for :: 시각은 at, 요일은 on, 숫자로 센 기간은 for입니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThank you for invite me to your party. :: Thank you for inviting me to your party. :: 전치사 for 뒤에는 동사-ing가 옵니다. invite는 e를 빼고 -ing입니다.

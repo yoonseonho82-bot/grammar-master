@@ -88,6 +88,39 @@ want와 to go 사이에 **you** 한 단어가 들어갔을 뿐인데, 가는 사
 |want, ask, tell, allow, expect|to부정사|want you **to come**|
 |make, have, let / see, hear|동사원형|let me **go**|
 ~ 목적어 = 상태면 형용사, 목적어가 할 일이면 to부정사. 목적어 뒤에 is를 넣어 확인한다.
+=1
+@c 다음 문장에서 목적어를 설명하는 말은? People call the city the Big Apple. :: the Big Apple | People | the city | call :: 그 도시 = 빅 애플이므로 목적격보어입니다.
+@c 빈칸에 알맞은 말은? The long trip made us ___. :: tired | tiredly | to tired | be tire :: 우리 = 피곤한 상태이므로 형용사입니다.
+@c 빈칸에 알맞은 말은? Please keep the classroom ___. :: quiet | quietly | to quiet | quietness :: The classroom is quiet가 되므로 형용사입니다.
+@c '그들은 아기를 하나라고 이름 지었다'를 바르게 쓴 것은? :: They named the baby Hana. | They named Hana the baby. | They named the baby to Hana. | They named the baby as is Hana. :: 목적어 다음에 목적어를 설명하는 이름을 놓습니다.
+@c 빈칸에 알맞은 말은? My teacher advised me ___ more books. :: to read | read | reading | that read :: advise + 사람 + to부정사입니다.
+@c 빈칸에 알맞은 말은? Mom told us ___ too much noise. :: not to make | to not making | don't make | not make :: '~하지 말라고'는 to 앞에 not을 놓습니다.
+@c 다음 문장에서 기타를 치는 사람은? She wants him to play the guitar. :: 그(him) | 그녀(She) | 두 사람 모두 | 알 수 없음 :: 목적어 뒤의 to부정사는 목적어가 할 일입니다.
+@c 빈칸에 알맞은 말은? Dad let me ___ his camera. :: use | to use | used | using to :: let은 목적어 뒤에 동사원형을 씁니다.
+@c 빈칸에 알맞은 말은? We watched the sun ___ behind the hill. :: go down | to go down | goes down | went down :: watch는 목적어 뒤에 동사원형이나 -ing를 씁니다.
+@c 빈칸에 알맞은 말은? I had my bike ___ yesterday. '자전거가 고쳐지게 했다' :: fixed | fix | fixing | to fix :: 자전거는 스스로 고치지 못하고 고쳐지므로 p.p.입니다.
+=2
+@c 빈칸에 들어갈 수 없는 말은? My parents ___ me to learn swimming. :: made | wanted | encouraged | allowed :: make는 목적어 뒤에 동사원형을 씁니다.
+@c 어법상 틀린 문장은? :: I want that you help me. | I want you to help me. | I asked you to help me. | You helped me. :: want 뒤에는 that 문장이 오지 않습니다.
+@c 문장의 형식이 나머지와 다른 것은? :: He made me a kite. | He made me angry. | He made me his partner. | He made his mom proud. :: 나 ≠ 연이므로 '나에게 연을' 만들어 준 4형식입니다. 나머지는 목적어를 설명하는 5형식입니다.
+@c 어법상 바른 문장은? :: This blanket keeps the baby warm. | This blanket keeps the baby warmly. | This blanket keeps warm the baby to. | This blanket keeps the baby to warm. :: 아기 = 따뜻한 상태이므로 목적어 뒤에 형용사입니다.
+@c 어법상 틀린 문장은? :: The guard ordered the man stopped. | The guard ordered the man to stop. | The guard told the man to stop. | The guard made the man stop. :: order는 목적어 뒤에 to부정사를 씁니다.
+@c 다음을 한 문장으로 바르게 옮긴 것은? My sister said to me, "Don't touch my cake." :: My sister told me not to touch her cake. | My sister told me don't touch her cake. | My sister told me to not touching her cake. | My sister told not me to touch her cake. :: tell + 사람 + not to부정사이고, my는 말한 사람에 맞춰 her가 됩니다.
+@c 문장의 뜻이 바른 것은? I found the box empty. :: 나는 그 상자가 비어 있다는 것을 알았다. | 나는 빈 상자를 찾아 주었다. | 나는 그 상자를 비웠다. | 나는 상자에게 빈 것을 주었다. :: 상자 = 빈 상태이므로 '~하다는 것을 알게 되다'입니다.
+@c 빈칸에 차례대로 알맞은 말은?\nI got my dad ___ me up. He made me ___ in the back seat. :: to pick - sit | pick - to sit | to pick - to sit | pick - sit :: get은 to부정사, make는 동사원형을 씁니다.
+@c 어법상 틀린 문장은? :: I heard my friend to shout. | I heard my friend shout. | I heard my friend shouting. | I heard my friend's voice. :: hear는 목적어 뒤에 동사원형이나 -ing를 씁니다.
+@c 밑줄 친 부분을 바르게 고친 것은? The teacher expects us [finish] the project by Friday. :: to finish | finishing | finished | 고칠 필요 없음 :: expect + 목적어 + to부정사입니다.
+=3
+@w 틀린 부분을 고쳐 다시 쓰세요. The story made the children sadly. :: The story made the children sad. :: 아이들 = 슬픈 상태이므로 형용사입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. My brother let me to wear his jacket. :: My brother let me wear his jacket. :: let은 목적어 뒤에 동사원형을 씁니다.
+@w 빈칸을 두 단어로 채우세요. My coach said to me, "Run faster." → My coach told me ___ faster. :: to run :: 명령문의 동사에 to를 씌웁니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. She asked I to open the window. :: She asked me to open the window. :: 목적어 칸이므로 me입니다.
+@w 괄호 안의 말을 알맞은 모양으로 쓰세요. My mother doesn't want me ___ alone at night. (go, 두 단어로) :: to go :: want + 목적어 + to부정사입니다.
+@w 괄호 안의 말을 알맞은 모양으로 쓰세요. He had his picture ___ by a famous photographer. (take) :: taken :: 사진은 찍히는 것이므로 p.p.입니다.
+@o 우리는 그를 우리의 대표로 뽑았다. :: We elected him our leader. :: 목적어 다음에 목적어를 설명하는 명사를 놓습니다.
+@o 의사는 우리 할머니께 매일 걸으라고 충고했다. :: The doctor advised my grandmother to walk every day. :: advise + 사람 + to부정사입니다.
+@o 이 앱은 당신이 무료로 전화할 수 있게 해 준다. :: This app enables you to make free calls. :: enable + 목적어 + to부정사입니다.
+@o 나는 누군가 문을 두드리는 것을 들었다. :: I heard someone knock on the door. :: hear + 목적어 + 동사원형입니다.
 =4
 @w 대화를 보고 빈칸을 채워 한 문장으로 쓰세요.\nTeacher: Turn off your phones.\n→ The teacher told us ___. :: The teacher told us to turn off our phones. / to turn off our phones :: 명령문의 동사에 to를 씌우고, 우리가 들은 말이므로 your는 our로 바뀝니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nHer parents don't allow her stay out late. :: Her parents don't allow her to stay out late. / Her parents do not allow her to stay out late. :: allow + 사람 + to부정사입니다.

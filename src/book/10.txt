@@ -82,6 +82,39 @@ have가 '**먹다, 시간을 보내다**'라는 뜻이면 움직임이므로 쓸
 |지금 하고 있다|am, is, are + -ing|now, Look!|
 |그때 하고 있었다|was, were + -ing|then, at nine last night|
 ~ 진행형 = be + -ing. 카메라에 찍히는 움직임만.
+=1
+@c 빈칸에 알맞은 말은? My dad ___ dinner now. :: is cooking | cooking | is cook | cooks is :: 진행형에는 be동사와 -ing가 모두 필요합니다.
+@c 빈칸에 알맞은 말은? The birds ___ over the lake. (지금 보이는 모습) :: are flying | is flying | flying | are fly :: 새가 여럿이므로 are + flying입니다.
+@c 빈칸에 알맞은 말은? I ___ a shower when you called. :: was taking | am taking | was take | were taking :: 네가 전화한 지난 때에 하고 있던 일이므로 was + -ing입니다.
+@c -ing를 바르게 붙인 것은? :: dance - dancing | swim - swiming | lie - lieing | write - writting :: 소리 없는 e를 빼고 -ing를 붙입니다. 나머지는 swimming, lying, writing입니다.
+@c -ing를 잘못 붙인 것은? :: study - studing | tie - tying | get - getting | ride - riding :: study는 y를 바꾸거나 빼지 않고 studying으로 씁니다.
+@c 부정문으로 바르게 바꾼 것은? It is raining. :: It isn't raining. | It doesn't raining. | It isn't rain. | It not is raining. :: 엔진이 be동사이므로 is 뒤에 not을 답니다.
+@c 의문문으로 바르게 바꾼 것은? They are playing chess. :: Are they playing chess? | Do they playing chess? | Do they are playing chess? | Are they play chess? :: be동사를 맨 앞으로 보냅니다. do를 부르지 않습니다.
+@c 빈칸에 알맞은 말은? Listen! Someone ___ the piano. :: is playing | plays | is play | played :: Listen!은 지금 들리는 소리를 가리킵니다.
+@c 빈칸에 알맞은 말은? My grandfather ___ tea every afternoon. :: drinks | is drinking | drinking | is drink :: 매일 오후에 하는 습관이므로 현재형입니다.
+@c 진행형으로 쓸 수 없는 문장은? :: I need a new pen. | I write a letter. | I clean my desk. | I run in the park. :: 필요로 하는 마음은 카메라에 찍히지 않습니다.
+=2
+@c 어법상 틀린 문장은? :: This book is belonging to me. | This book belongs to me. | I am reading this book. | I was reading this book. :: belong은 상태를 나타내므로 진행형으로 쓰지 않습니다.
+@c 밑줄 친 부분이 가까운 미래를 나타내는 것은? :: I'm [having] dinner with Kate tomorrow. | I'm [having] dinner now. | I'm [doing] my homework right now. | Look! He's [dancing]. :: 내일로 이미 정해 둔 약속입니다. 나머지는 지금 하고 있는 일입니다.
+@c 어법상 바른 문장은? :: We are having fun at the pool. | We are having a big house. | We having fun at the pool. | We are have fun at the pool. :: have가 '시간을 보내다'라는 뜻이면 진행형으로 쓸 수 있습니다. 집을 '가지고 있다'는 상태입니다.
+@c 두 문장의 뜻을 바르게 말한 것은?\n(A) Jane sings on Saturdays.\n(B) Jane is singing. :: (A)는 습관, (B)는 지금 하는 일 | (A)는 지금 하는 일, (B)는 습관 | 둘 다 습관 | 둘 다 지금 하는 일 :: on Saturdays는 토요일마다라는 뜻이므로 현재형, be + -ing는 지금 하는 일입니다.
+@c 대화의 빈칸에 알맞은 말은?\nA: Was he sleeping at that time?\nB: No, ___. He was watching a movie. :: he wasn't | he didn't | he isn't | he doesn't :: was로 물었으므로 was로 답합니다.
+@c 빈칸에 차례대로 알맞은 말은?\nSora usually ___ jeans, but today she ___ a skirt. :: wears - is wearing | is wearing - wears | wears - wears | wearing - is wearing :: usually는 습관, today는 지금 입고 있는 모습입니다.
+@c 어법상 틀린 문장은? :: Do you waiting for the bus? | Are you waiting for the bus? | Were you waiting for the bus? | You are waiting for the bus. :: 진행형의 엔진은 be동사이므로 Are로 묻습니다.
+@c 밑줄 친 말의 쓰임이 나머지와 다른 것은? :: He [is] a farmer. | He [is] digging a hole. | They [are] planting trees. | I [am] watering the plants. :: 첫 문장은 '~이다'라는 뜻이고, 나머지는 -ing와 함께 진행형을 만듭니다.
+@c 밑줄 친 부분을 바르게 고친 것은? The students [was talking] when the teacher came in. :: were talking | are talking | was talk | 고칠 필요 없음 :: 학생들은 여럿이고 지난 일이므로 were talking입니다.
+@c '너는 무엇을 찾고 있니?'를 바르게 쓴 것은? :: What are you looking for? | What do you looking for? | What you are looking for? | What are you look for? :: What 다음에 be동사 + 주어 + -ing 순서입니다.
+=3
+@w 진행형으로 바꾸세요. The cat sleeps on my bed. :: The cat is sleeping on my bed. :: s를 떼고 is + sleeping으로 씁니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The boys are runing in the hall. :: The boys are running in the hall. :: 짧은 모음 하나 + 자음 하나이므로 n을 한 번 더 씁니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I am wanting some water. :: I want some water. :: 원하는 마음은 진행형으로 쓰지 않습니다.
+@w 부정문으로 바꾸세요. (줄임말 사용) We were listening to music. :: We weren't listening to music. :: 엔진 were 뒤에 not을 답니다.
+@w 괄호 안의 말을 알맞은 모양으로 쓰세요. Look! The sun ___ behind the mountain. (set, 진행형으로 두 단어) :: is setting :: 해는 하나이므로 is, set은 t를 한 번 더 씁니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. My sister taking a picture now. :: My sister is taking a picture now. :: -ing는 엔진이 아니므로 is가 필요합니다.
+@o 그 아기는 엄마를 보고 웃고 있다. :: The baby is smiling at his mother. :: is + smiling, smile은 e를 뺍니다.
+@o 그들은 지금 아침을 먹고 있지 않다. :: They are not having breakfast now. :: have가 '먹다'라는 뜻이므로 진행형으로 쓸 수 있습니다.
+@o 너는 어젯밤 열 시에 자고 있었니? :: Were you sleeping at ten last night? :: Were를 맨 앞에 놓고 sleeping을 씁니다.
+@o 우리 형은 거실에서 책을 읽고 있었다. :: My brother was reading in the living room. :: was + reading, 장소는 뒤에 놓습니다.
 =4
 @w 주어진 말을 넣어 진행형 문장으로 바꿔 쓰세요.\nJina writes a letter. (now) :: Jina is writing a letter now. :: 지금 하는 일이므로 is + -ing, write는 e를 빼고 writing입니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nWhat did you doing at ten last night? :: What were you doing at ten last night? :: doing이 있으므로 엔진은 be동사, 지난밤이므로 were입니다.

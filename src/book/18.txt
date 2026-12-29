@@ -101,9 +101,42 @@ want 뒤에 to가 오듯이, 뒤에 **-ing만** 오는 동사가 있습니다. �
 |목적어|I enjoy cooking.|enjoy, finish, mind, avoid, give up|
 |전치사 뒤|good at cooking|전치사 뒤에는 늘 -ing|
 ~ -ing가 '~하는 것'이면 동명사. 주어 칸에서는 하나로 센다.
+=1
+@c 빈칸에 알맞은 말은? ___ a bike is good exercise. :: Riding | Ride | Rides | Rode :: 주어 칸에는 이름이 앉으므로 -ing를 붙입니다.
+@c 빈칸에 알맞은 말은? My favorite activity is ___ in the lake. :: swimming | swim | swims | swam :: 활동 = 수영하는 것, 보어 칸의 동명사입니다.
+@c 빈칸에 알맞은 말은? She is afraid of ___ alone. :: sleeping | sleep | to sleep | sleeps :: 전치사 of 뒤에는 -ing가 옵니다.
+@c 빈칸에 알맞은 말은? Taking photos of birds ___ my dad's hobby. :: is | are | be | were :: birds가 아니라 '찍는 것' 하나가 주어입니다.
+@c 빈칸에 알맞은 말은? He is thinking about ___ meat. '고기를 먹지 않는 것에 대해' :: not eating | eating not | don't eat | not eat :: '~하지 않는 것'은 -ing 바로 앞에 not을 붙입니다.
+@c 빈칸에 알맞은 말은? He finished ___ the fence. :: painting | to paint | paint | painted :: finish 뒤에는 -ing만 옵니다.
+@c 뒤에 -ing를 쓰는 동사끼리 묶은 것은? :: enjoy, mind | want, avoid | hope, finish | decide, plan :: enjoy, finish, mind, avoid, give up은 -ing를 좋아합니다. want, hope, decide, plan 뒤에는 to부정사가 옵니다.
+@c 밑줄 친 -ing가 '~하는 것'이라는 뜻인 것은? :: Her job is [selling] flowers. | She is [selling] flowers now. | Who is [selling] flowers? | They are [selling] flowers. :: 일 = 꽃을 파는 것, 등호가 되므로 동명사입니다.
+@c 빈칸에 알맞은 말은? It's a nice day. I feel like ___ a walk. :: taking | to take | take | took :: feel like -ing가 '~하고 싶다'입니다.
+@c 다음 문장에서 노래를 크게 부르는 사람은? I don't mind her singing loudly. :: 그녀 | 나 | 우리 모두 | 알 수 없음 :: 동명사 앞의 소유격 her가 그 일을 하는 사람을 알려 줍니다.
+=2
+@c 밑줄 친 -ing의 쓰임이 나머지와 다른 것은? :: The boy is [collecting] stamps. | My hobby is [collecting] stamps. | [Collecting] stamps is fun. | He enjoys [collecting] stamps. :: '모으고 있다'는 진행형입니다. 나머지는 '모으는 것'이라는 동명사입니다.
+@c 어법상 틀린 문장은? :: She gave up to learn French. | She gave up learning French. | She wants to learn French. | She enjoys learning French. :: give up 뒤에는 -ing가 옵니다.
+@c 밑줄 친 -ing의 뜻이 나머지와 다른 것은? :: a [crying] child | a [dining] room | a [washing] machine | [running] shoes :: '울고 있는 아이'로 진행의 뜻입니다. 나머지는 '~하기 위한'이라는 동명사입니다.
+@c 어법상 바른 문장은? :: He is used to driving at night. | He is used to drive at night. | He used to driving at night. | He is used driving at night. :: '~하는 데 익숙하다'의 to는 전치사이므로 -ing가 옵니다.
+@c 문장의 뜻이 바른 것은? My grandfather used to drive a taxi. :: 할아버지는 예전에 택시를 운전하셨다. | 할아버지는 택시 운전에 익숙하시다. | 할아버지는 택시를 사용하신다. | 할아버지는 지금 택시를 운전하고 계신다. :: used to + 동사원형은 '예전에는 ~했다'입니다.
+@c 빈칸에 들어갈 수 없는 말은? They ___ playing board games. :: hope | enjoy | finished | avoid :: hope 뒤에는 to부정사가 옵니다.
+@c 어법상 틀린 문장은? :: Eat too much sugar is bad for you. | Eating too much sugar is bad for you. | To eat too much sugar is bad for you. | It is bad to eat too much sugar. :: 동사를 그대로 주어 칸에 앉힐 수 없습니다.
+@c 빈칸에 차례대로 알맞은 말은?\nI decided ___ a diary. I spend ten minutes ___ in it every night. :: to keep - writing | keeping - writing | to keep - to write | keeping - to write :: decide는 to부정사, spend 시간은 -ing와 함께 씁니다.
+@c 밑줄 친 부분을 바르게 고친 것은? Would you mind [to close] the door? :: closing | close | closed | 고칠 필요 없음 :: mind 뒤에는 -ing가 옵니다.
+@c 밑줄 친 부분의 뜻은? [It is no use worrying] about the past. :: 걱정해도 소용없다 | 걱정하지 않을 수 없다 | 걱정할 가치가 있다 | 걱정하느라 바쁘다 :: It is no use -ing는 '~해도 소용없다'입니다.
+=3
+@w 괄호 안의 말을 알맞은 모양으로 쓰세요. The children are good at ___ trees. (climb) :: climbing :: 전치사 at 뒤이므로 -ing입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I enjoy to talk with my grandmother. :: I enjoy talking with my grandmother. :: enjoy 뒤에는 -ing가 옵니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Growing vegetables are not easy. :: Growing vegetables is not easy. :: 주어는 '기르는 것' 하나입니다.
+@w 동명사를 써서 두 문장을 이으세요. He left. He didn't say a word. → He left without ___ a word. (빈칸에 들어갈 한 단어) :: saying :: 전치사 without 뒤이므로 saying입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. My sister is busy to prepare for the exam. :: My sister is busy preparing for the exam. :: be busy -ing가 '~하느라 바쁘다'입니다.
+@w 괄호 안의 말을 알맞은 모양으로 쓰세요. We look forward to ___ you at the festival. (meet) :: meeting :: look forward to의 to는 전치사입니다.
+@o 우리 아버지는 텔레비전 보는 것을 싫어하지 않으신다. :: My father doesn't mind watching TV. :: mind 뒤에는 -ing가 옵니다.
+@o 매일 걷는 것은 너의 심장에 좋다. :: Walking every day is good for your heart. :: 동명사 주어는 하나로 세므로 is입니다.
+@o 우리는 겨울에 스키 타러 간다. :: We go skiing in winter. :: go -ing가 '~하러 가다'입니다.
+@o 그녀는 그 실수를 한 것에 대해 사과했다. :: She said sorry for making the mistake. :: 전치사 for 뒤에 동명사가 옵니다.
 =4
 @w 동명사가 주어인 문장으로 바꿔 쓰세요.\nIt is dangerous to swim in this river. :: Swimming in this river is dangerous. :: to swim in this river를 Swimming in this river로 바꿔 주어 칸에 앉힙니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nWe are looking forward to visit your country. :: We are looking forward to visiting your country. :: look forward to의 to는 전치사이므로 뒤에 -ing가 옵니다.
-@w 조건에 맞게 영어로 쓰세요. '사람들을 돕는 것은 나를 행복하게 한다.'\n조건: Helping으로 시작하고 make를 쓰되 필요하면 모양을 바꿀 것 :: Helping people makes me happy. :: 주어는 '돕는 것' 하나이므로 makes입니다. 바로 앞의 people에 속지 마세요.
+@w 조건에 맞게 영어로 쓰세요. '좋은 친구를 사귀는 것은 쉽지 않다.'\n조건: Making으로 시작하고 easy를 써서 여섯 단어로 쓸 것 :: Making good friends is not easy. :: 주어는 friends가 아니라 '사귀는 것' 하나이므로 is입니다.
 @c 밑줄 친 -ing가 동명사인 것끼리 묶은 것은?\nⓐ His job is [driving] a bus.\nⓑ He is [driving] a bus now.\nⓒ They avoid [driving] at night.\nⓓ Who is [driving] the car? :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓐ는 그의 일 = 운전하는 것, ⓒ는 avoid의 목적어입니다. ⓑ와 ⓓ는 '운전하고 있다'는 진행형입니다.
 @c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nI feel like (A)[to go / going] out today. My sister wants (B)[to stay / staying] home. She is busy (C)[to draw / drawing] a comic. :: going - to stay - drawing | going - staying - drawing | to go - to stay - drawing | going - to stay - to draw :: (A) feel like -ing, (B) want to, (C) be busy -ing입니다.

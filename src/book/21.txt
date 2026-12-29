@@ -113,6 +113,39 @@ do you **think**가 들어간 질문에서는 의문사를 **맨 앞**으로 보
 |감탄하기|명사가 있으면 What, 없으면 How|
 |확인하기|긍정이면 부정 꼬리, 부정이면 긍정 꼬리|
 ~ 명령은 동사원형, 감탄은 명사가 있으면 What, 꼬리는 시소처럼 반대로.
+=1
+@c 명령문으로 바른 것은? :: Be careful on the ice. | Careful on the ice. | Are careful on the ice. | You careful on the ice. :: careful은 형용사이므로 앞에 Be를 붙입니다.
+@c 빈칸에 알맞은 말은? ___ afraid of the dog. It's very gentle. :: Don't be | Don't | Not be | Doesn't be :: 형용사 afraid 앞에는 be가 필요하므로 Don't be입니다.
+@c 빈칸에 알맞은 말은? Leave now, ___ you will catch the last bus. :: and | or | but | because :: '그러면 탈 수 있을 것이다'라는 좋은 결과이므로 and입니다.
+@c 빈칸에 알맞은 말은? What about ___ our bikes to the river? :: riding | ride | to ride | rode :: about은 전치사이므로 -ing가 옵니다.
+@c 빈칸에 알맞은 말은? ___ a brave girl she is! :: What | How | Which | Who :: she is를 가리면 a brave girl, 명사가 남습니다.
+@c 빈칸에 알맞은 말은? ___ slowly the turtle moves! :: How | What | What a | Who :: the turtle moves를 가리면 부사 slowly만 남습니다.
+@c 빈칸에 알맞은 말은? Your father speaks Chinese, ___? :: doesn't he | isn't he | does he | don't he :: speaks는 일반동사이고 앞이 긍정이므로 doesn't he입니다.
+@c Don't you have a pen?이라는 물음에, 펜이 있으면 하는 대답은? :: Yes, I do. | No, I do. | Yes, I don't. | No, I don't. :: 질문이 어떻든 사실이 긍정이면 Yes입니다.
+@c 빈칸에 알맞은 말은? Can you tell me ___? :: where the restroom is | where is the restroom | where the restroom | is where the restroom :: 문장 안으로 들어간 질문은 주어 + 동사 순서입니다.
+@c 빈칸에 알맞은 말은? I wonder ___ the shop is open now. :: if | what | that | who :: 의문사가 없는 질문은 if나 whether로 잇습니다.
+=2
+@c 어법상 틀린 문장은? :: What a beautiful flowers these are! | What beautiful flowers these are! | How beautiful these flowers are! | What a beautiful flower this is! :: 꽃이 여럿이므로 a를 쓸 수 없습니다.
+@c 부가의문문이 틀린 것은? :: Your aunt lives in Jeju, isn't she? | You can drive, can't you? | It was fun, wasn't it? | They don't know him, do they? :: lives는 일반동사이므로 꼬리는 doesn't she입니다.
+@c 다음 문장과 뜻이 같은 것은? Be quiet, or the baby will wake up. :: If you aren't quiet, the baby will wake up. | If you are quiet, the baby will wake up. | Unless you aren't quiet, the baby will wake up. | Because you are quiet, the baby will wake up. :: or는 '그렇지 않으면'이므로 If you aren't로 바꿉니다.
+@c 어법상 바른 문장은? :: Let's not talk about it now. | Let's don't talk about it now. | Let's not talking about it now. | Not let's talk about it now. :: Let's not + 동사원형 순서입니다.
+@c 우리가 함께 할 일을 제안하는 말이 아닌 것은? :: Why did you clean the park? | Shall we clean the park? | Why don't we clean the park? | How about cleaning the park? :: 까닭을 묻는 문장입니다. 나머지는 '~하자'라는 제안입니다.
+@c 대화의 빈칸에 알맞은 말은?\nA: Don't you like carrots?\nB: ___ I never eat them. :: No, I don't. | Yes, I do. | Yes, I don't. | No, I do. :: 먹지 않는다는 사실이 부정이므로 No입니다. 우리말 '응'에 속지 마세요.
+@c 두 문장을 바르게 이은 것은? Do you know? + When does the movie start? :: Do you know when the movie starts? | Do you know when does the movie start? | Do you know when the movie start? | Do you know when starts the movie? :: does가 사라지고 동사가 starts로 돌아옵니다.
+@c 어법상 바른 문장은? :: What do you think he wants? | Do you think what he wants? | What do you think does he want? | Do you think what does he want? :: do you think가 들어간 질문에서는 의문사가 맨 앞으로 갑니다.
+@c 빈칸에 차례대로 알맞은 말은?\nLet's take a taxi, ___? / Close the window, ___? :: shall we - will you | will you - shall we | don't we - don't you | shall we - do you :: Let's의 꼬리는 shall we, 명령문의 꼬리는 will you입니다.
+@c 밑줄 친 부분을 바르게 고친 것은? Mr. Han never drinks coffee, [doesn't he]? :: does he | is he | doesn't Mr. Han | 고칠 필요 없음 :: never가 있으면 부정문이므로 꼬리는 긍정입니다.
+=3
+@w 부정 명령문으로 바꾸세요. (Don't 사용) Swim after dinner. :: Don't swim after dinner. :: 명령문의 부정은 Don't + 동사원형입니다.
+@w What으로 시작하는 감탄문으로 바꿔 쓰세요. It is a very funny story. :: What a funny story it is! :: What + a + 형용사 + 명사 + 주어 + 동사 순서이고 very는 뺍니다.
+@w 빈칸에 알맞은 부가의문문을 쓰세요. Sumin didn't break the cup, ___? (수민은 여자) :: did she :: 앞이 부정이므로 꼬리는 긍정이고, 수민은 she로 받습니다.
+@w 명령문으로 시작해 같은 뜻으로 바꿔 쓰세요. If you turn right, you will find the post office. → Turn right, ___ you will find the post office. (빈칸에 들어갈 한 단어) :: and :: '그러면'에 해당하는 and입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. How about play cards after lunch? :: How about playing cards after lunch? :: about 뒤에는 -ing가 옵니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I don't remember where did I meet him. :: I don't remember where I met him. :: 문장 안에서는 주어 + 동사 순서이므로 did가 사라지고 met이 됩니다.
+@o 절대 모르는 사람을 따라가지 마라. :: Never follow a stranger. :: Never + 동사원형으로 시작합니다.
+@o 이 방은 정말 조용하구나! :: How quiet this room is! :: 명사가 앞으로 나오지 않으므로 How + 형용사 + 주어 + 동사입니다.
+@o 우리 산책하는 게 어때? :: Why don't we take a walk? :: Why don't we 뒤에는 동사원형이 옵니다.
+@o 나는 누가 이 편지를 보냈는지 안다. :: I know who sent this letter. :: 의문사가 주어이므로 바로 동사가 옵니다.
 =4
 @w How로 시작하는 감탄문으로 바꿔 쓰세요.\nWhat a tall building that is! :: How tall that building is! :: 명사 building을 주어로 옮기고 형용사 tall만 How 뒤에 남깁니다.
 @w If로 시작하는 같은 뜻의 문장으로 바꿔 쓰세요.\nPut on your coat, or you will catch a cold. :: If you don't put on your coat, you will catch a cold. / If you do not put on your coat, you will catch a cold. :: 명령문 뒤의 or는 '그렇지 않으면'이므로 If you don't로 바꿉니다.

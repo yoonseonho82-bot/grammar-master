@@ -86,6 +86,39 @@
 |보어|짐칸|무엇이다, 어떠하다|주어 = 그 말|
 |수식어|떼어 내는 칸|언제, 어디서, 어떻게|빼도 문장이 됨|
 ~ 엔진(동사)은 하나! 동사를 먼저 찾고 '누가?' 하고 묻는다.
+=1
+@c 문장을 기차라고 할 때 엔진 칸에 해당하는 것은? :: 동사 | 주어 | 목적어 | 수식어 :: 엔진이 기차를 달리게 하듯이 동사가 문장을 만듭니다.
+@c '나는 우유를 마신다'를 영어 순서로 바르게 쓴 것은? :: I drink milk. | I milk drink. | Milk I drink. | Drink milk I. :: '누가 한다'가 먼저 오고 '무엇을'이 뒤에 옵니다.
+@c 다음 문장에서 동사는? My uncle drives a bus. :: drives | My uncle | a bus | My :: '운전한다'라는 움직임을 나타내는 말입니다.
+@c 다음 문장에서 주어는? The baby sleeps well. :: The baby | sleeps | well | sleeps well :: 동사 sleeps에 대고 '누가?' 하고 물으면 The baby가 나옵니다.
+@c 다음 문장에서 목적어는? Jinho opens the window. :: the window | Jinho | opens | Jinho opens :: '무엇을' 여는지 알려 주는 말입니다.
+@c 다음 문장에서 보어는? The movie is long. :: long | The movie | is | The movie is :: 영화가 어떤지 설명합니다. 영화 = 긴 상태입니다.
+@c 다음 문장에서 떼어 내도 되는 수식어는? We clean the room on Sunday. :: on Sunday | We | clean | the room :: '언제'를 덧붙인 말입니다. 빼도 We clean the room.이라는 문장이 남습니다.
+@c 다음 문장에서 괄호로 묶을 말은? The cat on the sofa is white. :: on the sofa | The cat | is white | The cat on :: on부터 그 뒤의 이름 the sofa까지 묶습니다.
+@c 다음 문장의 동사는? The man with a red hat sells ice cream. :: sells | with | red | hat :: with a red hat을 괄호로 묶으면 The man sells ice cream.이 남습니다.
+@c 바르게 쓴 문장은? :: We live in Korea. | we live in Korea. | We live in korea. | We live in Korea :: 첫 글자와 나라 이름은 대문자로 쓰고, 끝에 마침표를 찍습니다.
+=2
+@c 밑줄 친 말의 문장 성분이 나머지와 다른 것은? :: He is [a singer]. | He knows [a singer]. | He meets [a singer]. | He helps [a singer]. :: 그 = 가수가 되는 것은 is가 있는 문장뿐이므로 이것만 보어입니다. 나머지는 목적어입니다.
+@c 문장이 아닌 것은? :: The new teacher from Canada. | The new teacher smiles. | The new teacher is tall. | The new teacher has a car. :: 동사가 없어서 '캐나다에서 온 새 선생님'에서 끝났습니다.
+@c 어법상 틀린 문장은? :: I am want water. | I want water. | I am thirsty. | I drink water. :: am과 want, 엔진이 두 개입니다.
+@c 다음 문장의 주어는? The students in the music room sing every morning. :: The students in the music room | The students | the music room | every morning :: 꾸미는 말 in the music room까지 모두 기관사 칸에 함께 탑니다.
+@c 두 문장의 뜻이 같은 것은? :: I study at home. / I study in my house. | The dog follows the cat. / The cat follows the dog. | Ben calls Kate. / Kate calls Ben. | The girl sees the boy. / The boy sees the girl. :: 영어는 자리가 뜻을 정하므로 주어와 목적어를 바꾸면 뜻이 바뀝니다. at home과 in my house만 뜻이 같습니다.
+@c 밑줄 친 말을 빼도 문장이 되는 것은? :: She reads [at night]. | She [reads] at night. | [She] reads at night. | She is [a reader]. :: at night는 '언제'를 덧붙이는 수식어입니다.
+@c '배고파'를 영어 문장으로 바르게 쓴 것은? :: I am hungry. | Hungry. | Am hungry. | I hungry. :: 우리말에 없어도 주어 I와 동사 am을 넣어야 합니다.
+@c 문장 성분을 차례대로 바르게 말한 것은? My father cooks dinner. :: 주어 - 동사 - 목적어 | 주어 - 동사 - 보어 | 주어 - 목적어 - 동사 | 동사 - 주어 - 목적어 :: 아버지와 저녁 식사는 같지 않으므로 dinner는 목적어입니다.
+@c 다음 문장의 동사는? The pencils in the box under the desk are new. :: are | in | under | new :: in the box와 under the desk를 묶으면 The pencils are new.가 남습니다.
+@c 밑줄 친 말이 보어인 것끼리 묶은 것은?\nⓐ The water is [cold].\nⓑ I like [cold water].\nⓒ My name is [Suji].\nⓓ I know [Suji]. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: 등호를 넣어 말이 되는 것은 물 = 차가운, 내 이름 = 수지입니다.
+=3
+@w 다음 문장에서 동사를 찾아 쓰세요. The boys near the gate wait for the bus. :: wait :: near the gate를 묶으면 The boys wait for the bus.가 남습니다.
+@w 다음 문장에서 주어를 모두 찾아 쓰세요. The bird on the roof sings beautifully. :: The bird on the roof :: 동사 sings에 대고 '무엇이?' 하고 물으세요. 꾸미는 말까지 주어입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I am play basketball. :: I play basketball. :: 엔진은 하나입니다. am을 뺍니다.
+@w 대문자와 문장 부호를 바르게 고쳐 다시 쓰세요. my friend jane lives in seoul :: My friend Jane lives in Seoul. :: 첫 글자, 사람 이름, 도시 이름을 대문자로 쓰고 마침표를 찍습니다.
+@w 수식어를 빼고 뼈대만 다시 쓰세요. My mother drinks coffee in the morning. :: My mother drinks coffee. :: in the morning은 '언제'를 덧붙인 말입니다.
+@w 한 단어를 넣어 문장으로 만들어 쓰세요. '그 상자는 무겁다.' The box heavy. :: The box is heavy. :: 엔진이 없습니다. '~이다'에 해당하는 is를 넣습니다.
+@o 우리 할머니는 꽃을 좋아하신다. :: My grandmother likes flowers. :: 누가(My grandmother) + 한다(likes) + 무엇을(flowers) 순서입니다.
+@o 그 학생들은 교실에서 점심을 먹는다. :: The students eat lunch in the classroom. :: '누가 한다 + 무엇을'을 먼저 놓고 '어디서'는 뒤로 보냅니다.
+@o 나의 가장 친한 친구는 가수이다. :: My best friend is a singer. :: 친구 = 가수이므로 a singer는 보어입니다.
+@o 벽에 있는 그 그림은 아름답다. :: The picture on the wall is beautiful. :: 꾸미는 말 on the wall은 The picture 바로 뒤에 붙습니다.
 =4
 @w 조건에 맞게 영어로 쓰세요. '내 남동생은 방과 후에 기타를 친다.'\n조건: My brother로 시작하고, plays와 after school을 쓸 것 :: My brother plays the guitar after school. / My brother plays guitar after school. :: 누가(My brother) + 한다(plays) + 무엇을(the guitar) + 언제(after school) 순서입니다.
 @w 다음은 동사가 없어 문장이 아닙니다. 한 단어를 넣어 '큰 가방을 든 그 소년은 내 친구이다'라는 문장으로 쓰세요.\nThe boy with a big bag my friend. :: The boy with a big bag is my friend. :: with a big bag을 괄호로 묶으면 The boy와 my friend만 남습니다. 둘을 잇는 동사 is가 필요합니다.

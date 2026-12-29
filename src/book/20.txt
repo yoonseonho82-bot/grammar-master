@@ -75,6 +75,39 @@ famous, useful, difficult처럼 두 마디가 넘는 단어는 대개 more, most
 |더 ~한|taller, more beautiful|than, 앞에는 much|
 |가장 ~한|the tallest, the most beautiful|in + 장소, of + 여럿|
 ~ 비교급 + than, the + 최상급 + in/of, '훨씬'은 much.
+=1
+@c 비교급이 바른 것은? :: wide - wider | busy - busyer | fat - fater | careful - carefuler :: -e로 끝나면 -r만 붙입니다. 나머지는 busier, fatter, more careful입니다.
+@c 최상급이 잘못된 것은? :: bad - baddest | little - least | good - best | much - most :: bad는 bad - worse - worst로 바뀝니다.
+@c 빈칸에 알맞은 말은? Today's homework is ___ than yesterday's. :: easier | easy | easiest | more easier :: than이 있으므로 비교급이고, y를 i로 바꾸고 -er을 붙입니다.
+@c 빈칸에 알맞은 말은? This song is ___ than the last one. :: more popular | popularer | most popular | more popularer :: 긴 단어는 앞에 more를 씁니다.
+@c 빈칸에 알맞은 말은? The second runner was much ___ than the first one. :: slower | slow | slowest | more slowly :: much 뒤에는 비교급이 옵니다. was 뒤 보어 칸이므로 형용사 slower입니다.
+@c 빈칸에 들어갈 수 없는 말은? The new phone is ___ thinner than the old one. :: very | much | a lot | far :: very는 비교급 앞에 쓸 수 없습니다.
+@c 빈칸에 알맞은 말은? This is ___ room in the hotel. :: the largest | larger | largest | the most large :: 최상급 앞에는 the를 붙입니다.
+@c 빈칸에 알맞은 말은? Minsu is the fastest runner ___ the five boys. :: of | in | than | at :: 견주는 여럿 앞에는 of를 씁니다.
+@c 빈칸에 알맞은 말은? The Nile is one of the longest ___ in the world. :: rivers | river | the river | a river :: 가장 긴 강들 가운데 하나이므로 여럿입니다.
+@c '내 점수는 네 것보다 나빴다'를 바르게 쓴 것은? :: My score was worse than yours. | My score was worse than you. | My score was badder than yours. | My score was worst than yours. :: 점수와 점수를 견주므로 yours, bad의 비교급은 worse입니다.
+=2
+@c 어법상 틀린 문장은? :: The sofa is more softer than the chair. | The sofa is softer than the chair. | The sofa is much softer than the chair. | The sofa is the softest in the store. :: more와 -er로 두 번 표시했습니다.
+@c 어법상 바른 문장은? :: One of the tallest buildings is in our city. | One of the tallest building is in our city. | One of the tallest buildings are in our city. | One of the most tallest buildings is in our city. :: one of 뒤에는 여럿, 동사는 '하나'에 맞춰 is입니다.
+@c 내용이 맞는 문장은? (연필 500원, 공책 1,500원, 가방 30,000원) :: The notebook is cheaper than the bag. | The pencil is more expensive than the notebook. | The bag is the cheapest of the three. | The notebook is the most expensive of the three. :: 공책이 가방보다 쌉니다. 가장 싼 것은 연필, 가장 비싼 것은 가방입니다.
+@c 밑줄 친 much의 쓰임이 나머지와 다른 것은? :: We don't have [much] time. | It is [much] colder today. | This box is [much] heavier. | She sings [much] better than me. :: '많은'이라는 뜻입니다. 나머지는 비교급 앞에서 '훨씬'이라는 뜻입니다.
+@c 어법상 틀린 문장은? :: This is the most oldest tree in the village. | This is the oldest tree in the village. | This tree is older than my house. | This tree is much older than that one. :: most와 -est를 함께 쓸 수 없습니다.
+@c 빈칸에 차례대로 알맞은 말은?\nYour drawing is ___ than mine. It is the ___ in our class. :: better - best | good - best | best - better | better - better :: than 앞은 비교급, the 뒤는 최상급입니다.
+@c 견주는 짝이 맞지 않는 문장은? :: The ears of a rabbit are longer than a cat. | My hands are bigger than yours. | Her room is brighter than mine. | A rabbit runs faster than a cat. :: 토끼의 귀와 고양이를 견주었습니다. 귀와 귀를 견주어야 합니다.
+@c 다음 두 문장을 바르게 합친 것은? Hana is 14. Her cousin is 11. :: Hana is older than her cousin. | Hana is younger than her cousin. | Hana is the oldest than her cousin. | Her cousin is older than Hana. :: 14세가 11세보다 나이가 많습니다.
+@c 밑줄 친 부분을 바르게 고친 것은? He finished his work [more quick] than me. :: more quickly | most quickly | more quicklier | 고칠 필요 없음 :: finished를 꾸미는 부사가 필요하고, -ly로 끝난 부사는 앞에 more를 씁니다.
+@c 빈칸에 알맞은 말은? August is usually ___ month of the year in Korea. :: the hottest | hotter | the hotest | the most hot :: 짧은 모음 하나 + 자음 하나이므로 t를 한 번 더 쓰고 the를 붙입니다.
+=3
+@w 괄호 안의 말을 알맞은 모양으로 쓰세요. The final match was ___ than the first one. (exciting) :: more exciting :: 긴 단어는 앞에 more를 씁니다.
+@w 괄호 안의 말을 알맞은 모양으로 쓰세요. Yesterday was the ___ day of my life. (happy) :: happiest :: 최상급이고 y를 i로 바꿉니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Our house is very smaller than theirs. :: Our house is much smaller than theirs. / Our house is far smaller than theirs. / Our house is a lot smaller than theirs. / Our house is even smaller than theirs. / Our house is still smaller than theirs. :: 비교급 앞에는 very 대신 much를 씁니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. My bike is newer than you. :: My bike is newer than yours. / My bike is newer than your bike. :: 자전거와 자전거를 견주어야 합니다.
+@w 두 문장을 비교급을 써서 한 문장으로 쓰세요. The museum is 50 years old. The library is 20 years old. → The museum ___. (old) :: is older than the library / The museum is older than the library. :: 박물관이 더 오래되었으므로 older than입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. This is the more useful app of all. :: This is the most useful app of all. :: '모든 것 가운데 가장'이므로 최상급 most입니다.
+@o 그녀는 우리 팀에서 가장 어린 선수이다. :: She is the youngest player on our team. :: the + 최상급 + 명사 순서입니다.
+@o 기차는 버스보다 훨씬 더 빠르다. :: The train is much faster than the bus. :: much를 비교급 바로 앞에 놓습니다.
+@o 이것은 내 인생에서 가장 중요한 시험이다. :: This is the most important test in my life. :: 긴 단어의 최상급은 the most를 씁니다.
+@o 그는 우리 도시에서 가장 부유한 사람 가운데 한 명이다. :: He is one of the richest people in our city. :: one of the + 최상급 + 여럿입니다.
 =4
 @w 두 문장을 비교급을 써서 한 문장으로 쓰세요.\nThe red box is 3 kg. The blue box is 5 kg.\n조건: The blue box로 시작하고 heavy를 쓸 것 :: The blue box is heavier than the red box. / The blue box is heavier than the red one. :: heavy는 y를 i로 바꾸고 -er, '~보다'는 than입니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nSoccer is one of the most popular sport in the world. :: Soccer is one of the most popular sports in the world. :: 여럿 가운데 하나이므로 one of the 최상급 뒤에는 여럿을 나타내는 명사가 옵니다.

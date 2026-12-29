@@ -88,6 +88,39 @@ s 스티커는 한 장뿐입니다. does가 이미 -es를 붙이고 있으니 �
 |의문문|Be동사 + 주어 ~?|Do / Does + 주어 + 동사원형 ~?|
 |대답|Yes, he **is**.|Yes, he **does**.|
 ~ 일반동사는 도우미 do를 부르고, does 뒤의 동사는 원형.
+=1
+@c 빈칸에 알맞은 말은? I ___ eat breakfast on Sundays. :: don't | doesn't | am not | isn't :: eat이 일반동사이고 주어가 I이므로 don't입니다.
+@c 빈칸에 알맞은 말은? My grandmother ___ use a computer. :: doesn't | don't | isn't | aren't :: 할머니 한 분은 she와 같으므로 doesn't입니다.
+@c 부정문으로 바르게 바꾼 것은? The bus stops here. :: The bus doesn't stop here. | The bus doesn't stops here. | The bus don't stop here. | The bus isn't stop here. :: does가 s를 가져가므로 stop으로 돌아갑니다.
+@c 의문문으로 바르게 바꾼 것은? Your parents like dogs. :: Do your parents like dogs? | Does your parents like dogs? | Are your parents like dogs? | Your parents do like dogs? :: 부모님은 여럿이므로 Do를 맨 앞에 놓습니다.
+@c 의문문으로 바르게 바꾼 것은? The train leaves at nine. :: Does the train leave at nine? | Does the train leaves at nine? | Do the train leave at nine? | Is the train leave at nine? :: Does가 s를 가져가므로 leave입니다.
+@c 빈칸에 알맞은 말은? A: Do you and your brother share a room? B: Yes, ___. :: we do | I do | you do | they are :: '너와 네 남동생'을 물었으므로 '우리'로 답하고, do로 물었으니 do로 답합니다.
+@c 빈칸에 알맞은 말은? A: Does this shirt have pockets? B: No, ___. :: it doesn't | it isn't | they don't | this doesn't :: 셔츠 하나는 it으로 받고, does로 물었으니 doesn't로 답합니다.
+@c 빈칸에 알맞은 말은? ___ your bag heavy? :: Is | Does | Do | Are :: heavy는 형용사라서 일반동사가 없습니다. be동사로 묻습니다.
+@c 빈칸에 알맞은 말은? ___ your bag have a name tag? :: Does | Is | Do | Are :: have라는 일반동사가 있으므로 Does로 묻습니다.
+@c 밑줄 친 do가 '하다'라는 뜻인 것은? :: I [do] yoga every morning. | [Do] you know my name? | We [do] not need money. | [Do] they live near you? :: 뒤에 다른 동사가 없고 '요가를 한다'로 해석됩니다.
+=2
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? :: ___ your sister angry? | ___ your sister cook well? | ___ he drive to work? | ___ it rain a lot here? :: angry는 형용사이므로 Is이고, 나머지는 Does입니다.
+@c 어법상 틀린 문장은? :: He doesn't knows my address. | He knows my address. | He doesn't know my address. | They don't know my address. :: doesn't 뒤의 동사는 원형 know입니다.
+@c 어법상 바른 문장은? :: Does your cat sleep a lot? | Does your cat sleeps a lot? | Is your cat sleep a lot? | Do your cat sleep a lot? :: 고양이 한 마리이므로 Does, 뒤의 동사는 원형입니다.
+@c 대화가 자연스러운 것은? :: A: Does he speak French? B: No, he doesn't. | A: Is he French? B: Yes, he does. | A: Do they speak French? B: No, they aren't. | A: Are you from France? B: Yes, I do. :: does로 물으면 does로 답합니다. be동사로 물으면 be동사로 답해야 합니다.
+@c 밑줄 친 does의 쓰임이 나머지와 다른 것은? :: She [does] the dishes at night. | [Does] she clean her room? | He [does] not eat fish. | [Does] it taste good? :: '설거지를 한다'라는 일반동사입니다. 나머지는 도우미입니다.
+@c 어법상 틀린 문장은? :: I don't my homework on Fridays. | I don't do my homework on Fridays. | I do my homework on Fridays. | I'm not at home on Fridays. :: '하다'를 부정하려면 도우미 don't 뒤에 일반동사 do가 또 있어야 합니다.
+@c 밑줄 친 부분을 바르게 고친 것은? My shoes [isn't look] clean. :: don't look | doesn't look | aren't look | don't looks :: look은 일반동사이고 신발은 여럿이므로 don't look입니다.
+@c 빈칸에 차례대로 알맞은 말은?\nTom ___ tall, but he ___ play basketball. :: is - doesn't | does - isn't | is - isn't | does - doesn't :: tall은 형용사이므로 is, play는 일반동사이므로 doesn't입니다.
+@c '그 식당은 월요일에 문을 열지 않는다'를 바르게 쓴 것은? :: The restaurant doesn't open on Mondays. | The restaurant don't open on Mondays. | The restaurant doesn't opens on Mondays. | The restaurant isn't open on Mondays not. :: 식당 하나이므로 doesn't, 뒤에는 원형 open입니다.
+@c 다음 질문의 주어는? Does the girl with the red umbrella live here? :: the girl with the red umbrella | the red umbrella | Does the girl | the girl :: 꾸미는 말 with the red umbrella까지 모두 주어입니다.
+=3
+@w 부정문으로 바꾸세요. (줄임말 사용) My phone has a good camera. :: My phone doesn't have a good camera. :: has는 have로 돌아갑니다.
+@w 의문문으로 바꾸세요. Your teacher gives a lot of homework. :: Does your teacher give a lot of homework? :: Does가 s를 가져가므로 give입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Are they want some juice? :: Do they want some juice? :: want라는 일반동사가 있으므로 do로 묻습니다.
+@w 빈칸에 알맞은 말을 두 단어로 쓰세요. A: Does Ms. Kim live alone? B: No, ___. She lives with her sister. :: she doesn't :: Ms. Kim은 she로 받고, does로 물었으니 doesn't로 답합니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I'm not remember his name. :: I don't remember his name. / I do not remember his name. :: remember가 일반동사이므로 don't로 부정합니다.
+@w 부정문으로 바꾸세요. (줄임말 사용) We do the laundry on weekdays. :: We don't do the laundry on weekdays. :: 도우미 don't 뒤에 '하다'라는 do를 그대로 둡니다.
+@o 우리 누나는 매운 음식을 좋아하지 않는다. :: My sister doesn't like spicy food. :: 한 명이므로 doesn't + 원형 like입니다.
+@o 너의 친구들은 방과 후에 축구를 하니? :: Do your friends play soccer after school? :: 친구들은 여럿이므로 Do로 묻습니다.
+@o 이 버스는 공항에 가니? :: Does this bus go to the airport? :: 버스 하나이므로 Does + 주어 + 원형 go입니다.
+@o 그 아이들은 채소를 먹지 않는다. :: The children don't eat vegetables. :: 아이들은 여럿이므로 don't입니다.
 =4
 @w 의문문으로 바꿔 쓰세요.\nYour uncle teaches science at a high school. :: Does your uncle teach science at a high school? :: 한 명이므로 Does, does가 -es를 가져가므로 teach입니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nMy sister doesn't has breakfast on weekends. :: My sister doesn't have breakfast on weekends. / My sister does not have breakfast on weekends. :: doesn't 뒤에는 동사원형 have를 씁니다.

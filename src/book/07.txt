@@ -101,6 +101,39 @@ there는 원래 '거기에'라는 뜻이지만, 여기서는 **뜻 없이 자리
 |~이 있다|There is + 하나, There are + 여럿|
 |날씨, 시간, 거리|It is ~|
 ~ 동사 앞은 주격, 명사 앞은 소유격, 동사와 전치사 뒤는 목적격. There는 뒤를 센다.
+=1
+@c 빈칸에 알맞은 말은? Ms. Lee is our teacher. ___ is very kind. :: She | Her | Hers | It :: 동사 앞, 주어 자리이므로 주격입니다.
+@c 빈칸에 알맞은 말은? Those boys are noisy. I don't know ___. :: them | they | their | theirs :: 동사 뒤 목적어 자리이므로 목적격입니다.
+@c 빈칸에 알맞은 말은? ___ house has a blue roof. :: Their | They | Them | Theirs :: 명사 house 앞이므로 소유격입니다.
+@c 빈칸에 알맞은 말은? This umbrella isn't ___. :: mine | my | me | I :: 뒤에 명사가 없으므로 '나의 것'입니다.
+@c '내 형의 방'을 바르게 쓴 것은? :: my brother's room | my brother room | my room's brother | mine brother's room :: 명사에 's를 붙여 '~의'를 나타냅니다.
+@c 빈칸에 알맞은 말은? (멀리 있는 새들을 가리키며) ___ birds are beautiful. :: Those | These | That | This :: 멀리 있고 여럿이므로 Those입니다.
+@c 빈칸에 알맞은 말은? There ___ a post office near my house. :: is | are | am | be :: 뒤에 오는 우체국이 하나이므로 is입니다.
+@c 빈칸에 알맞은 말은? There ___ two bottles in the fridge. :: are | is | am | be :: 뒤에 오는 병이 둘이므로 are입니다.
+@c 밑줄 친 It의 쓰임은? [It] is very cloudy today. :: 날씨를 말하는 뜻 없는 주어 | '그것'이라는 대명사 | 시간을 말하는 주어 | 거리를 말하는 주어 :: '그것'이라고 해석하지 않습니다.
+@c 빈칸에 알맞은 말은? A: Are these your keys? B: No, ___ aren't. :: they | these | it | those :: these는 they로 받습니다.
+=2
+@c 밑줄 친 her의 쓰임이 나머지와 다른 것은? :: I often visit [her]. | [Her] voice is soft. | I like [her] idea. | [Her] parents are doctors. :: 뒤에 명사가 없으므로 '그녀를'입니다. 나머지는 '그녀의'입니다.
+@c 어법상 틀린 문장은? :: This present is for you and I. | This present is for you and me. | This present is for us. | You and I are friends. :: 전치사 for 뒤이므로 목적격 me입니다. you and를 가리고 읽어 보세요.
+@c 밑줄 친 it의 쓰임이 나머지와 다른 것은? :: I like this song. [It] is beautiful. | [It] is four o'clock. | [It] is far to the beach. | [It] is Sunday today. :: '이 노래'를 가리키는 '그것'입니다. 나머지는 시간, 거리, 요일을 말합니다.
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? (is 또는 are) :: There ___ many stars in the sky. | There ___ some juice in the cup. | There ___ a mouse under the bed. | There ___ no time. :: 별이 여럿이므로 are이고, 나머지는 하나이거나 셀 수 없으므로 is입니다.
+@c 어법상 바른 문장은? :: It's a small dog, and its ears are long. | Its a small dog, and it's ears are long. | It's a small dog, and it's ears are long. | Its a small dog, and its ears are long. :: '그것은 ~이다'는 it's, '그것의'는 its입니다.
+@c 밑줄 친 말을 대명사로 바르게 바꾼 것은? I meet [Sora and her brother] every day. :: them | they | us | her :: 두 사람이고 목적어 자리이므로 them입니다.
+@c 대화가 자연스러운 것은? :: A: Is there a park near here? B: Yes, there is. | A: Is there a park near here? B: Yes, it does. | A: Are there any seats? B: No, they don't. | A: Are there any seats? B: Yes, there is. :: there is로 물으면 there is로 답합니다.
+@c 밑줄 친 his의 쓰임이 나머지와 다른 것은? :: The blue pen is [his]. | I know [his] sister. | [His] shoes are wet. | We like [his] music. :: 뒤에 명사가 없으므로 '그의 것'입니다. 나머지는 '그의'입니다.
+@c 어법상 틀린 문장은? :: These pants is too long for him. | These pants are too long for him. | This shirt is too long for him. | Those are too long for him. :: These pants는 여럿으로 세므로 are입니다.
+@c 문장의 뜻이 바른 것은? It is five kilometers to the airport. :: 공항까지 5킬로미터이다. | 그것은 공항에 5킬로미터이다. | 공항에 그것이 다섯 개 있다. | 그것은 5킬로미터짜리 공항이다. :: 거리를 말하는 it은 '그것'이라고 해석하지 않습니다.
+=3
+@w 밑줄 친 부분을 한 단어로 바꿔 다시 쓰세요. That jacket is [my jacket]. :: That jacket is mine. :: my jacket을 '나의 것' mine으로 바꿉니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Our dog doesn't like it's new house. :: Our dog doesn't like its new house. :: '그것의'는 its입니다.
+@w 빈칸에 알맞은 말을 두 단어로 쓰세요. A: Are there any eggs? B: No, ___. :: there aren't :: Are there로 물으면 there로 답합니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. This scissors are not sharp. :: These scissors are not sharp. :: 가위(scissors)는 여럿으로 세므로 These입니다.
+@w 밑줄 친 부분을 대명사로 바꿔 다시 쓰세요. [Your sister] sometimes writes to [my cousin and me]. :: She sometimes writes to us. :: 주어는 she, 전치사 to 뒤 '내 사촌과 나'는 us입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. There is a lot of people on the bus. :: There are a lot of people on the bus. :: people은 여럿이므로 are입니다.
+@o 우리 마을에는 오래된 다리가 하나 있다. :: There is an old bridge in our town. :: 뒤에 오는 다리가 하나이므로 There is입니다.
+@o 저 파란 신발은 그녀의 것이다. :: Those blue shoes are hers. :: 신발이 여럿이므로 Those, 뒤에 명사가 없으므로 hers입니다.
+@o 내 방은 조금 춥다. :: It is a little cold in my room. :: 날씨나 추위를 말할 때는 뜻 없는 it을 주어로 씁니다.
+@o 그들의 선생님은 그들을 잘 아신다. :: Their teacher knows them well. :: 명사 앞은 Their, 동사 뒤는 them입니다.
 =4
 @w 밑줄 친 부분을 대명사로 바꿔 문장 전체를 다시 쓰세요.\n[Jimin and I] often help [our grandparents]. :: We often help them. :: 지민과 나는 '우리', 주어 칸이므로 We입니다. 조부모님은 '그들', 목적어 칸이므로 them입니다.
 @w 같은 뜻이 되도록 There로 시작하는 문장을 쓰세요.\nMy town has two libraries. :: There are two libraries in my town. :: 도서관이 둘이므로 There are, '우리 동네에'는 in my town입니다.

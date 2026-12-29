@@ -89,6 +89,39 @@ who는 한 명도, 여럿도 될 수 있어서 혼자서는 수를 알 수 없�
 |사물, 동물|which|which|whose|
 |둘 다|that|that|없음|
 ~ 사람은 who, 나머지는 which. 바로 뒤가 동사면 주격, 동사의 -s는 앞의 명사를 보고.
+=1
+@c 빈칸에 알맞은 말은? I have an uncle ___ lives in Canada. :: who | which | whose | he :: 선행사가 사람이고 바로 뒤에 동사가 있으므로 who입니다.
+@c 빈칸에 알맞은 말은? We stayed at a hotel ___ has a swimming pool. :: which | who | whose | it :: 선행사 a hotel이 사람이 아니므로 which입니다.
+@c 다음 문장에서 선행사는? She made a robot which can clean windows. :: a robot | She | windows | which :: which 바로 앞에서 설명을 받는 명사입니다.
+@c 두 문장을 바르게 합친 것은? I met a boy. He speaks four languages. :: I met a boy who speaks four languages. | I met a boy who he speaks four languages. | I met a boy speaks four languages. | I met a boy which speaks four languages. :: He를 지우고 그 자리에 who를 씁니다.
+@c 다음 우리말과 같은 뜻의 영어 표현은? '나무를 심는 사람들' :: people who plant trees | who plant trees people | trees who plant people | people plant who trees :: 영어는 설명을 명사 뒤에 붙입니다.
+@c 빈칸에 알맞은 말은? The students who ___ in the front row are my classmates. :: sit | sits | is sitting | sitting :: 선행사 The students가 여럿이므로 sit입니다.
+@c 빈칸에 알맞은 말은? This is a clock which ___ no sound. :: makes | make | making | are making :: 선행사 a clock이 하나이므로 makes입니다.
+@c 빈칸에 알맞은 말은? I know a girl ___ father is a pilot. :: whose | who | whom | which :: 뒤에 명사 father가 바로 붙어 '그 소녀의 아버지'입니다.
+@c 빈칸에 알맞은 말은? The singer ___ we saw yesterday was very tall. :: whom | whose | which | she :: 뒤에 we saw가 있고 '누구를'이 빠졌으므로 whom입니다.
+@c 다음에서 함께 뺄 수 있는 말은? The boys who are playing soccer are my friends. :: who are | who | are my | playing :: '주격 관계대명사 + be동사'는 함께 뺄 수 있습니다.
+=2
+@c 밑줄 친 who의 쓰임이 나머지와 다른 것은? :: Tell me [who] won the race. | The boy [who] won the race is my brother. | I like people [who] tell the truth. | The nurse [who] helped me was kind. :: '누가'라는 뜻의 의문사입니다. 나머지는 앞의 명사를 꾸미는 관계대명사입니다.
+@c 어법상 틀린 문장은? :: The man who fixed my computer he is a genius. | The man who fixed my computer is a genius. | The man fixed my computer. | A genius fixed my computer. :: The man이 이미 주어이므로 he를 또 쓰지 않습니다.
+@c 밑줄 친 말을 that으로 바꿀 수 없는 것은? :: I have a friend [whose] dog can dance. | I have a friend [who] can dance. | I have a dog [which] can dance. | She is the girl [whom] I like. :: that은 whose 자리에 쓸 수 없습니다.
+@c 문장이 바르게 끝난 것은? :: The cup that fell on the floor broke. | The cup that fell on the floor. | The cup which on the floor broke. | The cup fell on the floor broke. :: 설명을 묶으면 The cup broke.가 남습니다.
+@c 빈칸에 who가 들어갈 수 없는 것은? :: The tree ___ stands by the gate is very old. | The man ___ stands by the gate is a guard. | I saw a child ___ was crying. | Anyone ___ wants to come is welcome. :: 나무는 사람이 아니므로 which나 that을 씁니다.
+@c 어법상 틀린 문장은? :: I have two cousins who likes hiking. | I have a cousin who likes hiking. | I have two cousins who like hiking. | My cousin likes hiking. :: 선행사 two cousins가 여럿이므로 like입니다.
+@c 다음 문장을 바르게 해석한 것은? The dog that followed me home was hungry. :: 집까지 나를 따라온 개는 배가 고팠다. | 나는 배고픈 개를 집까지 따라갔다. | 그 개는 배가 고파서 나를 따라왔다. | 나를 따라온 것은 배고픈 개였다. :: that followed me home이 The dog을 꾸미고, 진짜 엔진은 was입니다.
+@c 빈칸에 차례대로 알맞은 말은?\nThe lady ___ lives upstairs has a parrot ___ sings well. :: who - which | which - who | whose - which | who - whose :: 앞은 사람, 뒤는 새이고 둘 다 바로 뒤에 동사가 있습니다.
+@c who is를 뺀 문장으로 바른 것은? The woman who is holding a baby is my aunt. :: The woman holding a baby is my aunt. | The woman is holding a baby my aunt. | The woman hold a baby is my aunt. | The woman holding a baby my aunt. :: who is만 빼고 진짜 엔진 is는 남겨 둡니다.
+@c 밑줄 친 부분을 바르게 고친 것은? The movie [who] made me cry was about a dog. :: which | whose | whom | 고칠 필요 없음 :: 선행사가 영화이고 바로 뒤에 동사 made가 있습니다.
+=3
+@w 관계대명사 who를 써서 한 문장으로 쓰세요. I know a man. He can fix old radios. :: I know a man who can fix old radios. :: He를 지우고 who를 써서 a man 뒤에 붙입니다.
+@w 관계대명사 which를 써서 한 문장으로 쓰세요. The train goes to Busan. It leaves at nine. → The train ___ leaves at nine. (빈칸에 들어갈 말) :: which goes to Busan :: 설명은 The train 바로 뒤에 붙입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The children who lives here are noisy. :: The children who live here are noisy. :: 선행사 The children이 여럿입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I met a boy who name is Leo. :: I met a boy whose name is Leo. :: 뒤에 명사 name이 바로 붙으므로 whose입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. She has a bird which it can say hello. :: She has a bird which can say hello. / She has a bird that can say hello. :: which가 이미 '그것은'이므로 it을 지웁니다.
+@w 빈칸에 관계대명사를 한 단어로 쓰세요. (that 제외) The actor ___ played the king was great. :: who :: 선행사가 사람이고 바로 뒤에 동사가 있습니다.
+@o 빵을 파는 그 남자는 매우 친절하다. :: The man who sells bread is very kind. :: who sells bread가 The man을 꾸밉니다.
+@o 이것은 물속에서 작동하는 카메라이다. :: This is a camera which works under water. :: which가 a camera를 뒤에서 꾸밉니다.
+@o 나는 거짓말하는 사람들을 좋아하지 않는다. :: I don't like people who tell lies. :: 선행사 people이 여럿이므로 tell입니다.
+@o 무대 위에서 노래하고 있는 소녀는 내 친구이다. :: The girl singing on the stage is my friend. :: who is를 뺀 모양입니다.
 =4
 @w 관계대명사를 써서 한 문장으로 쓰세요.\nThe woman is my teacher. She is wearing a blue scarf. :: The woman who is wearing a blue scarf is my teacher. / The woman that is wearing a blue scarf is my teacher. / The woman wearing a blue scarf is my teacher. :: 설명은 The woman 바로 뒤에 붙이고, 큰 줄기의 엔진 is를 남깁니다.
 @w 어법상 틀린 단어를 하나 고쳐 문장 전체를 다시 쓰세요.\nI like stories which has happy endings. :: I like stories which have happy endings. :: which 앞의 stories가 여럿이므로 have입니다.
