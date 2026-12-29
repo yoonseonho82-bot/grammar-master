@@ -137,7 +137,7 @@ People say that ~을 수동태로 바꾸는 방법은 두 가지입니다.
 @o 그 상은 우리 반에 주어졌다. :: The prize was given to our class. :: 물건이 주인공이므로 사람 앞에 to입니다.
 @o 우리 고양이는 나비라고 불린다. :: Our cat is called Nabi. :: 이름이 그 자리에 남습니다.
 @o 그 개가 울타리를 뛰어넘는 것이 목격되었다. :: The dog was seen to jump over the fence. :: see의 수동태에서는 to가 나옵니다.
-@o 그 산은 눈으로 덮여 있다. :: The mountain is covered with snow. :: be covered with입니다.
+@o 그 방은 연기로 가득 차 있다. :: The room is filled with smoke. :: '~로 가득 차 있다'는 be filled with입니다.
 =4
 @w 주어진 말로 시작하여 수동태로 바꿔 쓰세요.\nThe coach made the players run ten laps.\n→ The players :: The players were made to run ten laps by the coach. / The players were made to run ten laps. :: make의 수동태에서는 숨었던 to가 나옵니다.
 @w 조건에 맞게 영어로 쓰세요. '이 선물은 우리 할머니를 위해 산 것이다.'\n조건: This gift로 시작하고 buy, for를 쓰되 필요하면 모양을 바꿀 것 :: This gift was bought for my grandmother. / This gift was bought for our grandmother. / This gift was bought for my grandma. :: buy의 수동태에는 for를 씁니다.

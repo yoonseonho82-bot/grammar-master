@@ -125,9 +125,9 @@
 @w 바르게 배열하세요. (the letter / by / written / was / Amy) :: The letter was written by Amy. :: be + p.p. + by입니다.
 @w 바르게 배열하세요. (the better / the more / you / you / practice / get) :: The more you practice, the better you get. :: the 비교급 + 주어 + 동사를 두 번 놓습니다.
 @o 내가 어제 산 신발은 너무 작다. :: The shoes I bought yesterday are too small. :: 명사 + (관계사) + 주어 + 동사가 주어 덩어리입니다.
-@o 너는 그 가게가 언제 문을 여는지 아니? :: Do you know when the store opens? :: 의문사 + 주어 + 동사
-@o 아이들이 강에서 수영하는 것은 위험하다. :: It is dangerous for children to swim in the river. :: It ~ for ~ to
-@o 그녀는 나보다 두 배 많은 책을 가지고 있다. :: She has twice as many books as I do. :: 배수 + as ~ as
+@o 너는 그 가게가 언제 문을 여는지 아니? :: Do you know when the store opens? :: 문장 속 질문이므로 의문사 뒤가 주어 + 동사입니다.
+@o 아이들이 강에서 수영하는 것은 위험하다. :: It is dangerous for children to swim in the river. :: 가주어 틀이므로 for children을 to swim 앞에 놓습니다.
+@o 그녀는 나보다 두 배 많은 책을 가지고 있다. :: She has twice as many books as I do. :: '두 배'의 twice를 as many books as 앞에 놓습니다.
 =4
 @w 우리말과 같도록 괄호 안의 말을 모두 배열하여 문장을 완성하세요.\n'나는 네가 추천한 책을 아직 다 읽지 못했다.'\n(haven't / you / reading / I / the book / finished / recommended / yet) :: I haven't finished reading the book you recommended yet. / I haven't yet finished reading the book you recommended. :: finish + 동명사, the book 뒤에 you recommended가 붙습니다.
 @w 우리말과 같도록 한 단어를 더하여 배열하세요.\n'그가 나에게 거짓말을 했다는 사실은 나를 슬프게 했다.'\n(the fact / he / to / me / lied / made / me / sad) :: The fact that he lied to me made me sad. :: 동격의 that이 필요합니다.

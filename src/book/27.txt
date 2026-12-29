@@ -114,9 +114,9 @@ to부정사가 나타내는 일을 **누가** 하는지는 to 바로 앞에 **fo
 @w 빈칸에 알맞은 한 단어를 쓰세요. The fog made ___ dangerous to drive. :: it :: 진짜 목적어 to drive를 대신합니다.
 @w It으로 시작하여 다시 쓰세요. That he forgot my birthday is sad. :: It is sad that he forgot my birthday. :: that절도 뒤로 보냅니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. It is polite for her to say hello first. :: It is polite of her to say hello first. :: She is polite.가 말이 되므로 of입니다.
-@o 물을 충분히 마시는 것은 중요하다. :: It is important to drink enough water. :: It is + 형용사 + to부정사
-@o 네가 그렇게 말하다니 친절하구나. :: It is kind of you to say so. :: 성격 형용사 + of + 사람
-@o 나는 그 문제를 푸는 것이 쉽다는 것을 알았다. :: I found it easy to solve the problem. :: find + it + 형용사 + to부정사
+@o 물을 충분히 마시는 것은 중요하다. :: It is important to drink enough water. :: 긴 주어를 뒤로 보내고 It is + 형용사 + to부정사로 씁니다.
+@o 네가 그렇게 말하다니 친절하구나. :: It is kind of you to say so. :: kind는 사람의 성격이므로 of + 사람을 씁니다.
+@o 나는 그 문제를 푸는 것이 쉽다는 것을 알았다. :: I found it easy to solve the problem. :: find 뒤에 it을 앉히고 형용사와 to부정사를 차례로 놓습니다.
 @o 아이들이 바깥에서 노는 것은 필요하다. :: It is necessary for children to play outside. :: for + 사람이 to부정사 앞에 옵니다.
 =4
 @w 가목적어 it을 써서 같은 뜻의 문장으로 바꿔 쓰세요.\nI think that it is wrong to waste food. :: I think it wrong to waste food. :: that과 is를 빼고 think + it + 형용사 + to부정사로 씁니다.

@@ -152,10 +152,10 @@ did come은 came으로 되돌리고, 사람은 he, she, they로 바꿔 씁니다
 @w 질문에 영어로 답하세요. (6단어, 완전한 문장) Where did Yuna find her cat?\n(본문) Yuna looked everywhere for her cat. It was under the bed. :: She found it under the bed. / Yuna found it under the bed. :: did find를 found로 되돌립니다.
 @w 빈칸에 알맞은 한 단어를 쓰세요. '우리의 선택은 날씨에 달려 있다.' Our choice depends ___ the weather. :: on :: depend on은 '~에 달려 있다'입니다.
 @w 본문의 말을 이용해 빈칸을 채우세요. (한 단어)\n(본문) The city decided to close the old bridge.\n(요약) The city made a ___ to close the old bridge. :: decision :: a 뒤이므로 decide의 명사입니다.
-@o 음악을 듣는 것은 우리가 집중하는 것을 도울 수 있다. :: Listening to music can help us focus. :: 동명사 주어 + help + 목적어 + 원형
-@o 글쓴이는 독서가 중요하다고 생각한다. :: The writer thinks that reading is important. :: 요약문에 자주 쓰는 틀
-@o 그 규칙은 아이들이 다치는 것을 막는다. :: The rule prevents children from getting hurt. :: prevent A from -ing
-@o 성공은 노력에 달려 있다. :: Success depends on effort. :: succeed의 명사는 success
+@o 음악을 듣는 것은 우리가 집중하는 것을 도울 수 있다. :: Listening to music can help us focus. :: 동명사가 주어이고, help는 목적어 뒤에 동사원형을 씁니다.
+@o 글쓴이는 독서가 중요하다고 생각한다. :: The writer thinks that reading is important. :: '글쓴이는 ~라고 생각한다'는 요약문에 자주 쓰는 틀입니다.
+@o 그 규칙은 아이들이 다치는 것을 막는다. :: The rule prevents children from getting hurt. :: 'A가 ~하는 것을 막다'는 prevent A from -ing입니다.
+@o 성공은 노력에 달려 있다. :: Success depends on effort. :: 주어 자리이므로 succeed의 명사 success를 씁니다.
 =4
 @w 다음 글을 읽고 질문에 영어로 답하세요. (완전한 문장, because를 쓸 것)\nThe zookeeper heard a strange sound at night. One of the elephants was knocking on the door. A baby elephant had fallen into the water. The mother wanted help.\nQ: Why did the mother elephant knock on the door? :: She knocked on the door because her baby had fallen into the water. / The mother elephant knocked on the door because her baby had fallen into the water. / She knocked on the door because a baby elephant had fallen into the water. / The mother elephant knocked on the door because a baby elephant had fallen into the water. / She knocked on the door because she wanted help. / The mother elephant knocked on the door because she wanted help. / It knocked on the door because it wanted help. :: 질문의 말을 빌리고 did knock을 knocked로 되돌립니다.
 @w 요약문의 빈칸 (A), (B)에 들어갈 말을 차례대로 쓰세요. (괄호 안의 말의 모양을 바꿀 것, 쉼표로 나누기)\n(본문) Two groups of children were given blocks. One group was told exactly what to build. The other group could build anything. Later, the second group came up with more new ideas.\n(요약) Giving children (A)(free) can make them more (B)(create). :: freedom, creative / freedom creative :: (A) 목적어 자리의 명사, (B) make + 목적어 + 형용사입니다.

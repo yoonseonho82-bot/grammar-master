@@ -47,7 +47,7 @@
 others와 the others는 이미 여럿을 나타내는 **대명사**라 뒤에 명사가 오지 못합니다. others **books**(X)
 ? (Another / Other) students want to join. >> Other :: 뒤의 students가 여럿입니다.
 ? I need another (chair / chairs). >> chair :: another 뒤에는 하나입니다.
-## 서로서로, 각각, 둘 다
+## 각각, 둘 다, 서로
 |말|뜻|동사|
 |each|각각|단수: **Each** of us **has** a dream.|
 |both|둘 다|복수: **Both** of them **are** kind.|
@@ -135,10 +135,10 @@ all, every, both에 not을 붙이면 '**모두가 ~한 것은 아니다**'입니
 @w 틀린 부분을 고쳐 다시 쓰세요. Neither of the answers are right. :: Neither of the answers is right. :: neither of는 단수로 받습니다.
 @w 빈칸에 알맞은 한 단어를 쓰세요. Would you like ___ piece of cake? (한 조각 더) :: another :: '하나 더'입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. He made the desk hisself. :: He made the desk himself. :: him + self입니다.
-@o 우리는 서로 매일 전화한다. :: We call each other every day. :: each other = 서로
+@o 우리는 서로 매일 전화한다. :: We call each other every day. :: '서로'는 each other이고, call의 목적어 칸에 앉습니다.
 @o 나는 이 사진들을 직접 찍었다. :: I took these pictures myself. :: 힘주는 말은 끝에 놓습니다.
-@o 모든 꽃이 향기가 좋은 것은 아니다. :: Not every flower smells good. :: Not every + 하나를 나타내는 명사
-@o 파티에서 즐거운 시간 보내셨나요? :: Did you enjoy yourself at the party? :: enjoy oneself
+@o 모든 꽃이 향기가 좋은 것은 아니다. :: Not every flower smells good. :: '모두가 ~한 것은 아니다'는 Not every이고, 뒤에는 단수 명사가 옵니다.
+@o 파티에서 즐거운 시간 보내셨나요? :: Did you enjoy yourself at the party? :: enjoy oneself가 '즐거운 시간을 보내다'입니다.
 =4
 @w 빈칸을 채워 문장 전체를 다시 쓰세요.\nMy aunt has three sons. ___ is a farmer, ___ is a pilot, and ___ is still a student. :: My aunt has three sons. One is a farmer, another is a pilot, and the other is still a student. / One is a farmer, another is a pilot, and the other is still a student. :: 셋은 one - another - the other 차례입니다.
 @w 조건에 맞게 영어로 쓰세요. '그 노인은 종종 혼자서 저녁을 먹는다.'\n조건: The old man, often, dinner, by를 쓸 것 :: The old man often eats dinner by himself. / The old man often has dinner by himself. :: 빈도부사는 일반동사 앞, '혼자서'는 by himself입니다.

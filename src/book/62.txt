@@ -116,7 +116,7 @@
 @c 'He left open the door to the garden.'에서 left의 목적어는? :: the door to the garden | open | the garden | He :: open 뒤로 목적어가 밀렸습니다.
 @c 'I will do it if you want me to.'에서 to 뒤에 빠진 말은? :: do it | want me | will | want to :: to do it입니다.
 @c 'Blessed are the poor.'의 주어는? :: the poor | Blessed | are | 없음 :: '가난한 사람들'이 주어이고 Blessed가 보어입니다.
-@c 말이 빠진 곳이 없는 문장은? :: She opened the box and closed it. | He is older than I. | I know he lied. | Ask him if necessary. :: 나머지는 am, that, it is가 빠져 있습니다.
+@c 말이 빠진 곳이 없는 문장은? :: She opened the box, and it was empty. | He is older than I. | I know he lied. | Ask him if necessary. :: 나머지는 am, that, it is가 빠져 있습니다.
 @c 'So loud was the music that I couldn't sleep.'을 제자리로 돌린 것은? :: The music was so loud that I couldn't sleep. | The music so loud was that I couldn't sleep. | I couldn't sleep so the music was loud. | So the music was loud that I couldn't sleep. :: 보어 so loud를 be동사 뒤로 돌립니다.
 =3
 @w 제자리로 돌려 다시 쓰세요. Behind the door stood my father. :: My father stood behind the door. :: 주어 + 엔진 + 장소입니다.
@@ -125,8 +125,8 @@
 @w 제자리로 돌려 다시 쓰세요. Seldom does he eat meat. :: He seldom eats meat. :: does와 eat이 합쳐져 eats가 됩니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. (현재형) In front of the school stands two statues. :: In front of the school stand two statues. :: 주어는 two statues입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. No sooner I had arrived than it began to rain. :: No sooner had I arrived than it began to rain. :: No sooner가 앞에 오면 의문문 순서입니다. '도착하자마자'라는 뜻입니다.
-@o 나무 아래에 한 노인이 앉아 있었다. (Under로 시작) :: Under the tree sat an old man. :: 장소 + 동사 + 주어
-@o 나는 그를 다시는 만나지 않았다. (Never로 시작) :: Never did I meet him again. :: 부정어 + did + 주어 + 원형
+@o 나무 아래에 한 노인이 앉아 있었다. (Under로 시작) :: Under the tree sat an old man. :: 장소가 앞에 나오면 동사 + 주어로 바로 뒤집습니다.
+@o 나는 그를 다시는 만나지 않았다. (Never로 시작) :: Never did I meet him again. :: 부정어가 앞에 나오면 did를 빌려 의문문 순서로 씁니다.
 @o 어떤 새들은 남쪽으로 날아가고 다른 새들은 머무른다. :: Some birds fly south and others stay. :: some과 others가 짝입니다.
 @o 필요하면 내 우산을 써라. :: If necessary, use my umbrella. :: it is가 빠진 모양입니다.
 =4

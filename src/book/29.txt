@@ -113,9 +113,9 @@ live, work, study처럼 원래 오래 이어지는 동사는 have lived와 have 
 @w 틀린 부분을 고쳐 다시 쓰세요. She is waiting for the bus since ten. :: She has been waiting for the bus since ten. :: since가 있으므로 지금까지 이어진 줄입니다.
 @w for나 since 가운데 알맞은 것을 쓰세요. My tooth has hurt ___ I woke up. :: since :: 시작한 때입니다.
 @w 한 문장으로 쓰세요. They started to dance an hour ago. They are still dancing. (for를 쓸 것) :: They have been dancing for an hour. :: an hour ago가 for an hour로 바뀝니다.
-@o 너는 얼마나 오래 영어를 공부해 왔니? :: How long have you been studying English? :: How long + have + 주어 + been -ing
-@o 나는 어젯밤부터 아무것도 먹지 않았다. :: I have not eaten anything since last night. :: since + 시작한 때
-@o 아이들이 두 시간째 놀고 있다. :: The children have been playing for two hours. :: have been -ing + for
+@o 너는 얼마나 오래 영어를 공부해 왔니? :: How long have you been studying English? :: 지금까지 계속 하는 중이므로 How long 뒤에 have you been -ing를 씁니다.
+@o 나는 어젯밤부터 아무것도 먹지 않았다. :: I have not eaten anything since last night. :: 시작한 때가 어젯밤이므로 since를 쓰고 큰 줄기는 현재완료입니다.
+@o 아이들이 두 시간째 놀고 있다. :: The children have been playing for two hours. :: '~째 하고 있다'이므로 have been -ing이고, 기간 앞에는 for입니다.
 @o 그녀는 언제 그 소식을 들었니? :: When did she hear the news? :: When은 과거형과 씁니다.
 =4
 @w 한 문장으로 쓰세요.\nI started to feel sick yesterday morning. I still feel sick.\n조건: I have로 시작하고 since를 쓸 것 :: I have felt sick since yesterday morning. / I have been feeling sick since yesterday morning. / I have been sick since yesterday morning. :: yesterday morning도 since 뒤에서는 시작점이 되므로 현재완료와 쓸 수 있습니다.

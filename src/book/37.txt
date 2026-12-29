@@ -134,10 +134,10 @@ A와 B는 **같은 모양**이어야 합니다. 명사면 명사, -ing면 -ing, 
 @w 빈칸에 알맞은 두 단어를 쓰세요. I set the alarm ___ ___ I could wake up early. :: so that :: '일찍 일어나려고'라는 목적입니다.
 @w because of를 because로 바꿔 다시 쓰세요. We couldn't sleep because of the noise. (it, noisy를 쓸 것) :: We couldn't sleep because it was noisy. :: because 뒤에는 주어 + 동사입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. I met her during I was traveling. :: I met her while I was traveling. :: 뒤에 주어 + 동사가 있습니다.
-@o 그는 부자이지만 돈을 거의 쓰지 않는다. :: Although he is rich, he rarely spends money. :: Although + 주어 + 동사
+@o 그는 부자이지만 돈을 거의 쓰지 않는다. :: Although he is rich, he rarely spends money. :: '~이지만'이고 뒤에 주어 + 동사가 오므로 접속사 Although입니다.
 @o 나는 그 영화도 그 책도 좋아하지 않는다. :: I like neither the movie nor the book. :: neither A nor B에는 이미 부정이 들어 있습니다.
-@o 설령 네가 틀리더라도 나는 네 편이다. :: Even if you are wrong, I am on your side. :: even if = 설령 ~하더라도
-@o 형은 운동을 좋아하는 반면 나는 독서를 좋아한다. :: My brother likes sports, while I like reading. :: while = ~하는 반면에
+@o 설령 네가 틀리더라도 나는 네 편이다. :: Even if you are wrong, I am on your side. :: 아직 정해지지 않은 일을 가정하므로 even if를 씁니다.
+@o 형은 운동을 좋아하는 반면 나는 독서를 좋아한다. :: My brother likes sports, while I like reading. :: 두 사람의 다른 점을 견주므로 '~하는 반면에'의 while입니다.
 =4
 @w 같은 뜻이 되도록 despite를 써서 바꿔 쓰세요.\nAlthough the weather was bad, they enjoyed the trip. :: Despite the bad weather, they enjoyed the trip. / They enjoyed the trip despite the bad weather. :: despite 뒤에는 명사가 오므로 the bad weather로 줄입니다.
 @w 조건에 맞게 영어로 쓰세요. '이 앱은 무료일 뿐만 아니라 쓰기 쉽다.'\n조건: This app으로 시작하고 not only, but also, free, easy to use를 쓸 것 :: This app is not only free but also easy to use. :: free와 easy가 같은 형용사로 나란히 놓입니다.

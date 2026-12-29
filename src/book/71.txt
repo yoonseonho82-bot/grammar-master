@@ -147,10 +147,10 @@ any other 뒤에는 **단수** 명사입니다.
 @w Unless로 시작하여 다시 쓰세요. If you don't have a ticket, you can't enter. :: Unless you have a ticket, you can't enter. :: not을 뺍니다.
 @w 수동태로 바꿔 쓰세요. The dog bit the boys. :: The boys were bitten by the dog. :: 새 주어가 여럿이므로 were입니다.
 @w I wish로 시작하여 다시 쓰세요. I'm sorry that I don't have a brother. :: I wish I had a brother. / I wish that I had a brother. :: 지금의 아쉬움은 과거형입니다.
-@o 우리는 버스를 놓치지 않으려고 뛰었다. (so that) :: We ran so that we wouldn't miss the bus. :: so that + 주어 + wouldn't
-@o 이 문제는 저 문제만큼 어렵지 않다. :: This problem is not as difficult as that one. :: not as ~ as
-@o 그녀는 부자였던 것 같다. (She로 시작) :: She seems to have been rich. :: 앞선 때는 to have p.p.
-@o 네가 없었다면 나는 이기지 못했을 것이다. (Without으로 시작) :: Without you, I couldn't have won. :: 그때의 반대는 could have p.p.
+@o 우리는 버스를 놓치지 않으려고 뛰었다. (so that) :: We ran so that we wouldn't miss the bus. :: 목적을 나타내는 so that을 쓰고, ran에 맞춰 wouldn't입니다.
+@o 이 문제는 저 문제만큼 어렵지 않다. :: This problem is not as difficult as that one. :: '~만큼 ~하지 않다'는 not as ~ as입니다.
+@o 그녀는 부자였던 것 같다. (She로 시작) :: She seems to have been rich. :: '~인 것 같다'보다 부자였던 때가 앞서므로 to have been입니다.
+@o 네가 없었다면 나는 이기지 못했을 것이다. (Without으로 시작) :: Without you, I couldn't have won. :: 지난 일의 반대이므로 couldn't have won입니다.
 =4
 @w 주어진 말로 시작하여 같은 뜻의 문장으로 다시 쓰세요.\nAs I didn't have an umbrella, I got wet.\n→ If I ___________ :: If I had had an umbrella, I wouldn't have gotten wet. / If I had had an umbrella, I would not have gotten wet. / If I had had an umbrella, I wouldn't have got wet. :: 그때의 반대이므로 had p.p.와 would have p.p.이고, 긍정과 부정을 뒤집습니다.
 @w 분사구문을 접속사가 있는 문장으로 바꿔 쓰세요. (Because로 시작)\nNot knowing his address, I couldn't write to him. :: Because I didn't know his address, I couldn't write to him. / Because I did not know his address, I couldn't write to him. / Because I didn't know his address, I could not write to him. :: 주어를 되살리고 때를 couldn't에 맞춥니다.

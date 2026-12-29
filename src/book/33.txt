@@ -122,10 +122,10 @@ if가 '만약 ~하면'일 때와 '~인지'일 때를 가려야 합니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. Do you know why is he angry? :: Do you know why he is angry? :: 문장 속에서는 주어 + 동사입니다.
 @w if를 써서 한 문장으로 쓰세요. I wonder. Does this bus go downtown? :: I wonder if this bus goes downtown. :: does가 사라지고 goes가 됩니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. Do you think when the show will start? :: When do you think the show will start? :: 의문사가 맨 앞으로 나갑니다.
-@o 나는 누구를 믿어야 할지 모르겠다. :: I don't know who to trust. :: 의문사 + to부정사
-@o 너는 그 가게가 언제 닫는지 아니? :: Do you know when the store closes? :: when + 주어 + 동사
-@o 그는 나에게 내가 피곤한지 물었다. :: He asked me if I was tired. :: if + 주어 + 동사
-@o 그녀가 왜 울었다고 생각하니? :: Why do you think she cried? :: 의문사 + do you think + 주어 + 동사
+@o 나는 누구를 믿어야 할지 모르겠다. :: I don't know who to trust. :: '누구를 믿어야 할지'는 의문사 뒤에 to부정사를 씁니다.
+@o 너는 그 가게가 언제 닫는지 아니? :: Do you know when the store closes? :: 문장 속 질문이므로 when 뒤가 주어 + 동사입니다.
+@o 그는 나에게 내가 피곤한지 물었다. :: He asked me if I was tired. :: 의문사가 없는 질문이므로 if를 붙이고 주어 + 동사로 씁니다.
+@o 그녀가 왜 울었다고 생각하니? :: Why do you think she cried? :: do you think가 있으면 의문사가 맨 앞에 오고, 뒤는 주어 + 동사입니다.
 =4
 @w 한 문장으로 쓰세요.\nCould you tell me? + How long does it take to get there? :: Could you tell me how long it takes to get there? :: how long이 한 덩어리로 앞에 오고, does가 사라지며 takes가 됩니다.
 @w 조건에 맞게 영어로 쓰세요. '그들은 내일 비가 올지 궁금해한다.'\n조건: wonder, if, rain, tomorrow를 쓸 것 :: They wonder if it will rain tomorrow. / They are wondering if it will rain tomorrow. :: '~인지'의 if 뒤에는 앞으로의 일에 will을 씁니다.

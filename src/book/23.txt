@@ -115,7 +115,7 @@
 @w 틀린 부분을 고쳐 다시 쓰세요. The flowers she planted is growing fast. :: The flowers she planted are growing fast. :: 주어의 핵심은 The flowers입니다.
 @w 빈칸에 알맞은 전치사를 쓰세요. Is this the bus you are waiting ___? :: for :: wait for가 '~을 기다리다'입니다.
 @w 관계대명사 whom을 써서 한 문장으로 쓰세요. The boy is my classmate. You saw him. :: The boy whom you saw is my classmate. :: him을 지우고 whom을 The boy 뒤에 붙입니다.
-@o 이것은 내가 가장 좋아하는 노래이다. :: This is the song that I like most. :: the song + that I like most
+@o 이것은 내가 가장 좋아하는 노래이다. :: This is the song that I like most. :: the song 뒤에 '내가 가장 좋아한다'를 that으로 이어 붙입니다.
 @o 네가 찍은 사진은 아름답다. :: The picture you took is beautiful. :: The picture 뒤에 which가 숨어 있습니다.
 @o 우리가 만난 사람들은 매우 친절했다. :: The people we met were very kind. :: 주어의 핵심 The people이 여럿이므로 were입니다.
 @o 나는 그가 추천한 책을 읽고 있다. :: I am reading the book he recommended. :: the book 뒤에 '그가 추천했다'를 붙입니다.

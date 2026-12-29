@@ -116,10 +116,10 @@ to부정사, 동명사, 분사의 부정은 모두 **바로 앞에 not**입니�
 @w 빈칸에 알맞은 두 단어를 쓰세요. I am sure that she will succeed. = I am sure of ___ ___. (succeed) :: her succeeding :: 주어를 소유격으로, 동사를 -ing로 바꿉니다.
 @w not을 넣어 '~하지 않은 척했다'로 다시 쓰세요. He pretended to hear me. :: He pretended not to hear me. :: not은 to 바로 앞입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. The house seems to have build long ago. :: The house seems to have been built long ago. :: 집은 지어진 것이고 앞선 일이므로 to have been built입니다.
-@o 그녀가 우리를 도와준 것은 친절했다. :: It was kind of her to help us. :: 성격 형용사 + of + 목적격
-@o 나는 그가 늦게 오는 것이 싫다. :: I don't like his coming late. :: 소유격 + 동명사
-@o 누구나 존중받기를 원한다. :: Everyone wants to be respected. :: to be p.p.
-@o 우리가 앉을 자리가 없었다. :: There was no place for us to sit. :: for + 목적격 + to부정사
+@o 그녀가 우리를 도와준 것은 친절했다. :: It was kind of her to help us. :: kind는 성격이므로 to 앞에 of + 목적격을 씁니다.
+@o 나는 그가 늦게 오는 것이 싫다. :: I don't like his coming late. :: 동명사가 나타내는 일을 하는 사람은 소유격으로 밝힙니다. him coming도 됩니다.
+@o 누구나 존중받기를 원한다. :: Everyone wants to be respected. :: 존중받는 쪽이므로 want 뒤에 to be p.p.를 씁니다.
+@o 우리가 앉을 자리가 없었다. :: There was no place for us to sit. :: 앉는 사람을 to 앞에 for us로 밝힙니다.
 =4
 @w 같은 뜻이 되도록 The building으로 시작하여 다시 쓰세요.\nIt is said that the building was designed by a student. :: The building is said to have been designed by a student. :: 앞선 때이고 당하는 뜻이므로 to have been p.p.입니다.
 @w 조건에 맞게 영어로 쓰세요. '그는 거짓말쟁이라고 불리는 것을 견딜 수 없었다.'\n조건: couldn't stand, call, a liar를 쓰되 필요하면 모양을 바꾸고 동명사를 쓸 것 :: He couldn't stand being called a liar. / He could not stand being called a liar. :: 불리는 쪽이므로 being called입니다.

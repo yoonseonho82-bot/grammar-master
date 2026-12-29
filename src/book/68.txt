@@ -128,7 +128,7 @@
 @w 틀린 부분을 고쳐 다시 쓰세요. He speaks English very good. :: He speaks English very well. :: 동사를 꾸미므로 부사입니다.
 @o 이 방에 있는 창문들은 모두 깨졌다. (상태) :: All the windows in this room are broken. :: 주어 windows가 복수이고 깨진 상태입니다.
 @o 나는 그가 정직하다는 것을 안다. :: I know that he is honest. :: 뒤가 완전한 절이므로 that입니다.
-@o 엄마는 내가 방을 치우게 하셨다. :: Mom made me clean my room. :: 사역동사 + 목적어 + 원형
+@o 엄마는 내가 방을 치우게 하셨다. :: Mom made me clean my room. :: 사역동사 make는 목적어 뒤에 동사원형을 씁니다.
 @o 그 소식은 우리를 행복하게 했다. :: The news made us happy. :: 목적격 보어는 형용사입니다.
 =4
 @w 어법상 틀린 두 곳을 고쳐 문장 전체를 다시 쓰세요.\nMy uncle, who live in Busan, enjoys to fish on weekends. :: My uncle, who lives in Busan, enjoys fishing on weekends. :: 선행사 My uncle이 단수이므로 lives, enjoy는 동명사를 쓰므로 fishing입니다.

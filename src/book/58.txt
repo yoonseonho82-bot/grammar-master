@@ -121,10 +121,10 @@ be동사 뒤에 덩어리가 오면 '**주어 = 덩어리**'입니다. The + 명
 @w 틀린 부분을 고쳐 다시 쓰세요. Can you tell me what does this word mean? :: Can you tell me what this word means? :: 칸 속의 질문은 주어 + 동사입니다.
 @w 우리말로 옮기세요. The question is how we can help them. :: 문제는 우리가 그들을 어떻게 도울 수 있는가이다. / 문제는 우리가 어떻게 그들을 도울 수 있는가이다. / 문제는 우리가 그들을 어떻게 도울 수 있는지이다. / 문제는 우리가 어떻게 그들을 도울 수 있는지이다. :: 주어 = how 덩어리입니다.
 @w 괄호 안의 말을 알맞게 고쳐 쓰세요. I saw the boys (play) basketball. (한 단어) :: play / playing :: see + 목적어 + 원형 또는 -ing입니다.
-@o 나는 그가 거짓말하고 있다고 생각한다. :: I think that he is lying. :: think + that + 문장
-@o 그녀는 나에게 왜 늦었는지 물었다. :: She asked me why I was late. :: ask + 사람 + 의문사 + 주어 + 동사
-@o 문제는 우리에게 지도가 없다는 것이다. :: The problem is that we have no map. :: 주어 = that 덩어리
-@o 이 책은 아이들이 과학을 즐기도록 돕는다. :: This book helps children enjoy science. :: help + 목적어 + 동사원형
+@o 나는 그가 거짓말하고 있다고 생각한다. :: I think that he is lying. :: think의 목적어 칸에 that이 이끄는 문장이 통째로 들어갑니다.
+@o 그녀는 나에게 왜 늦었는지 물었다. :: She asked me why I was late. :: ask 뒤에 '누구에게'가 먼저 오고, 문장 속 질문은 주어 + 동사입니다.
+@o 문제는 우리에게 지도가 없다는 것이다. :: The problem is that we have no map. :: '문제 = 지도가 없다는 것'이므로 that 덩어리가 보어입니다.
+@o 이 책은 아이들이 과학을 즐기도록 돕는다. :: This book helps children enjoy science. :: help는 목적어 뒤에 동사원형을 씁니다. to enjoy도 됩니다.
 =4
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nSeat belts keep people safely and allow them walk away from accidents. (두 곳) :: Seat belts keep people safe and allow them to walk away from accidents. :: 목적어를 설명하는 자리에는 형용사 safe, allow 뒤에는 to부정사입니다.
 @w 조건에 맞게 영어로 쓰세요. '많은 학생이 아침에 일찍 일어나는 것을 어렵다고 생각한다.'\n조건: Many students로 시작하고 find, it, hard, get up을 쓸 것 :: Many students find it hard to get up early in the morning. :: find + it + 형용사 + to부정사입니다.

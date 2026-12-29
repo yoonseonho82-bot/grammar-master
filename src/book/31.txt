@@ -95,7 +95,7 @@ excite는 '신나게 **하다**', bore는 '지루하게 **하다**'라는 동사
 =2
 @c 밑줄 친 -ing의 쓰임이 나머지와 다른 것은? :: a [washing] machine | a [smiling] baby | a [flying] bird | a [dancing] girl :: '세탁하기 위한' 기계이므로 동명사입니다. 나머지는 명사가 직접 하는 일입니다.
 @c 어법상 틀린 문장은? :: The car parking in front of my house is white. | The car parked in front of my house is white. | The man parking his car is my uncle. | My uncle parked his car. :: 차는 주차된 것이므로 parked입니다.
-@c 어법상 바른 문장은? :: We were shocked at the shocking news. | We were shocking at the shocked news. | We were shocked at the shocked news. | We were shocking at the shocking news. :: 우리는 충격을 느끼고(p.p.), 소식은 충격을 줍니다(-ing).
+@c 어법상 바른 문장은? :: We were shocked at the shocking news. | We were shocking at the shocked news. | We were shocked at the shocked news. | We were shocking at the shocking news. :: 우리는 충격을 느끼고(p.p.), 소식은 충격을 주는 쪽이므로 -ing입니다.
 @c 다음 문장의 진짜 엔진은? The people waiting for the bus looked cold. :: looked | waiting | waiting과 looked | cold :: waiting for the bus는 The people을 꾸미는 말입니다.
 @c 두 문장의 뜻이 같은 것은? :: The toys made in this factory are safe. / The toys which are made in this factory are safe. | The toys made in this factory are safe. / The toys make this factory safe. | The girl reading a book is Sora. / The girl is reading Sora's book. | I like the falling snow. / I like the snow which has fallen. :: 명사와 분사 사이에는 which are가 숨어 있습니다.
 @c 빈칸에 차례대로 알맞은 말은?\nThe ___ boy sat next to a ___ vase. :: crying - broken | cried - breaking | crying - breaking | cried - broken :: 소년은 직접 울고 있고, 꽃병은 깨진 것입니다.

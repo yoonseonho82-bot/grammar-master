@@ -115,9 +115,9 @@
 @w 틀린 부분을 고쳐 두 문장으로 다시 쓰세요. The river was wide, therefore we couldn't cross it. :: The river was wide. Therefore, we couldn't cross it. :: 연결어 앞에는 마침표가 필요합니다.
 @w but을 써서 한 문장으로 쓰세요. I called him. However, he didn't answer. :: I called him, but he didn't answer. :: 접속사로 묶으면 쉼표 뒤에 소문자로 이어집니다.
 @o 게다가, 그 식당은 우리 집과 가깝다. :: In addition, the restaurant is close to my house. :: 연결어 뒤에 쉼표를 찍습니다.
-@o 그 결과, 많은 나무가 쓰러졌다. :: As a result, many trees fell down. :: as a result = 그 결과
-@o 반면에, 시골은 매우 조용하다. :: On the other hand, the country is very quiet. :: on the other hand = 반면에
-@o 다시 말해, 우리는 물을 아껴야 한다. :: In other words, we should save water. :: in other words = 다시 말해
+@o 그 결과, 많은 나무가 쓰러졌다. :: As a result, many trees fell down. :: 결과를 알리는 as a result를 맨 앞에 쓰고 쉼표를 찍습니다.
+@o 반면에, 시골은 매우 조용하다. :: On the other hand, the country is very quiet. :: 다른 면을 견주는 on the other hand를 씁니다.
+@o 다시 말해, 우리는 물을 아껴야 한다. :: In other words, we should save water. :: 앞말을 풀어 주는 in other words를 씁니다.
 =4
 @w 두 문장의 관계를 보고 [보기]에서 알맞은 연결어를 골라 두 번째 문장을 다시 쓰세요.\nMany people think bats are blind. They can actually see quite well.\n[보기] However, Therefore, For example :: However, they can actually see quite well. :: '눈이 멀었다고 생각한다'와 '실제로는 잘 본다'가 반대입니다.
 @w 접속사 so를 연결어 As a result로 바꾸어 두 문장으로 쓰세요.\nThe snow kept falling all night, so all the schools were closed. :: The snow kept falling all night. As a result, all the schools were closed. :: 연결어는 마침표 뒤에 쓰고 쉼표를 찍습니다.
