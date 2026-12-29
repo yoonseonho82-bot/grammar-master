@@ -188,7 +188,13 @@ async function unit(n){
      :b[0]==='i'?`<figure class="art">${ART[b[1]]}</figure>`:b[0]==='r'?`<div class="cut"><div>${b[1].map((e,i)=>`<q><span><b lang="en">${bold(e)}</b><small>${bold(b[2][i])}</small></span>${i<b[1].length-1?'<i>/</i></q>':'</q>'}`).join('')}</div><p>${bold(b[3])}</p>${sayBtn(b[1].join(' '))}</div>`
      :b[0]==='t'?table(b[1]):b[0]==='m'?`<p class="memo"><strong>외우는 방법</strong>${nb(b[1])}</p>`:b[0]==='c'?`<details class="chk"><summary><small>바로 확인 ${++cn}</small><span>${nb(b[1])}</span><em></em></summary><p><b>${nb(b[2])}</b> ${nb(b[3])}</p></details>`:b[0]==='n'?`<p class="note"><strong>주의</strong> ${nb(b[1])}</p>`:`<p class="key">${nb(b[1])}</p>`}
   if(ul)h+='</ul>';
-  show(`${cls(n,'unit')}<div class="in"><article class="lesson"><p class="goal">${bold(u.goal)}</p>${h}<div class="fwd"><p>여기까지 읽었으면 문제로 확인해 보세요.</p><a class="pri" href="#test-${n}" data-tab="test">문제 풀러 가기${NEXT}</a></div>${around(n,'unit')}</article></div>`)}
+  show(`${cls(n,'unit')}<div class="in bk2"><article class="lesson"><p class="goal">${bold(u.goal)}</p>${h}<div class="fwd"><p>여기까지 읽었으면 문제로 확인해 보세요.</p><a class="pri" href="#test-${n}" data-tab="test">문제 풀러 가기${NEXT}</a></div>${around(n,'unit')}</article><nav class="toc" aria-label="교재 차례"><h2>교재 차례</h2>${u.body.filter(b=>b[0]==='h').map((b,i)=>`<button data-h="${i}">${nb(b[1])}</button>`).join('')}</nav></div>`);
+  app.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>app.querySelectorAll('.lesson h2')[b.dataset.h].scrollIntoView());tocNow()}
+// 지금 읽는 곳을 차례에 표시한다
+function tocNow(){const t=app.querySelector('.toc');if(!t||!t.offsetParent)return;let k=0;app.querySelectorAll('.lesson h2').forEach((h,i)=>{if(h.getBoundingClientRect().top<180)k=i});
+  t.querySelectorAll('button').forEach((b,i)=>{if(i!==k)b.removeAttribute('aria-current');else if(!b.hasAttribute('aria-current')){b.setAttribute('aria-current','true');inView(t,b)}})}
+addEventListener('scroll',tocNow,{passive:true});
+const inView=(box,e)=>{if(box.scrollHeight<=box.clientHeight)return;const a=box.getBoundingClientRect(),r=e.getBoundingClientRect();if(r.top<a.top+30||r.bottom>a.bottom-60)box.scrollTop+=r.top-a.top-a.height/3};
 async function test(n){
   nav('units',true);wait();const u=(await units())[n-1];if(view!=='test-'+n)return;
   const lv=l=>u.qs.map((q,i)=>q.l===l?i:-1).filter(i=>i>=0), g=l=>lv(l).filter(i=>rec['u'+n]?.q[i]?.[0]===1).length,k=openLv(n),bad=Object.entries(rec['u'+n]?.q||{}).filter(x=>x[1][0]<0).map(x=>['u'+n,+x[0]]);
@@ -242,7 +248,7 @@ async function lecture(n){
   let drag=false,pending=from,ended=false;
   function scene(k){
     L.sc=k;const s=d.s[k];bd.innerHTML=`<div class="paper"><h2>${esc(s.t)}</h2>${s.i.map(i=>`<div class="it" data-k="${i[i.length-1]}">${lit(i)}</div>`).join('')}</div>`;bd.scrollTop=0;
-    app.querySelectorAll('[data-s]').forEach(b=>+b.dataset.s===k?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'))}
+    app.querySelectorAll('[data-s]').forEach(b=>{if(+b.dataset.s!==k)return b.removeAttribute('aria-current');b.setAttribute('aria-current','true');inView(app.querySelector('.ls'),b)})}
   function paint(t){
     const i=Math.max(0,at(t)),l=d.l[i],on=!a.paused&&!ended;
     if(l[2]!==L.sc){scene(l[2]);L.line=-2}
