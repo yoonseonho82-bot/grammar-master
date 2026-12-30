@@ -4,9 +4,17 @@ import sys,re,html,os,glob,random
 sys.path[:0]=['tools','en']
 import bparse
 from pics import P,owl,SPOT as SP
-r0,OUT=sys.argv[1:3];lo,hi=(r0.split('-')*2)[:2];NS=range(int(lo),int(hi)+1)
+from pics2 import CARD,TEXT
+r0,OUT=sys.argv[1:3]
+V=int(r0[1:]) if r0[0]=='v' else 0   # v1~v4: 한 권 통째로 (표지, 차례, 시험, 부록까지)
+BK=[];_n=0
+for _l in open('src/curriculum.txt',encoding='utf8'):
+    if _l[0]=='*':BK.append((*_l[1:].strip().split('|'),[]))
+    elif re.match(r'\d+\|',_l):BK[-1][3].append(int(_l.split('|')[0]))
+if V:NS=BK[V-1][3]
+else:lo,hi=(r0.split('-')*2)[:2];NS=range(int(lo),int(hi)+1)
+VX={1:([0],[1,2],['irregular']),2:([],[3],['irregular','phrasal']),3:([],[4],['irregular','prep']),4:([],[5],['confuse','phrasal','prep'])}
 FT=os.environ['ENFONT'];ALL=bparse.book()
-EM={'🍎':'apple','🍎🍎🍎':'apples','💧':'drop'}
 C1={'#1d43d8':'#26304a','#c9281a':'#26304a','#137a3f':'#26304a','#8a5a00':'#26304a','#6b6e78':'#5c6a70','#4f7bf5':'#5b9bf0'}
 C2={'#dbe6ff':'#dbe8ff','#ffd9d4':'#ffd0c4','#d8f3e0':'#d3f2dd','#ffeec2':'#ffedb5','#c9281a':'#e2540f','#137a3f':'#07725a','#1d43d8':'#2a62c9','#17181c':'#26304a'}
 def art(k,alt):
@@ -15,6 +23,26 @@ def art(k,alt):
     v=re.sub(r'stroke="(#\w+)"',lambda m:f'stroke="{C1.get(m[1],m[1])}"',v);v=re.sub(r'fill="(#\w+)"',lambda m:f'fill="{C2.get(m[1],m[1])}"',v)
     v=re.sub(r' font-family="[^"]*"',' font-family="Poppins,Jua"',v,count=1)
     return f'<div class="art">{v}</div>'
+ROW={}
+for _p in glob.glob('src/book/*.txt'):
+    _c=None
+    for _l in open(_p,encoding='utf8').read().split('\n'):
+        _m=re.match(r'%(\w+)\|(.+)\|(rows|pan|time)$',_l)
+        if _m:_c=_m[1];ROW[_c]=(_m[3],[])
+        elif _l[:3]=='%+ ' and _c:ROW[_c][1].append([x.strip() for x in _l[3:].split(' | ')])
+def pic(k,alt):
+    """원고의 그림 하나: 칸 그림은 새 그림, 문장 칸은 바퀴 달린 기차, 나머지는 있는 그림"""
+    kind,R=ROW.get(k,('',[]))
+    if k in CARD:
+        L=TEXT.get(k) or [(a[0],a[2],a[3]) for a in R]
+        W=[1.35 if 'viewBox="0 0 2' in P[p] and len(L)==3 else 1 for p in CARD[k]]
+        return f'<div class="cards n{len(L)}" style="grid-template-columns:{" ".join(f"{w}fr" for w in W)}">'+''.join(f'<div class="cd k-{c}">{P[p]}<b>{f(x)}</b><span>{f(d)}</span></div>' for (c,x,d),p in zip(L,CARD[k]))+'</div>'
+    if kind=='rows':
+        o='';lab=any(len(a)>1 for a in R)
+        for a in R:
+            o+='<div class="rw">'+(f'<em>{f(a[0])}</em>' if lab else '')+'<div class="rc">'+''.join('<div class="tc t-{1}"><b>{0}</b></div>'.format(f(x.rsplit(':',1)[0].replace('_',' ')),x.rsplit(':',1)[1]) for x in a[-1].split())+'</div></div>'
+        return f'<div class="rows">{o}</div>'
+    return art(k,alt)
 def f(s):
     s=html.escape(s,quote=False)
     s=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',s);s=re.sub(r'\*(.+?)\*',r'<b>\1</b>',s)
@@ -33,23 +61,9 @@ def ck(L):
 def tb(R,c=''):
     H,*B=R;w=len(H)
     return f'<table class="t{w} {c}"><tr>'+''.join(f'<th>{f(x)}</th>' for x in H)+'</tr>'+''.join('<tr>'+''.join(f'<td>{f(x)}</td>' for x in r)+'</tr>' for r in B)+'</table>'
-BE=set("am are is was were isn't aren't wasn't weren't do does did don't doesn't didn't can could will would should must may might have has had".split())
-PR=('in','on','at','to','with','for','from','by','every','when','because','if','after','before','of','under','about','during')
-def role(E,K):
-    # 주어 s, 동사 v, 목적어·보어 o, 꾸미는 말 m
-    vk=lambda k:bool(re.search(r'(다|니\??|까\??|나요\??|자|라|세요)[.?!]?$',k.replace('~','')))
-    w=[re.sub(r"[^a-z' ]",'',e.lower()).split() for e in E]
-    V=[i for i,k in enumerate(K) if vk(k)] or [i for i,x in enumerate(w) if x and x[0] in BE]
-    if not V:return ['m']*len(E)
-    i=V[0];C=['m']*len(E)
-    for j in V:C[j]='v'
-    if i:C[next((j for j in range(i) if re.search('[은는이가도]$',K[j]) and w[j] and w[j][0] not in PR),0)]='s'
-    elif len(E)>1 and w[0] and w[0][0] in BE:C[1]='s'
-    for j in range(len(E)-1):
-        if C[j]=='v' and C[j+1]=='m' and not (w[j+1] and w[j+1][0] in PR):C[j+1]='o'
-    return C
-def train(b):
-    E,K,S=b[1:4];C=role(E,K)
+ROLE={int(l.split('|')[0]):l.split('|')[1].split() for l in open('en/role.txt') if l[0].isdigit()}
+def train(b,C):
+    E,K,S=b[1:4];assert len(C)==len(E),(C,E)
     return '<div class="train"><div class="cars">'+''.join(f'<div class="car c-{c}"><b>{f(e)}</b><span>{f(k)}</span></div>' for e,k,c in zip(E,K,C))+f'</div><p>{f(S)}</p></div>'
 def body(L):
     o='';i=0
@@ -64,7 +78,7 @@ def body(L):
             while j<len(L) and L[j][0]=='x':j+=1
             o+='<ul class="ex">'+''.join(f'<li><b>{f(x[1])}</b><span>{f(x[2])}</span></li>' for x in L[i:j])+'</ul>';i=j;continue
         if k=='p':o+=f'<p>{f(b[1])}</p>'
-        if k=='i':o+=art(b[1],b[2])
+        if k=='i':o+=pic(b[1],b[2])
         if k=='b':
             j=i
             while j<len(L) and L[j][0]=='b':j+=1
@@ -73,13 +87,13 @@ def body(L):
         if k=='m':
             tip=f'<div class="tip">{owl("talk")}<div><h4>이렇게 외워요</h4><p>{f(b[1])}</p></div></div>';o+=tip
         if k=='n':o+=f'<div class="no"><i>!</i><p>{f(b[1])}</p></div>'
-        if k=='r':o+=train(b)
+        if k=='r':o+=train(b,RO.pop(0))
         if k=='s':o+=f'<p class="last">{owl("ok")}<span>{f(b[1])}</span></p>'
         i+=1
     return o
 def mix(o,k):
     # 수와 기호 묶음 보기는 차례대로, 나머지는 섞는다
-    if all(re.match(r'\d+(개|명|번)?$|[ⓐ-ⓩ㉠-㉭](, ?[ⓐ-ⓩ㉠-㉭])*$',x) for x in o):return sorted(o,key=lambda x:(int(re.match(r'\d+',x)[0]) if x[0].isdigit() else len(x),x))
+    if all(re.match(r'\d+(개|명|번)?$|[①-⑤ⓐ-ⓩ㉠-㉭](, ?[①-⑤ⓐ-ⓩ㉠-㉭])*$',x) for x in o):return sorted(o,key=lambda x:(int(re.match(r'\d+',x)[0]) if x[0] in '0123456789' else len(x),x))
     o=o[:];random.Random(k).shuffle(o);return o
 def seed(n):
     # 정답 자리가 고르고 같은 자리가 셋 이상 이어지지 않는 섞기를 고른다
@@ -92,25 +106,37 @@ def seed(n):
     return best[1]
 SD={n:seed(n) for n in NS}
 NOTE=__import__('json').load(open(f'{OUT}/note.json')) if os.path.exists(f'{OUT}/note.json') else {}
+ul=lambda y:f(re.sub(r'\[(.+?)\]',r'@@\1##',y)).replace('@@','<u>').replace('##','</u>')
+def qh(i,q,sd,lv):
+    """문제 하나와 (정답, 해설)"""
+    z=q['q'].split('\n');qq=f'<p class="qt">{ul(z[0])}</p>'+''.join(f'<p class="qe{" lg" if len(y)>170 else ""}">{ul(y)}</p>' for y in z[1:])
+    if q['t']=='c':
+        ok=q['o'][q['a'] if isinstance(q.get('a'),int) else 0];op=mix(q['o'],sd)
+        sh=max(sum(1.75 if '가'<=y<='힣' else 1 for y in x) for x in op)<12.5
+        if all(re.fullmatch('[①-⑤]',x) for x in op):qq+='<p class="num">'+'　'.join(op)+'</p>';an=ok
+        else:qq+=f'<ol class="{"two" if sh else ""}">'+''.join(f'<li><i>{"①②③④⑤"[j]}</i>{ul(x)}</li>' for j,x in enumerate(op))+'</ol>';an='①②③④⑤'[op.index(ok)]
+    else:
+        if q['t']=='o':
+            w=q['a'][0].rstrip('.?!').split();w=q.get('w') or q.get('o') or w;w=w[:];random.Random(i).shuffle(w);qq+='<div class="wd">'+''.join(f'<b>{f(x)}</b>' for x in w)+'</div>'
+        qq+='<div class="wl"></div>'*(2 if q['t']=='w' and lv==4 else 1);an=' / '.join(q['a'])
+    return f'<div class="q"><b class="qn">{i:02d}</b><div>{qq}</div></div>',(an,q['e'])
 def unit(n):
-    global CN,A
+    global CN,A,RO
+    RO=ROLE[n][:]
     CN=0;A=[];S=[];U=ALL[n];SPOT=SP.get(n,{})
-    raw=open(f'src/book/{n:02d}.txt',encoding='utf8').read()
-    PAN=[[y.strip() for y in l[3:].split(' | ')] for l in raw.split('\n') if l.startswith('%+ ')]
     for b in U['body']:
         if b[0]=='h':S.append((b[1],[]))
         else:S[-1][1].append(b)
     G={h:L for h,L in S}
     warm='' if '되짚기' not in G else ck([b for b in G.get('되짚기',[]) if b[0]=='c']).replace('>바로 확인<','>앞 단원 되짚기<')
     first=[(h,L) for h,L in S if h.startswith('먼저 보기')][0]
-    cards='<div class="cards">'+''.join(f'<div class="cd {c}">{P[EM[e]]}<b>{f(x)}</b><span>{f(d)}</span></div>' for c,e,x,d in PAN)+'</div>' if PAN and all(len(p)==4 and p[1] in EM for p in PAN) else ''
-    op=f'<section class="open"><div class="hero"><div class="no1"><small>UNIT</small>{n:02d}</div><div class="tt"><h1 style="--z:{44 if len(U["title"])<9 else 35 if len(U["title"])<15 else 30}pt">{U["title"]}</h1><p>{f(U["goal"])}</p></div><div class="ow">{owl("ok")}</div></div><div class="in"><div class="see"><h2><small>먼저 보기</small>{f(first[0].split(": ",1)[-1])}</h2>{cards}{body([b for b in first[1] if b[0]!="i" or not cards])}</div>{warm and f"<div class=warm>{warm}</div>"}</div></section>'
+    op=f'<section class="open"><div class="hero"><div class="no1"><small>UNIT</small>{n:02d}</div><div class="tt"><h1 style="--z:{44 if len(U["title"])<9 else 35 if len(U["title"])<15 else 30}pt">{U["title"]}</h1><p>{f(U["goal"])}</p></div><div class="ow">{owl("ok")}</div></div><div class="in"><div class="see"><h2><small>먼저 보기</small>{f(first[0].split(": ",1)[-1])}</h2>{body(first[1])}</div>{warm and f"<div class=warm>{warm}</div>"}</div></section>'
     o='';pt=0
     for h,L in S:
         if h=='되짚기' or h.startswith('먼저 보기'):continue
         if h=='자주 틀리는 것':o+=f'<section class="sec bad"><h2><small>실수 잡기</small>{h}</h2>{body(L)}</section>'
         elif h.startswith('시험에는'):o+=f'<section class="sec exam"><h2><small>내신 대비</small>{h}</h2>{body(L)}</section>'
-        elif h=='끊어 읽기':o+=f'<section class="sec read"><h2><small>문장은 기차</small>{h}</h2><p class="key"><i class="c-s"></i>주어 <i class="c-v"></i>동사(엔진) <i class="c-o"></i>목적어·보어 <i class="c-m"></i>꾸미는 말</p>{body(L)}</section>'
+        elif h=='끊어 읽기':o+=f'<section class="sec read"><h2><small>문장은 기차</small>{h}</h2><p class="key"><i class="c-s"></i>주어 <i class="c-v"></i>동사(엔진) <i class="c-o"></i>목적어 <i class="c-c"></i>보어 <i class="c-m"></i>꾸미는 말</p>{body(L)}</section>'
         elif h=='한눈에 정리':o+=f'<section class="sec sum"><h2>{h}</h2>{body(L)}</section>'
         else:
             pt+=1;sp=next((P[v] for k,v in SPOT.items() if h.startswith(k)),'')
@@ -121,27 +147,17 @@ def unit(n):
         two=h>=115;h1=h if not two else h-round(h*.42)-5
         o+=f'<div class="memo" style="height:{h1}mm"><h3>책을 덮고 배운 것을 내 말로 써 보기</h3></div>'
         if two:o+=f'<div class="memo mine" style="height:{h-h1-5}mm"><h3>나만의 예문 세 개 만들기</h3><p>1</p><p>2</p><p>3</p></div>'
-    o+=f'<section class="qs {"ti" if N.get("t") else ""}">';lv=0;
+    o+=f'<section class="qs">';lv=0;
     for i,q in enumerate(U['qs'],1):
         if q['l']!=lv:
             if lv:o+='</div>'
             lv=q['l'];o+=f'<h2 class="lv l{lv}"><small>{LV[lv][1]}</small>{LV[lv][0]} 문제<i>{"●"*lv}{"○"*(4-lv)}</i></h2><div class="col">'
-        z=q['q'].split('\n');qq=f'<p class="qt">{f(z[0])}</p>'+''.join(f'<p class="qe">{f(re.sub(r"\[(.+?)\]",r"@@\1##",y)).replace("@@","<u>").replace("##","</u>")}</p>' for y in z[1:])
-        if q['t']=='c':
-            op_=q['o'];sh=max(sum(1.75 if '가'<=y<='힣' else 1 for y in x) for x in op_)<12.5
-            op_=mix(op_,SD[n]*1000+i)
-            qq+=f'<ol class="{"two" if sh else ""}">'+''.join(f'<li><i>{"①②③④⑤"[j]}</i>{f(re.sub(r"\[(.+?)\]",r"@@\1##",x)).replace("@@","<u>").replace("##","</u>")}</li>' for j,x in enumerate(op_))+'</ol>'
-            A.append((f'문제 {i}',"①②③④⑤"[op_.index(q['o'][0])],q['e']))
-        else:
-            if q['t']=='o':
-                w=q['a'][0].rstrip('.?!').split();w=q.get('w') or q.get('o') or w;w=w[:];random.Random(i).shuffle(w);qq+='<div class="wd">'+''.join(f'<b>{f(x)}</b>' for x in w)+'</div>'
-            qq+='<div class="wl"></div>'*(2 if q['t']=='w' and lv==4 else 1);A.append((f'문제 {i}',' / '.join(q['a']),q['e']))
-        o+=f'<div class="q"><b class="qn">{i:02d}</b><div>{qq}</div></div>'
+        h,a=qh(i,q,SD[n]*1000+i,lv);o+=h;A.append((f'문제 {i}',*a))
     o+='</div>'
-    if N.get('w'):o+='<table class="wr"><tr><th>틀린 문제</th><th>틀린 까닭</th><th>다시 풀기</th></tr>'+'<tr><td></td><td></td><td>□</td></tr>'*int((N['w']-12)//11)+'</table>'
     o+='</section>'
 
-    return f'<article style="page:u{n:02d}">{op}{o}</article>',A,U
+    assert not RO,n
+    return f'<article style="page:u{n:02d}">{op.replace("<div class=\"hero\">",f"<div class=hero><i class=mk>@@u{n:02d}@@</i>",1)}{o}</article>',A,U
 AN='';BO=''
 for n in NS:
     h,a,U=unit(n);BO+=h
@@ -150,11 +166,12 @@ for n in NS:
     print(n,U['title'],'확인',len(k),'문제',len(q),'정답 자리',[r.count(c) for c in '①②③④'],'이어진 같은 자리',max(len(m[0]) for m in re.finditer(r'(.)\1*',r)))
     li=lambda L:''.join(f'<li><b>{str(x[0]).replace("문제 ","")}</b><span><em{" class=cn" if x[1][0] in "①②③④⑤" else ""}>{f(x[1])}</em> {f(x[2])}</span></li>' for x in L)
     AN+=f'<article style="page:u{n:02d}"><h1><small>{n:02d}</small>{U["title"]}</h1><h2>바로 확인</h2><ol>{li(k)}</ol><h2>문제</h2><ol>{li(q)}</ol></article>'
+exec(open('en/front.py',encoding='utf8').read())
 FC=''.join(f'@font-face{{font-family:Pretendard;font-weight:{w};src:url(file://{FT}/pretendard-1.3.9/package/dist/web/static/woff2/Pretendard-{k}.woff2)}}' for w,k in((400,'Regular'),(500,'Medium'),(600,'SemiBold'),(700,'Bold'),(800,'ExtraBold'),(900,'Black')))
 for fam,d,ws in(('Poppins','fontsource-poppins-6.0.0',(500,600,700,800)),('Jua','fontsource-jua-6.0.1',(400,)),('Gaegu','fontsource-gaegu-6.0.1',(700,))):
     for w in ws:
         c=open(f'{FT}/{d}/package/{w}.css').read();FC+=re.sub(r'url\(\./',f'url(file://{FT}/{d}/package/',c)
 css=open('en/base.css').read()+open('en/B.css').read()
-css+=''.join(f'@page u{n:02d}{{@top-right{{content:"{n:02d}  {ALL[n]["title"].replace(chr(34),"")}"}}}}' for n in NS)
+css+=PCSS+''.join(f'@page u{n:02d}{{@top-right{{content:"{n:02d}  {ALL[n]["title"].replace(chr(34),"")}"}}}}' for n in NS)
 os.makedirs(OUT,exist_ok=True)
-for nm,x,c in(('본책',BO,'B'),('정답과해설',AN,'B an')):open(f'{OUT}/{nm}.html','w').write(f'<!doctype html><html lang="ko"><meta charset="utf-8"><title>영어 문법 마스터 {nm} {r0}</title><style>{FC}{css}</style><body class="{c}">{x}</body></html>')
+for nm,x,c in(('본책',BO,'B'),('정답과해설',AN,'B an')):open(f'{OUT}/{nm}.html','w').write(f'<!doctype html><html lang="ko"><meta charset="utf-8"><title>영어 문법 마스터 {nm} {BK[V-1][0] if V else r0}</title><style>{FC}{css}</style><body class="{c}">{x}</body></html>')

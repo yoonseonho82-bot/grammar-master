@@ -1,0 +1,23 @@
+# 끊어 읽기 문장의 칸 색. 단원 | 문장마다 칸 순서대로 s 주어, v 동사, o 목적어, c 보어, m 꾸미는 말·잇는 말
+# 자동으로 정하면 틀리므로 사람이 읽고 정한다
+1|svom smvc smvo
+2|svm svm svcc
+3|svc smvc svcm vsmm smvc
+4|svmm smvo msvom
+5|svo vsmvo smvo
+6|smvc svom smvc
+7|vsm svom svcm
+8|svmm smvc svom
+9|svo vsmvm svom
+10|smvo svmm ovsv
+11|svom smvm svcm
+12|svom svom smvc
+13|mvsvm svm cvsm
+14|vsm svoo svm
+15|smvm svmm smvm
+16|svoom smvc svom
+17|svoo mvsmm smvo
+18|ssvc svoo svomm
+19|msvsvm ssvcm msvovom
+20|svcm svcm smvc
+21|vom oosv svooo
