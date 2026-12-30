@@ -3,7 +3,7 @@
 # 비공개 진도표가 들어가므로 만든 페이지는 이 공개 저장소에 넣지 않는다.
 import markdown,re,sys,os,datetime
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));V=os.path.join(os.path.dirname(R),'study-private')
-D=[('all','총괄',R+'/기획/총괄.md'),('common','공통 기준',R+'/기획/공통_기준.md'),('science','과학',R+'/기획/과학_중2-1.md'),('history','역사',R+'/기획/역사_중2-1.md'),('dsci','과학 설계도',R+'/기획/설계_과학.md'),('dhis','역사 설계도',R+'/기획/설계_역사.md'),('app','앱 설계',R+'/기획/앱_중등내신.md'),('weekly','주별 진도표',V+'/학교자료/2학년1학기_진도표.md'),('english','영어 제작기준',R+'/제작기준.md'),('grammar','영어 커리큘럼',R+'/커리큘럼.md'),('sources','기출 출처',R+'/기획/기출_출처.md')]
+D=[('all','총괄',R+'/기획/총괄.md'),('common','공통 기준',R+'/기획/공통_기준.md'),('science','과학',R+'/기획/과학_중2-1.md'),('history','역사',R+'/기획/역사_중2-1.md'),('dsci','과학 설계도',R+'/기획/설계_과학.md'),('dhis','역사 설계도',R+'/기획/설계_역사.md'),('memo','암기법',R+'/기획/암기법.md'),('app','앱 설계',R+'/기획/앱_중등내신.md'),('weekly','주별 진도표',V+'/학교자료/2학년1학기_진도표.md'),('english','영어 제작기준',R+'/제작기준.md'),('grammar','영어 커리큘럼',R+'/커리큘럼.md'),('sources','기출 출처',R+'/기획/기출_출처.md')]
 D=[d for d in D if os.path.exists(d[2])]
 L={os.path.basename(p):k for k,_,p in D}
 def conv(p):
