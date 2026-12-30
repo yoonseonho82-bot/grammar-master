@@ -2,7 +2,7 @@
 import re,os,json,html,shutil,sys
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(H);sys.path.insert(0,H)
 from fig import F
-import fig1,fig2,fig3,fig3h,fig4,fig4h,fig5,fig5h,fig6,fig7,fig6h,fig7h
+import fig1,fig2,fig3,fig3h,fig4,fig4h,fig5,fig5h,fig6,fig7,fig6h,fig7h,fig8,fig9,fig8h,fig9h
 U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 특성',pic=['saltsugar']),
 's02':dict(sub='과학',no=2,t='밀도',big='물질의 특성',pic=[],art='layers'),
 's03':dict(sub='과학',no=3,t='용해도',big='물질의 특성',pic=[],art='cola'),
@@ -10,6 +10,8 @@ U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 �
 's05':dict(sub='과학',no=5,t='순물질과 혼합물',big='물질의 특성',pic=[],art='grains'),
 's06':dict(sub='과학',no=6,t='밀도 차로 나누기',big='물질의 특성',pic=[],art='funnelq'),
 's07':dict(sub='과학',no=7,t='용해도 차로 나누기',big='물질의 특성',pic=[],art='chroma'),
+'s08':dict(sub='과학',no=8,t='끓는점과 녹는점 차로 나누기',big='물질의 특성',pic=[],art='distillq'),
+'s09':dict(sub='과학',no=9,t='지구계와 지권의 층',big='암석과 지권',pic=[],art='five'),
 'h01':dict(sub='역사',no=1,t='역사란 무엇일까',big='문명의 발생',pic=['kad1','kad2','togi','pyr']),
 'h02':dict(sub='역사',no=2,t='선사 시대와 농업 혁명',big='문명의 발생',pic=['lascaux','biface','polax','togi']),
 'h03':dict(sub='역사',no=3,t='네 곳의 첫 문명',big='문명의 발생',pic=['zig','simjang','dojang','sot']),
@@ -17,6 +19,8 @@ U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 �
 'h05':dict(sub='역사',no=5,t='그리스',big='서아시아와 지중해 세계',pic=['parth','dalligi','olppaemi','herodo']),
 'h06':dict(sub='역사',no=6,t='알렉산드로스와 헬레니즘',big='서아시아와 지중해 세계',pic=[],art='route'),
 'h07':dict(sub='역사',no=7,t='로마 공화정',big='서아시아와 지중해 세계',pic=[],art='repub'),
+'h08':dict(sub='역사',no=8,t='로마 제국과 크리스트교',big='서아시아와 지중해 세계',pic=[],art='christ'),
+'h09':dict(sub='역사',no=9,t='불교와 인도 왕조',big='인도와 중국',pic=[],art='roads'),
 's11':dict(sub='과학',no=11,t='화성암',big='암석과 지권',pic=['hyun','an','yu','ban','seom','hwa']),
 'h10':dict(sub='역사',no=10,t='제자백가',big='인도와 중국',pic=['dojeon','pojeon'])}
 # 강의는 교재가 확정된 뒤에 만든다. 음성이 있는 단원만 강의 화면을 연다
@@ -27,6 +31,7 @@ def words():
     for l in open(f'{R}/words.txt',encoding='utf8'):
         if l[0]=='#' or not l.strip():continue
         n,*p=l.strip().split('|');row=[x.split(', ',2) for x in p if x[:2] not in('= ','~ ')];m=[x[2:] for x in p if x[:2]=='= '];t=[x[2:] for x in p if x[:2]=='~ ']
+        assert n not in W,f'낱말이 겹침: {n}'
         assert len(m)==1 and all(len(x)==3 for x in row),l
         W[n]=f'<div class="word"><h4>{n}{" <small>"+"".join(x[0] for x in row)+"</small>" if row else ""}</h4>'+(('<div class="hz">'+''.join(f'<div><b>{a}</b><small>{b}</small><span>{c}</span></div>' for a,b,c in row)+'</div>') if row else '')+f'<p>{bo(m[0])}</p>'+''.join(f'<p class="also">{x}</p>' for x in t)+'</div>'
     return W
