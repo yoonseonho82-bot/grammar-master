@@ -2,7 +2,7 @@
 import re,os,json,html,shutil,sys
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(H);sys.path.insert(0,H)
 from fig import F
-import fig1,fig2,fig3,fig3h,fig4,fig4h,fig5,fig5h,fig6,fig7,fig6h,fig7h,fig8,fig9,fig8h,fig9h,fig11h,fig12h,fig10,fig12,fig13,fig14,fig15,fig16,fig17,fig13h,fig14h,fig18,fig19,fig15h,fig16h,fig20,fig21,fig17h,fig18h,fig22,fig23,fig19h,fig20h,fig24,fig25,fig21h,fig22h
+import fig1,fig2,fig3,fig3h,fig4,fig4h,fig5,fig5h,fig6,fig7,fig6h,fig7h,fig8,fig9,fig8h,fig9h,fig11h,fig12h,fig10,fig12,fig13,fig14,fig15,fig16,fig17,fig13h,fig14h,fig18,fig19,fig15h,fig16h,fig20,fig21,fig17h,fig18h,fig22,fig23,fig19h,fig20h,fig24,fig25,fig21h,fig22h,fig26,fig27
 U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 특성',pic=['saltsugar']),
 's02':dict(sub='과학',no=2,t='밀도',big='물질의 특성',pic=[],art='layers'),
 's03':dict(sub='과학',no=3,t='용해도',big='물질의 특성',pic=[],art='cola'),
@@ -37,6 +37,8 @@ U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 �
  's23':dict(sub='과학',no=23,t='물체의 색',big='빛과 파동',pic=[],art='rgb23'),
  's24':dict(sub='과학',no=24,t='파동',big='빛과 파동',pic=[],art='rope24'),
  's25':dict(sub='과학',no=25,t='소리',big='빛과 파동',pic=[],art='loud25'),
+ 's26':dict(sub='과학',no=26,t='식물의 호흡',big='식물의 호흡과 양분',pic=[],art='day26'),
+ 's27':dict(sub='과학',no=27,t='광합성 산물의 저장과 이용',big='식물의 호흡과 양분',pic=[],art='use27'),
 'h10':dict(sub='역사',no=10,t='제자백가',big='인도와 중국',pic=['dojeon','pojeon']),
 'h11':dict(sub='역사',no=11,t='진과 한',big='인도와 중국',pic=[],art='unify'),
 'h12':dict(sub='역사',no=12,t='위진 남북조',big='인도와 중국',pic=[],art='wjline'),
