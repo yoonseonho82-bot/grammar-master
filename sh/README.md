@@ -9,3 +9,5 @@
 2. `python3 sh/tools/hear.py sh/out/lec/s11` 음성을 받아써 대본과 견준다 (sh 폴더에서 실행: `python3 tools/hear.py out/lec/s11`)
 3. `python3 sh/tools/build.py` → `sh/out/index.html`과 인쇄용 화면. 새 단원은 이 파일의 U에 한 줄 보탠다
 4. `node sh/tools/shot.js 폴더 s11` 세 가지 화면 크기 검사와 인쇄용 PDF
+
+- 부록: `python3 tools/extra.py extra/세계사_뼈대.html` → `out/세계사_뼈대.pdf` (build.py 다음에)
