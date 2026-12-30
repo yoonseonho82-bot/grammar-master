@@ -222,13 +222,13 @@ async function unit(N){
   let ul=false,h=`<p class="goal">${bold(u.goal)}</p>`,cn=0;
   for(const b of u.body){if(b[0]==='h')toc.push(`<button data-h="${toc.length}">${nb(b[1])}</button>`);
     if(b[0]==='b'&&!ul){h+='<ul>';ul=true}if(b[0]!=='b'&&ul){h+='</ul>';ul=false}
-    h+=b[0]==='h'?`<h2>${nb(b[1])}</h2>`:b[0]==='p'?`<p>${nb(b[1])}</p>`:b[0]==='b'?`<li>${nb(b[1])}</li>`
+    h+=b[0]==='h'?bh(N,b[1],nb(b[1].replace(/^먼저 보기: /,'').replace(/^되짚기$/,'앞 단원 되짚기'))):b[0]==='p'?`<p>${nb(b[1])}</p>`:b[0]==='b'?`<li>${nb(b[1])}</li>`
      :b[0]==='x'?`<div class="ex"><b lang="en">${bold(b[1])}</b><span>${bold(b[2])}</span>${sayBtn(b[1])}</div>`
-     :b[0]==='i'?`<figure class="art">${ART[b[1]]}</figure>`:b[0]==='r'?`<div class="cut"><div>${b[1].map((e,i)=>`<q><span><b lang="en">${bold(e)}</b><small>${bold(b[2][i])}</small></span>${i<b[1].length-1?'<i>/</i></q>':'</q>'}`).join('')}</div><p>${bold(b[3])}</p>${sayBtn(b[1].join(' '))}</div>`
-     :b[0]==='t'?table(b[1]):b[0]==='m'?`<p class="memo"><strong>외우는 방법</strong>${nb(b[1])}</p>`:b[0]==='c'?`<details class="chk"><summary><small>바로 확인 ${++cn}</small><span>${nb(b[1])}</span><em></em></summary><p><b>${nb(b[2])}</b> ${nb(b[3])}</p></details>`:b[0]==='n'?`<p class="note"><strong>주의</strong> ${nb(b[1])}</p>`:`<p class="key">${nb(b[1])}</p>`}
+     :b[0]==='i'?BK[b[1]]:b[0]==='r'?`<div class="cut"><div>${cars(b[1],b[2],bold)}</div><p>${bold(b[3])}</p>${sayBtn(b[1].join(' '))}</div>`
+     :b[0]==='t'?table(b[1]):b[0]==='m'?tip(nb(b[1])):b[0]==='c'?`<details class="chk"><summary><small>바로 확인 ${++cn}</small><span>${nb(b[1])}</span><em></em></summary><p><b>${nb(b[2])}</b> ${nb(b[3])}</p></details>`:b[0]==='n'?`<div class="note"><i role="img" aria-label="주의">!</i><p>${nb(b[1])}</p></div>`:`<div class="key">${owl('cheer')}<p>${nb(b[1])}</p></div>`}
   if(ul)h+='</ul>';
   show(`${cls(N,'unit')}<div class="in bk2"><article class="lesson">${h}<div class="fwd"><p>여기까지 읽었으면 문제로 확인해 보세요.</p><a class="pri" href="#test-${N}" data-tab="test">문제 풀러 가기${NEXT}</a></div>${around(N,'unit')}</article><nav class="toc" aria-label="교재 차례"><h2>교재 차례</h2>${toc.join('')}</nav></div>`);
-  app.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>app.querySelectorAll('.lesson h2')[b.dataset.h].scrollIntoView());tocNow()}
+  app.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>app.querySelectorAll('.lesson h2')[b.dataset.h].scrollIntoView());fitW(app);tocNow()}
 // 지금 읽는 곳을 차례에 표시한다
 function tocNow(){const t=app.querySelector('.toc');if(!t||!t.offsetParent)return;let k=0;app.querySelectorAll('.lesson h2').forEach((h,i)=>{if(h.getBoundingClientRect().top<180)k=i});
   t.querySelectorAll('button').forEach((b,i)=>{if(i!==k)b.removeAttribute('aria-current');else if(!b.hasAttribute('aria-current')){b.setAttribute('aria-current','true');inView(t,b)}})}
@@ -259,13 +259,27 @@ function lecSave(end){
   L.saved=Math.round(t);o.l=[Date.now(),end?0:Math.round(t),end?1:was];touch('v'+L.n);stamp()}
 function lecStop(){if(!L)return;const a=L.a;if(a){for(const k of['loadedmetadata','play','pause','error','ended'])a['on'+k]=null;if(L.ready&&!a.ended)lecSave();a.pause();if(L.url)URL.revokeObjectURL(L.url)}cancelAnimationFrame(L.raf);L=null}
 
+// 교재와 강의가 같이 쓰는 모양: 문장 기차, 부엉이 말풍선, 번호 붙은 제목 (그림 자료는 book-pic.js)
+const cars=(E,K,f)=>{const r=BR[E.join(' ')]||'';return`<div class="cars${/z/.test(r)?' zz':''}">${E.map((e,j)=>`<span class="car t-${r[j]||'n'}"><b lang="en">${f(e)}</b><small>${f(K[j])}</small></span>`).join('')}</div>`};
+const tip=t=>`<div class="mem">${owl('cheer')}<div><small>이렇게 외워요</small><p class="w">${t}</p></div></div>`;
+const bh=(n,p,t)=>{const q=BH[n]?.[p];return`<div class="bh">${q&&q[0]!==t?`<i class="${q[1]}">${q[0]}</i>`:''}<h2>${t}</h2>${q?.[2]||''}</div>`};
 const lit=(i,d,big)=>{const[k,v]=i;
-  return k==='n'?`<div class="mem"><small>외우는 방법</small><p class="w">${hand(v)}</p></div>`:k==='b'?`<p class="w">${hand(v)}</p>`:k==='m'?`<p class="m">${hand(v)}</p>`
+  return k==='n'?tip(hand(v)):k==='b'?`<p class="w">${hand(v)}</p>`:k==='m'?`<p class="m">${hand(v)}</p>`
   :k==='x'||k==='o'?`<p class="ox ${k}"><i role="img" aria-label="${k==='x'?'틀린 표현':'맞는 표현'}">${k==='x'?'✕':'○'}</i><span>${hand(v)}</span></p>`
-  :k==='p'?`<figure class="art">${ART[v]}</figure>`:k==='s'?`<div class="blk">${v.map(([a,b])=>`<span><b>${hand(a)}</b><small>${hand(b)}</small></span>`).join('')}</div>`
+  :k==='p'?BK[v]:k==='s'?cars(v.map(x=>x[0]),v.map(x=>x[1]),hand)
   :k==='t'?`<table><thead><tr>${v[0].map(c=>`<th>${hand(c)}</th>`).join('')}</tr></thead><tbody>${v.slice(1).map((r,j)=>`<tr data-r="${i[2][j+1]}">${r.map(c=>`<td>${hand(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`
   :`<div class="ck"><small>확인 문제</small><p class="w">${hand(v)}</p><p class="an" data-a="${i[3]}">${hand(i[2])}</p><p class="th"><i></i>잠깐 생각해 보세요</p></div>`};
 
+// 기차와 표가 칸보다 넓으면 조금 줄이고, 그래도 넓으면 줄을 바꾼다
+const fitW=root=>root.querySelectorAll('.cars,.rows,.paper table').forEach(e=>{const box=e.parentElement;e.classList.remove('wrap','long');e.style.fontSize='';
+  const wide=()=>e.tagName==='TABLE'?e.offsetWidth-box.clientWidth:Math.max(...(e.matches('.cars')?[e]:[...e.querySelectorAll('.rc')]).map(r=>r.lastElementChild.getBoundingClientRect().right-r.getBoundingClientRect().right));
+  const f=parseFloat(getComputedStyle(e).fontSize);for(let k=1;k>=.72&&wide()>1;k-=.04)e.style.fontSize=f*k+'px';if(wide()>1){e.classList.add(e.tagName==='TABLE'?'long':'wrap')}});
+// 칠판 글씨: 넓은 화면에서는 다 들어가는 가장 큰 크기
+const fitLec=bd=>{const its=[...bd.querySelectorAll('.it')],P=bd.querySelector('.paper');if(!P)return;its.forEach(e=>e.style.display='block');P.style.fontSize='';
+  const f=parseFloat(getComputedStyle(P).fontSize);if(bd.clientWidth>540)for(let k=1.2;k>=.7;k-=.04){P.style.fontSize=f*k+'px';if(bd.scrollHeight<=bd.clientHeight)break}
+  fitW(bd);its.forEach(e=>e.style.display='')};
+const refit=()=>{const b=$('#bd');b?fitLec(b):app.querySelector('.lesson')&&fitW(app)};
+addEventListener('resize',refit);document.fonts?.addEventListener('loadingdone',refit);
 async function lecture(n){
   nav('units',true);wait();const go=wantPlay;wantPlay=false;const me=L={};
   const id='lec/u'+String(n).padStart(2,'0'),d=await load(id);if(L!==me)return;
@@ -287,7 +301,7 @@ async function lecture(n){
   const at=t=>{let i=-1;while(i+1<d.l.length&&d.l[i+1][3]<=t+.02)i++;return i};
   let drag=false,pending=from,ended=false;
   function scene(k){
-    L.sc=k;const s=d.s[k];bd.innerHTML=`<div class="paper"><h2>${esc(s.t)}</h2>${s.i.map(i=>`<div class="it" data-k="${i[i.length-1]}">${lit(i)}</div>`).join('')}</div>`;bd.scrollTop=0;
+    L.sc=k;const s=d.s[k];bd.innerHTML=`<div class="paper">${bh(n,d.s.slice(0,k+1).filter(x=>x.p).at(-1)?.p,esc(s.t))}${s.i.map(i=>`<div class="it" data-k="${i[i.length-1]}">${lit(i)}</div>`).join('')}</div>`;bd.scrollTop=0;fitLec(bd);
     app.querySelectorAll('[data-s]').forEach(b=>{if(+b.dataset.s!==k)return b.removeAttribute('aria-current');b.setAttribute('aria-current','true');inView(app.querySelector('.ls'),b)})}
   function paint(t){
     const i=Math.max(0,at(t)),l=d.l[i],on=!a.paused&&!ended;

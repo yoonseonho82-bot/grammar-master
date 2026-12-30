@@ -1,2 +1,6 @@
-# 강의 칠판의 끊어 읽기 칸 색 (교재와 같은 색). 단원 | 문장마다 s 주어 v 동사 o 목적어 c 보어 m 꾸미는 말
+# 강의 칠판의 끊어 읽기 칸 색 (교재와 같은 색). 단원 | 문장마다 s 주어 v 동사 o 목적어 c 보어 m 꾸미는 말, z 문장이 아닌 낱말 묶음(기차로 그리지 않음)
 1|svo svc smvc
+2|zzzz zzzz svcc
+3|zzz zz zz zz smvc vsmm
+4|zzzz zzzz zzzz zzz sv sv smv svmm
+5|zz zz zz vsmvo smvo
