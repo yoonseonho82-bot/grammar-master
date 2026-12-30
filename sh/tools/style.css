@@ -1,6 +1,6 @@
 :root{color-scheme:light dark;--bg:light-dark(#fff,#191a1f);--ink:light-dark(#26304a,#eceef4);--dim:light-dark(#5b6479,#aab1c2);--line:light-dark(#d9dee8,#393c47);--soft:light-dark(#f3f5f9,#25272f);--ok:light-dark(#137a4b,#6fd3a2);--bad:light-dark(#c22f2f,#ff9a94);--sun:#ffd23c}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-.s11{--k:light-dark(#c94a17,#ff9a6b);--f:#c94a17;--t:light-dark(#fff0e8,#38241b)}.h10{--k:light-dark(#1c6a59,#7fd0bc);--f:#1c6a59;--t:light-dark(#e6f4f0,#19322c)}
+.su{--k:light-dark(#c94a17,#ff9a6b);--f:#c94a17;--t:light-dark(#fff0e8,#38241b)}.hu{--k:light-dark(#1c6a59,#7fd0bc);--f:#1c6a59;--t:light-dark(#e6f4f0,#19322c)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
 h1,h2,h3,.fg text,.tabs,.bt,.word h4,.hz b,figcaption,.grid4 b,.four b,.four strong,.mb b{font-family:Jua,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-weight:400}
@@ -40,3 +40,11 @@ figure{margin:0}figure img,.big img{width:100%;aspect-ratio:1;object-fit:cover;b
 .fill{border:2px solid var(--k);border-radius:18px;padding:18px 20px;margin:26px 0}.fill h3{font-size:21px;color:var(--k);margin-bottom:4px}.fill p{margin:8px 0}.fill .how,.fill .again{font-size:15px;color:var(--dim)}
 .bk{font:inherit;font-weight:700;min-width:74px;min-height:34px;padding:2px 10px;border:1.5px dashed var(--k);border-radius:8px;background:var(--t);color:var(--ok);cursor:pointer}.bk span{visibility:hidden}.bk.on{background:none;border-style:solid}.bk.on span{visibility:visible}
 @media(max-width:480px){.fill{padding:14px 12px}.fill .cmp .bk{min-width:0;padding:2px 5px}}
+
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center}.tri figcaption{font-size:16px}.pair figcaption,.tri figcaption{line-height:1.35;margin-top:5px}.hu figcaption i{color:#1c6a59}
+.yn p{border-top:1px solid #d9dee8;margin:8px 0 0;padding-top:7px}.fig .cmp .hl th,.fig .cmp .hl td{background:#fff0c2}
+@media(max-width:480px){.one{grid-template-columns:1fr}.tri{gap:6px}.tri figcaption{font-size:14.500px}}
+.print .fig>.pair,.print .fig>.tri{max-width:430px;margin:auto}.print .f-kadesh .pair img{aspect-ratio:1.35}
+.cmp tr>th:first-child{min-width:3.6em}
+.print .q .one{grid-template-columns:1fr}
+.print .src{margin-top:12px;padding-top:6px;line-height:1.45}

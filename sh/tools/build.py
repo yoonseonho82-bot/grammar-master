@@ -2,7 +2,13 @@
 import re,os,json,html,shutil,sys
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(H);sys.path.insert(0,H)
 from fig import F
-U={'s11':dict(sub='과학',no=11,t='화성암',big='암석과 지권',pic='hwa'),'h10':dict(sub='역사',no=10,t='제자백가',big='춘추 전국 시대',pic='')}
+import fig1
+U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 특성',pic=['saltsugar']),
+'h01':dict(sub='역사',no=1,t='역사란 무엇일까',big='문명의 발생',pic=['kad1','kad2','togi','pyr']),
+'s11':dict(sub='과학',no=11,t='화성암',big='암석과 지권',pic=['hyun','an','yu','ban','seom','hwa']),
+'h10':dict(sub='역사',no=10,t='제자백가',big='춘추 전국 시대',pic=[])}
+# 강의는 교재가 확정된 뒤에 만든다. 음성이 있는 단원만 강의 화면을 연다
+LEC=[u for u in U if os.path.exists(f'{R}/out/lec/{u}.json')]
 KIND={0:'되짚기',1:'기본',2:'자주 나오는 유형',3:'함정',4:'서술형',5:'만점 도전',6:'7일 뒤 복습'}
 def words():
     W={};bo=lambda s:re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',s)
@@ -59,8 +65,8 @@ def quiz(u):
 for u,m in U.items():m['q']=quiz(u);m['b']=book(u)
 os.makedirs(R+'/out/lec',exist_ok=True)
 lecfig={}
-for u in U:U[u]['min']=str(round(json.load(open(f'{R}/out/lec/{u}.json'))['d']/60))+'분'
-for u in U:
+for u in LEC:U[u]['min']=str(round(json.load(open(f'{R}/out/lec/{u}.json'))['d']/60))+'분'
+for u in LEC:
     for s in json.load(open(f'{R}/out/lec/{u}.json'))['s']:
         for i in s['i']:
             if i[0]=='f':lecfig[i[1]]=F[i[1]]
@@ -74,6 +80,7 @@ N='①②③④⑤'
 def pr(u):
     m=U[u];n=0;A='';O=['','']
     for k in range(7):
+        if not any(q['k']==k for q in m['q']):continue
         if k==6:O[1]+='</section><section class="pq first">'
         O[k>0]+=f'<h2>{"앞 단원 " if not k else ""}{KIND[k]}</h2>'+('<p class="sub">일주일 뒤에 풀어 보세요. 새로운 상황에서도 배운 것이 떠오르는지 봅니다.</p>' if k==6 else '')
         for q in[q for q in m['q'] if q['k']==k]:
@@ -88,8 +95,8 @@ def pr(u):
     fl=re.search(r'<section class="fill">.*?</section>',bk,re.S)[0];key=re.sub(r'<p class="(how|again)">.*?</p>|</?section[^>]*>|<h3>.*?</h3>','',re.sub(r'<button.*?><span>(.*?)</span></button>',r'<b class="ky">\1</b>',fl))
     bk=re.sub(r'<button.*?><span>(.*?)</span></button>','<span class="bk"></span>',bk).replace('빈칸을 먼저 말하거나 써 보고, 눌러서 답을 확인하세요','책을 보지 않고 빈칸을 채운 뒤, 맨 뒤의 답과 견주세요').replace('내일, 3일 뒤, 7일 뒤에 한 번씩 다시 채워 보세요.','다시 채운 날: □ 내일 □ 3일 뒤 □ 7일 뒤')
     CA='<h1>본문 확인 답</h1><section class="pq ans">'+''.join(f'<div class="q"><p><b>확인 {i+1}.</b> {b}</p></div>' for i,(a,b) in enumerate(ca))+f'</section><h3 class="kh">책 덮고 채우기 답</h3><div class="key">{key}</div>'
-    o=f'<header class="cover"><small>중2 {m["sub"]} {m["no"]}단원</small><h1>{m["t"]}</h1><p>{m["big"]}</p></header><section class="pq">{O[0]}</section><main class="book first">{bk}</main><section class="pq first"><h1>실전 문제</h1>{O[1]}</section>'
-    return f'<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><title>{m["t"]}</title><style>{FONT}{css}{open(H+"/print.css").read()}</style><body class="print {u}">{o}<section class="pq first ans"><h1>정답과 해설</h1>{A}</section><section class="first cka">{CA}</section></body></html>'
+    o=f'<header class="cover"><small>중2 {m["sub"]} {m["no"]}단원</small><h1>{m["t"]}</h1><p>{m["big"]}</p></header>{'<section class="pq">'+O[0]+'</section>' if O[0] else ''}<main class="book{' first' if O[0] else ''}">{bk}</main><section class="pq first"><h1>실전 문제</h1>{O[1]}</section>'
+    return f'<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><title>{m["t"]}</title><style>{FONT}{css}{open(H+"/print.css").read()}</style><body class="print {u} {u[0]}u">{o}<section class="pq first ans"><h1>정답과 해설</h1>{A}</section><section class="first cka">{CA}</section></body></html>'
 P='/tmp/claude-0/s/436651213635/scratchpad/npm/'
 import glob
 FONT=''

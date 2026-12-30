@@ -4,6 +4,7 @@
 - `words.txt` 한자어와 용어 풀이. 교재는 `<word>이름</word>`, 강의는 `@h 이름`으로 부른다
 - `tools/fig.py` 교재와 강의가 함께 쓰는 그림. `tools/lecture.py`에 대본 쓰는 법이 있다
 ## 만드는 순서
+교재와 문제를 먼저 만들고, 확정된 뒤에 강의(1, 2번)를 만든다. 음성이 없는 단원은 앱에 강의가 보이지 않는다.
 1. `python3 sh/tools/voice.py synth 0 4` (0~3을 함께 돌린다) → `voice.py mix` → 음성
 2. `python3 sh/tools/hear.py sh/out/lec/s11` 음성을 받아써 대본과 견준다 (sh 폴더에서 실행: `python3 tools/hear.py out/lec/s11`)
 3. `python3 sh/tools/build.py` → `sh/out/index.html`과 인쇄용 화면. 새 단원은 이 파일의 U에 한 줄 보탠다
