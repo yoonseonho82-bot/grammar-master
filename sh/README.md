@@ -1,0 +1,9 @@
+# 과학·역사 단원 (중2 1학기)
+단원 이름은 s11(과학 11단원), h10(역사 10단원)처럼 쓴다.
+- `book/` 교재 본문, `q/` 문제(되짚기 5 + 실전 25), `lec/` 강의 대본, `img/` 암석 그림, `out/lec/` 완성된 음성
+- `tools/fig.py` 교재와 강의가 함께 쓰는 그림. `tools/lecture.py`에 대본 쓰는 법이 있다
+## 만드는 순서
+1. `python3 sh/tools/voice.py synth 0 4` (0~3을 함께 돌린다) → `voice.py mix` → 음성
+2. `python3 sh/tools/hear.py sh/out/lec/s11` 음성을 받아써 대본과 견준다 (sh 폴더에서 실행: `python3 tools/hear.py out/lec/s11`)
+3. `python3 sh/tools/build.py` → `sh/out/index.html`과 인쇄용 화면. 새 단원은 이 파일의 U에 한 줄 보탠다
+4. `node sh/tools/shot.js 폴더 s11` 세 가지 화면 크기 검사와 인쇄용 PDF
