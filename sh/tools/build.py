@@ -2,7 +2,7 @@
 import re,os,json,html,shutil,sys
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(H);sys.path.insert(0,H)
 from fig import F
-import fig1,fig2,fig3,fig3h,fig4,fig4h,fig5,fig5h,fig6,fig7,fig6h,fig7h,fig8,fig9,fig8h,fig9h
+import fig1,fig2,fig3,fig3h,fig4,fig4h,fig5,fig5h,fig6,fig7,fig6h,fig7h,fig8,fig9,fig8h,fig9h,fig11h,fig12h,fig10,fig12
 U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 특성',pic=['saltsugar']),
 's02':dict(sub='과학',no=2,t='밀도',big='물질의 특성',pic=[],art='layers'),
 's03':dict(sub='과학',no=3,t='용해도',big='물질의 특성',pic=[],art='cola'),
@@ -12,6 +12,7 @@ U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 �
 's07':dict(sub='과학',no=7,t='용해도 차로 나누기',big='물질의 특성',pic=[],art='chroma'),
 's08':dict(sub='과학',no=8,t='끓는점과 녹는점 차로 나누기',big='물질의 특성',pic=[],art='distillq'),
 's09':dict(sub='과학',no=9,t='지구계와 지권의 층',big='암석과 지권',pic=[],art='five'),
+'s10':dict(sub='과학',no=10,t='광물',big='암석과 지권',pic=[],art='streak'),
 'h01':dict(sub='역사',no=1,t='역사란 무엇일까',big='문명의 발생',pic=['kad1','kad2','togi','pyr']),
 'h02':dict(sub='역사',no=2,t='선사 시대와 농업 혁명',big='문명의 발생',pic=['lascaux','biface','polax','togi']),
 'h03':dict(sub='역사',no=3,t='네 곳의 첫 문명',big='문명의 발생',pic=['zig','simjang','dojang','sot']),
@@ -22,7 +23,10 @@ U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 �
 'h08':dict(sub='역사',no=8,t='로마 제국과 크리스트교',big='서아시아와 지중해 세계',pic=[],art='christ'),
 'h09':dict(sub='역사',no=9,t='불교와 인도 왕조',big='인도와 중국',pic=[],art='roads'),
 's11':dict(sub='과학',no=11,t='화성암',big='암석과 지권',pic=['hyun','an','yu','ban','seom','hwa']),
-'h10':dict(sub='역사',no=10,t='제자백가',big='인도와 중국',pic=['dojeon','pojeon'])}
+'s12':dict(sub='과학',no=12,t='퇴적암과 변성암',big='암석과 지권',pic=[],art='change'),
+'h10':dict(sub='역사',no=10,t='제자백가',big='인도와 중국',pic=['dojeon','pojeon']),
+'h11':dict(sub='역사',no=11,t='진과 한',big='인도와 중국',pic=[],art='unify'),
+'h12':dict(sub='역사',no=12,t='위진 남북조',big='인도와 중국',pic=[],art='wjline')}
 # 강의는 교재가 확정된 뒤에 만든다. 음성이 있는 단원만 강의 화면을 연다
 LEC=[u for u in U if os.path.exists(f'{R}/out/lec/{u}.json')]
 KIND={0:'되짚기',1:'기본',2:'자주 나오는 유형',3:'함정',4:'서술형',5:'만점 도전',6:'7일 뒤 복습'}
