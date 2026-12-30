@@ -151,5 +151,5 @@ def quernsvg():
     b+=t(104,40,'갈돌',18,INK,'middle')+t(150,108,'갈판',18,'#fff','middle')
     return f'<svg viewBox="0 0 200 134" role="img" aria-label="갈판 위에 갈돌을 올려 놓은 그림">{b}</svg>'
 F.update(art='<div class="pair">'+ph('lascaux','소와 말과 사슴을 그린 동굴 벽화 사진','라스코 동굴 벽화 (프랑스)')+ph('venus','작은 여인 조각 사진','빌렌도르프의 비너스<br>(오스트리아, 높이 약 11 cm)',' style="object-fit:contain;background:#000"')+'</div>',
- neo='<div class="tri">'+ph('polax','겉이 매끈한 돌도끼 사진','갈아서 만든 돌도끼<br>(끝이 깨져 있음)')+f'<figure>{quernsvg()}<figcaption>갈돌과 갈판 (그림)</figcaption></figure>'+ph('togi','신석기 시대 토기 사진','신석기 토기 (부산)')+'</div>',
+ neo='<div class="tri">'+ph('polax','겉이 매끈한 돌도끼 사진','갈아서 만든 돌도끼<br>(중국)')+f'<figure>{quernsvg()}<figcaption>갈돌과 갈판 (그림)</figcaption></figure>'+ph('togi','신석기 시대 토기 사진','신석기 토기 (부산)')+'</div>',
  potq=big('togi','','','겉에 무늬가 있는 토기 사진'))
