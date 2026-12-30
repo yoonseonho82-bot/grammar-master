@@ -22,6 +22,7 @@ for(const [w,h,th] of [[390,800,'light'],[820,1100,'light'],[1280,800,'dark']]){
   if(w===390)for(const l of d.l){const c=await p.evaluate(t=>{const c=document.querySelector('#cp');c.textContent=t;return c.scrollHeight-c.clientHeight},l[1]);if(c>2)errs.push('자막 넘침 '+c+' '+l[1])}
   await p.goto(`http://localhost:${PORT}/index.html#${u}-quiz`);await p.waitForSelector('.qq');
   for(let i=0;i<30;i++){await p.click(`[data-i="${i}"]`);const q=await p.$('[data-c]');if(q)await q.click();else{await p.fill('#in',i%2?'겸애':'제자 백가');await p.click('#sb')}await over(u+'quiz'+i);if(w===390&&[13,14,15,16,17,20,28,29].includes(i))await (await p.$('.qz')).screenshot({path:`${D}/${u}_q${i+1}.png`})}
+  await p.click('[data-set="6"]');for(let i=0;i<5;i++){await p.click(`[data-i="${i}"]`);const q=await p.$('[data-c]');if(q)await q.click();else{await p.fill('#in','가');await p.click('#sb')}await over(u+'rev'+i);if(w===390)await (await p.$('.qz')).screenshot({path:`${D}/${u}_r${i+1}.png`})}
  }await c.close()}
 for(const u of US){const p=await b.newPage();await p.goto('file://'+root+`/print_${u}.html`);await p.evaluate(()=>document.fonts.ready);await p.pdf({path:`${root}/${u}.pdf`,preferCSSPageSize:true,printBackground:true,displayHeaderFooter:true,headerTemplate:'<i></i>',footerTemplate:'<div style="width:100%;text-align:center;font-size:9px"><span class="pageNumber"></span></div>'})}
 console.log(errs.length?[...new Set(errs)].join('\n'):'문제 없음');await b.close();srv.close()})();

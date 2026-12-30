@@ -3,7 +3,7 @@ import re,os,json,html,shutil,sys
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(H);sys.path.insert(0,H)
 from fig import F
 U={'s11':dict(sub='과학',no=11,t='화성암',big='암석과 지권',pic='hwa'),'h10':dict(sub='역사',no=10,t='제자백가',big='춘추 전국 시대',pic='')}
-KIND={0:'되짚기',1:'기본',2:'자주 나오는 유형',3:'함정',4:'서술형',5:'만점 도전'}
+KIND={0:'되짚기',1:'기본',2:'자주 나오는 유형',3:'함정',4:'서술형',5:'만점 도전',6:'7일 뒤 복습'}
 def words():
     W={};bo=lambda s:re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',s)
     for l in open(f'{R}/words.txt',encoding='utf8'):
@@ -73,8 +73,9 @@ shutil.copytree(R+'/img',R+'/out/img',dirs_exist_ok=True)
 N='①②③④⑤'
 def pr(u):
     m=U[u];n=0;A='';O=['','']
-    for k in range(6):
-        O[k>0]+=f'<h2>{"앞 단원 " if not k else ""}{KIND[k]}</h2>'
+    for k in range(7):
+        if k==6:O[1]+='</section><section class="pq first">'
+        O[k>0]+=f'<h2>{"앞 단원 " if not k else ""}{KIND[k]}</h2>'+('<p class="sub">일주일 뒤에 풀어 보세요. 새로운 상황에서도 배운 것이 떠오르는지 봅니다.</p>' if k==6 else '')
         for q in[q for q in m['q'] if q['k']==k]:
             n+=1;w={'mc':'<ol>'+''.join(f'<li>{N[i]} {c}</li>' for i,c in enumerate(q.get('c',[])))+'</ol>','ox':'<p class="wr">( O , X )</p>','sa':'<p class="wr">답: ____________________</p>','es':'<div class="ln"></div>'*3}[q['t']]
             O[k>0]+=f'<div class="q"><p><b>{n}.</b> {q["q"]}</p>{q["x"]}{w}</div>'

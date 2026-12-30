@@ -14,8 +14,8 @@ function route(){
   scrollTo(0,0);({lec,book,quiz}[v]||lec)(u,U,at)}
 function home(){
   document.body.className='';
-  app.innerHTML='<div class="home">'+Object.entries(DATA.units).map(([u,U])=>{const d=get(u,{}),n=Object.keys(d).length;
-    return`<section class="${u}"><p>중2 ${U.sub} ${U.no}단원 · ${U.big}</p><h2>${U.t}</h2><div class="pic">${u==='s11'?`<div class="rk">${['hyun','an','yu','ban','seom','hwa'].map(r=>`<img src="img/${r}.webp" alt="">`).join('')}</div>`:`<div class="gl">${[['유','#2a6fdb'],['묵','#b8651b'],['도','#3f9142'],['법','#b23a48']].map(([c,k])=>`<i style="color:${k}">${c}</i>`).join('')}</div>`}</div><nav><a href="#${u}-lec"><b>강의 듣기</b><span>${U.min}</span></a><a href="#${u}-book"><b>교재 읽기</b><span>그림과 설명</span></a><a href="#${u}-quiz"><b>문제 풀기</b><span>${n?`${n} / ${U.q.length} 풂`:U.q.length+'문제'}</span></a></nav></section>`}).join('')+'</div>'}
+  app.innerHTML='<div class="home">'+Object.entries(DATA.units).map(([u,U])=>{const d=get(u,{}),N=U.q.filter(q=>q.k!==6).length,n=Object.keys(d).filter(i=>U.q[i]?.k!==6).length;
+    return`<section class="${u}"><p>중2 ${U.sub} ${U.no}단원 · ${U.big}</p><h2>${U.t}</h2><div class="pic">${u==='s11'?`<div class="rk">${['hyun','an','yu','ban','seom','hwa'].map(r=>`<img src="img/${r}.webp" alt="">`).join('')}</div>`:`<div class="gl">${[['유','#2a6fdb'],['묵','#b8651b'],['도','#3f9142'],['법','#b23a48']].map(([c,k])=>`<i style="color:${k}">${c}</i>`).join('')}</div>`}</div><nav><a href="#${u}-lec"><b>강의 듣기</b><span>${U.min}</span></a><a href="#${u}-book"><b>교재 읽기</b><span>그림과 설명</span></a><a href="#${u}-quiz"><b>문제 풀기</b><span>${n?`${n} / ${N} 풂`:N+'문제'}</span></a></nav></section>`}).join('')+'</div>'}
 function book(u,U,at){
   $('#main').innerHTML=`<main class="book"><p class="sub"><a href="#${u}-quiz">읽기 전에 앞 단원 되짚기 5문제 풀기</a></p>${U.b}<div class="go"><a class="bt" style="text-decoration:none;border-radius:12px" href="#${u}-quiz">문제 풀기</a></div></main>`;
   if(at)document.getElementById(at)?.scrollIntoView()}
@@ -57,8 +57,8 @@ async function lec(u,U){
   $$('[data-s]').forEach(b=>b.onclick=()=>{seek(start[b.dataset.s]);play();if(innerWidth<861)scrollTo(0,0)});
   paint(pend);cp.textContent=pend?'재생을 누르면 멈춘 곳부터 이어집니다.':'재생을 누르면 강의가 시작됩니다.'}
 function quiz(u,U){
-  let S=get(u,{}),set='all',i=0;const Q=U.q,M=$('#main'),ids=()=>Q.map((_,n)=>n).filter(n=>set==='all'||(set==='bad'?bad.includes(n):Q[n].k===+set));let bad=[];
-  const first=Q.findIndex((_,n)=>!S[n]);let L=ids();i=first<0?0:first;
+  let S=get(u,{}),set='all',i=0;const Q=U.q,M=$('#main'),ids=()=>Q.map((_,n)=>n).filter(n=>set==='all'?Q[n].k!==6:set==='bad'?bad.includes(n):Q[n].k===+set);let bad=[];
+  const first=Q.findIndex((q,n)=>!S[n]&&q.k!==6);let L=ids();i=first<0?0:first;
   const save=(n,v)=>{S[n]=v;put(u,S)};
   function draw(){
     const n=L[i],q=Q[n],s=set==='bad'&&!redo.has(n)?null:S[n],done=Object.keys(S).length,ok=Object.values(S).filter(x=>x.ok).length,W=Q.map((_,n)=>n).filter(n=>S[n]&&!S[n].ok);
@@ -71,7 +71,7 @@ function quiz(u,U){
     const r=!s?'':`<div class="re ${q.t==='es'?'':s.ok?'ok':'bad'}" role="status"><h3>${q.t==='es'?'모범 답안':s.ok?'맞았어요':'다시 볼까요?'}</h3>${q.t==='es'?`<p>${q.a}</p><p><b>꼭 들어갈 말</b>: ${q.w}</p><p><b>내 답에 있는 것을 표시하세요</b></p>${q.p.map((p,j)=>`<label><input type="checkbox" data-p="${j}" ${s.p?.includes(j)?'checked':''}>${p}</label>`).join('')}`:s.ok?'':`<p>답은 <b>${right}</b></p>`}<p>${q.e}</p>${q.ref?`<p><a href="#${u}-book-${q.ref}">교재에서 이 내용 보기</a></p>`:''}</div>`;
     M.innerHTML=`<main class="qz"><div class="set">${[['all','전체'],...Object.entries(DATA.kind)].map(([k,t])=>`<button data-set="${k}" aria-pressed="${k===set}">${t}</button>`).join('')}${W.length?`<button data-set="bad" aria-pressed="${set==='bad'}">틀린 문제 ${W.length}</button>`:''}</div>
     <div class="dots">${L.map((m,j)=>`<button data-i="${j}" class="${S[m]?S[m].ok?'g':'r':''}" ${j===i?'aria-current="true"':''} aria-label="${m+1}번${S[m]?S[m].ok?' 맞음':' 틀림':''}">${m+1}</button>`).join('')}</div>
-    <p class="sub">${done?`${done}문제를 풀어 ${ok}문제를 맞혔습니다.`:'5번까지는 앞 단원을 되짚는 문제입니다.'}</p>
+    <p class="sub">${set==='6'?'일주일쯤 지나서 푸는 새 문제입니다. ':''}${done?`${done}문제를 풀어 ${ok}문제를 맞혔습니다.`:'5번까지는 앞 단원을 되짚는 문제입니다.'}</p>
     <div class="qq"><b>${n+1}</b>${q.q}</div>${q.x}${b}${r}
     <div class="go">${i?'<button class="b2" id="bk">이전</button>':''}${i<L.length-1?`<button class="${s?'bt':'b2'}" id="nxq">다음 문제</button>`:''}${done?'<button class="b2" id="rs">기록 지우고 처음부터</button>':''}</div></main>`;
     const D=$('.dots'),C=D.querySelector('[aria-current]');D.scrollLeft=C.offsetLeft-D.offsetLeft-D.clientWidth/2+22;
