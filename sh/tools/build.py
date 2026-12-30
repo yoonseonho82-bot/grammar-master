@@ -2,17 +2,19 @@
 import re,os,json,html,shutil,sys
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(H);sys.path.insert(0,H)
 from fig import F
-import fig1,fig2,fig3,fig3h,fig4,fig4h
+import fig1,fig2,fig3,fig3h,fig4,fig4h,fig5,fig5h
 U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 특성',pic=['saltsugar']),
 's02':dict(sub='과학',no=2,t='밀도',big='물질의 특성',pic=[],art='layers'),
 's03':dict(sub='과학',no=3,t='용해도',big='물질의 특성',pic=[],art='cola'),
 's04':dict(sub='과학',no=4,t='끓는점과 녹는점',big='물질의 특성',pic=[],art='pressure'),
+'s05':dict(sub='과학',no=5,t='순물질과 혼합물',big='물질의 특성',pic=[],art='grains'),
 'h01':dict(sub='역사',no=1,t='역사란 무엇일까',big='문명의 발생',pic=['kad1','kad2','togi','pyr']),
 'h02':dict(sub='역사',no=2,t='선사 시대와 농업 혁명',big='문명의 발생',pic=['lascaux','biface','polax','togi']),
 'h03':dict(sub='역사',no=3,t='네 곳의 첫 문명',big='문명의 발생',pic=['zig','simjang','dojang','sot']),
-'h04':dict(sub='역사',no=4,t='아시리아와 페르시아',big='문명의 발생',pic=['gima','poro','gyeongbi','geumhwa'],art='kingroad'),
+'h04':dict(sub='역사',no=4,t='아시리아와 페르시아',big='서아시아와 지중해 세계',pic=['gima','poro','gyeongbi','geumhwa'],art='kingroad'),
+'h05':dict(sub='역사',no=5,t='그리스',big='서아시아와 지중해 세계',pic=['parth','dalligi','olppaemi','herodo']),
 's11':dict(sub='과학',no=11,t='화성암',big='암석과 지권',pic=['hyun','an','yu','ban','seom','hwa']),
-'h10':dict(sub='역사',no=10,t='제자백가',big='춘추 전국 시대',pic=['dojeon','pojeon'])}
+'h10':dict(sub='역사',no=10,t='제자백가',big='인도와 중국',pic=['dojeon','pojeon'])}
 # 강의는 교재가 확정된 뒤에 만든다. 음성이 있는 단원만 강의 화면을 연다
 LEC=[u for u in U if os.path.exists(f'{R}/out/lec/{u}.json')]
 KIND={0:'되짚기',1:'기본',2:'자주 나오는 유형',3:'함정',4:'서술형',5:'만점 도전',6:'7일 뒤 복습'}
@@ -104,11 +106,11 @@ def pr(u):
     bk=re.sub(r'<details class="ck( say)?"><summary><small>.*?</small>(.*?)</summary><p>(.*?)</p></details>',ck,m['b'])
     fl=re.search(r'<section class="fill">.*?</section>',bk,re.S)[0];key=re.sub(r'<p class="(how|again)">.*?</p>|</?section[^>]*>|<h3>.*?</h3>','',re.sub(r'<button.*?><span>(.*?)</span></button>',r'<b class="ky">\1</b>',fl))
     bk=re.sub(r'<button.*?><span>(.*?)</span></button>','<span class="bk"></span>',bk).replace('빈칸을 먼저 말하거나 써 보고, 눌러서 답을 확인하세요','책을 보지 않고 빈칸을 채운 뒤, 다음 쪽의 답과 견주세요').replace('내일, 3일 뒤, 7일 뒤에 한 번씩 다시 채워 보세요.','다시 채운 날: □ 내일 □ 3일 뒤 □ 7일 뒤')
-    sr=re.search(r'<section class="src">.*?</section>',bk,re.S);sr=sr[0] if sr else '';bk=bk.replace(sr,'') if sr else bk  # 인쇄본의 사진 출처와 한눈에 정리는 답 쪽으로
+    sr=re.search(r'<section class="src">.*?</section>',bk,re.S);sr=sr[0] if sr else '';bk=bk.replace(sr,'') if sr else bk  # 인쇄본에서 한눈에 정리는 답 쪽으로, 사진 출처는 맨 끝으로
     sm=re.search(r'<section class="sum">.*?</section>',bk,re.S)[0];bk=bk.replace(sm,'')
-    CA=sm+'<h1>본문 확인 답</h1><section class="pq ans">'+''.join(f'<div class="q"><p><b>확인 {i+1}.</b> {b}</p></div>' for i,(a,b) in enumerate(ca))+f'</section><h3 class="kh">책 덮고 채우기 답</h3><div class="key">{key}</div>{sr}'
+    CA=sm+'<h1>본문 확인 답</h1><section class="pq ans">'+''.join(f'<div class="q"><p><b>확인 {i+1}.</b> {b}</p></div>' for i,(a,b) in enumerate(ca))+f'</section><h3 class="kh">책 덮고 채우기 답</h3><div class="key">{key}</div>'
     o=f'<header class="cover"><small>중2 {m["sub"]} {m["no"]}단원</small><h1>{m["t"]}</h1><p>{m["big"]}</p></header>{'<section class="pq">'+O[0]+'</section>' if O[0] else ''}<main class="book{' first' if O[0] else ''}">{bk}</main><section class="first cka">{CA}</section><section class="pq first"><h1>실전 문제</h1>{O[1]}</section>'
-    return f'<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><title>{m["t"]}</title><style>{FONT}{css}{open(H+"/print.css").read()}</style><body class="print {u} {u[0]}u">{o}<section class="pq first ans"><h1>정답과 해설</h1>{A}</section></body></html>'
+    return f'<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><title>{m["t"]}</title><style>{FONT}{css}{open(H+"/print.css").read()}</style><body class="print {u} {u[0]}u">{o}<section class="pq first ans"><h1>정답과 해설</h1>{A}{sr}</section></body></html>'
 P='/tmp/claude-0/s/436651213635/scratchpad/npm/'
 import glob
 FONT=''
