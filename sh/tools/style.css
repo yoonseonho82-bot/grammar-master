@@ -51,3 +51,4 @@ figure{margin:0}figure img,.big img{width:100%;aspect-ratio:1;object-fit:cover;b
 .f-jusang .big img{aspect-ratio:1.68}.print .f-jusang .big,.print .f-basalt .big,.print .f-quiz .big{max-width:270px}
 .cmp tr:not(:first-child)>th:first-child{min-width:4.2em}
 .f-simjang .big{max-width:520px}.f-simjang .big img{aspect-ratio:2.54}.f-sseogiq .big,.f-dojang .big{max-width:300px}.f-sseogiq img,.f-dojang img{aspect-ratio:1.33!important}.print .f-sseogiq .big,.print .f-dojang .big{max-width:220px}
+.kings{display:grid;grid-template-columns:1fr 1fr;gap:10px}.kings>div{border-radius:14px;padding:12px 14px;background:#fbe9e7;border-top:5px solid #c22f2f}.kings .k1{background:#fdf1d8;border-color:#d98a12}.kings b{font-family:Jua,sans-serif;font-weight:400;font-size:1.05em}.kings p{margin:6px 0 0;line-height:1.65}@media(max-width:430px){.kings{grid-template-columns:1fr}}

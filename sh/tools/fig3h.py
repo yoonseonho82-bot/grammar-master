@@ -20,13 +20,16 @@ class Map:
                 c=(round(min(max(s.X(p[0]),-20),w+20),1),round(min(max(s.Y(p[1]),-20),s.h+20),1))
                 if not q or abs(c[0]-q[-1][0])+abs(c[1]-q[-1][1])>1.2:q.append(c)
             if len(q)>2:d+='M'+'L'.join(f'{a:g} {b:g}' for a,b in q)+'Z'
-        s.b=f'<clipPath id="{n}"><rect width="{w}" height="{s.h}" rx="16"/></clipPath><g clip-path="url(#{n})"><rect width="{w}" height="{s.h}" fill="{sea}"/><path d="{d}" fill="{land}" fill-rule="evenodd" stroke="#c9b88f" stroke-width="1"/>'
+        s.n=n;s.d=d;s.b=f'<clipPath id="{n}"><rect width="{w}" height="{s.h}" rx="16"/></clipPath><g clip-path="url(#{n})"><rect width="{w}" height="{s.h}" fill="{sea}"/><path d="{d}" fill="{land}" fill-rule="evenodd" stroke="#c9b88f" stroke-width="1"/>'
     X=lambda s,l:(l-s.l0)*s.k
     Y=lambda s,a:(s.a1-a)*s.ky
     def line(s,P,c='#3f93cf',w=3,x=''):s.b+='<path d="M'+'L'.join(f'{s.X(a):.1f} {s.Y(b):.1f}' for a,b in P)+f'" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round" {x}/>'
     def river(s,n,w=3):
         for P in RIV[n]:s.line(P,w=w)
     def blob(s,l,a,rx,ry,c,o=.55,rot=0):s.b+=f'<ellipse cx="{s.X(l):.1f}" cy="{s.Y(a):.1f}" rx="{rx}" ry="{ry}" fill="{c}" opacity="{o}" transform="rotate({rot} {s.X(l):.1f} {s.Y(a):.1f})"/>'
+    def area(s,P,c,o=.5):
+        """나라의 넓이: 바다는 빼고 육지에만 칠한다"""
+        s.b+=(f'<clipPath id="{s.n}L"><path d="{s.d}" clip-rule="evenodd"/></clipPath>' if s.n+'L"' not in s.b else '')+f'<path clip-path="url(#{s.n}L)" d="M'+'L'.join(f'{s.X(a):.1f} {s.Y(b):.1f}' for a,b in P)+f'Z" fill="{c}" opacity="{o}" stroke="{c}" stroke-width="5" stroke-linejoin="round"/>'
     def dot(s,l,a,n,z=15,dx=8,dy=5,c=INK,an='start'):s.b+=f'<circle cx="{s.X(l):.1f}" cy="{s.Y(a):.1f}" r="4.500" fill="{c}" stroke="#fff" stroke-width="1.500"/>'+s.lab(s.X(l)+dx,s.Y(a)+dy,n,z,c,an)
     def lab(s,x,y,n,z=15,c=INK,an='start'):return t(round(x,1),round(y,1),n,z,c,an,'stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round"')
     def tx(s,l,a,n,z=15,c=INK,an='middle'):s.b+=s.lab(s.X(l),s.Y(a),n,z,c,an)
