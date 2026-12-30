@@ -1,8 +1,8 @@
 # 원고를 모아 화면(out/index.html)과 인쇄용 교재(out/print_*.html)를 만든다
 import re,os,json,html,shutil,sys
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(H);sys.path.insert(0,H)
-from fig import F
-import fig1,fig2,fig3,fig3h,fig4,fig4h,fig5,fig5h,fig6,fig7,fig6h,fig7h,fig8,fig9,fig8h,fig9h,fig11h,fig12h,fig10,fig12,fig13,fig14,fig15,fig16,fig17,fig13h,fig14h,fig18,fig19,fig15h,fig16h,fig20,fig21,fig17h,fig18h,fig22,fig23,fig19h,fig20h,fig24,fig25,fig21h,fig22h,fig26,fig27
+from fig import F,table
+import fig1,fig2,fig3,fig3h,fig4,fig4h,fig5,fig5h,fig6,fig7,fig6h,fig7h,fig8,fig9,fig8h,fig9h,fig11h,fig12h,fig10,fig12,fig13,fig14,fig15,fig16,fig17,fig13h,fig14h,fig18,fig19,fig15h,fig16h,fig20,fig21,fig17h,fig18h,fig22,fig23,fig19h,fig20h,fig24,fig25,fig21h,fig22h,fig26,fig27,figm
 U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 특성',pic=['saltsugar']),
 's02':dict(sub='과학',no=2,t='밀도',big='물질의 특성',pic=[],art='layers'),
 's03':dict(sub='과학',no=3,t='용해도',big='물질의 특성',pic=[],art='cola'),
@@ -79,9 +79,9 @@ def book(u):
     for t in('tip','trap','sum'):sub(t,lambda a,b,t=t:f'<section class="{t}"><h3>{a}</h3><div>{b}</div></section>')
     sub('note',lambda a,b=None:f'<section class="note"><h3>{a}</h3><div>{b}</div></section>' if b else f'<div class="note"><p>{a}</p></div>')
     assert not re.search(r'<(fig|x|ask|word|ck|say|fill|tip|trap|sum|note)>',s);return s
-def quiz(u):
+def quiz(u,d='q'):
     Q=[];kind=0;ref='';body='';inbox=0
-    txt=open(f'{R}/q/{u}.txt',encoding='utf8').read()
+    txt=open(f'{R}/{d}/{u}.txt',encoding='utf8').read()
     txt=re.sub(r'\{box\}(.*?)\{/box\}',lambda m:'{B}'+m[1].replace('\n','<br>'),txt,flags=re.S)
     for l in txt.split('\n'):
         l=l.strip()
@@ -92,7 +92,9 @@ def quiz(u):
         if c=='?':
             n,v=re.match(r'\?(\d+) (.*)',l).groups();q=dict(id=int(n),k=kind,q=v,x='',ref=ref if kind else '');Q.append(q);continue  # 번호는 한 번 정하면 바꾸지 않고, 지운 번호는 다시 쓰지 않는다
         if c=='{':
-            if l[:3]=='{B}':
+            if l[:3]=='{T}':
+                h,*r=[x.split('|') for x in l[3:].split('//')];q['x']+='<div class="fig f-mt">'+table(h,r)+'</div>'
+            elif l[:3]=='{B}':
                 b=l[3:];q['x']+='<div class="bx">'+''.join(f'<p>{p}</p>' for p in b.split('<br>'))+'</div>'
             else:q['x']+=fg(l[1:-1])
             continue
@@ -113,6 +115,17 @@ def quiz(u):
 for u,m in U.items():
     m['q']=quiz(u);m['b']=book(u)
     if m.get('art'):m['artsvg']=re.search(r'<svg.*?</svg>',F[m['art']],re.S)[0]
+# 모의시험: 원고는 mock/, 이름은 과목(s h), 시험(m 중간 f 기말), 회. 문제마다 '#s02 a5'로 이어진 단원을 적는다
+MOCK={}
+for a,sub in(('s','과학'),('h','역사')):
+    for b,ex in(('m','중간고사'),('f','기말고사')):
+        for n in(1,2):
+            k=f'{a}{b}{n}'
+            if not os.path.exists(f'{R}/mock/{k}.txt'):continue
+            Q=quiz(k,'mock')
+            for q in Q:q['u'],q['ref']=q['ref'].split();assert q['u'] in U and f'id="{q["ref"]}"' in U[q['u']]['b'],(k,q['id'])
+            assert len(Q)==25 and sum(q['t']=='es' for q in Q)==3 and all(len(q['p'])==2 for q in Q if q['t']=='es'),k
+            MOCK[k]=dict(sub=sub,ex=ex,n=n,lv='기본' if n==1 else '도전',q=Q,r=(1,15 if a=='s' else 12) if b=='m' else (16,27) if a=='s' else (13,22))
 os.makedirs(R+'/out/lec',exist_ok=True)
 lecfig={}
 for u in LEC:U[u]['min']=str(round(json.load(open(f'{R}/out/lec/{u}.json'))['d']/60))+'분'
@@ -134,7 +147,7 @@ def pr(u):
         if k==6:O[1]+='</section><section class="pq first">'
         O[k>0]+=f'<h2>{"앞 단원 " if not k else ""}{KIND[k]}</h2>'+('<p class="sub">일주일 뒤에 풀어 보세요. 새로운 상황에서도 배운 것이 떠오르는지 봅니다.</p>' if k==6 else '')
         for q in[q for q in m['q'] if q['k']==k]:
-            n+=1;w={'mc':'<ol>'+''.join(f'<li>{N[i]} {c}</li>' for i,c in enumerate(q.get('c',[])))+'</ol>','ox':'<p class="wr">( O , X )</p>','sa':'<p class="wr">답: ____________________</p>','es':'<div class="ln"></div>'*3}[q['t']]
+            n+=1;w={'mc':'<ol>'+''.join(f'<li>{N[i]} {"" if c==N[i] else c}</li>' for i,c in enumerate(q.get('c',[])))+'</ol>','ox':'<p class="wr">( O , X )</p>','sa':'<p class="wr">답: ____________________</p>','es':'<div class="ln"></div>'*3}[q['t']]
             O[k>0]+=f'<div class="q"><p><b>{n}.</b> {q["q"]}</p>{q["x"]}{w}</div>'
             a=N[q['a']] if q['t']=='mc' else q['a'][0] if q['t']=='sa' else q['a']
             A+=f'<div class="q"><p><b>{n}. {a}</b></p>'+('<p class="pts">점수 받는 곳: '+' / '.join(q['p'])+f'<br>꼭 들어갈 말: {q["w"]}</p>' if q.get('p') else '')+f'<p>{q["e"]}</p></div>'
@@ -149,12 +162,26 @@ def pr(u):
     CA=sm+'<h1>본문 확인 답</h1><section class="pq ans">'+''.join(f'<div class="q"><p><b>확인 {i+1}.</b> {b}</p></div>' for i,(a,b) in enumerate(ca))+f'</section><h3 class="kh">책 덮고 채우기 답</h3><div class="key">{key}</div>'
     o=f'<header class="cover"><small>중2 {m["sub"]} {m["no"]}단원</small><h1>{m["t"]}</h1><p>{m["big"]}</p></header>{'<section class="pq">'+O[0]+'</section>' if O[0] else ''}<main class="book{' first' if O[0] else ''}">{bk}</main><section class="first cka">{CA}</section><section class="pq first"><h1>실전 문제</h1>{O[1]}</section>'
     return f'<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><title>{m["t"]}</title><style>{FONT}{css}{open(H+"/print.css").read()}</style><body class="print {u} {u[0]}u">{o}<section class="pq first ans"><h1>정답과 해설</h1>{A}{sr}</section></body></html>'
+def prm(k):
+    m=MOCK[k];B=A=''
+    for q in m['q']:
+        n=q['id'];w='<ol>'+''.join(f'<li>{N[i]} {"" if c==N[i] else c}</li>' for i,c in enumerate(q['c']))+'</ol>' if q['t']=='mc' else '<div class="ln"></div>'*4
+        if n==23:B+='<h2>서술형</h2>'
+        B+=f'<div class="q"><p><b>{n}.</b> {q["q"]} <small class="pts">[4점]</small></p>{q["x"]}{w}</div>'
+        A+=f'<div class="q"><p><b>{n}. {N[q["a"]] if q["t"]=="mc" else q["a"]}</b> <small class="pts">{m["sub"]} {U[q["u"]]["no"]}단원 {U[q["u"]]["t"]}</small></p>'+('<p class="pts">2점씩: '+' / '.join(q['p'])+f'<br>꼭 들어갈 말: {q["w"]}</p>' if q.get('p') else '')+f'<p>{q["e"]}</p></div>'
+    key='<table class="cmp mk">'+''.join('<tr>'+''.join(f'<th>{i}</th><td>{N[m["q"][i-1]["a"]] if m["q"][i-1]["t"]=="mc" else "서술형"}</td>' for i in range(r,r+5))+'</tr>' for r in range(1,26,5))+'</table>'
+    un={}
+    for q in m['q']:un.setdefault(q['u'],[]).append(str(q['id']))
+    un='<p class="mu">'+' · '.join(f'<b>{U[u]["no"]}단원</b> {", ".join(v)}번' for u,v in sorted(un.items()))+'</p>'
+    h=f'<header class="cover"><small>중2 {m["sub"]} · {m["r"][0]}~{m["r"][1]}단원 · {m["lv"]}</small><h1>{m["ex"]} 모의시험 {m["n"]}회</h1><p>45분 · 100점</p></header><div class="nm"><span>이름</span><span>날짜</span><span>점수</span></div><p class="sub">선택형 22문제, 서술형 3문제입니다. 한 문제에 4점이고, 서술형은 점수 받는 곳마다 2점입니다.</p>'
+    return f'<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><title>{m["ex"]} 모의시험</title><style>{FONT}{css}{open(H+"/print.css").read()}</style><body class="print {k} {k[0]}u">{h}<section class="pq">{B}</section><section class="first"><h1 class="mh">정답</h1>{key}<h3 class="kh">틀린 문제가 있는 단원을 다시 보세요</h3>{un}</section><section class="pq ans">{A}</section></body></html>'
 P='/tmp/claude-0/s/436651213635/scratchpad/npm/'
 import glob
 FONT=''
 for n,d in(('Jua','jua'),('Gowun Dodum','gowun-dodum')):
     for f in glob.glob(f'{P}fontsource-{d}-6.0.1/**/index.css',recursive=True)[:1]:FONT+=re.sub(r'url\(\./',f'url(file://{os.path.dirname(f)}/',open(f).read())
 for u in U:open(f'{R}/out/print_{u}.html','w').write(pr(u))
-for u,m in U.items():
+for k in MOCK:open(f'{R}/out/print_{k}.html','w').write(prm(k))
+for u,m in [*U.items(),*MOCK.items()]:
     from collections import Counter
     print(u,len(m['q']),Counter(q['k'] for q in m['q']),'정답 자리',sorted(Counter(q['a']+1 for q in m['q'] if q['t']=='mc').items()))

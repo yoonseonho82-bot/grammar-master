@@ -1,0 +1,3 @@
+// 모의시험 인쇄본: node paper.js 이름...
+const{chromium}=require('playwright'),path=require('path'),root=path.join(__dirname,'../out');
+(async()=>{const b=await chromium.launch();await Promise.all(process.argv.slice(2).map(async u=>{const p=await b.newPage();await p.goto('file://'+root+`/print_${u}.html`);await p.evaluate(()=>document.fonts.ready);await p.pdf({path:`${root}/${u}.pdf`,preferCSSPageSize:true,printBackground:true,displayHeaderFooter:true,headerTemplate:'<i></i>',footerTemplate:'<div style="width:100%;text-align:center;font-size:9px"><span class="pageNumber"></span></div>'})}));await b.close()})();

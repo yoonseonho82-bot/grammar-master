@@ -55,7 +55,7 @@ svg{display:block}.owl{flex:none;height:auto}
 .a-dots{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}.a-dots button{width:44px;padding:0;background:var(--soft)}.a-dots .on{background:var(--fill);color:#fff}.a-dots [aria-current]{outline:3px solid var(--navy);outline-offset:-3px}
 @media(max-width:899px){.a-qz{grid-template-columns:1fr}.a-side{display:none}}@media(max-width:620px){.a-qc{padding:16px}.a-q{font-size:18.5px}}
 /* 시험, 요약 */
-.a-ex h2{font-size:21px;color:var(--navy)}.a-ex p{margin:6px 0 14px;color:var(--dim)}.a-ex .a-p{width:100%}.a-ex .a-act{margin-top:10px}.a-ex .a-act .a-s{flex:1}
+.a-ex h2{font-size:21px;color:var(--navy)}.a-ex p{margin:6px 0 14px;color:var(--dim)}.a-ex .a-p{width:100%}.a-ex div>.a-p+.a-p,.a-ex .a-p+.a-s{margin-top:10px}.a-ex div>.a-s{width:100%}.a-ex .a-act{margin-top:10px}.a-ex .a-act .a-s{width:auto}.a-ex .a-act .a-s{flex:1}
 .a-sm{max-width:800px;margin:auto;padding:0 max(16px,3vw) 60px}.a-sm>h2{font-size:23px;color:var(--k);margin:36px 0 6px}.a-sm section{margin:14px 0}
 .a-setf{display:grid;gap:14px;max-width:680px}.a-seg{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.a-seg button{border:1.5px solid var(--line)}.a-seg [aria-pressed=true]{background:var(--fill);color:#fff;border-color:var(--fill)}.a-setf h2{font-size:19px;color:var(--navy)}.a-setf p{margin:4px 0;color:var(--dim)}.a-setf label{display:grid;grid-template-columns:5em 1fr;gap:10px;align-items:center;margin-top:8px}.a-setf textarea{width:100%;min-height:80px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);padding:10px;font-size:14px}
 /* 강의: 나무 틀 칠판 */

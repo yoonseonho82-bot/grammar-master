@@ -29,7 +29,13 @@ for t in TERMS:
                     open(f"{O}u/{e['id']}.json",'w').write(J(d))
                 L.append(e)
             G.append([g,L])
-        subs.append({k:v for k,v in s.items() if k not in('groups','src')}|dict(groups=G))
+        M=[] # 모의시험
+        for k,m in sh.MOCK.items():
+            E=[e[0] for e in s['exams']]
+            if k[0]!=s['src'] or m['ex'] not in E:continue
+            i=f"{t['id']}-{s['id']}-{k[1:]}";M.append(dict(id=i,e=E.index(m['ex']),t=f"{m['ex']} 모의시험 {m['n']}회",n=m['n'],lv=m['lv']))
+            open(f"{O}u/{i}.json",'w').write(J(dict(q=[q|dict(u=f"{t['id']}-{s['id']}-{q['u'][1:]}") for q in m['q']])))
+        subs.append({k:v for k,v in s.items() if k not in('groups','src')}|dict(groups=G,mocks=M))
     T.append(dict(id=t['id'],name=t['name'],subs=subs))
 shutil.copytree('sh/img',O+'img',ignore=shutil.ignore_patterns('*.md'))
 open(O+'menu.js','w').write('const KIND='+J(sh.KIND)+';\nconst TERMS='+J(T)+';\n')
