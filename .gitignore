@@ -5,3 +5,4 @@ app/say/*.mp3
 __pycache__/
 sh/out/*
 !sh/out/lec/
+nae/out/

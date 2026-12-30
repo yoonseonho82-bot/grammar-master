@@ -45,7 +45,8 @@ def quiz(u):
         c,v=l[0],l[2:]
         if re.match(r'=\d ',l):kind=int(l[1]);continue
         if c=='#':ref=l[1:];continue
-        if c=='?':q=dict(k=kind,q=v,x='',ref=ref if kind else '');Q.append(q);continue
+        if c=='?':
+            n,v=re.match(r'\?(\d+) (.*)',l).groups();q=dict(id=int(n),k=kind,q=v,x='',ref=ref if kind else '');Q.append(q);continue  # 번호는 한 번 정하면 바꾸지 않고, 지운 번호는 다시 쓰지 않는다
         if c=='{':
             if l[:3]=='{B}':
                 b=l[3:];q['x']+='<div class="bx">'+''.join(f'<p>{p}</p>' for p in b.split('<br>'))+'</div>'
@@ -59,6 +60,7 @@ def quiz(u):
         if c=='+':q.setdefault('p',[]).append(v)
         if c=='&':q['w']=v
         if c=='>':q['e']=v
+    assert len({q['id'] for q in Q})==len(Q),u
     for q in Q:
         assert q.get('e') and 'a' in q,q
         assert q['t']!='es' or q.get('w'),q
