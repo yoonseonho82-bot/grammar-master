@@ -4,6 +4,15 @@ H=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(H);sys.path.inser
 from fig import F
 U={'s11':dict(sub='과학',no=11,t='화성암',big='암석과 지권',pic='hwa'),'h10':dict(sub='역사',no=10,t='제자백가',big='춘추 전국 시대',pic='')}
 KIND={0:'되짚기',1:'기본',2:'자주 나오는 유형',3:'함정',4:'서술형',5:'만점 도전'}
+def words():
+    W={};bo=lambda s:re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',s)
+    for l in open(f'{R}/words.txt',encoding='utf8'):
+        if l[0]=='#' or not l.strip():continue
+        n,*p=l.strip().split('|');row=[x.split(', ',2) for x in p if x[:2] not in('= ','~ ')];m=[x[2:] for x in p if x[:2]=='= '];t=[x[2:] for x in p if x[:2]=='~ ']
+        assert len(m)==1 and all(len(x)==3 for x in row),l
+        W[n]=f'<div class="word"><h4>{n}{" <small>"+"".join(x[0] for x in row)+"</small>" if row else ""}</h4>'+(('<div class="hz">'+''.join(f'<div><b>{a}</b><small>{b}</small><span>{c}</span></div>' for a,b,c in row)+'</div>') if row else '')+f'<p>{bo(m[0])}</p>'+''.join(f'<p class="also">{x}</p>' for x in t)+'</div>'
+    return W
+WORD=words()
 fg=lambda n:f'<div class="fig f-{n}">{F[n]}</div>'
 def book(u):
     s=open(f'{R}/book/{u}.html',encoding='utf8').read()
@@ -11,7 +20,7 @@ def book(u):
         nonlocal s;s=re.sub(rf'<{tag}>(.*?)</{tag}>',lambda m:f(*m[1].split('|')),s,flags=re.S)
     s=re.sub(r'<fig n="(\w+)"></fig>',lambda m:fg(m[1]),s);s=s.replace('<x></x>','<span class="no">틀린 말</span>')
     sub('ask',lambda a,b:f'<div class="ask"><h2>{a}</h2><p>{b}</p></div>')
-    sub('word',lambda a,b,c:f'<div class="word"><b>{a}</b><span>{b}</span><i>{c}</i></div>')
+    sub('word',lambda a:WORD[a])
     sub('ck',lambda a,b:f'<details class="ck"><summary><small>바로 확인</small>{a}</summary><p>{b}</p></details>')
     for t in('tip','trap','sum'):sub(t,lambda a,b,t=t:f'<section class="{t}"><h3>{a}</h3><div>{b}</div></section>')
     sub('note',lambda a,b=None:f'<section class="note"><h3>{a}</h3><div>{b}</div></section>' if b else f'<div class="note"><p>{a}</p></div>')
@@ -51,6 +60,7 @@ for u in U:
     for s in json.load(open(f'{R}/out/lec/{u}.json'))['s']:
         for i in s['i']:
             if i[0]=='f':lecfig[i[1]]=F[i[1]]
+            if i[0]=='h':lecfig[i[1]]=WORD[i[1]]
 D=json.dumps({'units':U,'fig':lecfig,'kind':KIND},ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 css=open(H+'/style.css').read()
 page=open(H+'/page.html').read().replace('/*CSS*/',css).replace('/*DATA*/','const DATA='+D+';').replace('/*JS*/',open(H+'/app.js').read())

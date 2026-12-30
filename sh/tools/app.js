@@ -20,7 +20,7 @@ function book(u,U,at){
   $('#main').innerHTML=`<main class="book"><p class="sub"><a href="#${u}-quiz">읽기 전에 앞 단원 되짚기 5문제 풀기</a></p>${U.b}<div class="go"><a class="bt" style="text-decoration:none;border-radius:12px" href="#${u}-quiz">문제 풀기</a></div></main>`;
   if(at)document.getElementById(at)?.scrollIntoView()}
 const item=i=>{const[k,v]=i,g=i[i.length-1];
-  const h=k==='f'?`<div class="fig st f-${v}">${DATA.fig[v]}</div>`:k==='q'?`<div class="q"><p>${rich(v)}</p><p class="an" data-a="${i[3]}">${rich(i[2])}</p><div class="th"></div></div>`:k==='x'||k==='o'?`<div class="${k}"><small class="tg">${k==='x'?'틀린 말':'맞는 말'}</small><span>${rich(v)}</span></div>`:`<div class="${k}">${rich(v)}</div>`;
+  const h=k==='h'?DATA.fig[v]:k==='f'?`<div class="fig st f-${v}">${DATA.fig[v]}</div>`:k==='q'?`<div class="q"><p>${rich(v)}</p><p class="an" data-a="${i[3]}">${rich(i[2])}</p><div class="th"></div></div>`:k==='x'||k==='o'?`<div class="${k}"><small class="tg">${k==='x'?'틀린 말':'맞는 말'}</small><span>${rich(v)}</span></div>`:`<div class="${k}">${rich(v)}</div>`;
   return`<div class="it" data-k="${g}">${h}</div>`};
 async function lec(u,U){
   const M=$('#main');let d;

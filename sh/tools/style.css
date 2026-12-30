@@ -3,7 +3,7 @@
 .s11{--k:light-dark(#c94a17,#ff9a6b);--f:#c94a17;--t:light-dark(#fff0e8,#38241b)}.h10{--k:light-dark(#1c6a59,#7fd0bc);--f:#1c6a59;--t:light-dark(#e6f4f0,#19322c)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
-h1,h2,h3,.fg text,.tabs,.bt,.word b,figcaption,.grid4 b,.four b,.four strong,.mb b{font-family:Jua,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-weight:400}
+h1,h2,h3,.fg text,.tabs,.bt,.word h4,.hz b,figcaption,.grid4 b,.four b,.four strong,.mb b{font-family:Jua,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-weight:400}
 h1,h2,h3{line-height:1.3;margin:0}p{margin:.5em 0}ul,ol{padding-left:1.3em;margin:.5em 0}li{margin:.35em 0}b{font-weight:700}
 mark{background:linear-gradient(transparent 58%,color-mix(in srgb,var(--sun) 65%,transparent) 58%);color:inherit;font-weight:700}
 .book{max-width:760px;margin:auto;padding:8px 18px 60px}.book>h2{font-size:26px;color:var(--k);margin:52px 0 8px;scroll-margin-top:70px}
@@ -11,7 +11,9 @@ mark{background:linear-gradient(transparent 58%,color-mix(in srgb,var(--sun) 65%
 .sub{color:var(--dim)}.cap{font-size:14px;color:#5b6479;margin:6px 0 0;text-align:center}
 .fig{background:#fff;color:#26304a;color-scheme:light;border:1px solid #d9dee8;border-radius:18px;padding:12px;margin:16px 0}
 .fg{display:block;width:100%;max-width:640px;margin:auto;height:auto}
-.word{display:grid;grid-template-columns:auto 1fr;gap:0 14px;align-items:baseline;background:var(--t);border-radius:14px;padding:10px 16px;margin:10px 0}.word b{font-size:20px;color:var(--k);grid-row:span 2}.word i{font-style:normal;grid-column:2}.word span{color:var(--dim);font-size:15px}
+.word{background:var(--t);border-radius:16px;padding:14px 18px;margin:14px 0}.word h4{font-size:21px;color:var(--k);margin:0;line-height:1.4}.word h4 small{font:400 .8em "Noto Serif KR",Batang,serif;color:var(--dim)}.word p{margin:6px 0 0}.word .also{color:var(--dim);font-size:15.5px}
+.hz{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px;margin:8px 0 10px}.hz>div{background:var(--bg);border-radius:12px;padding:8px 12px;display:grid;grid-template-columns:auto 1fr;gap:0 9px;align-items:center;align-content:start;line-height:1.45}.hz b{font:400 30px/1.2 "Noto Serif KR","Noto Serif CJK KR",Batang,serif;color:var(--k)}.hz small{color:var(--dim);font-size:15px}.hz span{grid-column:1/-1}
+@media(max-width:480px){.hz{grid-template-columns:1fr}.hz>div{grid-template-columns:auto 4.6em 1fr}.hz span{grid-column:auto}.hz>div{align-content:center}}
 .ck{border:2px dashed var(--k);border-radius:14px;margin:18px 0}.ck summary{list-style:none;cursor:pointer;padding:12px 16px}.ck summary::-webkit-details-marker{display:none}.ck summary small{display:block;color:var(--k);font-weight:700}.ck summary:after{content:"답 보기";font-size:15px;color:var(--dim);text-decoration:underline;margin-left:8px}.ck[open] summary:after{content:"답 접기"}.ck p{margin:0;padding:0 16px 14px;font-weight:700;color:var(--ok)}
 .tip,.trap,.sum,.note{border-radius:18px;padding:18px 20px;margin:26px 0}.tip h3,.trap h3,.sum h3,.note h3{font-size:21px;margin-bottom:6px}
 .tip{background:light-dark(#fff3bf,#3d3517)}.trap{background:light-dark(#ffe9e6,#43231f)}.sum{background:var(--f);color:#fff}.note{background:var(--soft)}div.note{padding:8px 18px}
