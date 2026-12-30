@@ -2,7 +2,7 @@
 import re,os,json,html,shutil,sys
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(H);sys.path.insert(0,H)
 from fig import F
-import fig1,fig2,fig3,fig3h,fig4,fig4h,fig5,fig5h,fig6,fig7,fig6h,fig7h,fig8,fig9,fig8h,fig9h,fig11h,fig12h,fig10,fig12
+import fig1,fig2,fig3,fig3h,fig4,fig4h,fig5,fig5h,fig6,fig7,fig6h,fig7h,fig8,fig9,fig8h,fig9h,fig11h,fig12h,fig10,fig12,fig13,fig14,fig15
 U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 특성',pic=['saltsugar']),
 's02':dict(sub='과학',no=2,t='밀도',big='물질의 특성',pic=[],art='layers'),
 's03':dict(sub='과학',no=3,t='용해도',big='물질의 특성',pic=[],art='cola'),
@@ -24,6 +24,9 @@ U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 �
 'h09':dict(sub='역사',no=9,t='불교와 인도 왕조',big='인도와 중국',pic=[],art='roads'),
 's11':dict(sub='과학',no=11,t='화성암',big='암석과 지권',pic=['hyun','an','yu','ban','seom','hwa']),
 's12':dict(sub='과학',no=12,t='퇴적암과 변성암',big='암석과 지권',pic=[],art='change'),
+'s13':dict(sub='과학',no=13,t='암석의 순환',big='암석과 지권',pic=[],art='cycle'),
+'s14':dict(sub='과학',no=14,t='광합성의 과정',big='광합성',pic=[],art='photo'),
+'s15':dict(sub='과학',no=15,t='광합성이 잘 일어나는 조건',big='광합성',pic=[],art='three15'),
 'h10':dict(sub='역사',no=10,t='제자백가',big='인도와 중국',pic=['dojeon','pojeon']),
 'h11':dict(sub='역사',no=11,t='진과 한',big='인도와 중국',pic=[],art='unify'),
 'h12':dict(sub='역사',no=12,t='위진 남북조',big='인도와 중국',pic=[],art='wjline')}
