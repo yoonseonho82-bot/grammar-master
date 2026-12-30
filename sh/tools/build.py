@@ -2,17 +2,21 @@
 import re,os,json,html,shutil,sys
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(H);sys.path.insert(0,H)
 from fig import F
-import fig1,fig2,fig3,fig3h,fig4,fig4h,fig5,fig5h
+import fig1,fig2,fig3,fig3h,fig4,fig4h,fig5,fig5h,fig6,fig7,fig6h,fig7h
 U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 특성',pic=['saltsugar']),
 's02':dict(sub='과학',no=2,t='밀도',big='물질의 특성',pic=[],art='layers'),
 's03':dict(sub='과학',no=3,t='용해도',big='물질의 특성',pic=[],art='cola'),
 's04':dict(sub='과학',no=4,t='끓는점과 녹는점',big='물질의 특성',pic=[],art='pressure'),
 's05':dict(sub='과학',no=5,t='순물질과 혼합물',big='물질의 특성',pic=[],art='grains'),
+'s06':dict(sub='과학',no=6,t='밀도 차로 나누기',big='물질의 특성',pic=[],art='funnelq'),
+'s07':dict(sub='과학',no=7,t='용해도 차로 나누기',big='물질의 특성',pic=[],art='chroma'),
 'h01':dict(sub='역사',no=1,t='역사란 무엇일까',big='문명의 발생',pic=['kad1','kad2','togi','pyr']),
 'h02':dict(sub='역사',no=2,t='선사 시대와 농업 혁명',big='문명의 발생',pic=['lascaux','biface','polax','togi']),
 'h03':dict(sub='역사',no=3,t='네 곳의 첫 문명',big='문명의 발생',pic=['zig','simjang','dojang','sot']),
 'h04':dict(sub='역사',no=4,t='아시리아와 페르시아',big='서아시아와 지중해 세계',pic=['gima','poro','gyeongbi','geumhwa'],art='kingroad'),
 'h05':dict(sub='역사',no=5,t='그리스',big='서아시아와 지중해 세계',pic=['parth','dalligi','olppaemi','herodo']),
+'h06':dict(sub='역사',no=6,t='알렉산드로스와 헬레니즘',big='서아시아와 지중해 세계',pic=[],art='route'),
+'h07':dict(sub='역사',no=7,t='로마 공화정',big='서아시아와 지중해 세계',pic=[],art='repub'),
 's11':dict(sub='과학',no=11,t='화성암',big='암석과 지권',pic=['hyun','an','yu','ban','seom','hwa']),
 'h10':dict(sub='역사',no=10,t='제자백가',big='인도와 중국',pic=['dojeon','pojeon'])}
 # 강의는 교재가 확정된 뒤에 만든다. 음성이 있는 단원만 강의 화면을 연다
