@@ -68,7 +68,7 @@ function quiz(u,U){
     if(q.t==='sa')b=s?`<div class="bx"><p>내 답: ${esc(s.v)}</p></div>`:`<input id="in" autocomplete="off" aria-label="답" placeholder="답을 쓰세요" value="${esc(get('dr-'+u+n,''))}"><div class="go"><button class="bt" id="sb">채점하기</button></div>`;
     if(q.t==='es')b=s?`<div class="bx"><p>내 답: ${esc(s.v)}</p></div>`:`<textarea id="in" aria-label="답" placeholder="먼저 스스로 써 보세요">${esc(get('dr-'+u+n,''))}</textarea><div class="go"><button class="bt" id="sb">모범 답안과 견주기</button></div>`;
     const right=q.t==='mc'?NUM[q.a]+' '+q.c[q.a]:q.t==='sa'?q.a[0]:q.a;
-    const r=!s?'':`<div class="re ${q.t==='es'?'':s.ok?'ok':'bad'}" role="status"><h3>${q.t==='es'?'모범 답안':s.ok?'맞았어요':'다시 볼까요?'}</h3>${q.t==='es'?`<p>${q.a}</p><p><b>내 답에 있는 것을 표시하세요</b></p>${q.p.map((p,j)=>`<label><input type="checkbox" data-p="${j}" ${s.p?.includes(j)?'checked':''}>${p}</label>`).join('')}`:s.ok?'':`<p>답은 <b>${right}</b></p>`}<p>${q.e}</p>${q.ref?`<p><a href="#${u}-book-${q.ref}">교재에서 이 내용 보기</a></p>`:''}</div>`;
+    const r=!s?'':`<div class="re ${q.t==='es'?'':s.ok?'ok':'bad'}" role="status"><h3>${q.t==='es'?'모범 답안':s.ok?'맞았어요':'다시 볼까요?'}</h3>${q.t==='es'?`<p>${q.a}</p><p><b>꼭 들어갈 말</b>: ${q.w}</p><p><b>내 답에 있는 것을 표시하세요</b></p>${q.p.map((p,j)=>`<label><input type="checkbox" data-p="${j}" ${s.p?.includes(j)?'checked':''}>${p}</label>`).join('')}`:s.ok?'':`<p>답은 <b>${right}</b></p>`}<p>${q.e}</p>${q.ref?`<p><a href="#${u}-book-${q.ref}">교재에서 이 내용 보기</a></p>`:''}</div>`;
     M.innerHTML=`<main class="qz"><div class="set">${[['all','전체'],...Object.entries(DATA.kind)].map(([k,t])=>`<button data-set="${k}" aria-pressed="${k===set}">${t}</button>`).join('')}${W.length?`<button data-set="bad" aria-pressed="${set==='bad'}">틀린 문제 ${W.length}</button>`:''}</div>
     <div class="dots">${L.map((m,j)=>`<button data-i="${j}" class="${S[m]?S[m].ok?'g':'r':''}" ${j===i?'aria-current="true"':''} aria-label="${m+1}번${S[m]?S[m].ok?' 맞음':' 틀림':''}">${m+1}</button>`).join('')}</div>
     <p class="sub">${done?`${done}문제를 풀어 ${ok}문제를 맞혔습니다.`:'5번까지는 앞 단원을 되짚는 문제입니다.'}</p>
@@ -87,4 +87,5 @@ function quiz(u,U){
     if($('#rs')){let sure=0;$('#rs').onclick=e=>{if(!sure++){e.target.textContent='한 번 더 누르면 지워집니다';return}S={};put(u,S);set='all';L=ids();i=0;draw()}}}
   const redo=new Set();draw()}
 addEventListener('keydown',e=>{if(!cur?.tog||/BUTTON|INPUT|TEXTAREA|SUMMARY|A/.test(e.target.tagName))return;if(e.key===' '){e.preventDefault();cur.tog()}if(e.key==='ArrowLeft')cur.step(-1);if(e.key==='ArrowRight')cur.step(1)});
+addEventListener('click',e=>{const b=e.target.closest('.bk');if(b)b.setAttribute('aria-label',b.classList.toggle('on')?b.textContent:'빈칸, 누르면 답이 보임')});
 addEventListener('hashchange',route);route();

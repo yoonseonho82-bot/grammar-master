@@ -7,3 +7,7 @@
 .print .tip,.print .trap,.print .sum,.print .note{margin:14px 0;padding:12px 18px}
 .pq{columns:2;column-gap:9mm;font-size:10.5pt;line-height:1.55;margin-top:16px}.pq h1{column-span:all;font-size:24pt;color:var(--k);margin-bottom:8px}.pq h2{font-size:14pt;background:var(--f);color:#fff;border-radius:8px;padding:3px 14px;margin-bottom:8px;break-after:avoid}.first{break-before:page}.pq h2:not(:first-child){margin-top:14px}.print .cmp{width:99.5%}
 .q{margin-bottom:15px}.q p{margin:0 0 4px}.q ol{list-style:none;padding:0 0 0 1em;margin:4px 0}.q li{margin:1px 0;text-indent:-1.2em;padding-left:1.2em}.q .fig{padding:6px}.q .bx{padding:6px 10px;margin:6px 0}.q .cmp{font-size:9.5pt}.q .ln{border-bottom:1px solid #aab1c2;height:26px}.q .grid4 .rh,.q figcaption,.q .cel{font-size:11pt}.q .cel{min-height:40px}.pts{color:var(--dim)}.ans{font-size:9.8pt}.ans .q{margin-bottom:9px}
+
+.print div.ck{padding:8px 14px}.print div.ck small{color:var(--k);font-weight:700}.print div.ck p{all:unset;display:block;font-size:11pt}.print div.ck .ln{border-bottom:1px solid #aab1c2;height:24px}
+.print .fill{break-inside:avoid;padding:12px 18px;margin:14px 0}.print span.bk{display:inline-block;width:78px;height:24px;min-height:0;min-width:0;vertical-align:middle;background:#fff}.cka h1{font-size:24pt;color:var(--k)}.kh{font-size:14pt;color:var(--k);margin:14px 0 4px}.key{font-size:10.5pt}.key p{margin:3px 0}.ky{color:var(--ok)}
+.print .step{break-inside:avoid}

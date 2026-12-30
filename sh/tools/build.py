@@ -22,9 +22,11 @@ def book(u):
     sub('ask',lambda a,b:f'<div class="ask"><h2>{a}</h2><p>{b}</p></div>')
     sub('word',lambda a:WORD[a])
     sub('ck',lambda a,b:f'<details class="ck"><summary><small>바로 확인</small>{a}</summary><p>{b}</p></details>')
+    sub('say',lambda a,b:f'<details class="ck say"><summary><small>내 말로 설명하기</small>{a}</summary><p>{b}</p></details>')
+    sub('fill',lambda a,b:f'<section class="fill"><h3>{a}</h3><p class="how">빈칸을 먼저 말하거나 써 보고, 눌러서 답을 확인하세요.</p>'+re.sub('<i>(.*?)</i>',r'<button class="bk" aria-label="빈칸, 누르면 답이 보임"><span>\1</span></button>',b)+'<p class="again">내일, 3일 뒤, 7일 뒤에 한 번씩 다시 채워 보세요.</p></section>')
     for t in('tip','trap','sum'):sub(t,lambda a,b,t=t:f'<section class="{t}"><h3>{a}</h3><div>{b}</div></section>')
     sub('note',lambda a,b=None:f'<section class="note"><h3>{a}</h3><div>{b}</div></section>' if b else f'<div class="note"><p>{a}</p></div>')
-    assert not re.search(r'<(fig|x|ask|word|ck|tip|trap|sum|note)>',s);return s
+    assert not re.search(r'<(fig|x|ask|word|ck|say|fill|tip|trap|sum|note)>',s);return s
 def quiz(u):
     Q=[];kind=0;ref='';body='';inbox=0
     txt=open(f'{R}/q/{u}.txt',encoding='utf8').read()
@@ -47,9 +49,11 @@ def quiz(u):
         if c=='=':q['t']='sa';q['a']=v.split('|')
         if c=='~':q['t']='es';q['a']=v
         if c=='+':q.setdefault('p',[]).append(v)
+        if c=='&':q['w']=v
         if c=='>':q['e']=v
     for q in Q:
         assert q.get('e') and 'a' in q,q
+        assert q['t']!='es' or q.get('w'),q
         if q['t']=='mc':assert len(q['c'])==5 and len(set(q['c']))==5,q
     return Q
 for u,m in U.items():m['q']=quiz(u);m['b']=book(u)
@@ -75,9 +79,16 @@ def pr(u):
             n+=1;w={'mc':'<ol>'+''.join(f'<li>{N[i]} {c}</li>' for i,c in enumerate(q.get('c',[])))+'</ol>','ox':'<p class="wr">( O , X )</p>','sa':'<p class="wr">답: ____________________</p>','es':'<div class="ln"></div>'*3}[q['t']]
             O[k>0]+=f'<div class="q"><p><b>{n}.</b> {q["q"]}</p>{q["x"]}{w}</div>'
             a=N[q['a']] if q['t']=='mc' else q['a'][0] if q['t']=='sa' else q['a']
-            A+=f'<div class="q"><p><b>{n}. {a}</b></p>'+('<p class="pts">점수 받는 곳: '+' / '.join(q['p'])+'</p>' if q.get('p') else '')+f'<p>{q["e"]}</p></div>'
-    o=f'<header class="cover"><small>중2 {m["sub"]} {m["no"]}단원</small><h1>{m["t"]}</h1><p>{m["big"]}</p></header><section class="pq">{O[0]}</section><main class="book first">{m["b"].replace("<details","<details open")}</main><section class="pq first"><h1>실전 문제</h1>{O[1]}</section>'
-    return f'<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><title>{m["t"]}</title><style>{FONT}{css}{open(H+"/print.css").read()}</style><body class="print {u}">{o}<section class="pq first ans"><h1>정답과 해설</h1>{A}</section></body></html>'
+            A+=f'<div class="q"><p><b>{n}. {a}</b></p>'+('<p class="pts">점수 받는 곳: '+' / '.join(q['p'])+f'<br>꼭 들어갈 말: {q["w"]}</p>' if q.get('p') else '')+f'<p>{q["e"]}</p></div>'
+    ca=[]
+    def ck(x):
+        ca.append((x[2],x[3]));return f'<div class="ck{x[1] or ""}"><small>확인 {len(ca)}{" · 내 말로 설명하기" if x[1] else ""}</small><p>{x[2]}</p>'+'<div class="ln"></div>'*(2 if x[1] else 1)+'</div>'
+    bk=re.sub(r'<details class="ck( say)?"><summary><small>.*?</small>(.*?)</summary><p>(.*?)</p></details>',ck,m['b'])
+    fl=re.search(r'<section class="fill">.*?</section>',bk,re.S)[0];key=re.sub(r'<p class="(how|again)">.*?</p>|</?section[^>]*>|<h3>.*?</h3>','',re.sub(r'<button.*?><span>(.*?)</span></button>',r'<b class="ky">\1</b>',fl))
+    bk=re.sub(r'<button.*?><span>(.*?)</span></button>','<span class="bk"></span>',bk).replace('빈칸을 먼저 말하거나 써 보고, 눌러서 답을 확인하세요','책을 보지 않고 빈칸을 채운 뒤, 맨 뒤의 답과 견주세요').replace('내일, 3일 뒤, 7일 뒤에 한 번씩 다시 채워 보세요.','다시 채운 날: □ 내일 □ 3일 뒤 □ 7일 뒤')
+    CA='<h1>본문 확인 답</h1><section class="pq ans">'+''.join(f'<div class="q"><p><b>확인 {i+1}.</b> {b}</p></div>' for i,(a,b) in enumerate(ca))+f'</section><h3 class="kh">책 덮고 채우기 답</h3><div class="key">{key}</div>'
+    o=f'<header class="cover"><small>중2 {m["sub"]} {m["no"]}단원</small><h1>{m["t"]}</h1><p>{m["big"]}</p></header><section class="pq">{O[0]}</section><main class="book first">{bk}</main><section class="pq first"><h1>실전 문제</h1>{O[1]}</section>'
+    return f'<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><title>{m["t"]}</title><style>{FONT}{css}{open(H+"/print.css").read()}</style><body class="print {u}">{o}<section class="pq first ans"><h1>정답과 해설</h1>{A}</section><section class="first cka">{CA}</section></body></html>'
 P='/tmp/claude-0/s/436651213635/scratchpad/npm/'
 import glob
 FONT=''
