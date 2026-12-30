@@ -90,6 +90,11 @@ def granite2():
     return big('hwa2',o,'화강암 표면을 크게 본 실제 사진. 결정이 커서 광물이 눈에 보입니다.','화강암을 크게 본 사진')
 def table(H,B):return '<div class="scroll"><table class="cmp"><tr>'+''.join(f'<th>{x}</th>' for x in H)+'</tr>'+''.join('<tr>'+''.join(f'<{"th" if i==0 else "td"}>{x}</{"th" if i==0 else "td"}>' for i,x in enumerate(r))+'</tr>' for r in B)+'</table></div>'
 pair=lambda a,b,x,y:f'<div class="pair"><figure class="k1">{im(a,"돌 사진 "+x)}<figcaption>{x}</figcaption></figure><figure class="k2">{im(b,"돌 사진 "+y)}<figcaption>{y}</figcaption></figure></div>'
-F={'volcano':volcano(),'volcanoAB':volcano(1),'exper':exper(),'rocks':rocks(),'tablegap':gap(),'mineral':mineral(),'bars':bars(),'granite':granite2(),'basalt':big('hyun2','<span class="lb k1" style="left:50%;top:86%">구멍 = 기체가 빠져나간 자리</span>','','구멍이 많은 현무암 사진'),'quiz':big('ban2',alt='이름표 없는 돌 사진'),'hook':pair('dol','hwa','제주도 돌하르방','북한산 바위와 같은 종류'),'two':pair('hyun','hwa','(가)','(나)'),
+class Figs(dict):
+    """그림 창고. 이름이 겹치면 다른 단원 그림을 덮어쓰므로 멈춘다"""
+    def update(s,*a,**k):
+        for n in dict(*a,**k):assert n not in s,f'그림 이름이 겹침: {n}'
+        dict.update(s,*a,**k)
+F=Figs({'volcano':volcano(),'volcanoAB':volcano(1),'exper':exper(),'rocks':rocks(),'tablegap':gap(),'mineral':mineral(),'bars':bars(),'granite':granite2(),'basalt':big('hyun2','<span class="lb k1" style="left:50%;top:86%">구멍 = 기체가 빠져나간 자리</span>','','구멍이 많은 현무암 사진'),'quiz':big('ban2',alt='이름표 없는 돌 사진'),'hook':pair('dol','hwa','제주도 돌하르방','북한산 바위와 같은 종류'),'two':pair('hyun','hwa','(가)','(나)'),
 'abcd':table(['암석','결정의 크기','어두운색 광물'],[['A','눈에 보일 만큼 크다','적다'],['B','눈에 안 보일 만큼 작다','적다'],['C','눈에 안 보일 만큼 작다','많다'],['D','눈에 보일 만큼 크다','많다']]),
-'timeline':timeline(),'timelineq':timeline(1),'map':cmap(),'mapq':cmap(1),'iron':iron(),'four':four(),'four2a':four(0,2),'four2b':four(2,4),'clean':clean(),'quotes':quotes()}
+'timeline':timeline(),'timelineq':timeline(1),'map':cmap(),'mapq':cmap(1),'iron':iron(),'four':four(),'four2a':four(0,2),'four2b':four(2,4),'clean':clean(),'quotes':quotes()})

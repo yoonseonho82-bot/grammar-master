@@ -49,7 +49,7 @@ def after(q=0):
     return svg(400,136,b,'자영농 몰락, 그라쿠스 개혁 실패, 군인 정치가, 카이사르 집권과 암살, 첫 황제의 차례')
 SP='“들짐승도 쉴 굴이 있습니다. 그런데 이탈리아를 위해 싸우다 죽는 사람에게는 <b>공기와 햇빛밖에 없습니다.</b> 집도 땅도 없이 처자식과 떠돌아다닙니다. 그들은 세계의 주인이라 불리지만, <b>자기 것이라고는 흙 한 덩이도 없습니다.</b>”'
 g=lambda n,c:f'<div class="kings one"><div class="k1"><b>{n}</b><p>{SP}</p></div></div>'+c
-F.update(repub=repub(),repubq=repub(1),pleb=pleb(),punic=punic(),punicq=punic(1),chain=chain(),after=after(),
+F.update(repub=repub(),repubq=repub(1),pleb=pleb(),punic=punic(),punicq=punic(1),latichain=chain(),after=after(),
  gracc=g('티베리우스 그라쿠스의 연설','<p class="cap">플루타르코스의 책에 실린 연설을 쉬운 말로 줄여 옮겼어요.</p>'),graccq=g('어느 호민관의 연설',''),
  brutus=big('brutus','','브루투스의 얼굴을 새긴 은화. 기원전 43~42년','남자의 옆얼굴을 새긴 은화 사진'),
  caesar=big('caesar','','카이사르. 약 1500년 뒤 이탈리아 조각가가 상상해 새긴 흉상','갑옷을 입은 남자의 대리석 흉상 사진'),
