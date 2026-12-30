@@ -1,4 +1,4 @@
-# 1단원들의 그림 (과학 1, 역사 1)
+# 1단원의 그림과 나중에 보탠 사진
 from fig import F,svg,t,table,big,N,IMG
 INK='#26304a';OR='#c94a17';GR='#1c6a59'
 def box(x,y,w,h,c,s,z=16,f=INK,r=12,k=''):
@@ -63,4 +63,6 @@ def era():
         b+=f'<path d="M{x} {68 if u else 112}V{86 if u else 130}" stroke="{INK}" stroke-width="2.500"/>'+t(max(x,56),60 if u else 148,s,15.5,INK,'middle')
     b+=f'<path d="M200 44V124" stroke="{OR}" stroke-width="3"/>'+t(200,36,'기준 (0년은 없음)',16,OR,'middle')+t(12,180,'← 숫자가 클수록 옛날',15.500,GR)+t(388,180,'숫자가 클수록 나중 →',15.500,GR,'end')
     return svg(400,196,b,'기원전은 숫자가 클수록 옛날이고 기원후는 숫자가 클수록 나중임을 나타낸 연표')
-F.update(objmat=objmat(),cupbucket=cupbucket(),yesno=yesno(),metal=metal(),unk=unk(),liquid=liquid(),saltsugar=saltsugar(),twohis=twohis(),kadesh=kadesh(),kq=kcard(1),sources=sources(),steps=steps(),era=era())
+def money():return '<div class="pair">'+ph('dojeon','칼 모양으로 생긴 옛 돈 사진','칼 모양 돈(도전)')+ph('pojeon','다리가 둘 달린 농기구 모양의 옛 돈 사진','농기구 모양 돈(포전)')+'</div>'
+def jusang():return big('jusang','','용암이 식으며 기둥 모양으로 갈라진 절벽의 실제 사진입니다.','돌기둥이 늘어선 주상 절리 절벽 사진')
+F.update(objmat=objmat(),cupbucket=cupbucket(),yesno=yesno(),metal=metal(),unk=unk(),liquid=liquid(),saltsugar=saltsugar(),twohis=twohis(),kadesh=kadesh(),kq=kcard(1),sources=sources(),steps=steps(),era=era(),money=money(),jusang=jusang())

@@ -6,7 +6,7 @@ import fig1
 U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 특성',pic=['saltsugar']),
 'h01':dict(sub='역사',no=1,t='역사란 무엇일까',big='문명의 발생',pic=['kad1','kad2','togi','pyr']),
 's11':dict(sub='과학',no=11,t='화성암',big='암석과 지권',pic=['hyun','an','yu','ban','seom','hwa']),
-'h10':dict(sub='역사',no=10,t='제자백가',big='춘추 전국 시대',pic=[])}
+'h10':dict(sub='역사',no=10,t='제자백가',big='춘추 전국 시대',pic=['dojeon','pojeon'])}
 # 강의는 교재가 확정된 뒤에 만든다. 음성이 있는 단원만 강의 화면을 연다
 LEC=[u for u in U if os.path.exists(f'{R}/out/lec/{u}.json')]
 KIND={0:'되짚기',1:'기본',2:'자주 나오는 유형',3:'함정',4:'서술형',5:'만점 도전',6:'7일 뒤 복습'}

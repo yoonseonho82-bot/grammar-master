@@ -71,12 +71,6 @@ def iron():
     b+='<g class="k1">'+ar('M160 44L108 66')+bx(6,70,186,['철제 농기구, 우경'],'#cfeade')+'</g><g class="k2">'+ar('M99 112V130')+bx(6,134,186,['곡식 생산 늘어남'],'#cfeade')+ar('M99 176V194')+bx(6,198,186,['상업, 수공업,','도시 발달'],'#cfeade',h=54)+'</g>'
     b+='<g class="k3">'+ar('M240 44L292 66')+bx(208,70,186,['철제 무기'],'#fadbd2')+ar('M301 112V130')+bx(208,134,186,['전쟁이 더 치열'],'#fadbd2')+'</g><g class="k4">'+ar('M301 176V194')+bx(208,198,186,['부국강병을 목표로'],'#fadbd2',h=54)+'</g><g class="k5">'+ar('M301 254V270')+bx(208,274,186,['인재 등용','→ 제자백가'],'#ffe08a',h=54)+'</g>'
     return svg(400,330,b,'철기 보급이 농업과 전쟁을 바꾸고 제자백가로 이어지는 원인과 결과')
-def money():
-    b='<rect width="400" height="150" rx="16" fill="#f3efe4"/>'
-    b+='<g transform="translate(62 12)"><path d="M8 0Q34 6 40 40L36 62H24L22 98A12 12 0 1 1 10 98L12 60Q18 30 8 0Z" fill="#8a7a52" stroke="#574b2d" stroke-width="2"/><circle cx="16" cy="106" r="5" fill="#f3efe4"/></g>'
-    b+='<g transform="translate(262 14)"><path d="M22 0H46V24Q66 28 66 44V104L50 84H18L2 104V44Q2 28 22 24Z" fill="#8a7a52" stroke="#574b2d" stroke-width="2"/><path d="M34 34V72" stroke="#574b2d" stroke-width="2"/></g>'
-    b+=t(132,62,'칼 모양 돈',17)+t(132,86,'(도전)',15)+t(342,62,'농기구',16)+t(342,84,'모양 돈',16)+t(342,106,'(포전)',15)
-    return svg(412,150,b,'춘추 전국 시대에 쓰인 칼 모양 돈과 농기구 모양 돈')
 IC={'유':'<path d="M8 34H40M12 34Q12 18 24 18T36 34M24 18V10" stroke="#2a6fdb" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="24" cy="8" r="3" fill="#2a6fdb"/>','묵':'<path d="M24 5Q38 24 38 31A14 14 0 0 1 10 31Q10 24 24 5Z" fill="#b8651b"/>','도':'<path d="M5 16q9 -9 19 0t19 0M5 27q9 -9 19 0t19 0M5 38q9 -9 19 0t19 0" stroke="#3f9142" stroke-width="4" fill="none" stroke-linecap="round"/>','법':'<path d="M24 6V40M12 42H36M8 14H40M8 14L3 28H13ZM40 14L35 28H45Z" stroke="#b23a48" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>'}
 SC=[('유','유가','선비 유','공자, 맹자','인과 예','어진 마음과 예절. 부모를 모시는 효에서 시작해 점점 넓혀 간다.','#2a6fdb'),('묵','묵가','먹 묵','묵자','겸애','차별 없는 사랑. 침략 전쟁에 반대하고 아껴 쓴다.','#b8651b'),('도','도가','길 도','노자, 장자','무위자연','억지로 하지 않고 자연스럽게 산다.','#3f9142'),('법','법가','법 법','상앙, 한비자','엄격한 법','법을 세우고 잘하면 상, 어기면 벌을 준다.','#b23a48')]
 def four(a=0,z=4):return '<div class="four">'+''.join(f'<div class="k{i+1}" style="--k:{c}"><svg viewBox="0 0 48 48" aria-hidden="true">{IC[k]}</svg><b>{n}</b><small>{h} · {w}</small><strong>{m}</strong><p>{d}</p></div>' for i,(k,n,h,w,m,d,c) in enumerate(SC[a:z]))+'</div>'
@@ -98,4 +92,4 @@ def table(H,B):return '<div class="scroll"><table class="cmp"><tr>'+''.join(f'<t
 pair=lambda a,b,x,y:f'<div class="pair"><figure class="k1">{im(a,"돌 사진 "+x)}<figcaption>{x}</figcaption></figure><figure class="k2">{im(b,"돌 사진 "+y)}<figcaption>{y}</figcaption></figure></div>'
 F={'volcano':volcano(),'volcanoAB':volcano(1),'exper':exper(),'rocks':rocks(),'tablegap':gap(),'mineral':mineral(),'bars':bars(),'granite':granite2(),'basalt':big('hyun2','<span class="lb k1" style="left:50%;top:86%">구멍 = 기체가 빠져나간 자리</span>','','구멍이 많은 현무암 사진'),'quiz':big('ban2',alt='이름표 없는 돌 사진'),'hook':pair('dol','hwa','제주도 돌하르방','북한산 바위와 같은 종류'),'two':pair('hyun','hwa','(가)','(나)'),
 'abcd':table(['암석','결정의 크기','어두운색 광물'],[['A','눈에 보일 만큼 크다','적다'],['B','눈에 안 보일 만큼 작다','적다'],['C','눈에 안 보일 만큼 작다','많다'],['D','눈에 보일 만큼 크다','많다']]),
-'timeline':timeline(),'timelineq':timeline(1),'map':cmap(),'mapq':cmap(1),'iron':iron(),'money':money(),'four':four(),'four2a':four(0,2),'four2b':four(2,4),'clean':clean(),'quotes':quotes()}
+'timeline':timeline(),'timelineq':timeline(1),'map':cmap(),'mapq':cmap(1),'iron':iron(),'four':four(),'four2a':four(0,2),'four2b':four(2,4),'clean':clean(),'quotes':quotes()}

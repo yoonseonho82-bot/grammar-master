@@ -48,3 +48,5 @@ figure{margin:0}figure img,.big img{width:100%;aspect-ratio:1;object-fit:cover;b
 .cmp tr>th:first-child{min-width:3.6em}
 .print .q .one{grid-template-columns:1fr}
 .print .src{margin-top:12px;padding-top:6px;line-height:1.45}
+.f-jusang .big img{aspect-ratio:1.68}.print .f-jusang .big,.print .f-basalt .big,.print .f-quiz .big{max-width:270px}
+.cmp tr:not(:first-child)>th:first-child{min-width:4.2em}
