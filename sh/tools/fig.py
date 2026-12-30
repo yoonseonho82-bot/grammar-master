@@ -25,7 +25,7 @@ def exper():
         b+=f'<g class="k{i+1}">'+t(cx,198,sp,18,'#c94a17','middle')+t(cx,226,['결정이 작다','결정이 크다'][i],18,a='middle')+'</g>'
     return svg(400,250,b,'얼음물 위 접시의 결정은 작고 더운물 위 접시의 결정은 크다')
 N={'hyun':'현무암','an':'안산암','yu':'유문암','ban':'반려암','seom':'섬록암','hwa':'화강암'}
-im=lambda n:f'<img src="{IMG}{n}.webp" alt="{N.get(n,"")} 그림">'
+im=lambda n,a='':f'<img src="{IMG}{n}.webp" alt="{a or N[n]+" 사진"}">'
 hd='<div></div><b class="dk">어두운색</b><b class="md">중간색</b><b class="lt">밝은색</b>'
 cell=lambda n:f'<figure>{im(n)}<figcaption><i>{N[n][0]}</i>{N[n][1:]}</figcaption></figure>'
 def rocks():return f'<div class="grid4">{hd}<b class="rh k1">화산암<small>결정이 작다</small></b><div class="k1 r3">{"".join(map(cell,["hyun","an","yu"]))}</div><b class="rh k2">심성암<small>결정이 크다</small></b><div class="k2 r3">{"".join(map(cell,["ban","seom","hwa"]))}</div></div>'
@@ -90,23 +90,12 @@ def volcano(q=0):
         b+='<path class="k1" d="M158 110L198 74" stroke="#26304a" stroke-width="2.5" stroke-dasharray="5 4"/>'+card(1,198,14,194,112,rk('hyun',206,27,68)+t(284,46,'화산암',20,'#c94a17')+t(284,72,'지표 근처',15)+t(284,92,'빨리 식음',15)+t(284,112,'결정이 작다',15))
         b+='<path class="k2" d="M186 290L200 282" stroke="#fff" stroke-width="2.5" stroke-dasharray="5 4"/>'+card(2,198,230,194,112,rk('hwa',206,243,68)+t(284,262,'심성암',20,'#c94a17')+t(284,288,'깊은 곳',15)+t(284,308,'천천히 식음',15)+t(284,328,'결정이 크다',15))
     return svg(400,350,b,'화산 단면. 지표 근처와 땅속 깊은 곳에서 마그마가 식는 모습')
-def big(n,labels='',cap=''):return f'<div class="big">{im(n)}{labels}</div>'+(f'<p class="cap">{cap}</p>' if cap else '')
+def big(n,labels='',cap='',alt=''):return f'<div class="big">{im(n,alt)}{labels}</div>'+(f'<p class="cap">{cap}</p>' if cap else '')
 def granite2():
-    from PIL import Image;import os,numpy as np
-    a=np.asarray(Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../img/hwa.webp')).convert('RGB').resize((36,36),Image.BOX),float)
-    def at(c,used):
-        B=None
-        for y in range(4,32):
-            for x in range(4,32):
-                e=np.abs(a[y-1:y+2,x-1:x+2]-c).mean()
-                if all(abs(x-u)+abs(y-v)>11 for u,v in used) and(B is None or e<B[0]):B=(e,x,y)
-        return B[1:]
-    u=[];o=''
-    for n,c in(('흑운모',(43,45,51)),('장석',(233,185,166)),('석영',(214,216,220))):
-        p=at(np.array(c),u);u.append(p);o+=f'<span class="lb k1" style="left:{p[0]/36*100+1.4:.0f}%;top:{p[1]/36*100+1.4:.0f}%">{n}</span>'
-    return big('hwa',o,'화강암을 크게 본 모습(그린 그림). 결정이 커서 광물이 눈에 보입니다.')
+    o='<span class="lb k1" style="left:50%;top:86%">검은 부분: 흑운모</span><span class="lb k1" style="left:50%;top:14%">밝은 부분: 석영, 장석</span>'
+    return big('hwa2',o,'화강암 표면을 크게 본 실제 사진. 결정이 커서 광물이 눈에 보입니다.','화강암을 크게 본 사진')
 def table(H,B):return '<div class="scroll"><table class="cmp"><tr>'+''.join(f'<th>{x}</th>' for x in H)+'</tr>'+''.join('<tr>'+''.join(f'<{"th" if i==0 else "td"}>{x}</{"th" if i==0 else "td"}>' for i,x in enumerate(r))+'</tr>' for r in B)+'</table></div>'
-pair=lambda a,b,x,y:f'<div class="pair"><figure class="k1">{im(a).replace(N[a]+" 그림","돌 "+x)}<figcaption>{x}</figcaption></figure><figure class="k2">{im(b).replace(N[b]+" 그림","돌 "+y)}<figcaption>{y}</figcaption></figure></div>'
-F={'volcano':volcano(),'volcanoAB':volcano(1),'exper':exper(),'rocks':rocks(),'tablegap':gap(),'mineral':mineral(),'bars':bars(),'granite':granite2(),'basalt':big('hyun','<span class="lb k1" style="left:50%;top:86%">구멍 = 기체가 빠져나간 자리</span>'),'quiz':big('ban').replace('반려암 그림','이름표 없는 돌'),'hook':pair('hyun','hwa','제주도 돌하르방의 돌','북한산 바위의 돌'),'two':pair('hyun','hwa','(가)','(나)'),
+pair=lambda a,b,x,y:f'<div class="pair"><figure class="k1">{im(a,"돌 사진 "+x)}<figcaption>{x}</figcaption></figure><figure class="k2">{im(b,"돌 사진 "+y)}<figcaption>{y}</figcaption></figure></div>'
+F={'volcano':volcano(),'volcanoAB':volcano(1),'exper':exper(),'rocks':rocks(),'tablegap':gap(),'mineral':mineral(),'bars':bars(),'granite':granite2(),'basalt':big('hyun2','<span class="lb k1" style="left:50%;top:86%">구멍 = 기체가 빠져나간 자리</span>','','구멍이 많은 현무암 사진'),'quiz':big('ban2',alt='이름표 없는 돌 사진'),'hook':pair('dol','hwa','제주도 돌하르방','북한산 바위와 같은 종류'),'two':pair('hyun','hwa','(가)','(나)'),
 'abcd':table(['암석','결정의 크기','어두운색 광물'],[['A','눈에 보일 만큼 크다','적다'],['B','눈에 안 보일 만큼 작다','적다'],['C','눈에 안 보일 만큼 작다','많다'],['D','눈에 보일 만큼 크다','많다']]),
 'timeline':timeline(),'timelineq':timeline(1),'map':cmap(),'mapq':cmap(1),'iron':iron(),'money':money(),'four':four(),'four2a':four(0,2),'four2b':four(2,4),'clean':clean(),'quotes':quotes()}

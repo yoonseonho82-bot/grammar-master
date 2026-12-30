@@ -33,3 +33,5 @@ figure{margin:0}figure img,.big img{width:100%;aspect-ratio:1;object-fit:cover;b
 .qt{display:grid;gap:10px}.qt>div{background:color-mix(in srgb,var(--k) 9%,#fff);border-radius:12px;padding:10px 14px}.qt p{margin:0}.qt u{text-decoration-thickness:2px;text-decoration-color:var(--k);text-underline-offset:4px}.qt b{color:var(--k);font-size:16px}
 @media(max-width:480px){.fig{padding:9px}.four{gap:8px}.four>div{padding:10px}.four svg{width:28px;height:28px}.four p{font-size:15px}.four strong{font-size:19px}.grid4,.grid4 .r3{gap:5px}.grid4 .rh{font-size:16px}figcaption{font-size:16px}.book>h2{font-size:24px}.cmp{font-size:15px}}
 .bx{border:1.5px solid var(--dim);border-radius:12px;padding:10px 16px;margin:12px 0}.bx p{margin:.3em 0}
+
+.src{margin-top:34px;padding-top:12px;border-top:1px solid var(--line);font-size:14px;line-height:1.6;opacity:.8}.src h3{font-size:16px;margin:0 0 4px}.src p{margin:0}.print .src{font-size:8pt;break-inside:avoid}.print .src h3{font-size:9pt}
