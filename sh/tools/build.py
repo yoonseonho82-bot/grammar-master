@@ -93,10 +93,10 @@ def pr(u):
         ca.append((x[2],x[3]));return f'<div class="ck{x[1] or ""}"><small>확인 {len(ca)}{" · 내 말로 설명하기" if x[1] else ""}</small><p>{x[2]}</p>'+'<div class="ln"></div>'*(2 if x[1] else 1)+'</div>'
     bk=re.sub(r'<details class="ck( say)?"><summary><small>.*?</small>(.*?)</summary><p>(.*?)</p></details>',ck,m['b'])
     fl=re.search(r'<section class="fill">.*?</section>',bk,re.S)[0];key=re.sub(r'<p class="(how|again)">.*?</p>|</?section[^>]*>|<h3>.*?</h3>','',re.sub(r'<button.*?><span>(.*?)</span></button>',r'<b class="ky">\1</b>',fl))
-    bk=re.sub(r'<button.*?><span>(.*?)</span></button>','<span class="bk"></span>',bk).replace('빈칸을 먼저 말하거나 써 보고, 눌러서 답을 확인하세요','책을 보지 않고 빈칸을 채운 뒤, 맨 뒤의 답과 견주세요').replace('내일, 3일 뒤, 7일 뒤에 한 번씩 다시 채워 보세요.','다시 채운 날: □ 내일 □ 3일 뒤 □ 7일 뒤')
+    bk=re.sub(r'<button.*?><span>(.*?)</span></button>','<span class="bk"></span>',bk).replace('빈칸을 먼저 말하거나 써 보고, 눌러서 답을 확인하세요','책을 보지 않고 빈칸을 채운 뒤, 다음 쪽의 답과 견주세요').replace('내일, 3일 뒤, 7일 뒤에 한 번씩 다시 채워 보세요.','다시 채운 날: □ 내일 □ 3일 뒤 □ 7일 뒤')
     CA='<h1>본문 확인 답</h1><section class="pq ans">'+''.join(f'<div class="q"><p><b>확인 {i+1}.</b> {b}</p></div>' for i,(a,b) in enumerate(ca))+f'</section><h3 class="kh">책 덮고 채우기 답</h3><div class="key">{key}</div>'
-    o=f'<header class="cover"><small>중2 {m["sub"]} {m["no"]}단원</small><h1>{m["t"]}</h1><p>{m["big"]}</p></header>{'<section class="pq">'+O[0]+'</section>' if O[0] else ''}<main class="book{' first' if O[0] else ''}">{bk}</main><section class="pq first"><h1>실전 문제</h1>{O[1]}</section>'
-    return f'<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><title>{m["t"]}</title><style>{FONT}{css}{open(H+"/print.css").read()}</style><body class="print {u} {u[0]}u">{o}<section class="pq first ans"><h1>정답과 해설</h1>{A}</section><section class="first cka">{CA}</section></body></html>'
+    o=f'<header class="cover"><small>중2 {m["sub"]} {m["no"]}단원</small><h1>{m["t"]}</h1><p>{m["big"]}</p></header>{'<section class="pq">'+O[0]+'</section>' if O[0] else ''}<main class="book{' first' if O[0] else ''}">{bk}</main><section class="first cka">{CA}</section><section class="pq first"><h1>실전 문제</h1>{O[1]}</section>'
+    return f'<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><title>{m["t"]}</title><style>{FONT}{css}{open(H+"/print.css").read()}</style><body class="print {u} {u[0]}u">{o}<section class="pq first ans"><h1>정답과 해설</h1>{A}</section></body></html>'
 P='/tmp/claude-0/s/436651213635/scratchpad/npm/'
 import glob
 FONT=''
