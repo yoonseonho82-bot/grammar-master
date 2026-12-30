@@ -6,8 +6,11 @@
 ## 만드는 순서
 교재와 문제를 먼저 만들고, 확정된 뒤에 강의(1, 2번)를 만든다. 음성이 없는 단원은 앱에 강의가 보이지 않는다.
 1. `python3 sh/tools/voice.py synth 0 4` (0~3을 함께 돌린다) → `voice.py mix` → 음성
+   고른 단원만: `UNITS="s01 h01" python3 sh/tools/voice.py synth 0 4`, `voice.py mix s01 h01`. 두 편 강의는 `h03a.txt`, `h03b.txt`
 2. `python3 sh/tools/hear.py sh/out/lec/s11` 음성을 받아써 대본과 견준다 (sh 폴더에서 실행: `python3 tools/hear.py out/lec/s11`)
 3. `python3 sh/tools/build.py` → `sh/out/index.html`과 인쇄용 화면. 새 단원은 이 파일의 U에 한 줄 보탠다
 4. `node sh/tools/shot.js 폴더 s11` 세 가지 화면 크기 검사와 인쇄용 PDF
+
+5. `python3 nae/build.py` 다음에 `node nae/test/lec.js s01 h03a` 강의 화면 검사(넘침, 그림에 없는 글자를 짚는 곳)
 
 - 부록: `python3 tools/extra.py extra/세계사_뼈대.html` → `out/세계사_뼈대.pdf` (build.py 다음에)

@@ -33,9 +33,9 @@ def cyl(x,y0,w,h,lo,hi,v,lab,step=10,obj='',z=15):
     return b+t(x+w/2,y0+h+42,lab,16,INK,'middle')
 def eye(x,y,c):return f'<path d="M{x-15} {y}Q{x} {y-13} {x+15} {y}Q{x} {y+13} {x-15} {y}Z" fill="#fff" stroke="{c}" stroke-width="2.500"/><circle cx="{x}" cy="{y}" r="5" fill="{c}"/>'
 def read():
-    b=bg(400,240)
+    b=bg(400,250)
     y=126
-    b+=f'<path d="M92 {y-6}Q170 {y+8} 248 {y-6}V240H92Z" fill="{W}"/><path d="M92 {y-6}Q170 {y+8} 248 {y-6}" fill="none" stroke="{WL}" stroke-width="3"/><path d="M90 14V240M250 14V240" stroke="#7c93a8" stroke-width="4"/>'
+    b+=f'<path d="M92 {y-6}Q170 {y+8} 248 {y-6}V250H92Z" fill="{W}"/><path d="M92 {y-6}Q170 {y+8} 248 {y-6}" fill="none" stroke="{WL}" stroke-width="3"/><path d="M90 14V250M250 14V250" stroke="#7c93a8" stroke-width="4"/>'
     for i in range(11):
         yy=y+1+(5-i)*20;L=i in(0,5,10)
         b+=f'<path d="M248 {yy}H{212 if L else 228}" stroke="#47516a" stroke-width="{2.500 if L else 1.500}"/>'
@@ -44,9 +44,9 @@ def read():
     G='#137a4b';R='#c22f2f'
     b+=f'<path d="M214 {y+1}H318" stroke="{G}" stroke-width="2.500"/>'+eye(336,y+1,G)+t(336,y+30,'여기서!',16,G,'middle')
     b+=f'<path d="M214 {y+1}L318 44" stroke="{R}" stroke-width="1.800" stroke-dasharray="6 5"/>'+eye(334,38,R)+t(334,22,'위에서: 크게 읽음',14.500,R,'middle')
-    b+=f'<path d="M214 {y+1}L318 208" stroke="{R}" stroke-width="1.800" stroke-dasharray="6 5"/>'+eye(334,212,R)+t(334,236,'아래: 작게 읽음',14.500,R,'middle')
+    b+=f'<path d="M214 {y+1}L318 208" stroke="{R}" stroke-width="1.800" stroke-dasharray="6 5"/>'+eye(334,212,R)+t(334,235,'아래: 작게 읽음',14.500,R,'middle')
     b+=t(46,y-22,'가장자리는',14.500,'#47516a','middle')+t(46,y-4,'조금 높다',14.500,'#47516a','middle')+f'<path d="M76 {y-8}H90" stroke="#47516a" stroke-width="2"/>'
-    return svg(400,240,b,'눈높이를 물의 평평한 가운데 면에 맞추어 25 mL를 읽는 그림. 위에서 보면 크게, 아래에서 보면 작게 읽는다')
+    return svg(400,250,b,'눈높이를 물의 평평한 가운데 면에 맞추어 25 mL를 읽는 그림. 위에서 보면 크게, 아래에서 보면 작게 읽는다')
 ROCK=lambda x,y:f'<path d="M{x-17} {y+6}L{x-12} {y-10}L{x+3} {y-14}L{x+17} {y-4}L{x+14} {y+11}L{x-6} {y+14}Z" fill="#8d8478" stroke="#5f574d" stroke-width="2"/>'
 def stone(q=0):
     a,c=(35,50) if q else(20,30);lo,hi=(20,60) if q else(0,40)
