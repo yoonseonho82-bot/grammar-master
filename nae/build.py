@@ -23,9 +23,10 @@ for t in TERMS:
                     if task:e['task']=re.search(r'연습: (.*?)</h3>',task[0])[1]
                     d=dict(b=b,q=m['q'],fill=sec('fill')[0],sum=sec('sum'),trap=sec('trap'),tip=sec('tip'),task=task)
                     if src in sh.LEC:
-                        l=json.load(open(f'sh/out/lec/{src}.json'));e['lec']=round(l['d'])
-                        d['fig']={i[1]:sh.F[i[1]] if i[0]=='f' else sh.WORD[i[1]] for x in l['s'] for i in x['i'] if i[0] in 'fh'}
-                        for k in('json','mp3'):shutil.copy(f'sh/out/lec/{src}.{k}',f"{O}lec/{e['id']}.{k}")
+                        l=[json.load(open(f'sh/out/lec/{x}.json')) for x in sh.LEC[src]];e['lec']=[round(x['d']) for x in l]
+                        d['fig']={i[1]:sh.F[i[1]] if i[0]=='f' else sh.WORD[i[1]] for y in l for x in y['s'] for i in x['i'] if i[0] in 'fh'}
+                        for x in sh.LEC[src]:
+                            for k in('json','mp3'):shutil.copy(f'sh/out/lec/{x}.{k}',f"{O}lec/{e['id']}{x[3:]}.{k}")
                     open(f"{O}u/{e['id']}.json",'w').write(J(d))
                 L.append(e)
             G.append([g,L])

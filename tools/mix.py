@@ -3,7 +3,7 @@ import re,sys,json,hashlib,subprocess,numpy as np,os
 from concurrent.futures import ProcessPoolExecutor
 from lec import units
 from seg import key
-W='../lec/wav/';OUT='../app/lec/';SR=44100
+W='../lec/wav/';OUT='../app/lec/';SR=44100;BR='48k'
 def clip(ty,x,slow=0):
     h=key(ty,x,slow)[0]
     z=np.load(W+h+'.npz');a=z['a'].astype('float32')/32767;assert int(z['sr'])==SR
@@ -41,7 +41,7 @@ def do(n):
             else:gap(.5 if 'e' in(ty,t2) else .34)
     gap(1.0);pcm=(np.clip(np.concatenate(buf),-1,1)*32767).astype('int16')
     f=f'{OUT}u{n:02d}'
-    subprocess.run(['ffmpeg','-y','-v','error','-f','s16le','-ar',str(SR),'-ac','1','-i','-','-ar','24000','-b:a','48k','-write_xing','0','-map_metadata','-1',f+'.mp3'],input=pcm.tobytes(),check=True)
+    subprocess.run(['ffmpeg','-y','-v','error','-f','s16le','-ar',str(SR),'-ac','1','-i','-','-ar','24000','-b:a',BR,'-write_xing','0','-map_metadata','-1',f+'.mp3'],input=pcm.tobytes(),check=True)
     json.dump({'d':round(pos/SR,2),'s':U['s'],'l':T},open(f+'.json','w'),ensure_ascii=False,separators=(',',':'))
     return n,pos/SR
 if __name__=='__main__':

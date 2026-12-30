@@ -23,10 +23,19 @@ def sino(n):
         q=n//u;n%=u
         if q:s+=('' if q==1 and m else D[q])+m
     return s
+def big(n):
+    o=''
+    for u,m in((10**8,'억 '),(10**4,'만 '),(1,'')):
+        q=n//u;n%=u
+        if q or u==1 and not o:o+=('' if q==1 and m=='만 ' else sino(q))+m
+    return o.strip()
 H=['','한','두','세','네','다섯','여섯','일곱']
 def num(t):
     t=re.sub(r'(\d+)시',lambda m:H[int(m[1])]+' 시',t)
-    return re.sub(r'\d+',lambda m:sino(int(m[0])),t)
+    t=re.sub(r'(?<=\d),(?=\d{3})','',t)
+    t=re.sub(r'(\d+)\.(\d+)',lambda m:big(int(m[1]))+' 점 '+''.join('영'if c=='0'else D[int(c)]for c in m[2]),t)
+    t=re.sub(r'(?<!\d)0{2,}(?!\d)',lambda m:'공'*len(m[0]),t)
+    return re.sub(r'\d+',lambda m:big(int(m[0])),t)
 miss=set()
 def word(w,last):
     k=w.lower().strip('.').replace('’',"'")

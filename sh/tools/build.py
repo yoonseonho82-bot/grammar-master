@@ -53,7 +53,7 @@ U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 �
  'h21':dict(sub='역사',no=21,t='십자군 전쟁',big='유럽 세계',pic=[],art='seesaw21'),
  'h22':dict(sub='역사',no=22,t='르네상스',big='유럽 세계',pic=[],art='shift22')}
 # 강의는 교재가 확정된 뒤에 만든다. 음성이 있는 단원만 강의 화면을 연다
-LEC=[u for u in U if os.path.exists(f'{R}/out/lec/{u}.json')]
+LEC={u:L for u in U if(L:=[u+p for p in('','a','b') if os.path.exists(f'{R}/out/lec/{u}{p}.json')])} # 긴 단원은 1편(a), 2편(b)
 KIND={0:'되짚기',1:'기본',2:'자주 나오는 유형',3:'함정',4:'서술형',5:'만점 도전',6:'7일 뒤 복습'}
 def words():
     W={};bo=lambda s:re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',s)
@@ -128,8 +128,8 @@ for a,sub in(('s','과학'),('h','역사')):
             MOCK[k]=dict(sub=sub,ex=ex,n=n,lv='기본' if n==1 else '도전',q=Q,r=(1,15 if a=='s' else 12) if b=='m' else (16,27) if a=='s' else (13,22))
 os.makedirs(R+'/out/lec',exist_ok=True)
 lecfig={}
-for u in LEC:U[u]['min']=str(round(json.load(open(f'{R}/out/lec/{u}.json'))['d']/60))+'분'
-for u in LEC:
+for u in LEC:U[u]['min']=str(round(sum(json.load(open(f'{R}/out/lec/{x}.json'))['d'] for x in LEC[u])/60))+'분'
+for u in[x for L in LEC.values() for x in L]:
     for s in json.load(open(f'{R}/out/lec/{u}.json'))['s']:
         for i in s['i']:
             if i[0]=='f':lecfig[i[1]]=F[i[1]]
