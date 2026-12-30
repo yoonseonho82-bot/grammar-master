@@ -2,11 +2,13 @@
 import re,os,json,html,shutil,sys
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(H);sys.path.insert(0,H)
 from fig import F
-import fig1,fig2
+import fig1,fig2,fig3,fig3h
 U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 특성',pic=['saltsugar']),
 's02':dict(sub='과학',no=2,t='밀도',big='물질의 특성',pic=[],art='layers'),
+'s03':dict(sub='과학',no=3,t='용해도',big='물질의 특성',pic=[],art='cola'),
 'h01':dict(sub='역사',no=1,t='역사란 무엇일까',big='문명의 발생',pic=['kad1','kad2','togi','pyr']),
 'h02':dict(sub='역사',no=2,t='선사 시대와 농업 혁명',big='문명의 발생',pic=['lascaux','biface','polax','togi']),
+'h03':dict(sub='역사',no=3,t='네 곳의 첫 문명',big='문명의 발생',pic=['zig','simjang','dojang','sot']),
 's11':dict(sub='과학',no=11,t='화성암',big='암석과 지권',pic=['hyun','an','yu','ban','seom','hwa']),
 'h10':dict(sub='역사',no=10,t='제자백가',big='춘추 전국 시대',pic=['dojeon','pojeon'])}
 # 강의는 교재가 확정된 뒤에 만든다. 음성이 있는 단원만 강의 화면을 연다
