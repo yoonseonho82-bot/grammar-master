@@ -2,7 +2,7 @@
 import re,os,json,html,shutil,sys
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(H);sys.path.insert(0,H)
 from fig import F
-import fig1,fig2,fig3,fig3h,fig4,fig4h,fig5,fig5h,fig6,fig7,fig6h,fig7h,fig8,fig9,fig8h,fig9h,fig11h,fig12h,fig10,fig12,fig13,fig14,fig15,fig16,fig17,fig13h,fig14h,fig18,fig19,fig15h,fig16h
+import fig1,fig2,fig3,fig3h,fig4,fig4h,fig5,fig5h,fig6,fig7,fig6h,fig7h,fig8,fig9,fig8h,fig9h,fig11h,fig12h,fig10,fig12,fig13,fig14,fig15,fig16,fig17,fig13h,fig14h,fig18,fig19,fig15h,fig16h,fig20,fig21,fig17h,fig18h
 U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 특성',pic=['saltsugar']),
 's02':dict(sub='과학',no=2,t='밀도',big='물질의 특성',pic=[],art='layers'),
 's03':dict(sub='과학',no=3,t='용해도',big='물질의 특성',pic=[],art='cola'),
@@ -31,13 +31,17 @@ U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 �
 's17':dict(sub='과학',no=17,t='움직이는 대륙',big='움직이는 땅',pic=[],art='fit'),
  's18':dict(sub='과학',no=18,t='화산, 지진과 판',big='움직이는 땅',pic=[],art='safe18'),
  's19':dict(sub='과학',no=19,t='빛의 반사',big='빛과 파동',pic=[],art='see19'),
+ 's20':dict(sub='과학',no=20,t='빛의 굴절',big='빛과 파동',pic=[],art='chop20'),
+ 's21':dict(sub='과학',no=21,t='거울의 상',big='빛과 파동',pic=[],art='three21'),
 'h10':dict(sub='역사',no=10,t='제자백가',big='인도와 중국',pic=['dojeon','pojeon']),
 'h11':dict(sub='역사',no=11,t='진과 한',big='인도와 중국',pic=[],art='unify'),
 'h12':dict(sub='역사',no=12,t='위진 남북조',big='인도와 중국',pic=[],art='wjline'),
 'h13':dict(sub='역사',no=13,t='수와 당',big='동아시아와 인도의 발전',pic=[],art='canal'),
 'h14':dict(sub='역사',no=14,t='동아시아 문화권과 일본',big='동아시아와 인도의 발전',pic=[],art='eamap'),
  'h15':dict(sub='역사',no=15,t='굽타 왕조와 힌두교, 사산 왕조 페르시아',big='동아시아와 인도의 발전',pic=[],art='guptamap'),
- 'h16':dict(sub='역사',no=16,t='이슬람교의 탄생',big='이슬람 세계',pic=[],art='empire')}
+ 'h16':dict(sub='역사',no=16,t='이슬람교의 탄생',big='이슬람 세계',pic=[],art='empire'),
+ 'h17':dict(sub='역사',no=17,t='이슬람 세계의 확대',big='이슬람 세계',pic=[],art='islmap'),
+ 'h18':dict(sub='역사',no=18,t='게르만족과 프랑크 왕국',big='유럽 세계',pic=[],art='move18')}
 # 강의는 교재가 확정된 뒤에 만든다. 음성이 있는 단원만 강의 화면을 연다
 LEC=[u for u in U if os.path.exists(f'{R}/out/lec/{u}.json')]
 KIND={0:'되짚기',1:'기본',2:'자주 나오는 유형',3:'함정',4:'서술형',5:'만점 도전',6:'7일 뒤 복습'}
