@@ -50,3 +50,8 @@
 48|msvcsvm ovsvmsvo msvosvc
 49|msvmsv svsvo svomsvom
 50|svocm svom svmsvo
+51|svocc svomsvo svmsvo
+52|mvcmss svcm svcmm
+53|svcmsvo svomsvo svommsvo
+54|smmvc smmvm smmvc
+55|mmmmsvm mvsvosvo mvsm

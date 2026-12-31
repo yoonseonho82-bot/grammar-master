@@ -304,3 +304,58 @@ SPOT.update({45:{'고리 네':'hooks','that 덩어리가':'seat3','명사를 풀
 48:{'있을 수':'realim','만드는':'pastwould','상상 뒤에':'flipr','만약 정말':'wereto','다음 단원':'backone'},
 49:{'그때와':'havehave','섞인':'mixt','I wish':'wishs','as if':'asifs','Without':'without','if가':'swapif',"It's time":'hurry'},
 50:{'지난 일을':'gaugem','하지 않아서':'regret','셋을':'threeh','조동사가':'rather'}})
+# 51~55단원
+rain0=lambda x,y,k=1:g(x,y,k,pa('M34 62Q8 62 10 40Q14 22 34 26Q42 2 68 8Q90 12 90 34Q114 34 114 50Q112 62 98 62Z','#c9d3df')+limb('M34 78L28 96M60 78L54 96M86 78L80 96','#56b7f0',4))
+globe=lambda x,y,k=1:g(x,y,k,ci(48,48,44,'#8fd0f5')+pa('M22 22Q40 14 46 28Q42 42 30 44Q20 50 12 40Q12 30 22 22ZM56 46Q74 40 84 52Q82 74 64 80Q52 70 56 46Z','#5fbf6a'))
+carr=lambda x,y,k,c:g(x,y,k,pa('M4 34Q4 24 16 24H26L42 4H84L102 24Q124 24 126 40V54H4Z',c)+pa('M36 24L46 11H62V24ZM69 11H81L92 24H69Z','#dff1fb')+ci(32,56,12,'#fff')+ci(98,56,12,'#fff'))
+new5={
+# 51
+'downst':s(''.join(rr(8+i*48,30+i*24,46,78-i*24,c,4) for i,c in enumerate(('#8fb6f7','#b9d2fb','#dbe8ff')))+pa('M34 14H92Q128 16 134 52','none','stroke-width="6"')+pa('M116 46L137 70L152 42Z','#ff7a3d'),162,112),
+'stayg':s(globe(0,8,1.0)+tag(108,30,86,'is','#ffd0c4',30,54),200,112),
+'saytell':two('say','tell',72,72,'#ffd0c4','#ffd0c4',arrow(82,54,22)),
+'askif':tile([('ask','v'),('if','w'),('where','w')],24),
+'toldto':tile([('told','v'),('사람','o'),('to ~','c')],24),
+'sp1':s(kid(0,14,.86,'#5b9bf0')+bub(84,8,96,52,'#ffedb5','I am',27),184,114),
+'sp2':s(kid(0,14,.86,'#ff9d5c','long')+bub(82,4,108,52,'#ffedb5','he was',25)+g(196,16,.82,kid(0,0,1,'#7fd0b8',hair='#c98a4e')),282,114),
+# 52
+'fortag':tile([('for him','w'),('to ~','o')],25),
+'tohave':tile([('to have','v'),('p.p.','v')],26),
+'beingpp':tile([('being','v'),('p.p.','v')],27),
+'notto':tile([('not','w'),('to ~','o')],28),
+'toonly':s(tag(0,28,58,'to','#d3f2dd',28,52)+rr(68,28,92,52,'#fff',11,dash)+tx(114,64,'…',30,'#9aa5b8'),164,100),
+'keepfrom':tile([('keep','v'),('from','w'),('-ing','o')],23),
+'nf1':s(kid(4,6,.92,'#5b9bf0')+tx(116,66,'?',54,'#ff7a3d'),140,114),
+'nf2':s(rew(0,40,.95)+g(66,2,.92,inn('clock')),178,114),
+'nf3':s(aim,140,112),
+# 53
+'doors2':s(door(4,8)+tick(16,2,.9).replace('#0c8f6f','#0c8f6f')+g(100,8,1,rr(0,0,58,96,'#c99b6a',3)+rr(7,7,44,89,'#ff9d5c',2)+f'<circle cx="42" cy="54" r="4" fill="{D}"/>')+xx(134,0,.7),172,116),
+'nowill':s(tag(0,28,82,'will','#fff',27,50)+xx(68,12,.62)+arrow(104,53,14)+tag(148,28,92,'현재형','#ffd0c4',24,50),244,100),
+'moment':s(g(0,0,.94,inn('clock'))+tag(116,34,66,'!','#ffedb5',34,54),188,112),
+'nowthat':tile([('now that','w'),('in that','w')],23),
+'ic1':s(rain0(0,4,.9)+arrow(110,56,16)+g(150,4,.88,inn('umbrella')),256,112),
+'ic2':s(g(0,4,.88,inn('umbrella'))+arrow(108,56,16)+g(148,0,1,f'<g opacity=".55">{rain0(0,4,.9)}</g>'+tx(54,48,'?',36,'#ff7a3d')),256,112),
+# 54
+'paren':s(tag(0,28,56,'주어','#dbe8ff',22,50)+tx(76,66,'(',42,'#ff7a3d')+rr(88,30,58,46,'#fff',10,dash)+tx(158,66,')',42,'#ff7a3d')+tag(176,28,56,'동사','#ffd0c4',22,50),236,100),
+'one1':s(kid(4,8,.88,'#5b9bf0')+tag(108,34,92,'is','#ffd0c4',30,52),206,112),
+'many3':s(kid(0,30,.66,'#5b9bf0')+kid(56,30,.66,'#ff9d5c','long')+kid(112,30,.66,'#7fd0b8',hair='#c98a4e')+tag(186,40,72,'are','#ffd0c4',27,50),262,112),
+'ofback':s(tag(0,40,84,'most','#fff',26,48)+tag(92,40,52,'of','#fff',26,48)+tag(152,40,78,'명사','#dbe8ff',25,48)+pa('M46 32Q90 -4 176 14','none','stroke-width="6"')+pa('M166 0L196 24L160 28Z','#ff7a3d'),234,96),
+'nearb':tile([('A','w'),('or','w'),('B','s'),('동사','v')],25),
+'invsv':tile([('장소','w'),('동사','v'),('주어','s')],25),
+'whoverb2':s(tag(0,40,82,'명사들','#dbe8ff',23,48)+tag(90,40,62,'who','#fff',24,48)+tag(160,40,70,'동사','#ffd0c4',24,48)+pa('M194 32Q120 -6 56 22','none','stroke-width="6"')+pa('M62 6L36 32L70 34Z','#ff7a3d'),234,96),
+'nu1':s(rr(6,18,128,84,'#fff',12)+tx(70,76,'128',46,'#e2540f'),140,112),
+'nu2':s(carr(0,54,.66,'#5b9bf0')+carr(66,4,.66,'#ff8f8f')+carr(128,54,.66,'#ffc53d'),216,104),
+# 55
+'spotl':s(pa('M22 6L58 20L46 48L10 34Z','#7f8aa3')+'<path d="M58 22L190 30V112H96L46 48Z" fill="#fff0b8"/>'+kid(104,14,.88,'#5b9bf0'),200,116),
+'dothe':tile([('do','v'),('the very','w')],26),
+'negf':tile([('Never','w'),('have','v'),('I','s')],25),
+'dropsb':s(tag(0,28,88,'When','#fff',25,50)+rr(96,28,82,50,'#fff',11,dash)+tx(137,62,'I was',23,'#9aa5b8')+tag(186,28,92,'young','#ffedb5',24,50),282,100),
+'appo':s(tag(0,28,84,'Seoul','#fff',24,50)+pa('M90 46H112M90 60H112','none','stroke-width="6"')+tag(118,28,110,'수도','#fff',24,50,dash),232,100),
+}
+for _k in new5:assert _k not in P,_k
+P.update(new5)
+CARD.update({'speech':['sp1','sp2'],'nonf':['nf1','nf2','nf3'],'incase':['ic1','ic2'],'numof':['nu1','nu2']})
+SPOT.update({51:{'시제 일치':'downst','따라 내려가지':'stayg','말 옮기기 1':'saytell','말 옮기기 2':'askif','말 옮기기 3':'toldto'},
+52:{'누가 하는지':'fortag','더 앞선':'tohave','당하는':'beingpp','부정은':'notto','to만':'toonly','준동사가 든':'keepfrom'},
+53:{'조건을 나타내는':'doors2','조건과 때':'nowill','목적':'aim','때를 나타내는':'moment','양보':'yetgo','까닭':'nowthat'},
+54:{'괄호로':'paren','하나로':'one1','여럿으로':'many3','of 뒤를':'ofback','짝 접속사':'nearb','자리가':'invsv','관계대명사 뒤':'whoverb2'},
+55:{'힘주기 1':'spotl','힘주는 문장과':'puzzle','힘주기 2':'dothe','뒤집기 1':'negf','뒤집기 2':'invsv','빼기':'dropsb','끼어든':'appo'}})

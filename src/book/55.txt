@@ -10,8 +10,8 @@
 ## 먼저 보기: 스포트라이트 비추기
 %spot|톰을 비추면 It was Tom that, 공원을 비추면 It was in the park that|rows
 %+ 보통 문장 | Tom:s met:v Amy:o in_the_park.:m
-%+ 톰을 비춤 | It_was:m Tom:s that:c met:v Amy_in_the_park.:o
-%+ 공원을 비춤 | It_was:m in_the_park:c that:c Tom:s met_Amy.:v
+%+ 톰을 비춤 | It_was:m Tom:s that:m met:v Amy:o in_the_park.:m
+%+ 공원을 비춤 | It_was:m in_the_park:m that:m Tom:s met:v Amy.:o
 말하고 싶은 것을 힘주려면 말로는 크게 말하면 됩니다. 글에서는 **순서를 바꾸거나 틀을 씌워서** 힘을 줍니다. 이 단원에서는 힘주기(강조), 뒤집기(도치), 빼기(생략) 세 가지를 배웁니다.
 ## 힘주기 1: It is ~ that ...
 힘주고 싶은 말을 **It is(was)와 that 사이**에 끼웁니다. '**…한 것은 바로 ~이다**'라고 읽습니다.
@@ -40,8 +40,8 @@
 ## 뒤집기 1: 부정어가 앞에 오면
 **never, little, hardly, seldom, not only, not until, only ~**가 문장 맨 앞에 나오면 뒤가 **의문문 순서**가 됩니다.
 %negfront|I have never seen it이 Never have I seen it으로|rows
-%+ 보통 | I:s have:c never:m seen:v it.:o
-%+ 뒤집기 | Never:m have:c I:s seen:v it.:o
+%+ 보통 | I:s have:v never:m seen:v it.:o
+%+ 뒤집기 | Never:m have:v I:s seen:v it.:o
 * Never have I seen such a thing. = 나는 그런 것을 본 적이 없다.
 * Little did I know the truth. = 나는 진실을 전혀 알지 못했다. (일반동사는 did를 빌림)
 * Only then did he realize it. = 그제야 그는 그것을 깨달았다.

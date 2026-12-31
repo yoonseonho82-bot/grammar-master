@@ -89,7 +89,7 @@ to부정사, 동명사, 분사의 부정은 모두 **바로 앞에 not**입니�
 ## 끊어 읽기
 / It / is / important / for teenagers / to get / enough sleep. = (가짜 주어) / ~하다 / 중요한 / 십 대가 / 얻는 것은 / 충분한 잠을 = 십 대가 충분히 자는 것은 중요하다.
 / The painting / is believed / to have been stolen / in 1990. = 그 그림은 / 여겨진다 / 도둑맞았다고 / 1990년에 = 그 그림은 1990년에 도둑맞은 것으로 여겨진다.
-/ My parents / are happy / about / my sister's / getting married. = 우리 부모님은 / 기뻐하신다 / ~에 대해 / 우리 언니가 / 결혼하는 것 = 우리 부모님은 언니가 결혼하는 것을 기뻐하신다.
+/ My parents / are / happy / about / my sister's getting married. = 우리 부모님은 / ~하시다 / 기쁜 / ~에 대해 / 우리 언니가 결혼하는 것 = 우리 부모님은 언니가 결혼하는 것을 기뻐하신다.
 ## 한눈에 정리
 |물어볼 것|to부정사|동명사|
 |누가?|for(of) + 목적격|소유격|

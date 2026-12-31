@@ -95,7 +95,7 @@ though 무리 말고도 이런 모양이 있습니다.
 ? If you don't water it, it will die. = ___ you water it, it will die. >> Unless :: if ~ not입니다.
 ? 미리 준비하는 뜻이 있는 문장은? (I'll take a map if I get lost. / I'll take a map in case I get lost.) >> I'll take a map in case I get lost. :: 길을 잃을 때에 대비합니다.
 ## 끊어 읽기
-/ You / will be fine / as long as / you / follow / the rules. = 너는 / 괜찮을 것이다 / ~하기만 하면 / 네가 / 따르다 / 규칙을 = 규칙을 따르기만 하면 너는 괜찮을 것이다.
+/ You / will be / fine / as long as / you / follow / the rules. = 너는 / ~일 것이다 / 괜찮은 / ~하기만 하면 / 네가 / 따르다 / 규칙을 = 규칙을 따르기만 하면 너는 괜찮을 것이다.
 / People / don't know / the value of health / until / they / lose / it. = 사람들은 / 알지 못한다 / 건강의 가치를 / ~할 때까지 / 그들이 / 잃다 / 그것을 = 사람들은 건강을 잃고 나서야 그 가치를 안다.
 / She / wrote / her name / on the bag / in case / she / lost / it. = 그녀는 / 썼다 / 이름을 / 가방에 / ~할까 봐 / 그녀가 / 잃어버리다 / 그것을 = 그녀는 가방을 잃어버릴까 봐 가방에 이름을 썼다.
 ## 한눈에 정리
