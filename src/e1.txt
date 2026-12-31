@@ -9,7 +9,7 @@
 @c 어법상 바른 것은? :: two pieces of cake | two piece of cakes | two pieces of cakes | two cake pieces of :: 단위 piece를 복수로 쓰고 cake는 그대로 둡니다. #6
 @c 빈칸에 관사가 필요 없는 것은? :: I have ___ breakfast at seven. | She plays ___ cello. | Look at ___ moon. | He is ___ honest boy. :: 식사 이름 앞에는 관사를 쓰지 않습니다. #6
 @c 빈칸에 차례로 알맞은 말은? Tom and ___ are cousins. ___ mothers are sisters. :: I - Our | me - Our | I - Us | me - We :: 주어 자리는 I, 명사 mothers 앞은 소유격 Our입니다. #7
-@c 밑줄 친 It의 쓰임이 나머지와 다른 것은? :: [It] is my brother's jacket. | [It] is Saturday today. | [It] was foggy this morning. | [It] is ten to nine. :: '그것'이라는 대명사이고 나머지는 비인칭 주어입니다. #7
+@c 밑줄 친 It의 쓰임이 나머지와 다른 것은? :: [It] is my brother's jacket. | [It] is Saturday today. | [It] was foggy this morning. | [It] is ten to nine. :: '그것'이라는 대명사입니다. 나머지는 요일, 날씨, 시간을 말하는 뜻 없는 주어입니다. #7
 @c 빈칸에 차례로 알맞은 말은? There ___ a storm last night, and many trees ___ down on the road. :: was - were | were - was | is - are | was - was :: a storm은 단수, many trees는 복수이고 과거입니다. #8
 @c 동사의 과거형이 모두 바른 것은? :: bring - brought, catch - caught | bring - brang, catch - caught | bring - brought, catch - catched | bring - bringed, catch - catched :: 둘 다 불규칙 변화 동사입니다. #8
 @c 어법상 틀린 문장은? :: Why did you went there alone? | Why did you go there alone? | Did you go there alone? | You went there alone. :: did가 있으므로 동사원형 go입니다. #9

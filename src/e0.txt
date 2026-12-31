@@ -28,5 +28,5 @@
 @c 빈칸에 알맞은 말은? The results of the experiment ___ surprising. :: were | was | is | being :: 핵심 명사는 results입니다. #54
 @c 빈칸에 알맞은 말은? The price of rice is higher than ___ of wheat. :: that | those | it | one :: 단수명사 the price를 대신합니다. #66
 @c 빈칸에 알맞은 말은? The teacher found the students ___. :: noisy | noisily | noise | noises :: 5형식의 목적격보어는 형용사입니다. #66
-@c 빈칸에 알맞은 말은? The scientist studying these whales ___ that they are in danger. :: believes | believing | to believe | believe :: 본동사가 필요하고 주어가 단수입니다. #64
-@c 빈칸에 알맞은 말은? ___ his illness, he finished the race. :: Despite | Although | Because | While :: 뒤에 명사구가 있으므로 전치사입니다. #65
+@c 빈칸에 알맞은 말은? The scientist studying these whales ___ that they are in danger. :: believes | believing | to believe | believe :: 주어 The scientist에 맞는 엔진(동사)이 없습니다. 한 사람이므로 believes입니다. #64
+@c 빈칸에 알맞은 말은? ___ his illness, he finished the race. :: Despite | Although | Because | While :: 뒤에 명사만 있으므로 전치사 Despite입니다. #65

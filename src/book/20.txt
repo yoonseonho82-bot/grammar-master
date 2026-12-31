@@ -20,7 +20,7 @@
 |자음 + y: -ier, -iest|happ**y** - happ**ier** - happ**iest**|
 |짧은 모음 하나 + 자음 하나: 한 번 더|big - big**g**er - big**g**est, hot - hot**t**er - hot**t**est|
 |긴 단어: 앞에 more, most|beautiful - **more** beautiful - **most** beautiful|
-famous, useful, difficult처럼 두 마디가 넘는 단어는 대개 more, most를 씁니다. 다만 happy, easy, pretty처럼 y로 끝나면 -ier입니다. -ly로 끝난 부사는 more를 씁니다. more slowly
+famous, useful, difficult처럼 두 마디 이상인 단어는 대개 more, most를 씁니다. 다만 happy, easy, pretty처럼 y로 끝나면 -ier입니다. -ly로 끝난 부사는 more를 씁니다. more slowly
 제멋대로 바뀌는 단어도 있습니다.
 |원래|더|가장|
 |good 좋은, well 잘|better|best|
