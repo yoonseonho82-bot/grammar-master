@@ -138,7 +138,7 @@ every, each는 하나로 세지만 their로 받는 것도 요즘은 바른 말�
 @c 빈칸에 알맞은 말은? He spoke ___ slowly that I got bored. :: so | such | very much | too much :: 뒤에 부사만 있으므로 so입니다.
 @c 빈칸에 알맞은 말은? a ___ decorated room '아름답게 꾸며진 방' :: beautifully | beautiful | beauty | more beautiful :: 분사 decorated를 꾸미는 것은 부사입니다.
 @c 빈칸에 알맞은 말은? It rained so much that I could ___ see the road. :: hardly | hard | harder | hardness :: '거의 볼 수 없었다'이므로 hardly입니다.
-@c 빈칸에 알맞은 말은? The cat washed ___ on the sofa. (고양이가 자기 몸을) :: itself | it | them | herself :: 동작을 하는 쪽과 받는 쪽이 같습니다.
+@c 빈칸에 알맞은 말은? The cat washed ___ on the sofa. (고양이가 자기 몸을) :: itself | it | them | its :: 동작을 하는 쪽과 받는 쪽이 같습니다.
 @c 빈칸에 알맞은 말은? I have two pens. One is blue, and ___ is black. :: the other | another | others | the others :: 둘 가운데 나머지 하나입니다.
 @c 빈칸에 알맞은 말은? My brother eats more than I ___. :: do | am | have | did it :: 앞의 eats가 일반동사이므로 do입니다.
 @c 빈칸에 알맞은 말은? The handles of this cup are bigger than ___ of that cup. :: those | that | it | them :: 앞의 handles가 여럿이므로 those입니다.

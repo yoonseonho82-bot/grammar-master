@@ -124,7 +124,7 @@ or가 '또는'이 아니라 '**곧, 다시 말해**'일 때는 앞에 쉼표가 
 @w 틀린 부분을 고쳐 다시 쓰세요. The box, along with two bags, are missing. :: The box, along with two bags, is missing. :: 핵심은 The box입니다.
 @w however를 문장 맨 앞으로 옮겨 다시 쓰세요. The second test, however, was easy. :: However, the second test was easy. :: 연결어 뒤에 쉼표를 찍습니다.
 @w 빈칸에 알맞은 한 단어를 쓰세요. '그가 살아 있다는 희망' the hope ___ he is alive :: that :: 뒤가 온전한 동격입니다.
-@o 우리 반장 유나는 매우 친절하다. :: Yuna, our class president, is very kind. :: 동격을 쉼표로 감쌉니다.
+@o 우리 반장 유나는 매우 친절하다. :: Yuna, our class president, is very kind. / Our class president, Yuna, is very kind. :: 동격을 쉼표로 감쌉니다.
 @o 그녀는 의사가 되겠다는 꿈을 이루었다. :: She achieved her dream of becoming a doctor. :: dream의 내용을 of로 풀어 주고, 전치사 뒤이므로 becoming입니다.
 @o 그가 도둑이라는 소문은 거짓이었다. :: The rumor that he was a thief was false. :: 소문의 내용을 온전한 문장으로 풀어 주는 동격의 that입니다.
 @o 그 배는 바다에서 사라졌는데 아직 발견되지 않았다. :: The ship, which disappeared at sea, has not been found. :: 쉼표 + which로 끼워 넣습니다.

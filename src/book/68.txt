@@ -128,7 +128,7 @@
 @w 까닭의 빈칸을 채우세요. The book is written him. 'by'가 필요한 까닭은 이 문장이 ___태이기 때문이다. (우리말 두 글자) :: 수동 :: be + p.p. + by입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. I'll call you when I will arrive. :: I'll call you when I arrive. :: 때를 나타내는 부사절에서는 현재형을 씁니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. He speaks English very good. :: He speaks English very well. :: 동사를 꾸미므로 부사입니다.
-@o 이 방에 있는 창문들은 모두 깨졌다. (상태) :: All the windows in this room are broken. :: 주어 windows가 복수이고 깨진 상태입니다.
+@o 이 방에 있는 창문들은 모두 깨졌다. (상태) :: All the windows in this room are broken. / The windows in this room are all broken. :: 주어 windows가 복수이고 깨진 상태입니다.
 @o 나는 그가 정직하다는 것을 안다. :: I know that he is honest. :: 뒤가 완전한 절이므로 that입니다.
 @o 엄마는 내가 방을 치우게 하셨다. :: Mom made me clean my room. :: 사역동사 make는 목적어 뒤에 동사원형을 씁니다.
 @o 그 소식은 우리를 행복하게 했다. :: The news made us happy. :: 목적격 보어는 형용사입니다.

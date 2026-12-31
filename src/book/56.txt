@@ -126,9 +126,9 @@
 @o 창가에 앉아 있는 여자는 내 이모이다. :: The woman sitting by the window is my aunt. :: 꾸미는 말 sitting ~이 The woman 뒤에 옵니다.
 @o 나는 그가 왜 울었는지 안다. :: I know why he cried. :: 고리 why가 있으므로 엔진은 know와 cried 둘입니다.
 @o 네가 고른 색은 매우 밝다. :: The color you chose is very bright. :: The color 뒤에 which가 숨어 있습니다.
-@o 비가 멈췄을 때 우리는 밖으로 나갔다. :: We went outside when the rain stopped. :: 고리 when이 두 문장을 잇습니다.
+@o 비가 멈췄을 때 우리는 밖으로 나갔다. :: We went outside when the rain stopped. / When the rain stopped, we went outside. :: 고리 when이 두 문장을 잇습니다.
 =4
-@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe pictures hung on the wall was painted by students who studying art. (두 곳) :: The pictures hung on the wall were painted by students who study art. / The pictures hung on the wall were painted by students who are studying art. / The pictures hung on the wall were painted by students who studied art. :: 핵심이 The pictures이므로 were, 고리 who 뒤에는 엔진이 필요합니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe pictures hung on the wall was painted by students who studying art. (두 곳) :: The pictures hung on the wall were painted by students who study art. / The pictures hung on the wall were painted by students who are studying art. / The pictures hung on the wall were painted by students who studied art. / The pictures hung on the wall were painted by students studying art. :: 핵심이 The pictures이므로 were, 고리 who 뒤에는 엔진이 필요합니다.
 @w 두 문장을 관계대명사 없이, 고리도 쓰지 않고 한 문장으로 쓰세요.\nThe car was old. It was parked in front of my house. :: The car parked in front of my house was old. :: 고리가 없으므로 엔진은 하나만 남고 parked가 꾸미는 말이 됩니다.
 @w 다음 문장을 우리말로 옮기세요.\nThe museum we visited on Saturday had a robot that could draw faces. :: 우리가 토요일에 방문한 박물관에는 얼굴을 그릴 수 있는 로봇이 있었다. / 우리가 토요일에 방문한 박물관에는 얼굴을 그릴 줄 아는 로봇이 있었다. / 우리가 토요일에 간 박물관에는 얼굴을 그릴 수 있는 로봇이 있었다. :: 큰 줄기는 The museum had a robot입니다. we visited 앞에는 which가 숨어 있습니다.
 @c 엔진 수 = 고리 수 + 1이 지켜지지 않은(틀린) 문장은? :: The scientist invented the machine became famous. | The scientist who invented the machine became famous. | The machine invented by the scientist became famous. | When the scientist invented the machine, he became famous. :: 고리 없이 invented와 became이 둘 다 엔진입니다.

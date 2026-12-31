@@ -117,7 +117,7 @@
 @w 틀린 부분을 고쳐 다시 쓰세요. The letters from my pen pal makes me smile. :: The letters from my pen pal make me smile. :: 핵심 The letters가 여럿입니다.
 @o 우리가 어제 본 영화는 지루했다. :: The movie we watched yesterday was boring. :: The movie 뒤에 which가 숨어 있습니다.
 @o 네가 말한 것은 옳다. :: What you said is right. :: What 덩어리가 주어입니다.
-@o 살을 빼는 가장 쉬운 방법은 걷는 것이다. :: The easiest way to lose weight is walking. :: to lose weight가 way를 꾸밉니다.
+@o 살을 빼는 가장 쉬운 방법은 걷는 것이다. :: The easiest way to lose weight is walking. / Walking is the easiest way to lose weight. :: to lose weight가 way를 꾸밉니다.
 @o 그가 왜 떠났는지는 비밀이다. :: Why he left is a secret. :: Why + 주어 + 동사가 주어입니다.
 =4
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe sound of children laughing in the playground always make her smile. :: The sound of children laughing in the playground always makes her smile. :: 핵심은 The sound입니다. children에 속지 마세요.

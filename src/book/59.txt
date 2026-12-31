@@ -122,7 +122,7 @@ who, which 바로 뒤에 **I think, I believe, you know, they say**가 끼어들
 @w 틀린 부분을 고쳐 다시 쓰세요. The house with the windows that is broken belongs to him. (깨진 것은 창문들) :: The house with the windows that are broken belongs to him. :: that의 주인이 the windows이므로 are입니다.
 @w 큰 줄기만 다섯 단어로 쓰세요. The artist who painted the wall of our school sold a painting. :: The artist sold a painting. :: 주어, 엔진, 목적어만 남깁니다.
 @w 우리말로 옮기세요. a book full of stories my grandfather told me :: 할아버지가 나에게 들려주신 이야기로 가득한 책 / 할아버지가 나에게 해 주신 이야기로 가득한 책 / 우리 할아버지가 나에게 들려주신 이야기로 가득한 책 :: full of stories가 책을, my grandfather told me가 이야기를 꾸밉니다.
-@o 저 분은 내가 생각하기에 우리를 도울 수 있는 사람이다. :: That is the man who I think can help us. :: who 뒤에 I think가 끼어듭니다.
+@o 저분은 내가 생각하기에 우리를 도울 수 있는 사람이다. :: That is the man who I think can help us. :: who 뒤에 I think가 끼어듭니다.
 @o 나는 창문이 큰 방을 원한다. :: I want a room with big windows. :: with big windows가 a room을 꾸밉니다.
 @o 이것은 유리로 만든 상자를 여는 열쇠이다. :: This is the key that opens the box made of glass. :: 두 겹으로 꾸밉니다.
 @o 그는 노래를 부르고 있는 소녀의 사진을 찍었다. :: He took a picture of a girl singing a song. :: of a girl, singing a song이 겹칩니다.

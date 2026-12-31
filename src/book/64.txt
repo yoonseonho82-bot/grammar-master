@@ -124,12 +124,12 @@
 @w 틀린 부분을 고쳐 다시 쓰세요. Learn a language takes a long time. :: Learning a language takes a long time. / To learn a language takes a long time. :: 엔진 takes가 있으므로 주어 자리에는 준동사가 옵니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. He has many shoes, most of them are black. (them만 고칠 것) :: He has many shoes, most of which are black. :: 엔진이 둘이므로 고리 노릇을 하는 which가 필요합니다.
 @o 이 나라에서 만들어진 차들은 튼튼하다. :: Cars made in this country are strong. :: made는 꾸미는 p.p., 엔진은 are입니다.
-@o 그는 손을 흔들며 우리에게 걸어왔다. :: He walked toward us, waving his hand. :: 고리가 없으므로 엔진은 walked 하나이고 뒤는 -ing입니다.
+@o 그는 손을 흔들며 우리에게 걸어왔다. :: He walked toward us, waving his hand. / Waving his hand, he walked toward us. :: 고리가 없으므로 엔진은 walked 하나이고 뒤는 -ing입니다.
 @o 우리가 어제 만난 여자는 유명한 작가이다. :: The woman we met yesterday is a famous writer. :: 숨은 고리가 하나, 엔진은 met과 is입니다.
-@o 건강을 지키려면 매일 걸어라. :: To stay healthy, walk every day. :: To는 목적이고 엔진은 명령문 walk입니다.
+@o 건강을 지키려면 매일 걸어라. :: To stay healthy, walk every day. / Walk every day to stay healthy. :: To는 목적이고 엔진은 명령문 walk입니다.
 =4
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe medicine discovering by the two doctors saved thousands of lives. :: The medicine discovered by the two doctors saved thousands of lives. :: 엔진은 saved 하나이고, 약은 발견된 것이므로 p.p.입니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nWhat many visitors like about the island being its quiet beaches. :: What many visitors like about the island is its quiet beaches. :: 고리 What이 있으므로 엔진이 둘(like, is) 필요합니다.
-@w 까닭을 우리말로 완성하세요.\nThe dog (barked / barking) at strangers is Ben's. 알맞은 말은 barking이다. 고리가 없어서 문장에 ___은(는) 하나만 있어야 하기 때문이다. (두 글자 또는 세 글자) :: 동사 / 엔진 / 본동사 :: 엔진은 is 하나입니다.
+@w 까닭을 우리말로 완성하세요.\nThe dog (barked / barking) at strangers is Ben's. 알맞은 말은 barking이다. 고리가 없어서 문장에 ___은(는) 하나만 있어야 하기 때문이다. (두 글자) :: 동사 / 엔진 :: 엔진은 is 하나입니다.
 @c 다음 글의 밑줄 친 부분 가운데 어법상 틀린 것은?\nA town in Norway ①[sits] deep in a valley. For six months a year, the sun never ②[reaches] it. In 2013, people there put three giant mirrors on a mountain ③[to bring] light to the town. Today, tourists from many countries ④[visiting] the town to see the mirrors. :: ④ | ① | ② | ③ :: tourists 뒤에 엔진이 없으므로 visit이 맞습니다.
 @c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nThe stories that we tell ourselves (A)[shape / shaping] our lives. (B)[Imagine / Imagining] that you fail a test. Do you think, "I'm stupid," or "I need a better plan"? People who choose the second story keep going, (C)[learn / learning] from their mistakes. :: shape - Imagine - learning | shape - Imagining - learn | shaping - Imagine - learn | shaping - Imagining - learning :: (A) 고리 that, 엔진 둘 필요. (B) 뒤에 큰 엔진이 없는 명령문. (C) 고리 없이 쉼표로 덧붙였으므로 -ing입니다.

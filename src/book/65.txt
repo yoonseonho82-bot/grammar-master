@@ -133,7 +133,7 @@ however, therefore, moreover, then은 부사입니다. 두 문장을 잇지 못�
 @w 틀린 부분을 고쳐 다시 쓰세요. The day which we met was rainy. :: The day when we met was rainy. / The day on which we met was rainy. / The day that we met was rainy. / The day we met was rainy. :: we met이 온전하고 앞의 명사가 때입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. Everybody knows what sugar is bad for teeth. :: Everybody knows that sugar is bad for teeth. :: 뒤가 온전하므로 접속사 that입니다.
 @o 그가 나를 도와준 방식은 놀라웠다. :: The way in which he helped me was amazing. :: he helped me가 온전하므로 in which입니다.
-@o 소음 때문에 나는 잠을 잘 수 없었다. :: I couldn't sleep because of the noise. :: 뒤가 명사이므로 because of입니다.
+@o 소음 때문에 나는 잠을 잘 수 없었다. :: I couldn't sleep because of the noise. / Because of the noise, I couldn't sleep. :: 뒤가 명사이므로 because of입니다.
 @o 네가 듣는 것을 모두 믿지는 마라. :: Don't believe everything that you hear. :: 앞에 명사 everything이 있고 hear의 목적어가 빠졌습니다.
 @o 지구가 둥글다는 사실은 잘 알려져 있다. :: The fact that the earth is round is well known. :: 뒤가 온전한 동격의 that입니다.
 =4

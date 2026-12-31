@@ -128,7 +128,7 @@
 @o 나무 아래에 한 노인이 앉아 있었다. (Under로 시작) :: Under the tree sat an old man. :: 장소가 앞에 나오면 동사 + 주어로 바로 뒤집습니다.
 @o 나는 그를 다시는 만나지 않았다. (Never로 시작) :: Never did I meet him again. :: 부정어가 앞에 나오면 did를 빌려 의문문 순서로 씁니다.
 @o 어떤 새들은 남쪽으로 날아가고 다른 새들은 머무른다. :: Some birds fly south and others stay. :: some과 others가 짝입니다.
-@o 필요하면 내 우산을 써라. :: If necessary, use my umbrella. :: it is가 빠진 모양입니다.
+@o 필요하면 내 우산을 써라. :: If necessary, use my umbrella. / Use my umbrella if necessary. :: it is가 빠진 모양입니다.
 =4
 @w 우리말로 옮기세요.\nOnly after the storm had passed did the villagers come out of their houses. :: 폭풍이 지나간 뒤에야 마을 사람들은 집에서 나왔다. / 폭풍이 지나간 후에야 마을 사람들은 집에서 나왔다. / 폭풍이 지나가고 나서야 마을 사람들은 집에서 나왔다. :: Only ~가 앞에 와서 did the villagers come으로 뒤집혔습니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nBetween the two mountains lie a village that few people have visited. :: Between the two mountains lies a village that few people have visited. :: 주어는 뒤에 있는 a village입니다.

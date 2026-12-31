@@ -117,7 +117,7 @@ to부정사를 이을 때 **두 번째 to는 빼도 됩니다.** 그래서 동�
 @w 틀린 부분을 고쳐 다시 쓰세요. Our teacher is wise, kind, and humor. (humorous 사용) :: Our teacher is wise, kind, and humorous. :: 형용사 셋을 나란히 놓습니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. Playing sports is more fun than watch them. :: Playing sports is more fun than watching them. :: 견주는 두 가지를 -ing로 맞춥니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. The store sells not only books but also selling toys. :: The store sells not only books but also toys. :: not only 뒤의 books와 but also 뒤의 toys를 명사로 맞춥니다.
-@o 그는 조용히 그리고 천천히 문을 닫았다. :: He closed the door quietly and slowly. :: 부사끼리 이었습니다.
+@o 그는 조용히 그리고 천천히 문을 닫았다. :: He closed the door quietly and slowly. / He quietly and slowly closed the door. :: 부사끼리 이었습니다.
 @o 나는 음악을 듣거나 책을 읽고 싶다. :: I want to listen to music or read a book. :: to 하나가 listen과 read를 거느립니다.
 @o 성공의 열쇠는 운이 아니라 노력이다. :: The key to success is not luck but effort. :: not A but B로 명사끼리 이었습니다.
 @o 내 여동생은 그림을 잘 그리고 노래도 잘 부른다. :: My sister draws well and sings well, too. :: 현재형 draws와 sings가 짝입니다.
@@ -125,5 +125,5 @@ to부정사를 이을 때 **두 번째 to는 빼도 됩니다.** 그래서 동�
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe robot can open the door, turn on the lights, and even makes coffee. :: The robot can open the door, turn on the lights, and even make coffee. :: can이 open, turn, make 셋을 거느립니다.
 @w 조건에 맞게 영어로 쓰세요. '그의 취미는 우표를 모으는 것이 아니라 동전을 모으는 것이다.'\n조건: not A but B와 동명사를 쓰고 collect를 두 번 쓸 것 :: His hobby is not collecting stamps but collecting coins. :: not 바로 뒤와 but 바로 뒤가 모두 동명사입니다.
 @w 밑줄 친 말과 나란히 이어진 짝을 본문에서 찾아 쓰세요. (한 단어)\nThe woman who found the wallet on the bus called the owner and [returned] it to him. :: called :: 지갑 주인에게 전화하고 돌려준 것이므로 큰 줄기의 called와 짝입니다. found는 관계사 속의 엔진입니다.
-@c 어법상 바른 문장은? :: The climate of this island is milder than that of the mainland. | She is good at drawing and tells stories. | I hope to pass the test and making my parents happy. | He not only plays the guitar but also singing. :: 견주는 것이 climate이므로 that입니다. 차례로 telling, make, sings가 맞습니다.
+@c 어법상 바른 문장은? :: The climate of this island is milder than that of the mainland. | She is good at drawing and tell stories. | I hope to pass the test and making my parents happy. | He not only plays the guitar but also singing. :: 견주는 것이 climate이므로 that입니다. 차례로 telling, make, sings가 맞습니다.
 @c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nTo stay healthy, eat slowly, drink enough water, and (A)[walk / walking] every day. People who sleep well and (B)[exercise / exercising] often are rarely sick. Being healthy is better than (C)[be / being] rich. :: walk - exercise - being | walking - exercise - be | walk - exercising - being | walking - exercising - be :: (A) 명령문 셋, (B) sleep과 짝, (C) Being과 견줍니다.
