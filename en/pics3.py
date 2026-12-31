@@ -44,3 +44,63 @@ SPOT.update({22:{'두 문장을':'gwho','사람은 who':'whwh','바로 뒤에':'
 24:{'~하기 위해':'goal','감정의':'glad','~할,':'drinkto','전치사를':'penwith','세 가지':'to3n','be to':'news'},
 25:{'목적어를':'oeqc','명사나':'maxdog','목적어 + to':'manto','다음 단원':'lens'},
 26:{'make,':'mhl','help와':'carry','see,':'eyeear','목적어가':'haircut'}})
+# 27~32단원
+from pics2 import cal,dots,no,sign as way
+def cup(x,y,k,top='',c='#fff'):return g(x,y,k,pa('M76 42Q104 40 102 62Q100 84 72 80','none','stroke-width="9"')+pa('M10 34H82L76 88Q74 100 62 100H30Q18 100 16 88Z',c)+f'<ellipse cx="46" cy="34" rx="36" ry="9" fill="#8a5a34" {O}/>'+top)
+steam=pa('M30 18Q22 10 30 2M46 18Q38 10 46 2M62 18Q54 10 62 2','none','stroke-width="5"').replace(D,'#e5352b')
+leafy=lambda x,y,r=0,k=1,c='#f2994a':g(x,y,k,pa('M0 30Q2 4 30 -4Q38 26 12 34Q4 36 0 30ZM-8 40L20 8',c),r)
+zzz=lambda x,y:tx(x,y,'z',22,D)+tx(x+14,y-14,'z',28,D)+tx(x+32,y-32,'Z',34,D)
+screen=lambda b:rr(4,6,130,82,'#26304a',6)+rr(12,14,114,66,'#dff1fb',3)+b
+broken=pa('M4 4H84V96H4Z','#c98a4e')+pa('M13 13H75V87H13Z','#dff1fb')+pa('M36 34L46 26L50 38L64 36L56 48L66 60L50 58L44 72L38 58L22 60L32 48L22 36Z','#26304a')+pa('M22 36L13 26M64 36L75 24M44 72L42 87M66 60L75 68','none')
+P.update({
+'itfor':tile([('It','w'),('to 동사','s')],27),'itthat':tile([('It','w'),('that ...','s')],27),'makeit':tile([('make','v'),('it','w'),('쉬운','c')],25),
+'forof':way('for','of'),
+'doll4':s(face('smile','#fff')+face('happy','#dbe8ff',96)+face('think','#ffedb5',192)+face('wink','#d3f2dd',288),400,112),
+# 28 현재완료
+'kl1':s(cal(2,8,.98,dots+pa('M56 62L74 82M74 62L56 82','none','stroke-width="6"').replace(D,'#e5352b'))+g(118,34,.6,inn('key')),206,112),
+'kl2':s(door(120,10)+g(0,4,.96,face('sad','#c9d3df'))+g(192,32,.5,inn('key'))+pa('M196 32L256 88M256 32L196 88','none','stroke-width="8"').replace(D,'#e5352b'),266,116),
+'bridge2':s(rr(2,14,72,42,'#c9d3df',9)+tx(38,44,'그때',25,D,'Jua')+rr(166,14,72,42,'#ffc53d',9)+tx(202,44,'지금',25,D,'Jua')+pa('M4 104V84Q4 66 22 66H218Q236 66 236 84V104H210Q210 82 184 82Q158 82 158 104H82Q82 82 56 82Q30 82 30 104Z','#c98a4e'),240,110),
+'havepp':tile([('have','v'),('p.p.','v')],28),
+'four':s(''.join(g(x,y,1,rr(0,0,56,48,c,10)+tx(28,34,t,28,D,'Jua')) for x,y,t,c in((4,4,'경','#dbe8ff'),(68,4,'계','#d3f2dd'),(4,60,'완','#ffedb5'),(68,60,'결','#ffd0c4'))),128,112),
+'e1':s(inn('map')+ci(98,92,17,'#5fbf6a')+pa('M90 92L96 99L107 85','none','stroke-width="5"').replace(D,'#fff'),122,116),
+'e2':s(inn('clock')+arrow(126,60,54),208,116),
+'e3':s(g(8,4,1,ci(52,54,48,'#5fbf6a')+pa('M30 54L46 72L76 36','none','stroke-width="11"').replace(D,'#fff')),120,112),
+'e4':s(g(4,8,1.6,pa('M30 54L6 30Q-6 10 12 5Q24 2 30 16Q36 2 48 5Q66 10 54 30Z','#ff6b6b')+pa('M30 16L24 26L35 34L27 44L30 54','none')),104,104),
+'fsince':way('for','since'),
+'beengone':s(kid(0,14,.86,'#5b9bf0')+pa('M92 44H134M134 78H92','none','stroke-width="6"')+pa('M128 32L148 44L128 56ZM98 66L78 78L98 90Z','#ff7a3d')+g(154,0,1,inn('rd3')[inn('rd3').index('<g transform="translate(124'):].split('>',1)[1][:-4]),272,118),
+# 29
+'dotline':s(pa('M6 52H214','none','stroke-width="5"')+ci(36,52,13,'#e5352b')+limb('M96 52H190','#5b9bf0',14)+tx(36,98,'점',28,D,'Jua')+tx(143,98,'줄',28,D,'Jua'),220,106),
+'agosince':way('ago','since'),
+'talk2':s(bub(4,4,112,46,'#d3f2dd','Have you?',21)+bub(92,58,112,42,'#ffedb5','I went...',21,0),208,120),
+'raining':s(pa('M34 62Q8 62 10 40Q14 22 34 26Q42 2 68 8Q90 12 90 34Q114 34 114 50Q112 62 98 62Z','#c9d3df')+limb('M34 78L28 96M60 78L54 96M86 78L80 96','#56b7f0',4)+g(126,18,.72,inn('clock')),212,112),
+# 30 수동태
+'winbr':s(g(0,8,1,broken)+g(84,60,.42,inn('ball')),138,112),
+'bepp':tile([('be','v'),('p.p.','v')],29),
+'nobody':s(g(0,0,.94,f'<path d="M16 118Q16 82 50 82Q84 82 84 118Z" fill="#c9ced8" {O} stroke-dasharray="8 7"/><circle cx="50" cy="48" r="32" fill="#e9ecf2" {O} stroke-dasharray="8 7"/>'+tx(50,62,'?',42,'#ff7a3d'))+tag(92,36,82,'by ?','#f0f0f3',26,48,'stroke-dasharray="8 7"'),180,114),
+'be5':s(rr(3,34,56,44,'#ffd0c4',10)+tx(31,64,'be',25)+pa('M62 56H80','none','stroke-width="5"')+''.join(rr(84+i%2*76,4+i//2*38,70,31,'#fff',9)+tx(119+i%2*76,26+i//2*38,t,19) for i,t in enumerate(('is','was','will be','being','been','can be'))),236,114),
+'noobj':s(g(6,4,1,pa('M10 100V50Q10 6 50 6Q90 6 90 50V100L77 88L63 100L50 88L37 100L23 88Z','#eef2fb')+f'<circle cx="37" cy="46" r="5" fill="{D}"/><circle cx="64" cy="46" r="5" fill="{D}"/>'+pa('M42 62Q50 72 59 62'))+tag(112,34,92,'be p.p.','#ffd0c4',21,46)+pa('M112 30L204 84M204 30L112 84','none','stroke-width="7"').replace(D,'#e5352b'),210,112),
+# 31 분사
+'lf1':s(g(8,0,1,pa('M4 8Q60 0 128 14','none','stroke-width="8"').replace(D,'#8a5a34')+leafy(26,40,12)+leafy(72,58,-24,1,'#e5684a')+pa('M42 14V26M50 88V98M90 22V42M96 102V112','none','stroke-dasharray="3 8" stroke-width="4"')),140,116),
+'lf2':s(pa('M4 104H176','none','stroke-width="6"')+leafy(18,72,8)+leafy(64,76,30,1,'#e5684a')+leafy(108,70,4,1,'#d9a03f')+leafy(146,80,40,.9),182,112),
+'didyou':s(leafy(24,34,0,1.3)+tag(82,8,86,'-ing','#dbe8ff',26,44)+tag(82,62,86,'p.p.','#ffedb5',26,44),172,112),
+'frontback':s(dog(66,8,.8,'#f1d3a8')+pa('M58 34H12M12 34L24 24M12 34L24 44','none','stroke-width="6"')+pa('M154 34H200M200 34L188 24M200 34L188 44','none','stroke-width="6"')+tx(34,78,'짧게',23,D,'Jua')+tx(180,78,'길게',23,D,'Jua'),214,92),
+'fl1':s(screen(tx(44,68,'z',22)+tx(64,58,'z',28)+tx(90,48,'Z',34))+pa('M52 88H86V104H52Z','#c9d3df')+pa('M36 106H102','none','stroke-width="6"'),140,112),
+'fl2':s(face('relax','#c9d3df')+pa('M41 71Q55 60 69 71Q71 92 55 92Q39 92 41 71Z','#c94a3a')+zzz(114,62),172,112),
+'giveget':s(g(0,14,.62,screen(pa('M56 28L88 47L56 66Z','#ff7a3d')))+arrow(94,44,30)+face('happy',x=150,y=0,k=.86),250,104),
+# 32
+'tc1':s(cup(6,14,1,steam)+face('no','#ffb3a6',122,4,.92),226,118),'tc2':s(cup(6,14,1)+face('smile','#ffd27a',122,4,.92),226,118),
+'sothat':tile([('so','c'),('형용사','c'),('that','c')],25),
+'tooover':s(pa('M22 40H86L78 108H30Z','#dff1fb')+'<path d="M20 34Q54 18 88 34L79 106H29Z" fill="#56b7f0"/>'+pa('M20 34Q54 18 88 34L79 106H29ZM20 34Q8 44 12 66M88 34Q102 46 97 72','none')+f'<path d="M12 74q8 11 0 15q-8 -4 0 -15ZM97 80q8 11 0 15q-8 -4 0 -15Z" fill="#56b7f0" {O}/>'+tag(112,44,74,'too','#ffd0c4',27,48),190,114),
+'enoughcup':s(pa('M20 20H88L79 106H29Z','#dff1fb')+'<path d="M22.500 42H85.500L79 106H29Z" fill="#56b7f0"/>'+pa('M22.500 42H85.500M20 20H88L79 106H29Z')+g(98,30,1,ci(24,30,24,'#5fbf6a')+pa('M13 30L21 39L36 21','none','stroke-width="7"').replace(D,'#fff')),150,112),
+'swap':s(rr(4,8,84,44,'#ffedb5',10)+tx(46,38,'too',26)+rr(134,60,90,44,'#ffd0c4',10)+tx(179,90,"can't",25)+pa('M98 26Q150 14 166 46M124 88Q72 98 58 66','none','stroke-width="6"')+pa('M154 40L170 54L178 36ZM46 72L56 54L70 70Z','#ff7a3d'),230,110),
+'whodoes':s(kid(2,6,.9,'#ff9d5c','long')+tag(102,32,102,'for, of','#ffedb5',25,50),210,114),
+'before2':s(g(0,8,.86,inn('photo'))+pa('M152 58H112','none','stroke-width="7"')+pa('M120 42L98 58L120 74Z','#ff7a3d')+g(160,4,.86,face('think')),258,112),
+'front':s(rr(4,30,88,44,'#ffedb5',10,'')+tx(48,60,'to ...',26)+pa('M100 52H122','none','stroke-width="5" stroke-dasharray="3 9"')+rr(128,30,84,44,'#dbe8ff',10)+tx(170,60,'문장',25,D,'Jua'),216,100),
+})
+CARD.update({'key2':['kl1','kl2'],'perf4':['e1','e2','e3','e4'],'leaf':['lf1','lf2'],'feel2':['fl1','fl2'],'tooeno':['tc1','tc2']})
+SPOT.update({27:{'가주어 It ~ to':'itfor','누가 하는지':'forof','가주어 It ~ that':'itthat','가목적어':'makeit','it의':'doll4'},
+28:{'과거와':'bridge2','만드는':'havepp','네 가지':'four','for와':'fsince','been':'beengone'},
+29:{'때를':'dotline','ago':'agosince','현재완료로':'talk2','have been':'raining','마음과':'noheart'},
+30:{'만드는':'bepp','by ~':'nobody','때는':'be5','부정문과':'quest','수동태로':'noobj','능동인지':'winbr'},
+31:{'두 가지':'didyou','짧으면':'frontback','감정을':'giveget','설명하는':'chair'},
+32:{'so ~ that':'sothat','too ~ to':'tooover','enough to':'enoughcup','서로':'swap','의미상':'whodoes','더 앞선':'before2','문장 앞':'front'}})

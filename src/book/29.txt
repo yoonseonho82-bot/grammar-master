@@ -37,7 +37,7 @@ since가 붙은 곁가지 속의 동사는 과거형, 큰 줄기의 동사는 �
 * It has been two years since he left. = 그가 떠난 지 2년이 되었다.
 ? I met her a week (ago / before / since). >> ago :: 지금부터 일주일 전입니다.
 ? He has worked here since he (graduates / graduated). >> graduated :: 시작한 때는 과거의 점입니다.
-## 이야기는 현재완료로 열고 과거형으로 이어 간다
+## 현재완료로 열고 과거형으로 이어 간다
 '해 본 적 있어?' 하고 물을 때는 현재완료, '언제, 어디서, 어땠어?' 하고 들어가면 과거형으로 바뀝니다.
 * Have you ever been to Jeju? = 너는 제주도에 가 본 적 있니?
 * Yes, I have. I went there last summer. = 응. 지난여름에 갔었어.
@@ -77,7 +77,7 @@ live, work, study처럼 원래 오래 이어지는 동사는 have lived와 have 
 ## 끊어 읽기
 / The baby / has been crying / since / we got home. = 아기는 / 계속 울고 있다 / ~부터 / 우리가 집에 온 = 우리가 집에 온 뒤로 아기가 계속 울고 있다.
 / I / haven't heard / from him / since last winter. = 나는 / 소식을 듣지 못했다 / 그에게서 / 지난겨울부터 = 나는 지난겨울 이후로 그에게서 소식을 듣지 못했다.
-/ She / bought / the shoes / two years ago, / but / she / has never worn / them. = 그녀는 / 샀다 / 그 신발을 / 2년 전에 / 그러나 / 그녀는 / 신은 적이 없다 / 그것을 = 그녀는 2년 전에 그 신발을 샀지만 한 번도 신지 않았다.
+/ She / bought / the hat / last year, / but she / has never worn it. = 그녀는 / 샀다 / 그 모자를 / 작년에 / 그러나 그녀는 / 그것을 쓴 적이 없다 = 그녀는 작년에 그 모자를 샀지만 한 번도 쓰지 않았다.
 ## 한눈에 정리
 |모양|때|함께 쓰는 말|
 |과거형|찍힌 점|yesterday, ago, last, When?|

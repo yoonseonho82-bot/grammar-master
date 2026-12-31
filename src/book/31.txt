@@ -28,8 +28,8 @@
 |분사 혼자|명사 **앞**|a **sleeping** dog|
 |분사 + 딸린 말|명사 **뒤**|a dog **sleeping on the sofa**|
 %partpos|뒤에 딸린 말이 있으면 명사 뒤로 간다|rows
-%+ 혼자면 앞 | the:m dancing:c girl:s
-%+ 길면 뒤 | the_girl:s dancing_on_the_stage:c
+%+ 혼자면 앞 | the:s dancing:m girl:s
+%+ 길면 뒤 | the_girl:s dancing_on_the_stage:m
 * I know the girl dancing on the stage. = 나는 무대에서 춤추고 있는 소녀를 안다.
 * The book written by him sold well. = 그가 쓴 책은 잘 팔렸다.
 뒤에서 꾸밀 때는 사이에 **who is, which was**가 숨어 있다고 보면 됩니다. the book (**which was**) written by him

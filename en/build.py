@@ -18,6 +18,8 @@ VX={1:([0],[1,2],['irregular']),2:([],[3],['irregular','phrasal']),3:([],[4],['i
 FT=os.environ['ENFONT'];ALL=bparse.book()
 C1={'#1d43d8':'#26304a','#c9281a':'#26304a','#137a3f':'#26304a','#8a5a00':'#26304a','#6b6e78':'#5c6a70','#4f7bf5':'#5b9bf0'}
 C2={'#dbe6ff':'#dbe8ff','#ffd9d4':'#ffd0c4','#d8f3e0':'#d3f2dd','#ffeec2':'#ffedb5','#c9281a':'#e2540f','#137a3f':'#07725a','#1d43d8':'#2a62c9','#17181c':'#26304a'}
+UN=[0] # 지금 단원. 22단원부터 표 첫 칸이 짧으면 줄을 가르지 않는다(1권은 그대로)
+TD=lambda i,x:' class="nw"' if UN[0]>21 and i==0 and len(x)<20 else ''
 def art(k,alt):
     """지금 있는 그림을 새 교재 느낌으로: 테두리는 짙은 먹색, 글꼴은 교재 글꼴"""
     v=open(f'src/art/{k}.svg',encoding='utf8').read()
@@ -63,7 +65,7 @@ def ck(L):
     return f'<div class="ck"><h4>바로 확인</h4><ol>{o}</ol></div>'
 def tb(R,c=''):
     H,*B=R;w=len(H)
-    return f'<table class="t{w} {c}"><tr>'+''.join(f'<th>{f(x)}</th>' for x in H)+'</tr>'+''.join('<tr>'+''.join(f'<td>{f(x)}</td>' for x in r)+'</tr>' for r in B)+'</table>'
+    return f'<table class="t{w} {c}"><tr>'+''.join(f'<th>{f(x)}</th>' for x in H)+'</tr>'+''.join('<tr>'+''.join(f'<td{TD(i,x)}>{f(x)}</td>' for i,x in enumerate(r))+'</tr>' for r in B)+'</table>'
 ROLE={int(l.split('|')[0]):l.split('|')[1].split() for l in open('en/role.txt') if l[0].isdigit()}
 def train(b,C):
     E,K,S=b[1:4];assert len(C)==len(E),(C,E)
@@ -125,7 +127,7 @@ def qh(i,q,sd,lv):
     return f'<div class="q"><b class="qn">{i:02d}</b><div>{qq}</div></div>',(an,q['e'])
 def unit(n):
     global CN,A,RO
-    RO=ROLE[n][:]
+    RO=ROLE[n][:];UN[0]=n
     CN=0;A=[];S=[];U=ALL[n];SPOT=SP.get(n,{})
     for b in U['body']:
         if b[0]=='h':S.append((b[1],[]))

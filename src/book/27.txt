@@ -75,7 +75,7 @@ to부정사가 나타내는 일을 **누가** 하는지는 to 바로 앞에 **fo
 ? 가주어 It은? (It is his idea. / It is his job to feed the dog.) >> It is his job to feed the dog. :: 진짜 주어는 to feed the dog입니다.
 ? 빈칸에 들어갈 말이 다른 하나는? (It is rude ___ him to shout. / It is easy ___ him to win. / It was careless ___ him to lose it.) >> It is easy ___ him to win. :: easy는 for, 성격을 나타내는 rude와 careless는 of입니다.
 ## 끊어 읽기
-/ It / is not easy / for my grandmother / to use / a smartphone. = (가짜 주어) / 쉽지 않다 / 우리 할머니가 / 쓰시는 것은 / 스마트폰을 = 우리 할머니가 스마트폰을 쓰시는 것은 쉽지 않다.
+/ It / is not easy / for my grandmother / to use a smartphone. = (가짜 주어) / 쉽지 않다 / 우리 할머니가 / 스마트폰을 쓰시는 것은 = 우리 할머니가 스마트폰을 쓰시는 것은 쉽지 않다.
 / The Internet / makes / it / easy / to find information. = 인터넷은 / 만든다 / (가짜 목적어) / 쉽게 / 정보를 찾는 것을 = 인터넷은 정보를 찾는 것을 쉽게 해 준다.
 / It / is / surprising / that nobody knew / the answer. = (가짜 주어) / ~하다 / 놀라운 / 아무도 몰랐다는 것은 / 답을 = 아무도 답을 몰랐다는 것은 놀랍다.
 ## 한눈에 정리

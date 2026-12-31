@@ -26,3 +26,9 @@
 24|svomm vsmm svcmm
 25|svocm svocc svocm
 26|svocm svocm svocm
+27|mvms svmco mvcss
+28|svmm vvo smvo
+29|svmm svmm svomsv
+30|svm smvm svmm
+31|smvc smvc svom
+32|svcmsv svcmm svcmm

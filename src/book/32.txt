@@ -60,7 +60,7 @@ to부정사가 나타내는 일을 하는 사람을 **의미상 주어**라고 �
 |**of** + 목적격|사람의 성격 (kind, wise, foolish, rude, careless)|It is kind **of you** to help me.|
 ? It was wise (for / of) her to say no. >> of :: She was wise.가 말이 됩니다.
 ## 더 앞선 일은 to have p.p.
-**seem to**는 '~인 것 같다'입니다. 지금 그런 것 같으면 to + 동사원형, **그전에** 그랬던 것 같으면 **to have p.p.**를 씁니다.
+**seem to**는 '~인 것 같다'입니다. 지금 일이면 to + 동사원형, **더 앞선** 일이면 **to have p.p.**를 씁니다.
 * He seems to be rich. = 그는 부자인 것 같다. (= It seems that he is rich.)
 * He seems to have been rich. = 그는 부자였던 것 같다. (= It seems that he was rich.)
 ? She seems to (be / have been) sick last week. >> have been :: 지금보다 앞선 지난주의 일입니다.
