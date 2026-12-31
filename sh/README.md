@@ -15,3 +15,4 @@
 5. `python3 nae/build.py` 다음에 `node nae/test/lec.js s01 h03a` 강의 화면 검사(넘침, 그림에 없는 글자를 짚는 곳)
 
 - 부록: `python3 tools/extra.py extra/세계사_뼈대.html` → `out/세계사_뼈대.pdf` (build.py 다음에)
+- 문제는 하나만 떼어 놓아도 풀 수 있어야 한다. '14번의 그림에서'처럼 다른 문제를 가리키지 않고 그림을 다시 넣는다. 옆 문제의 답이 물음에 드러나지 않게 한다.
