@@ -4,8 +4,9 @@ sys.path[:0]=['tools'];import bparse,parse
 d=sys.argv[1];B=bparse.book();X=[parse.exam(p) for p in sorted(glob.glob('src/e*.txt'))]
 cl=lambda s:re.sub(r'\s+|_','',html.unescape(re.sub(r'<[^>]+>','',s)));raw=lambda s:re.sub(r'[\[\]*_\s]','',s)
 def arts(f):
-    h=open(f'{d}/{f}.html').read();return {m[1]:m[2] for m in re.finditer(r'<article style="page:(\w+)">(.*?)</article>',h,re.S)}
+    h=open(f'{d}/{f}.html').read();return {m[1]:m[2] for m in re.finditer(r'<article style="page:(\w+)"[^>]*>(.*?)</article>',h,re.S)}
 H,A=arts('본책'),arts('정답과해설');t=w=bad=0
+assert H,'책에서 단원을 찾지 못함'
 for k,h in H.items():
     if k=='ap':continue
     qs=B[int(k[1:])]['qs'] if k[0]=='u' else X[int(k[1:])]['qs']

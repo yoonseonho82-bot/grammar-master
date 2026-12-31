@@ -38,3 +38,9 @@
 36|svsvo svooo svcvoo
 37|msvsvc ssvc svmsv
 38|svcmsvo svmsvo svmmsvm
+39|mmsvo svmmm mmsvom
+40|mmsvo mmmsvc mmsvc
+41|somvc vmosvm svoosv
+42|svomm smvo svmsvo
+43|smmvm smvo svosv
+44|svovo csvsvm svomsv

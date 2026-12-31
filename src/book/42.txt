@@ -9,8 +9,8 @@
 ? 관계대명사 뒤 문장은? (빠진 것이 있다 / 온전하다) >> 빠진 것이 있다 :: 주어나 목적어가 없습니다.
 ## 먼저 보기: '거기서'를 풀로 바꾸기
 %reladv|This is the park. I play soccer there. there를 where로 바꿔 잇는다|rows
-%+ 문장 둘 | This_is_the_park.:m I:s play:v soccer:o there.:c
-%+ 풀로 붙임 | This_is_the_park:m where:c I:s play:v soccer.:o
+%+ 문장 둘 | This_is_the_park.:m I:s play:v soccer:o there.:m
+%+ 풀로 붙임 | This_is_the_park:m where:m I:s play:v soccer.:o
 관계대명사는 그 사람, 그것처럼 **명사**를 지우고 들어간 풀이었습니다. **관계부사**는 그때, 거기서처럼 **부사**를 지우고 들어간 풀입니다. 부사는 없어도 문장이 되는 말이지요. 그래서 관계부사 뒤에는 **온전한 문장**이 남습니다.
 ## 관계부사 네 가지
 |앞의 명사|관계부사|예|
@@ -41,8 +41,8 @@
 ## where와 which 고르기
 가장 많이 나오는 문제입니다. 앞에 장소가 있다고 무조건 where가 아닙니다. **뒤 문장에 빠진 것이 있는지** 보세요.
 %wherewhich|visited 뒤는 빠졌으니 which, was born 뒤는 온전하니 where|rows
-%+ 목적어가 빠짐 | the_city:m which:c I:s visited:v
-%+ 빠진 것 없음 | the_city:m where:c I:s was_born:v
+%+ 목적어가 빠짐 | the_city:m which:o I:s visited:v
+%+ 빠진 것 없음 | the_city:m where:m I:s was_born:v
 |문장|뒤 문장|답|
 |the city ___ I visited|visited **무엇을?** 빠짐|which, that|
 |the city ___ I was born|나는 태어났다. 온전함|where|
@@ -84,9 +84,9 @@ situation 상황, case 경우, point 점, stage 단계 같은 말도 '그 안에
 ? when이 관계부사인 것은? (Do you know when he left? / Do you remember the day when he left?) >> Do you remember the day when he left? :: 앞의 the day를 꾸밉니다.
 ? This is the store. I bought my shoes there.를 이으면? This is the store ___ I bought my shoes. >> where :: there가 where로 바뀝니다.
 ## 끊어 읽기
-/ I / will never forget / the moment / when / my name / was called. = 나는 / 절대 잊지 않을 것이다 / 그 순간을 / ~한 / 내 이름이 / 불린 = 나는 내 이름이 불린 그 순간을 절대 잊지 않을 것이다.
+/ I / will never forget / the moment / when / my name was called. = 나는 / 잊지 않을 것이다 / 그 순간을 / ~한 / 내 이름이 불린 = 나는 내 이름이 불린 그 순간을 절대 잊지 않을 것이다.
 / The village / where my grandmother lives / has / only thirty people. = 그 마을에는 / 우리 할머니가 사시는 / 있다 / 겨우 서른 명이 = 우리 할머니가 사시는 마을에는 겨우 서른 명이 산다.
-/ That / is / why / so many people / want / to see / the movie. = 그것이 / ~이다 / 까닭 / 그렇게 많은 사람이 / 원하는 / 보기를 / 그 영화를 = 그래서 그렇게 많은 사람이 그 영화를 보고 싶어 한다.
+/ That / is / why / so many people / want / to see the movie. = 그것이 / ~이다 / 까닭 / 그렇게 많은 사람이 / 원하는 / 그 영화를 보기를 = 그래서 그렇게 많은 사람이 그 영화를 보고 싶어 한다.
 ## 한눈에 정리
 |앞의 명사|뒤가 빠짐|뒤가 온전함|
 |때|which, that|when|

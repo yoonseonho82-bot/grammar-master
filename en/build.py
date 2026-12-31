@@ -53,6 +53,8 @@ def f(s):
     s=re.sub(r'(\(?)___([.?!,)]+)',r'<span class="nw">\1___\2</span>',s)
     return s.replace('(O)','<i class="o">○</i>').replace('___','<u class="bl"></u>')
 nw=lambda x:re.sub(r'(~[가-힣]+(?: 위해)?|-ing)',r'<span class="nw">\1</span>',x)   # 물결표나 -ing가 줄 끝에서 갈라지지 않게
+_f=f
+f=lambda x:nw(_f(x)) if UN[0]>38 else _f(x)   # 3권부터는 본문에서도
 def ck(L):
     global CN
     o=''
@@ -165,7 +167,7 @@ def unit(n):
 
     assert not RO,n
     if n>21:o=o.replace('class="bu"','class="bu kp"')
-    return f'<article style="page:u{n:02d}">{op.replace("<div class=\"hero\">",f"<div class=hero><i class=mk>@@u{n:02d}@@</i>",1)}{o}</article>',A,U
+    return f'<article style="page:u{n:02d}"{" class=v3" if n>38 else ""}>{op.replace("<div class=\"hero\">",f"<div class=hero><i class=mk>@@u{n:02d}@@</i>",1)}{o}</article>',A,U
 AN='';BO=''
 for n in NS:
     h,a,U=unit(n);BO+=h

@@ -7,7 +7,9 @@ const r=await p.evaluate(()=>{const o=[];let n=0;for(const s of document.querySe
   if(b.width>w&&w>0){const z=parseFloat(t.getAttribute('font-size')||getComputedStyle(t).fontSize),y=z*w/b.width;t.setAttribute('font-size',y);n++;if(y<z*.78)o.push('글씨가 많이 작아짐: '+t.textContent+' '+(y/z).toFixed(2))}}}
  for(const e of document.querySelectorAll('.rows')){let z=15;const c=[...e.querySelectorAll('.rc')];while(c.some(x=>x.scrollWidth>x.clientWidth+1)&&z>9){z-=.25;e.querySelectorAll('.rw').forEach(x=>x.style.fontSize=z+'pt')}if(z<11.5)o.push('문장 칸 글씨 작음 '+z+' '+e.textContent.slice(0,40))}
  for(const e of document.querySelectorAll('.cd')){for(const t of e.querySelectorAll(':scope>b')){let z=parseFloat(getComputedStyle(t).fontSize);t.style.whiteSpace='nowrap';while(t.scrollWidth>t.clientWidth+1&&z>16){z-=.5;t.style.fontSize=z+'px'}if(t.scrollWidth>t.clientWidth+1)t.style.whiteSpace='normal'}}
- for(const e of document.querySelectorAll('.cars'))if(e.scrollWidth>e.clientWidth+1)o.push('기차가 넘침: '+e.textContent.slice(0,50));
+ // 넘치는 기차는 쉼표에서 두 대로 나눈다(곁가지와 큰 줄기)
+ for(const e of [...document.querySelectorAll('.cars')])if(e.scrollWidth>e.clientWidth+1){const k=[...e.children],j=k.findIndex(x=>x.querySelector('b').textContent.trim().endsWith(','));if(j>=0&&j<k.length-1){const d=document.createElement('div');d.className='cars';k.slice(j+1).forEach(x=>d.append(x));e.after(d)}}
+ for(const e of document.querySelectorAll('.cars'))if(e.scrollWidth>e.clientWidth+1)o.push('기차가 넘침 '+(e.scrollWidth-e.clientWidth)+': '+e.textContent.slice(0,50));
  for(const e of document.querySelectorAll('.open'))if(e.offsetHeight>1060)o.push('첫 쪽이 넘침: '+e.querySelector('h1').textContent+' '+e.offsetHeight);
  for(const e of document.querySelectorAll('table,.ck,.q'))if(e.scrollWidth>e.clientWidth+2)o.push('넘침: '+e.textContent.slice(0,40));
  

@@ -62,3 +62,4 @@ p{orphans:3;widows:3}
 .cars+.cars{margin-top:16px}.bu.kp{break-inside:avoid}
 .B .open:has(.cards~.cards) .cd .pic{height:72px}
 .apx .a2.irregular{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.apx .irregular :is(td,th){padding-left:5px;padding-right:3px}.apx .irregular td{letter-spacing:-.02em}
+.v3 .pt p:has(+.bu,+.rows,+.cards,+table,+.ex){break-after:avoid}

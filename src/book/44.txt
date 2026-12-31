@@ -51,7 +51,7 @@ who인지 whom인지는 **자기 절 안에서** 정합니다. 앞에 전치사�
 ## however의 자리 순서
 %however|however 바로 뒤에 형용사나 부사를 데려온다|rows
 %+ 원래 | it:s is:v hard:c
-%+ 아무리 어려워도 | However_hard:c it:s is,:v I_will_finish.:m
+%+ 아무리 어려워도 | However_hard:c it:s is,:v I:s will_finish:v it.:o
 **however + 형용사, 부사 + 주어 + 동사.** how old처럼 형용사를 데리고 다니는 습관이 그대로 남아 있습니다.
 * However hard it is, I will finish it. = 아무리 어려워도 나는 끝낼 것이다. (However it is hard는 틀림)
 * However fast you run, you can't catch the train. = 아무리 빨리 달려도 그 기차를 잡을 수 없다.
@@ -81,7 +81,7 @@ no matter how로 바꿔 쓸 수 있습니다. **No matter how** hard it is, ...
 ? No matter how rich he is = ___ rich he is >> However :: no matter how = however입니다.
 ## 끊어 읽기
 / Whoever / knows / the answer / should raise / their hand. = 누구든지 / 아는 / 답을 / 들어야 한다 / 손을 = 답을 아는 사람은 누구든지 손을 들어야 한다.
-/ However busy / she / is, / she / calls / her parents / every night. = 아무리 바빠도 / 그녀가 / ~하다 / 그녀는 / 전화한다 / 부모님께 / 매일 밤 = 그녀는 아무리 바빠도 매일 밤 부모님께 전화한다.
+/ However busy / she / is, / she / calls her parents / every night. = 아무리 바빠도 / 그녀가 / ~하다 / 그녀는 / 부모님께 전화한다 / 매일 밤 = 그녀는 아무리 바빠도 매일 밤 부모님께 전화한다.
 / My cat / follows / me / wherever / I / go. = 내 고양이는 / 따라온다 / 나를 / 어디든지 / 내가 / 가는 = 내 고양이는 내가 가는 곳은 어디든지 따라온다.
 ## 한눈에 정리
 |말|칸에 앉으면|덧붙으면|

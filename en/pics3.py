@@ -172,3 +172,61 @@ SPOT.update({33:{'의문사 + to':'whto','간접의문문: 의문사가 있을':
 36:{'one과':'oneit','another':'pick3','명사와':'otherbk','각각':'eachoth','재귀':'selfr'},
 37:{'비록':'yetgo','while':'while2','since와':'sinceas','접속사와':'sorn','so that':'aim','짝으로':'bothand','명령문과':'andor3'},
 38:{'접속사와':'cj2','방향':'way4','반대로':'sgv','결과로':'sgs','하나 더':'sgo','빈칸에':'cover3'}})
+# 39~44단원
+def shut(k):
+    import re
+    t=re.sub(r'<circle cx="(40|60)" cy="54"[^>]*/>',lambda m:f'<path d="M{int(m[1])-6} 53Q{m[1]} 60 {int(m[1])+6} 53" fill="none" stroke="{D}" stroke-width="4" stroke-linecap="round"/>',k);assert t!=k;return t
+doc=lambda x,y,k:g(x,y,k,kid(0,0,1,'#fff')+pa('M50 92V108M42 100H58','none','stroke-width="6"').replace(D,'#e5352b'))
+dash='stroke-dasharray="8 7"'
+tick=lambda x,y,k=1:g(x,y,k,W_('M0 14L12 26L34 0','#0c8f6f',8))
+def wt(noun,full):
+    return s((rr(4,34,58,46,'#ffedb5')+tx(33,65,'명사',22,D,'Jua') if noun else rr(4,34,58,46,'#fff',8,dash)+xx(20,44,.65))+pa('M62 58H80','none','stroke-width="6"')+rr(80,34,40,46,'#d3f2dd')+pa('M120 58H138','none','stroke-width="6"')+(rr(138,34,76,46,'#ffd0c4')+tick(160,45) if full else rr(138,34,40,46,'#ffd0c4')+rr(182,34,34,46,'#fff',8,dash)+tx(199,67,'?',28,'#ff7a3d')),220,96)
+crown=lambda x,y,k=1:g(x,y,k,pa('M0 26L-3 4L12 14L24 -2L36 14L51 4L48 26Z','#ffc53d'))
+eggs=''.join(f'<ellipse cx="{22+i%3*40}" cy="{26+i//3*50}" rx="15" ry="19" fill="{"#ffb84d" if i in(1,5) else "#fff"}" {O}/>' for i in range(6))
+new3={
+'jjd':s(tag(0,24,58,'접','#fff',30,52)+W_('M6 82L52 18','#e5352b',7)+tag(68,24,58,'주','#dbe8ff',30,52)+W_('M74 82L120 18','#e5352b',7)+arrow(136,50,16)+tag(178,24,86,'-ing','#ffd0c4',30,52),268,100),
+'findc':s(g(0,2,.92,inn('magn'))+bub(108,14,116,50,'#ffedb5','왜? 언제?',22),228,112),
+'noting':tile([('not','w'),('-ing','v')],28),'whileing':tile([('while','w'),('-ing','v')],27),
+'owner':s(kid(0,20,.8,'#5b9bf0')+crown(17,6,.95)+pa('M118 62H96','none','stroke-width="7"')+pa('M102 46L82 62L102 78Z','#ff7a3d')+tag(124,38,82,'-ing','#ffd0c4',28,50),210,116),
+'ingcomma':tile([('-ing','v'),(',','c'),('주어','s')],26),
+'seenby':s(eyes(6,34,.8)+arrow(124,58,18)+g(158,22,1,pa('M6 62Q14 24 40 26Q50 10 66 28Q88 28 94 62Z','#7fcf8a')+limb('M48 36V8','#c98a4e',5)+pa('M48 10Q28 -4 20 12Q36 8 48 12Q62 -2 76 12Q62 8 48 12Z','#4dae52')+pa('M-4 66Q12 58 26 66T56 66T86 66T104 66','none','stroke-width="5"').replace(D,'#2a7ad1')),266,104),
+'earlier':s(tag(0,26,84,'먼저','#ffedb5',28,52)+arrow(96,52,26)+tag(144,26,84,'나중','#dbe8ff',28,52),232,96),
+'itwe':tile([('It','s'),('≠','w'),('we','s')],28),
+'franks':s(face('wink',x=0,y=6,k=.94)+bub(108,8,120,52,'#ffedb5','솔직히…',24),232,112),
+'bgphoto':P['photo'],
+'wp1':s(shut(kid(10,4,.94,'#5b9bf0')),114,116),'wp2':s(kid(0,4,.94,'#ff9d5c','long')+dog(104,36,.76,'#d9a066'),184,116),
+'whatis':tile([('what','o'),('~것','o')],28),
+'twoask':s(tag(0,28,74,'앞?','#ffedb5',28,52)+rr(86,34,44,40,'#d3f2dd',9)+tag(142,28,74,'뒤?','#ffd0c4',28,52),220,100),
+'socall':s(kid(0,8,.88,'#7fd0b8')+bub(88,8,108,50,'#ffedb5','이른바…',23),200,114),
+'only1':s(g(0,8,.86,inn('trophy'))+tag(108,34,92,'only','#ffedb5',27,50),204,112),
+'commaw':tile([(',','c'),('which','o')],28),
+'four4':s(cal(0,12,.8,dots)+house1(88,30)+g(172,20,1,ci(34,38,34,'#ffedb5')+tx(34,54,'왜?',28,D,'Jua')),246,102),
+'fight':s(tag(0,28,116,'the way','#fff',25,50)+xx(124,34,.95)+tag(172,28,72,'how','#fff',25,50),248,100),
+'eqin':tile([('where','w'),('=','c'),('in which','w')],23),
+'whwh2':tile([('which','o'),('where','w')],27),
+'drop1':s(rr(0,28,128,50,'#fff',11,dash)+tx(64,62,'the place',22,'#9aa5b8')+tag(140,28,96,'where','#fff',25,50),240,100),
+'commwh':tile([(',','c'),('where','w')],28),
+'unseen':s(face('think',x=0,y=6,k=.94)+rr(112,24,104,58,'#ffedb5',12,dash)+tx(164,63,'상황',28,D,'Jua'),220,112),
+'commrel':tile([(',','c'),('who','s')],29),
+'mvprep':s(tag(20,48,100,'which','#d3f2dd',26,48)+tag(150,48,56,'in','#fff',26,48)+pa('M178 42Q168 8 92 14Q30 16 18 34','none','stroke-width="6"')+pa('M4 26L14 48L34 36Z','#ff7a3d'),210,104),
+'gapfull':s(tag(0,28,60,'앞','#ffd0c4',25,48)+rr(64,28,42,48,'#fff',10,dash)+tx(85,63,'?',28,'#ff7a3d')+pa('M124 20V88','none','stroke-width="4" stroke-dasharray="3 9"')+tag(140,28,100,'','#ffd0c4',25,48)+tick(172,39),244,100),
+'retn':s(tag(0,50,82,'명사','#ffedb5',26,46)+tag(100,50,56,'in','#fff',26,46)+rr(162,50,58,46,'#fff',11,dash)+pa('M40 44Q50 10 116 12Q184 12 190 30','none','stroke-width="6"')+pa('M176 26L192 48L206 24Z','#ff7a3d'),224,102),
+'someof':s(eggs,126,104),
+'cm1':s(doc(0,0,.86)+doc(76,0,.86)+kid(158,30,.6,'#ffb84d'),222,106),'cm2':s(doc(0,0,.86)+doc(80,0,.86),168,106),
+'ev1':s(kid(4,4,.92,'#5b9bf0'),100,114),'ev2':s(door(0,8)+kid(60,30,.72,'#5b9bf0')+kid(118,30,.72,'#ff9d5c','long')+kid(176,30,.72,'#7fd0b8',hair='#c98a4e'),252,118),
+'even2':tile([('~든지','o'),('~더라도','w')],24),
+'whoev':tile([('who','s'),('ever','c')],29),
+'ownc':tile([('to','w'),('whoever','s'),('동사','v')],23),
+'anyw':s(g(0,2,.94,inn('map'))+g(118,10,.9,ci(44,44,42,'#fff')+pa('M44 6V14M44 74V82M6 44H14M74 44H82','none','stroke-width="5"')+pa('M56 32L36 38L32 56L52 50Z','#ff7a3d')),204,112),
+'howhard':tile([('however','w'),('hard','c')],25),
+}
+for _k in new3:assert _k not in P,_k
+P.update(new3)
+P.update({'wt1':wt(0,0),'wt2':wt(1,0),'wt3':wt(0,1)})
+CARD.update({'withp':['wp1','wp2'],'whatthat':['wt1','wt2','wt3'],'comma':['cm1','cm2'],'ever':['ev1','ev2']})
+SPOT.update({39:{'만드는':'jjd','뜻은':'findc',"'~하지":'noting','접속사를':'whileing','큰 줄기':'owner','-ing로':'ingcomma'},
+40:{'당하는':'seenby','더 앞선':'earlier','주어가':'itwe','통째로':'franks','with +':'bgphoto'},
+41:{'what =':'whatis','두 가지':'twoask','what을':'socall','that을':'only1','쉼표가':'commaw'},
+42:{'관계부사 네':'four4','the way':'fight','관계부사 =':'eqin','where와':'whwh2','하나를':'drop1','쉼표':'commwh','눈에':'unseen'},
+43:{'쉼표':'commrel','전치사는':'mvprep','뒤 문장':'gapfull','어떤':'retn','그중':'someof'},
+44:{'두 가지':'even2','whoever,':'whoev','앞의':'ownc','whenever,':'anyw','however의':'howhard','뒤 문장':'gapfull'}})

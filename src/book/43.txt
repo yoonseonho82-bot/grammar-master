@@ -28,8 +28,8 @@
 ## 전치사는 어디에 둘까
 원래 문장에 전치사가 있으면 **끝에 남기거나, 관계대명사 앞으로 데려옵니다.**
 %prepwhich|the house which I live in과 the house in which I live|rows
-%+ 끝에 남기기 | the_house:m which:c I:s live:v in:o
-%+ 앞으로 데려오기 | the_house:m in:o which:c I:s live:v
+%+ 끝에 남기기 | the_house:m which:o I:s live:v in:m
+%+ 앞으로 데려오기 | the_house:m in:m which:o I:s live:v
 * This is the house which I live in. = 이것은 내가 사는 집이다. (말할 때)
 * This is the house in which I live. = 이것은 내가 사는 집이다. (글에서)
 전치사를 데려오면 까다로워집니다.
@@ -80,7 +80,7 @@ some of **them**이라고 쓰면 고리가 없어 틀립니다. them을 쓰려�
 ? the reason (which / for which) he quit >> for which :: '그는 그만두었다'는 온전합니다. why와 같습니다.
 ## 끊어 읽기
 / The library, / which was built / in 1920, / is still used / today. = 그 도서관은 / 지어졌는데 / 1920년에 / 아직 쓰인다 / 오늘날에도 = 그 도서관은 1920년에 지어졌는데 오늘날에도 쓰인다.
-/ The company / for which / my mother works / makes / medical robots. = 그 회사는 / ~하는 / 우리 엄마가 일하시는 / 만든다 / 의료 로봇을 = 우리 엄마가 일하시는 회사는 의료 로봇을 만든다.
+/ The company / for which my mother works / makes / medical robots. = 그 회사는 / 우리 엄마가 일하시는 / 만든다 / 의료 로봇을 = 우리 엄마가 일하시는 회사는 의료 로봇을 만든다.
 / We / invited / fifty people, / half of whom / couldn't come. = 우리는 / 초대했다 / 오십 명을 / 그중 절반은 / 올 수 없었다 = 우리는 오십 명을 초대했는데 그중 절반이 올 수 없었다.
 ## 한눈에 정리
 |모양|기억할 것|
