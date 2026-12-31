@@ -1,0 +1,82 @@
+@1
+- shone :: 별은 빛을 내는 중이므로 p.p.를 쓰지 않습니다.
+- shined by :: by를 붙여 명사 앞에 놓을 수 없습니다.
+- shine :: 동사원형은 명사를 꾸미지 못합니다.
+@2
+- loses | lose :: 동사는 그대로 명사를 꾸미지 못합니다.
+- losing :: 시계가 무엇을 잃어버리는 뜻이 됩니다.
+@3
+- 얼리는 호수 :: 다른 것을 얼리는 뜻이 아닙니다.
+- 얼고 있는 호수 :: '얼고 있는'은 freezing입니다.
+- 얼어야 할 호수 :: '얼어야 할'은 to부정사로 나타냅니다.
+@4
+- waiting the man at the gate :: 꾸밈을 받는 the man이 먼저 와야 합니다.
+- the waiting at the gate man :: at the gate까지 딸려 있으므로 man 뒤로 가야 합니다.
+- the waiting man at the gate for :: waiting과 at the gate가 떨어졌고 for도 필요 없습니다.
+@5
+- singing :: 노래가 직접 노래하는 뜻이 됩니다.
+- sang | sing :: 엔진 were가 이미 있으므로 동사를 또 쓸 수 없습니다.
+@6
+- wears :: 엔진 is가 이미 있으므로 동사를 또 쓸 수 없습니다.
+- wore by :: 엔진이 두 개가 되고 by도 필요 없습니다.
+- worn :: 소년이 직접 쓰고 있고 뒤에 목적어가 있으므로 p.p.가 아닙니다.
+@7
+- bored :: 책은 지루함을 느끼지 못합니다.
+- bores | bore :: was 뒤에 동사를 또 쓸 수 없습니다.
+@8
+- disappoints | disappoint :: were 뒤에 동사를 또 쓸 수 없습니다.
+- disappointing :: 부모님이 다른 사람을 실망시키는 뜻이 됩니다.
+@9
+- It was an [exciting] day. :: 명사 day를 앞에서 꾸밉니다.
+- I saw an [exciting] game. :: 명사 game을 앞에서 꾸밉니다.
+- The [excited] children ran out. :: 명사 children을 앞에서 꾸밉니다.
+@10
+- stood by :: 엔진 is가 이미 있어 과거형을 쓸 수 없습니다.
+- stand :: 동사원형은 명사를 꾸미지 못합니다.
+- stands :: 엔진 is가 이미 있어 동사를 또 쓸 수 없습니다.
+@11
+- a [dancing] girl :: 소녀가 직접 춤을 춥니다.
+- a [smiling] baby :: 아기가 직접 웃고 있습니다.
+- a [flying] bird :: 새가 직접 날고 있습니다.
+@12
+- The car parked in front of my house is white. :: 차는 주차된 것이므로 p.p.가 맞습니다.
+- The man parking his car is my uncle. :: 남자가 직접 주차하고 있으므로 -ing가 맞습니다.
+- My uncle parked his car. :: 삼촌이 주차했다는 바른 문장입니다.
+@13
+- We were shocking at the shocked news. :: 느끼는 쪽과 주는 쪽의 모양이 서로 바뀌었습니다.
+- We were shocking at the shocking news. :: 우리는 충격을 느끼는 쪽이므로 shocked입니다.
+- We were shocked at the shocked news. :: 소식은 충격을 주는 쪽이므로 shocking입니다.
+@14
+- waiting과 looked :: waiting은 꾸미는 말이라 엔진이 아닙니다.
+- cold :: cold는 상태를 나타내는 보어입니다.
+- waiting :: be동사가 없는 -ing는 엔진이 될 수 없습니다.
+@15
+- The toys made in this factory are safe. / The toys make this factory safe. :: 뒤 문장은 장난감이 공장을 안전하게 만든다는 뜻입니다.
+- I like the falling snow. / I like the snow which has fallen. :: falling은 '내리고 있는', has fallen은 '이미 내린'입니다.
+- The girl reading a book is Sora. / The girl is reading Sora's book. :: 뒤 문장은 소녀가 소라의 책을 읽는다는 뜻입니다.
+@16
+- crying - breaking :: 꽃병은 깨진 것이므로 broken입니다.
+- cried - breaking :: 소년은 울고 있으므로 crying이고, 꽃병은 broken입니다.
+- cried - broken :: 소년은 직접 울고 있으므로 cried가 아닙니다.
+@17
+- The remaining food was given to the dog. :: 음식이 남아 있는 것이므로 remaining이 맞습니다.
+- There is an existing problem with the plan. :: 문제가 스스로 있는 것이므로 existing이 맞습니다.
+- The fallen tree blocked the road. :: 나무가 이미 쓰러졌으므로 fallen이 맞습니다.
+@18
+- 윤 선생님의 청중은 신나 한다. :: 신나 한다면 exciting speaker라고 합니다.
+- 윤 선생님은 말하기를 지루해한다. | 윤 선생님은 지루해하고 있다. :: 스스로 지루함을 느끼면 bored를 씁니다.
+@19
+- wrote | was written :: 엔진 received가 이미 있으므로 동사를 또 쓸 수 없습니다.
+- 고칠 필요 없음 :: 편지는 스스로 쓰지 못하고 쓰입니다.
+@20
+- wait to :: kept 뒤의 목적어 다음에 동사원형이 오지 않습니다.
+- waited :: 기다리는 사람이 너이므로 p.p.를 쓰지 않습니다.
+- to waited :: to 뒤에 waited가 올 수 없습니다.
+@34
+- This is a picture [drawing] by a kid. :: 그림은 그려진 것이므로 drawn입니다.
+- The [breaking] cup was on the floor. :: 컵은 이미 깨진 것이므로 broken입니다.
+- We were [exciting] about the trip. :: 우리는 신나는 느낌을 받는 쪽이므로 excited입니다.
+@35
+- holding - playing - satisfied :: (A)의 콘서트는 열리는 것이므로 held입니다.
+- holding - played - satisfied :: (A)는 held이고, (B)에 played를 쓰면 엔진 was와 부딪칩니다.
+- held - played - satisfying :: (B)는 엔진 was와 부딪치고, (C)는 만족을 느낀 쪽이므로 satisfied입니다.

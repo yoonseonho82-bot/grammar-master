@@ -30,7 +30,7 @@ so 뒤에서는 순서가 바뀝니다. such **a hot** day = so **hot a** day. *
 누가 하는지 밝히려면 to 앞에 **for + 사람**을 넣습니다.
 * The question was too hard for me to answer. = 그 질문은 내가 답하기에는 너무 어려웠다.
 & **too는 넘쳐흐르는 컵**입니다. 넘치면 못 마시지요. too를 보면 '못 한다'가 숨어 있습니다.
-? I was too busy (eating / to eat) lunch. >> to eat :: too + 형용사 + to부정사입니다.
+? I was too tired (eating / to eat) lunch. >> to eat :: too + 형용사 + to부정사입니다.
 ? She is too short to reach the shelf.의 뜻은? (닿을 수 있다 / 닿을 수 없다) >> 닿을 수 없다 :: too에는 '못 한다'가 숨어 있습니다.
 ## enough to: …할 만큼 충분히 ~하다
 순서가 중요합니다. **형용사, 부사 + enough + to + 동사원형.** enough가 형용사 **뒤**에 옵니다.
@@ -39,7 +39,7 @@ so 뒤에서는 순서가 바뀝니다. such **a hot** day = so **hot a** day. *
 명사와 쓸 때는 명사 **앞**에 옵니다. I have **enough money** to buy it.
 & **형·이너프·투, 이너프·명·투.** 형용사는 앞에서 끌고, 명사는 뒤에서 밀어 줍니다.
 ? He is (strong enough / enough strong) to lift it. >> strong enough :: enough는 형용사 뒤입니다.
-? We have (time enough / enough time) to eat. >> enough time :: 명사 앞에 옵니다.
+? We have (enough of time / enough time) to eat. >> enough time :: 명사 앞에 옵니다.
 ## 서로 바꿔 쓰기
 |짧은 문장|so ~ that으로|
 |too ~ to|so ~ that + 주어 + **can't**|
@@ -58,7 +58,7 @@ to부정사가 나타내는 일을 하는 사람을 **의미상 주어**라고 �
 |쓰는 말|언제|예|
 |**for** + 목적격|대부분|It is hard **for him** to wait.|
 |**of** + 목적격|사람의 성격 (kind, wise, foolish, rude, careless)|It is kind **of you** to help me.|
-? It was wise (for / of) her to say no. >> of :: She was wise.가 말이 됩니다.
+? It was kind (for / of) her to help me. >> of :: She was kind.가 말이 됩니다.
 ## 더 앞선 일은 to have p.p.
 **seem to**는 '~인 것 같다'입니다. 지금 일이면 to + 동사원형, **더 앞선** 일이면 **to have p.p.**를 씁니다.
 * He seems to be rich. = 그는 부자인 것 같다. (= It seems that he is rich.)
@@ -103,7 +103,7 @@ to부정사가 나타내는 일을 하는 사람을 **의미상 주어**라고 �
 @c 빈칸에 알맞은 말은? It was ___ a long movie that we missed the last bus. :: such | so | too | very :: 뒤에 a + 형용사 + 명사가 있으므로 such입니다.
 @c 다음 문장의 뜻은? The water is too cold to swim in. :: 물이 너무 차가워서 수영할 수 없다. | 물이 차가워서 수영하기 좋다. | 물이 수영할 만큼 차갑다. | 물이 차갑지 않아 수영할 수 있다. :: too ~ to에는 '못 한다'가 숨어 있습니다.
 @c 빈칸에 알맞은 말은? The ladder is ___ to reach the roof. :: long enough | enough long | too long enough | enough of long :: enough는 형용사 뒤에 옵니다.
-@c 빈칸에 알맞은 말은? There are ___ for everyone to sit on. :: enough chairs | chairs too | too chairs | so chairs :: enough는 명사 앞에 옵니다.
+@c 빈칸에 알맞은 말은? There are ___ for everyone to sit on. :: enough chairs | much chairs | too chairs | so chairs :: enough는 명사 앞에 옵니다.
 @c 빈칸에 알맞은 말은? This coat is too big for ___ to wear. :: me | I | my | mine :: to부정사가 나타내는 일을 하는 사람은 for + 목적격으로 밝힙니다.
 @c 다음 문장과 뜻이 같은 것은? He is too sick to go to school. :: He is so sick that he can't go to school. | He is so sick that he can go to school. | He is sick enough to go to school. | He is so sick that he doesn't like school. :: too ~ to는 so ~ that + 주어 + can't로 바꿉니다.
 @c 빈칸에 알맞은 말은? It was careless ___ him to leave the door open. :: of | for | to | with :: careless는 사람의 성격을 나타내므로 of입니다.
@@ -116,7 +116,7 @@ to부정사가 나타내는 일을 하는 사람을 **의미상 주어**라고 �
 @c 다음 문장과 뜻이 같은 것은? The bed was so small that I couldn't sleep in it. :: The bed was too small for me to sleep in. | The bed was small enough for me to sleep in. | The bed was too small for me not to sleep in. | The bed was not too small to sleep in. :: '못 했다'이므로 too ~ to이고, 자는 사람은 for me로 밝힙니다.
 @c 어법상 바른 문장은? :: The story is so long that I can't read it in a day. | The story is so long that I can't read in a day it. | The story is too long to read it in a day. | The story is such long that I can't read it in a day. :: that 뒤는 온전한 문장이므로 목적어 it을 되살립니다. too ~ to 뒤에는 it을 쓰지 않습니다.
 @c 짝지은 두 문장의 뜻이 다른 것은? :: She is kind enough to help us. / She is so kind that she can't help us. | I was too full to eat dessert. / I was so full that I couldn't eat dessert. | He seems to be angry. / It seems that he is angry. | It's too dark to see. / It's so dark that I can't see. :: enough to는 '할 수 있다'이므로 can't와 짝이 되지 않습니다.
-@c 빈칸에 차례대로 알맞은 말은?\nIt is important ___ you to rest. It was wise ___ you to go home early. :: for - of | of - for | for - for | of - of :: important는 성격이 아니므로 for, wise는 사람의 성격이므로 of입니다.
+@C 빈칸에 차례대로 알맞은 말은?\nIt is important ___ you to rest. It was kind ___ you to help me. :: *for - of | of - of | of - for | for - for :: important는 성격이 아니므로 for, kind는 사람의 성격이므로 of입니다.
 @c 다음 문장과 뜻이 같은 것은? It seems that he was busy yesterday. :: He seems to have been busy yesterday. | He seems to be busy yesterday. | He seemed to be busy tomorrow. | He is too busy to seem. :: 지금 보기에 어제 그랬던 것 같으므로 to have been입니다.
 @c 밑줄 친 too의 쓰임이 나머지와 다른 것은? :: I love this song, [too]. | It's [too] late to call her. | He was [too] shy to say hello. | The box is [too] small to use. :: '~도 또한'입니다. 나머지는 '너무 ~한'입니다.
 @c 밑줄 친 부분을 바르게 고친 것은? The wall was so high that nobody [can climb] it. :: could climb | can climbed | could climbed | 고칠 필요 없음 :: 엔진 was가 과거이므로 could로 맞춥니다.

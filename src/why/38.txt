@@ -1,0 +1,77 @@
+@1
+- For example :: 모기를 싫어하는 것은 여름을 좋아하는 보기가 아닙니다.
+- As a result | Therefore :: 여름을 좋아해서 모기를 싫어하는 것은 아닙니다.
+@2
+- For example :: 수업을 놓친 것은 버스가 늦은 보기가 아닙니다.
+- On the other hand | However :: 두 문장은 반대되는 내용이 아닙니다.
+@3
+- However :: 두 문장은 반대되는 내용이 아닙니다.
+- Therefore :: 시청이 200년 된 것은 결과가 아닙니다.
+- Instead :: 앞의 내용을 대신하는 말이 아닙니다.
+@4
+- However :: 둘 다 좋은 점이라 반대가 아닙니다.
+- For example :: 전망은 방이 넓다는 말의 보기가 아닙니다.
+- Instead :: 앞의 내용을 대신하는 말이 아닙니다.
+@5
+- 예를 들어 :: '예를 들어'는 for example입니다.
+- 게다가 :: '게다가'는 in addition이나 moreover입니다.
+- 그러나 :: '그러나'는 however입니다.
+@6
+- for instance :: '예를 들어'입니다.
+- thus :: '따라서'라는 결과입니다.
+- moreover :: '게다가'라는 덧붙임입니다.
+@7
+- 반면에 :: '반면에'는 on the other hand입니다.
+- 그 대신 :: '그 대신'은 instead입니다.
+- 그 결과 :: '그 결과'는 as a result입니다.
+@8
+- For example :: 파스타를 시킨 것은 앞말의 보기가 아닙니다.
+- Therefore :: 피자를 시키지 않은 결과로 파스타를 시킨 것은 아닙니다.
+- Moreover :: 앞말에 덧붙이는 것이 아니라 바꾸어 한 일입니다.
+@9
+- moreover | therefore | however :: 연결어라서 두 문장을 한 문장으로 묶지 못합니다.
+@10
+- furthermore | moreover | besides :: '게다가'라는 덧붙임입니다.
+@11
+- Therefore - For example :: 건강에 좋은 것은 지구에 좋은 결과가 아니고, 위험한 것은 보기가 아닙니다.
+- For example - Therefore :: 건강에 좋은 것은 지구에 좋은 보기가 아니고, 위험한 것은 결과가 아닙니다.
+- However - In addition :: 덧붙임과 반대가 서로 바뀌었습니다.
+@12
+- I was tired however. I finished it. :: however가 앞 문장 끝에 잘못 붙었습니다.
+- However I was tired, I finished it. :: However는 접속사가 아니라서 두 문장을 묶지 못합니다.
+- I was tired, however I finished it. :: 쉼표만으로 두 문장을 이었습니다.
+@13
+- Thus | Therefore | As a result :: '그래서'라는 결과이므로 들어갈 수 있습니다.
+@14
+- It was cold. [Moreover], it was windy. :: 추운 데다 바람까지 불었으므로 자연스럽습니다.
+- It was cold. [Nevertheless], he wore shorts. :: 추운데도 반바지를 입었으므로 자연스럽습니다.
+- It was cold. [Therefore], I wore a coat. :: 추워서 외투를 입었으므로 자연스럽습니다.
+@15
+- people like holidays. :: 명절을 좋아한다는 말은 지내는 방법이 아닙니다.
+- New Year is in January. :: 새해가 언제인지는 지내는 방법이 아닙니다.
+- I was born in winter. :: 내가 태어난 때는 새해와 상관이 없습니다.
+@16
+- Nevertheless | However :: 앞뒤가 같은 내용이라 반대를 나타내는 말은 맞지 않습니다.
+- Instead :: 다른 것을 대신 한 것이 아닙니다.
+@17
+- 비가 왔다 - 그래서 경기가 취소되었다 (therefore) :: 비 때문에 취소된 결과이므로 therefore가 맞습니다.
+- 운동은 좋다 - 예를 들어 수영은 허리에 좋다 (for instance) :: 운동의 보기로 수영을 들었으므로 for instance가 맞습니다.
+- 싸다 - 게다가 튼튼하다 (moreover) :: 좋은 점을 덧붙였으므로 moreover가 맞습니다.
+@18
+- Thus :: 비용이 많이 드는 것은 계획이 좋은 결과가 아닙니다.
+- For instance :: 비용이 많이 드는 것은 좋은 계획의 보기가 아닙니다.
+- In short :: 앞말을 줄여 말한 것이 아닙니다.
+@19
+- Because :: because 뒤에는 쉼표 없이 주어 + 동사가 옵니다.
+- Despite :: despite 뒤에는 명사가 옵니다.
+- 고칠 필요 없음 :: beside는 '~ 옆에'라서 맞지 않습니다.
+@20
+- The test was easy. Many, however, failed. | The test was easy. Many failed, however. | The test was easy. However, many failed. :: 두 문장을 마침표로 나누고 however를 쉼표로 떼어 바르게 썼습니다.
+@34
+- In addition - On the other hand :: (A)는 덧붙임이 아니라 견줌이고, (B)는 반대가 아니라 결론입니다.
+- As a result - In addition :: (A)는 앞 내용의 결과가 아니고, (B)는 덧붙임이 아니라 결론입니다.
+- For example - However :: (A)의 일본은 악수하는 나라의 보기가 아니고, (B)는 반대가 아닙니다.
+@35
+- ① :: them이 가리킬 거미 이야기가 아직 나오지 않았습니다.
+- ② :: 뒤에 이어지는 They think가 사람들의 두려움을 계속 설명하므로 끊으면 안 됩니다.
+- ④ :: 앞 문장이 이미 해치지 않는다는 말이라 꺾이는 곳이 아닙니다.

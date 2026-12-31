@@ -1,0 +1,81 @@
+@1
+- join :: 엔진 consider 뒤에 동사원형이 바로 올 수 없습니다.
+- joined :: consider 뒤에는 과거형이 올 수 없습니다.
+- to join :: consider는 뒤에 to부정사를 쓰지 않습니다.
+@2
+- told | tell :: 엔진 promised가 이미 있으므로 동사를 또 쓸 수 없습니다.
+- telling :: promise는 뒤에 -ing를 쓰지 않습니다.
+@3
+- refuse, deny, expect :: refuse와 expect는 to부정사를 씁니다.
+- keep, plan, deny :: plan은 to부정사를 씁니다.
+- agree, practice, hope :: agree와 hope는 to부정사를 씁니다.
+@4
+- refuse, quit, learn :: quit은 -ing를 씁니다.
+- avoid, agree, wish :: avoid는 -ing를 씁니다.
+- finish, manage, plan :: finish는 -ing를 씁니다.
+@5
+- remember | stop :: to부정사와 -ing가 모두 오지만 뜻이 달라집니다.
+- suggest :: suggest는 -ing만 씁니다.
+@6
+- 문을 잠그는 것을 잊었다. :: 잊었다면 forget을 씁니다.
+- 문을 잠가야 한다는 것이 기억난다. :: 할 일을 기억하는 것은 remember to lock입니다.
+- 문을 잠그려고 애썼다. :: 애썼다면 tried to lock입니다.
+@7
+- taking :: stop taking은 '찍는 것을 멈추다'라는 뜻입니다.
+- took | take :: 엔진 stopped가 이미 있으므로 동사를 또 쓸 수 없습니다.
+@8
+- to be :: 전치사 뒤에는 to부정사를 쓰지 않습니다.
+- is | be :: 전치사 뒤에는 동사가 그대로 올 수 없습니다.
+@9
+- 나는 신발을 닦고 있다. :: 주어는 '나'가 아니라 My shoes입니다.
+- 내 신발은 닦을 필요가 없다. :: need는 '필요가 있다'입니다.
+- 내 신발은 닦이고 있다. :: 닦이고 있는 중이라면 are being cleaned입니다.
+@10
+- to putting :: to 뒤에는 -ing가 아니라 동사원형이 옵니다.
+- put to :: put 뒤의 to는 필요 없습니다.
+- to be put :: to be put은 '놓이다'라서 목적어 some oil이 올 수 없습니다.
+@11
+- I regret to say so. / I regret saying so. :: 앞은 '말하게 되어 유감이다', 뒤는 '말한 것을 후회한다'입니다.
+- I forgot to lock it. / I forgot locking it. :: 앞은 '잠그는 것을 잊었다', 뒤는 '잠근 일을 잊었다'입니다.
+- I stopped to eat. / I stopped eating. :: 앞은 '먹으려고 멈췄다', 뒤는 '먹는 것을 멈췄다'입니다.
+@12
+- My mom suggested taking a taxi. :: suggest 뒤에 -ing를 바르게 썼습니다.
+- My mom decided to take a taxi. :: decide 뒤에 to부정사를 바르게 썼습니다.
+- My mom wanted to take a taxi. :: want 뒤에 to부정사를 바르게 썼습니다.
+@13
+- 아빠는 달걀을 싫어한다. :: 싫어한다는 말은 없습니다.
+- 아빠는 달걀을 샀다. :: forget to는 하지 않았다는 뜻입니다.
+- 아빠는 달걀을 산 것을 잊었다. :: 산 일을 잊었다면 forgot buying입니다.
+@14
+- planned :: plan은 to부정사를 쓰므로 들어갈 수 있습니다.
+- agreed :: agree는 to부정사를 쓰므로 들어갈 수 있습니다.
+- wished :: wish는 to부정사를 쓰므로 들어갈 수 있습니다.
+@15
+- I want [to] cook for myself. | I learned [to] cook. | I tried [to] cook dinner. :: 뒤에 동사원형 cook이 온 to부정사입니다.
+@16
+- to send - to tell :: 어제 이미 말한 일이므로 telling입니다.
+- sending - to tell :: 내일 할 일과 어제 한 일의 모양이 서로 바뀌었습니다.
+- sending - telling :: 내일 할 일이므로 to send입니다.
+@17
+- He denied to break the window. :: deny 뒤에는 to부정사를 쓰지 않습니다.
+- He refused breaking the window. :: refuse 뒤에는 -ing를 쓰지 않습니다.
+- He finished to fix the window. :: finish 뒤에는 to부정사를 쓰지 않습니다.
+@18
+- I stopped to send him an email. :: '이메일을 보내려고 멈췄다'라는 뜻입니다.
+- I forgot to send him an email. :: '보내는 것을 잊었다'라서 보내지 않은 것이 됩니다.
+- I remembered to send him an email. :: '잊지 않고 보냈다'라는 뜻입니다.
+@19
+- She went out without locking the door. :: without 뒤에 -ing를 바르게 썼습니다.
+- She went out to buy bread. :: '빵을 사기 위해'라는 바른 to부정사입니다.
+- She was glad to go out. :: glad의 까닭을 말하는 바른 to부정사입니다.
+@20
+- 고칠 필요 없음 :: refuse 뒤에는 -ing를 쓰지 않습니다.
+- paid | pay :: 엔진 refused가 이미 있으므로 동사를 또 쓸 수 없습니다.
+@34
+- I stopped to rest. - I stopped resting. :: 앞은 '쉬려고 멈췄다', 뒤는 '쉬는 것을 멈췄다'입니다.
+- I remember to send it. - I remember sending it. :: 앞은 '보낼 것을 기억한다', 뒤는 '보낸 것을 기억한다'입니다.
+- He forgot to pay. - He forgot paying. :: 앞은 '돈 내는 것을 잊었다', 뒤는 '낸 일을 잊었다'입니다.
+@35
+- to visit - to come - meet :: (A), (B), (C) 모두 맞지 않습니다.
+- to visit - coming - meeting :: (A) 여섯 살 때 이미 한 일이므로 visiting입니다.
+- visiting - to come - meet :: (B) suggest 뒤에는 -ing가 오고, (C)의 to는 전치사입니다.

@@ -1,0 +1,75 @@
+@1
+- whom - whose :: is 앞에는 목적격 whom이 아니라 주격이 와야 합니다.
+- whose - who :: 주격과 소유격이 서로 바뀌었습니다.
+- who - who :: 뒤에 명사 hobby가 바로 있으므로 who가 아니라 whose입니다.
+@2
+- The boy [who] won is Jiho. | I like stories [that] end happily. | A dog [which] bites is dangerous. :: 뒤에 바로 동사가 오는 주격이라 뺄 수 없습니다.
+@3
+- The teacher I respect is retiring. :: 목적격 관계대명사를 뺀 바른 문장입니다.
+- The teacher whom I respect is retiring. | The teacher that I respect is retiring. :: 관계대명사가 목적어이고 him을 지운 바른 문장입니다.
+@4
+- Her dream is [to open] a café. :: '카페를 여는 것'이라는 보어입니다.
+- It is not easy [to open] a café. :: It이 대신하는 진짜 주어입니다.
+- She hopes [to open] a café. :: '카페를 열기를'이라는 목적어입니다.
+@5
+- He has a family to support. :: support a family이므로 전치사가 필요 없습니다.
+- I need someone to talk to. :: talk to someone의 to를 바르게 남겼습니다.
+- Please give me a chair to sit on. :: sit on a chair의 on을 바르게 남겼습니다.
+@6
+- to climb - be :: see 뒤에는 to를 쓰지 않고, ask 뒤에는 to가 필요합니다.
+- climbed - being :: see 뒤의 동사는 과거형으로 바꾸지 않고, ask 뒤에는 to부정사가 옵니다.
+- climbs - to be :: see 뒤의 동사에는 s를 붙이지 않습니다.
+@7
+- He [made] his sister angry. :: '여동생을 화나게 했다'입니다.
+- He [made] his sister a star. :: '여동생을 스타로 만들었다'입니다.
+- He [made] his sister clean the room. :: '여동생이 방을 청소하게 했다'입니다.
+@8
+- this | that :: 가목적어로는 it만 쓸 수 있습니다.
+- me :: made me hard는 '나를 딱딱하게 만들었다'가 되어 맞지 않습니다.
+@9
+- I [have lost] my umbrella. :: 잃어버려서 지금 없다는 결과입니다.
+- He [has worked] here since May. :: 5월부터 일해 왔다는 계속입니다.
+- They [have] just [arrived]. :: 막 도착했다는 완료입니다.
+@10
+- Have you seen the movie? :: 때를 콕 찍는 말이 없는 바른 현재완료입니다.
+- When did you see the movie? :: When과 과거형이 바르게 어울립니다.
+- I saw the movie last Friday. :: last Friday와 과거형이 바르게 어울립니다.
+@11
+- was talking | talked :: 과거형은 지금까지 이어진다는 뜻이 없어 since noon과 맞지 않습니다.
+- talks :: since가 있으므로 현재형을 쓰지 않습니다.
+@12
+- The festival will held in May. :: will 뒤에 be가 빠졌습니다.
+- The festival will been held in May. :: will 뒤에는 been이 아니라 원형 be가 옵니다.
+- The festival will be hold in May. :: be 뒤에는 p.p. held가 와야 합니다.
+@13
+- My dog disappeared last night. :: disappear를 능동으로 바르게 썼습니다.
+- My dog was hit by a bike. :: 자전거에 치였다는 바른 수동태입니다.
+- My dog was found this morning. :: 발견되었다는 바른 수동태입니다.
+@14
+- exciting - amazing :: 관객은 감정을 느끼는 쪽이므로 exciting이 아닙니다.
+- excited - amazed :: 공연은 감정을 주는 쪽이므로 amazed가 아닙니다.
+- exciting - amazed :: 느끼는 쪽과 주는 쪽의 모양이 서로 바뀌었습니다.
+@15
+- can't catch him :: ran이 과거이므로 can't가 아니라 couldn't입니다.
+- could catch him :: '잡을 수 있었다'가 되어 뜻이 반대입니다.
+- couldn't catch :: that 뒤는 온전한 문장이므로 목적어 him이 필요합니다.
+@16
+- Do you think is what in the box? :: 의문사 what이 맨 앞으로 가야 합니다.
+- What do you think in the box is? :: what이 주어이므로 바로 뒤에 is가 와야 합니다.
+- Do you think what is in the box? :: think가 있으면 의문사가 문장 가운데 올 수 없습니다.
+@17
+- I remember visit the museum last year. :: 엔진 remember 뒤에 동사원형이 바로 올 수 없습니다.
+- I remember to visit the museum last year. :: to visit은 앞으로 할 일이라 last year와 맞지 않습니다.
+- I remember to visiting the museum last year. :: to 뒤에는 -ing가 아니라 동사원형이 옵니다.
+@18
+- The bag is the cheapest of the three. :: 가방이 가장 비쌉니다.
+- The notebook is as expensive as the bag. :: 공책은 2,000원, 가방은 30,000원으로 값이 다릅니다.
+- The pen is more expensive than the notebook. :: 펜이 공책보다 쌉니다.
+@19
+- other - another :: other는 혼자 쓰지 않고, 마지막은 the other입니다.
+- another - others :: 마지막 하나이므로 여럿을 나타내는 others가 아닙니다.
+- the other - another :: 두 말의 차례가 바뀌었습니다.
+@20
+- In addition :: 오래된 것에 덧붙이는 내용이 아니라 반대되는 내용입니다.
+- Therefore :: 오래되어서 잘 작동하는 것은 아닙니다.
+- For example :: 잘 작동하는 것은 오래되었다는 말의 보기가 아닙니다.

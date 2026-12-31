@@ -113,7 +113,7 @@ stop to의 to부정사는 목적어가 아니라 '~하기 위해'라는 **덧붙
 @w 우리말에 맞게 괄호 안의 동사를 쓰세요. '그는 열두 살에 피아노 치는 것을 그만두었다.' He stopped ___ the piano when he was twelve. (play) :: playing :: '~하는 것을 멈추다'는 stop -ing입니다.
 @w 같은 뜻이 되도록 need -ing를 써서 바꿔 쓰세요. The roof needs to be painted. :: The roof needs painting. :: need to be p.p. = need -ing입니다.
 @o 우리는 그 문제에 대해 이야기하는 것을 피했다. :: We avoided talking about the problem. :: avoid 뒤에는 -ing입니다.
-@o 내일 아침에 약 먹을 것을 기억해라. :: Remember to take your medicine tomorrow morning. :: 앞으로 할 일이므로 to부정사입니다.
+@o 내일 아침에 약 먹을 것을 기억해라. :: Remember to take your medicine tomorrow morning. / Tomorrow morning remember to take your medicine. :: 앞으로 할 일이므로 to부정사입니다.
 @o 그는 큰 소리로 웃기 시작했다. :: He began to laugh loudly. :: begin 뒤에 to부정사를 썼습니다.
 @o 나는 그 표를 버린 것을 후회한다. :: I regret throwing the ticket away. / I regret throwing away the ticket. :: 이미 한 일을 후회하므로 -ing입니다.
 =4

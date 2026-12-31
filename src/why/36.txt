@@ -1,0 +1,79 @@
+@1
+- others :: others는 여럿일 때 씁니다.
+- another :: another는 남은 것이 더 있을 때 씁니다.
+- the others :: 남은 고양이는 한 마리이므로 여럿을 나타내는 the others가 아닙니다.
+@2
+- them :: them은 여럿을 가리킵니다.
+- ones :: 우산 하나를 사므로 ones가 아닙니다.
+- it :: it은 잃어버린 바로 그 우산을 가리킵니다.
+@3
+- other :: glass가 하나이므로 other만 쓸 수 없습니다.
+- the others | others :: 뒤에 명사 glass가 있으므로 쓸 수 없습니다.
+@4
+- hisself | himselves :: 없는 모양입니다. him + self입니다.
+- he :: 목적어 칸에 he를 쓸 수 없습니다.
+@5
+- theyselves | theirselves | theyself :: 없는 모양입니다. them에 selves를 붙입니다.
+@6
+- the other | another :: 하나를 가리키는 말이라 여러 아이들을 나타내지 못합니다.
+- other :: other 뒤에는 명사가 있어야 합니다.
+@7
+- 서로 :: '서로'는 each other입니다.
+- 저절로 즐겁게 :: '저절로'나 '즐겁게'라는 뜻은 없습니다.
+- 마음껏 :: '마음껏 먹다'는 help oneself입니다.
+@8
+- it | them :: some other 뒤에 it이나 them을 쓰지 않습니다.
+- another :: other와 another를 함께 쓰지 않습니다.
+@9
+- others :: each other에는 s를 붙이지 않습니다.
+- the other | another :: each 뒤에 붙여 '서로'라는 뜻을 만들지 못합니다.
+@10
+- are having | have :: each는 하나로 보므로 has를 써야 합니다.
+- having :: having만으로는 엔진이 될 수 없습니다.
+@11
+- another - others :: 마지막 하나이므로 여럿을 나타내는 others가 아닙니다.
+- the other - another :: 두 말의 차례가 바뀌었습니다.
+- other - the others :: other는 혼자 쓰지 않고, 마지막은 하나이므로 the others가 아닙니다.
+@12
+- She hurt [herself] yesterday. :: hurt의 목적어라 뺄 수 없습니다.
+- We enjoyed [ourselves] at the beach. :: enjoyed의 목적어라 뺄 수 없습니다.
+- He is proud of [himself]. :: 전치사 of의 목적어라 뺄 수 없습니다.
+@13
+- I need another shoe. :: another + 하나를 나타내는 명사로 바르게 썼습니다.
+- Other shoes are in the box. :: other + 여럿을 나타내는 명사로 바르게 썼습니다.
+- The other shoe is under the bed. :: 둘 가운데 남은 한 짝을 바르게 나타냈습니다.
+@14
+- The others people may disagree. | Others people may disagree. :: others 뒤에는 명사를 쓰지 않습니다.
+- Another people may disagree. :: another 뒤에는 하나를 나타내는 명사가 옵니다.
+@15
+- My watch is broken. I need a new ___. :: 새 시계 하나이므로 one입니다.
+- This cup is dirty. Give me a clean ___. :: 깨끗한 컵 하나이므로 one입니다.
+- I have no pen. Can you lend me ___? :: 아무 펜 하나이므로 one입니다.
+@16
+- Both of us are late. (우리 둘 다 늦었다.) :: both는 '둘 다'이므로 바른 뜻입니다.
+- Help yourself. (마음껏 드세요.) :: Help yourself.는 음식을 권하는 말이므로 바른 뜻입니다.
+- Neither of them came. (그들 둘 다 오지 않았다.) :: neither는 '둘 다 아니다'이므로 바른 뜻입니다.
+@17
+- the other :: the other는 남은 것이 하나일 때 씁니다.
+- others :: others는 나머지 가운데 일부를 말할 때 씁니다.
+- another :: another는 하나를 나타냅니다.
+@18
+- We talked about [ourselves]. :: 우리가 우리에 대해 이야기했으므로 바릅니다.
+- I made the cake [myself]. :: '내가 직접'이라는 바른 표현입니다.
+- The dog hurt [itself]. :: 개가 자기를 다치게 했으므로 바릅니다.
+@19
+- my :: my 뒤에는 명사가 와야 합니다.
+- mine :: mine은 '나의 것'입니다.
+- me :: 주어와 목적어가 같은 사람이면 me가 아니라 myself를 씁니다.
+@20
+- 두 사람은 서로 보고 있었다. :: Tom은 Jun을 보지 않았습니다.
+- Tom은 Jun을 보고 있었다. :: Tom이 본 것은 himself, 곧 자기 자신입니다.
+- Jun은 자기 자신을 보고 있었다. :: Jun은 Tom을 보고 있었습니다.
+@34
+- ⓐ, ⓑ :: ⓑ는 전치사 of의 목적어라 뺄 수 없습니다.
+- ⓒ, ⓓ :: ⓓ는 washing의 목적어라 뺄 수 없습니다.
+- ⓑ, ⓒ :: ⓑ는 뺄 수 없고 ⓒ는 뺄 수 있습니다.
+@35
+- it - another - me :: (A), (B), (C) 모두 맞지 않습니다.
+- one - another - me :: (B)는 둘 가운데 남은 하나이고, (C)는 '직접'이라는 myself입니다.
+- it - the other - myself :: (A) a new 뒤에는 it을 쓸 수 없습니다.

@@ -35,7 +35,7 @@
 since가 붙은 곁가지 속의 동사는 과거형, 큰 줄기의 동사는 현재완료입니다. 시작은 점, 그 뒤는 줄이기 때문입니다.
 * I have known her since we were ten. = 나는 우리가 열 살 때부터 그녀를 알고 지냈다.
 * It has been two years since he left. = 그가 떠난 지 2년이 되었다.
-? I met her a week (ago / before / since). >> ago :: 지금부터 일주일 전입니다.
+? I met her a week (ago / for / since). >> ago :: 지금부터 일주일 전입니다.
 ? He has worked here since he (graduates / graduated). >> graduated :: 시작한 때는 과거의 점입니다.
 ## 현재완료로 열고 과거형으로 이어 간다
 '해 본 적 있어?' 하고 물을 때는 현재완료, '언제, 어디서, 어땠어?' 하고 들어가면 과거형으로 바뀝니다.
@@ -88,11 +88,11 @@ live, work, study처럼 원래 오래 이어지는 동사는 have lived와 have 
 @c 빈칸에 알맞은 말은? I ___ my grandmother last weekend. :: visited | have visited | visit | have been visiting :: last weekend라는 점이 있으므로 과거형입니다.
 @c 빈칸에 알맞은 말은? She ___ in this town since 2016. :: has lived | lived | lives | is living :: since는 지금까지 이어지는 줄입니다.
 @c 빈칸에 알맞은 말은? It has been ___ all day. :: snowing | snowed | snow | snows :: has been + -ing입니다.
-@c 빈칸에 알맞은 말은? I finished the work an hour ___. :: ago | before | since | for :: 지금부터 한 시간 전이므로 ago입니다.
-@c 빈칸에 알맞은 말은? ___ did you get this letter? :: When | How long | Since when | For what :: 과거의 점을 묻는 말입니다.
+@c 빈칸에 알맞은 말은? I finished the work an hour ___. :: ago | yet | since | for :: 지금부터 한 시간 전이므로 ago입니다.
+@c 빈칸에 알맞은 말은? ___ did you get this letter? :: When | How long | Since when | What :: 과거의 점을 묻는 말입니다.
 @c 'have been -ing'의 뜻으로 알맞은 것은? :: 지금까지 계속 하고 있다 | 이제 막 끝냈다 | 한 적이 있다 | 앞으로 할 것이다 :: 과거에 시작해 지금도 하는 중입니다.
 @c 빈칸에 알맞은 말은? I have ___ Tom for eight years. :: known | been knowing | knew | know :: know는 상태이므로 have + p.p.로 씁니다.
-@c 과거형과 함께 쓰는 말은? :: three days ago | since Friday | yet | so far :: ago는 과거의 점입니다.
+@C 과거형과는 함께 쓰고 현재완료와는 함께 쓰지 않는 말은? :: yet | since Friday | so far | *three days ago :: ago는 과거의 점입니다.
 @c 빈칸에 알맞은 말은? How long ___ you been waiting? :: have | are | did | do :: have + 주어 + been + -ing입니다.
 @c 'I lived in Paris for a year.'를 읽고 알 수 있는 것은? :: 지금은 파리에 살지 않는다. | 지금도 파리에 산다. | 파리에 간 적이 없다. | 내년에 파리에 간다. :: 과거형이므로 끝난 일입니다.
 =2
@@ -110,16 +110,16 @@ live, work, study처럼 원래 오래 이어지는 동사는 have lived와 have 
 @w 괄호 안의 동사를 알맞게 쓰세요. We (win) the final game last Friday. :: won :: last Friday라는 점이 있으므로 과거형입니다.
 @w 괄호 안의 동사를 알맞게 쓰세요. I have never (ride) a camel. :: ridden :: ride - rode - ridden입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. I have bought this phone two months ago. :: I bought this phone two months ago. :: ago가 있으면 과거형입니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. She is waiting for the bus since ten. :: She has been waiting for the bus since ten. :: since가 있으므로 지금까지 이어진 줄입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. She is waiting for the bus since ten. :: She has been waiting for the bus since ten. / She has waited for the bus since ten. :: since가 있으므로 지금까지 이어진 줄입니다.
 @w for나 since 가운데 알맞은 것을 쓰세요. My tooth has hurt ___ I woke up. :: since :: 시작한 때입니다.
-@w 한 문장으로 쓰세요. They started to dance an hour ago. They are still dancing. (for를 쓸 것) :: They have been dancing for an hour. :: an hour ago가 for an hour로 바뀝니다.
+@w 한 문장으로 쓰세요. They started to dance an hour ago. They are still dancing. (for를 쓸 것) :: They have been dancing for an hour. / They have danced for an hour. :: an hour ago가 for an hour로 바뀝니다.
 @o 너는 얼마나 오래 영어를 공부해 왔니? :: How long have you been studying English? :: 지금까지 계속 하는 중이므로 How long 뒤에 have you been -ing를 씁니다.
-@o 나는 어젯밤부터 아무것도 먹지 않았다. :: I have not eaten anything since last night. :: 시작한 때가 어젯밤이므로 since를 쓰고 큰 줄기는 현재완료입니다.
-@o 아이들이 두 시간째 놀고 있다. :: The children have been playing for two hours. :: '~째 하고 있다'이므로 have been -ing이고, 기간 앞에는 for입니다.
+@o 나는 어젯밤부터 아무것도 먹지 않았다. :: I have not eaten anything since last night. / Since last night I have not eaten anything. :: 시작한 때가 어젯밤이므로 since를 쓰고 큰 줄기는 현재완료입니다.
+@o 아이들이 두 시간째 놀고 있다. :: The children have been playing for two hours. / For two hours the children have been playing. :: '~째 하고 있다'이므로 have been -ing이고, 기간 앞에는 for입니다.
 @o 그녀는 언제 그 소식을 들었니? :: When did she hear the news? :: When은 과거형과 씁니다.
 =4
 @w 한 문장으로 쓰세요.\nI started to feel sick yesterday morning. I still feel sick.\n조건: I have로 시작하고 since를 쓸 것 :: I have felt sick since yesterday morning. / I have been feeling sick since yesterday morning. / I have been sick since yesterday morning. :: yesterday morning도 since 뒤에서는 시작점이 되므로 현재완료와 쓸 수 있습니다.
-@w 조건에 맞게 영어로 쓰세요. '네 형은 얼마나 오래 그 차를 가지고 있니?'\n조건: How long으로 시작하고 have와 the car를 쓸 것 :: How long has your brother had the car? :: 형은 한 명이므로 has, '가지다' have의 p.p.는 had입니다. 상태이므로 -ing를 쓰지 않습니다.
+@w 조건에 맞게 영어로 쓰세요. '네 형은 얼마나 오래 그 차를 가지고 있니?'\n조건: How long으로 시작하고 have와 the car를 쓸 것 :: How long has your brother had the car? / How long has your older brother had the car? / How long has your big brother had the car? :: 형은 한 명이므로 has, '가지다' have의 p.p.는 had입니다. 상태이므로 -ing를 쓰지 않습니다.
 @w 다음 글에서 어법상 틀린 문장을 찾아 바르게 고쳐 쓰세요.\nI have a pen pal in Spain. We have written to each other for three years. I have met her for the first time last summer. She was very friendly. :: I met her for the first time last summer. :: last summer라는 점이 있으므로 과거형입니다.
 @c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nMy uncle (A)[opened / has opened] his bakery in 2012. He (B)[makes / has made] bread every day since then. He (C)[never took / has never taken] a day off so far. :: opened - has made - has never taken | has opened - has made - never took | opened - makes - never took | has opened - makes - has never taken :: (A) in 2012는 점, (B) since then과 (C) so far(지금까지)는 줄입니다.
 @c 어법상 바른 것끼리 묶은 것은?\nⓐ What time have you gone to bed last night?\nⓑ Someone has eaten my sandwich!\nⓒ He has been painting the wall all morning.\nⓓ I have been liking this song for years. :: ⓑ, ⓒ | ⓐ, ⓑ | ⓐ, ⓓ | ⓒ, ⓓ :: ⓐ는 did you go, ⓓ는 have liked가 맞습니다.

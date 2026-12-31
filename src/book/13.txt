@@ -46,7 +46,7 @@
 %+ 너는 누구를 좋아하니? | Who:o do:c you:s like?:v
 * Who lives here? = 누가 여기에 사니?
 * What happened? = 무슨 일이 일어났니?
-? Who (made / did make) this cake? >> made :: '누가'가 주어이므로 did를 부르지 않습니다.
+? Who (made / did made) this cake? >> made :: '누가'가 주어이므로 did를 부르지 않습니다.
 ? Who (want / wants) some juice? >> wants :: who가 주어이면 한 명으로 셉니다.
 ## 의문사 + 명사
 what, which, whose는 바로 뒤에 명사를 데리고 다닐 수 있습니다.

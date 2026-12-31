@@ -106,14 +106,14 @@
 @c 빈칸에 공통으로 알맞은 말은? The man ___ lives next door is a pilot. / The computer ___ I use is slow. :: that | who | which | whom :: 사람과 사물 모두에 쓸 수 있는 것은 that입니다.
 @c 어법상 틀린 문장은? :: She is the girl whom sings well. | She is the girl whom I told you about. | She is the girl who sings well. | She is the girl that I like. :: whom 뒤에는 주어 + 동사가 와야 합니다. 바로 뒤가 동사이므로 who입니다.
 @c 밑줄 친 부분을 바르게 고친 것은? The song which I [am listening] is beautiful. :: am listening to | am listening it | listen it | 고칠 필요 없음 :: listen to의 to를 빠뜨리지 않습니다.
-@c 문장의 뜻이 나머지와 다른 것은? :: The boy who hit Tom is Ben. | The boy whom Tom hit is Ben. | The boy Tom hit is Ben. | The boy that Tom hit is Ben. :: 첫 문장은 '톰을 때린 소년', 나머지는 '톰이 때린 소년'입니다.
+@c 문장의 뜻이 나머지와 다른 것은? :: The boy who hit Tom is Ben. | The boy whom Tom hit is Ben. | The boy Tom hit is Ben. | The boy that Tom hit is Ben. :: The boy who hit Tom은 '톰을 때린 소년', 나머지는 '톰이 때린 소년'입니다.
 @c 관계대명사가 생략된 문장은? :: The man I sat next to was very tall. | The man next to me was very tall. | The man who was tall sat down. | The tall man sat next to me. :: The man과 I 사이에 whom이 숨어 있습니다.
 =3
 @w 관계대명사 which를 써서 한 문장으로 쓰세요. The sandwich was good. I ate it. :: The sandwich which I ate was good. :: it을 지우고 which를 The sandwich 뒤에 붙입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. The jacket that I bought it is warm. :: The jacket that I bought is warm. :: that이 목적어이므로 it을 뺍니다.
 @w 관계대명사를 빼고 다시 쓰세요. The teacher whom we respect is leaving. :: The teacher we respect is leaving. :: 목적격 관계대명사는 뺄 수 있습니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. The flowers she planted is growing fast. :: The flowers she planted are growing fast. :: 주어의 핵심은 The flowers입니다.
-@w 빈칸에 알맞은 전치사를 쓰세요. Is this the bus you are waiting ___? :: for :: wait for가 '~을 기다리다'입니다.
+@w 주어는 그대로 두고 틀린 부분을 고쳐 다시 쓰세요. The flowers she planted is growing fast. :: The flowers she planted are growing fast. :: 주어의 핵심은 The flowers입니다.
+@w '네가 기다리는 버스가 이거니?'라는 뜻이 되도록 빈칸에 알맞은 전치사를 쓰세요. Is this the bus you are waiting ___? :: for :: wait for가 '~을 기다리다'입니다.
 @w 관계대명사 whom을 써서 한 문장으로 쓰세요. The boy is my classmate. You saw him. :: The boy whom you saw is my classmate. :: him을 지우고 whom을 The boy 뒤에 붙입니다.
 @o 이것은 내가 가장 좋아하는 노래이다. :: This is the song that I like most. :: the song 뒤에 '내가 가장 좋아한다'를 that으로 이어 붙입니다.
 @o 네가 찍은 사진은 아름답다. :: The picture you took is beautiful. :: The picture 뒤에 which가 숨어 있습니다.
@@ -121,7 +121,7 @@
 @o 나는 그가 추천한 책을 읽고 있다. :: I am reading the book he recommended. :: the book 뒤에 '그가 추천했다'를 붙입니다.
 =4
 @w 관계대명사를 쓰지 않고 한 문장으로 쓰세요.\nThe tent was too small. We slept in it. :: The tent we slept in was too small. :: The tent 뒤에 we slept in을 붙입니다. 전치사 in은 남기고 it은 지웁니다.
-@w 조건에 맞게 영어로 쓰세요. '엄마가 나에게 사 준 신발은 매우 편하다.'\n조건: The shoes로 시작하고 관계대명사 없이 아홉 단어로 쓸 것. buy, comfortable을 쓰되 필요하면 모양을 바꿀 것 :: The shoes my mom bought me are very comfortable. / The shoes Mom bought for me are very comfortable. :: '엄마가 나에게 사 주었다'를 The shoes 뒤에 붙입니다. 신발은 여럿이므로 are입니다.
-@w 다음 글에서 어법상 틀린 문장을 찾아 바르게 고쳐 쓰세요.\nI visited the museum you told me about. It was great. The paintings that I saw them there were amazing. :: The paintings that I saw there were amazing. :: that이 saw의 목적어이므로 them을 뺍니다.
+@w 조건에 맞게 영어로 쓰세요. '엄마가 나에게 사 준 신발은 매우 편하다.'\n조건: The shoes로 시작하고 관계대명사 없이 아홉 단어로 쓸 것. buy, comfortable을 쓰되 필요하면 모양을 바꿀 것 :: The shoes my mom bought me are very comfortable. / The shoes Mom bought for me are very comfortable. / The shoes my mother bought me are very comfortable. :: '엄마가 나에게 사 주었다'를 The shoes 뒤에 붙입니다. 신발은 여럿이므로 are입니다.
+@w 다음 글에서 어법상 틀린 문장을 찾아 바르게 고쳐 쓰세요.\nI visited the museum you told me about. It was great. The paintings that I saw them there were amazing. :: The paintings that I saw there were amazing. / The paintings I saw there were amazing. :: that이 saw의 목적어이므로 them을 뺍니다.
 @c 밑줄 친 부분을 생략할 수 있는 것끼리 묶은 것은?\nⓐ The man [who is] talking to Ms. Lee is my dad.\nⓑ The store [which] sells old books is closed.\nⓒ The language [that] they speak is Spanish.\nⓓ I have a friend [whose] father is a cook. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓐ는 주격 + be동사, ⓒ는 목적격이므로 뺄 수 있습니다. ⓑ는 주격, ⓓ는 소유격입니다.
-@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nThe game (A)[we played / we played it] yesterday was exciting. The team (B)[who / which] won has a new player. The player everyone cheered for (C)[was / were] only fifteen. :: we played - which - was | we played - who - were | we played it - which - was | we played it - who - were :: (A) 숨은 which가 목적어, (B) 팀은 사람 한 명이 아니라 무리이므로 which, (C) 주어의 핵심은 The player 한 명입니다.
+@C (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nThe game (A)[we played / we played it] yesterday was exciting. The prize (B)[who / which] we won was a soccer ball. The player everyone cheered for (C)[was / were] only fifteen. :: we played it - which - was | we played - who - were | we played it - who - were | *we played - which - was :: (A) 숨은 which가 목적어, (B) 상은 사람이 아니므로 which, (C) 주어의 핵심은 The player 한 명입니다.

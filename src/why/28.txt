@@ -1,0 +1,85 @@
+@1
+- 우산을 잃어버릴 것이다. :: 앞으로의 일이 아니라 이미 일어난 일입니다.
+- 우산을 잃어버린 적이 없다. :: has lost는 잃어버렸다는 뜻입니다.
+- 우산을 찾았다. :: 찾았다면 현재완료로 말하지 않습니다.
+@2
+- do :: 원래 모양은 has 뒤에 올 수 없습니다.
+- doing :: has 뒤에 -ing가 바로 오지 않습니다.
+- did :: did는 과거형이고 p.p.가 아닙니다.
+@3
+- live | are living :: since가 있어 2018년부터 이어진 일이므로 현재형으로 쓸 수 없습니다.
+- has lived :: 주어가 We이므로 has가 아니라 have입니다.
+@4
+- She doesn't have opened the box. :: has가 조동사이므로 doesn't를 쓰지 않습니다.
+- She has opened not the box. :: not은 has 바로 뒤에 놓습니다.
+- She hasn't open the box. :: has 뒤에는 p.p. opened가 와야 합니다.
+@5
+- Did they have seen a whale? | Do they have seen a whale? :: have가 스스로 앞으로 나가므로 Do나 Did를 쓰지 않습니다.
+- Have they saw a whale? :: saw는 과거형입니다. p.p.는 seen입니다.
+@6
+- ~에 가고 없다 :: '가고 없다'는 have gone to입니다.
+- ~에서 살고 있다 :: '살고 있다'는 live를 씁니다.
+- ~에 갈 것이다 :: 앞으로의 일은 will을 씁니다.
+@7
+- yet :: yet은 p.p. 앞에 놓지 않습니다.
+- already :: already를 쓰면 '벌써 타 보았다'가 됩니다.
+- ever :: ever는 '한 번이라도'라서 혼자서는 '없다'는 뜻이 되지 않습니다.
+@8
+- during :: during은 '~ 동안'이라는 때 앞에 쓰고 시작한 때를 나타내지 않습니다.
+- for :: for 뒤에는 길이가 옵니다.
+- ago :: ago는 때를 나타내는 말 뒤에 붙습니다.
+@9
+- in :: '20년 동안'에는 in을 쓰지 않습니다.
+- since :: since 뒤에는 시작한 때가 옵니다.
+- ago :: ago는 때를 나타내는 말 뒤에 붙습니다.
+@10
+- I [have known] him for years. :: 몇 년째 알고 지낸다는 계속입니다.
+- We [have lived] here since May. :: 5월부터 살고 있다는 계속입니다.
+- She [has never eaten] kimchi. :: 먹어 본 적이 없다는 경험입니다.
+@11
+- [Have] you ever [seen] a rainbow? :: 본 적이 있는지 묻는 경험입니다.
+- I [have met] him once. :: 한 번 만난 적이 있다는 경험입니다.
+- He [has never been] late. :: 늦은 적이 없다는 경험입니다.
+@12
+- I have just finished the book. :: just는 현재완료와 함께 쓸 수 있습니다.
+- I have finished the book. :: 때를 나타내는 말이 없는 바른 현재완료입니다.
+- I finished the book two days ago. :: two days ago와 과거형이 바르게 어울립니다.
+@13
+- He have broken his glasses. :: 주어가 He이므로 has여야 합니다.
+- He has broke his glasses. :: broke는 과거형입니다. p.p.는 broken입니다.
+- He is broken his glasses. :: is broken은 '부서지다'라서 뒤에 his glasses가 올 수 없습니다.
+@14
+- has been :: has been to는 다녀왔다는 뜻이라 지금 여기 있을 때 씁니다.
+- have gone :: 주어가 she이므로 has여야 합니다.
+- has went :: went는 과거형입니다. p.p.는 gone입니다.
+@15
+- He[']s a writer. :: 뒤에 명사 a writer가 있으므로 is입니다.
+- He[']s good at writing. :: 뒤에 형용사 good이 있으므로 is입니다.
+- He[']s writing a letter. :: 뒤에 -ing가 있으므로 is입니다.
+@16
+- She has moved here in 2019. :: in 2019는 지난 때를 콕 찍는 말이라 현재완료와 쓰지 않습니다.
+- She has lived here for 2019. :: 2019는 길이가 아니라 시작한 때이므로 for를 쓰지 않습니다.
+- She lived here in 2019. :: 과거형만으로는 지금도 산다는 뜻이 담기지 않습니다.
+@17
+- He has been ill ___ Tuesday. :: 화요일은 시작한 때이므로 since입니다.
+- I have loved music ___ I was a child. :: '어렸을 때부터'라는 시작한 때이므로 since입니다.
+- She has worked here ___ 2021. :: 2021년은 시작한 때이므로 since입니다.
+@18
+- Yes, I have. :: 해 본 적이 있다면 '하지만 해 보고 싶다'와 어울리지 않습니다.
+- No, I don't. | No, I didn't. :: Have로 물었으므로 don't나 didn't로 답하지 않습니다.
+@19
+- We [have] just fed the dog. :: p.p. fed와 함께 현재완료를 만듭니다.
+- We [have] lost our dog. :: p.p. lost와 함께 현재완료를 만듭니다.
+- We [have] never had a dog. :: p.p. had와 함께 현재완료를 만듭니다.
+@20
+- did you know :: 과거형은 지금까지 이어진다는 뜻이 없습니다.
+- have you knew :: knew는 과거형입니다. p.p.는 known입니다.
+- 고칠 필요 없음 :: 지금까지 이어진 기간을 물으므로 현재형을 그대로 둘 수 없습니다.
+@34
+- I [have read] the book twice. :: 두 번 읽어 보았다는 경험입니다.
+- He [has just finished] dinner. :: 막 끝냈다는 완료입니다.
+- They [have gone] to Japan. :: 가고 지금 없다는 결과입니다.
+@35
+- A: Have you met Mr. Lee? B: No, I haven't. :: Have로 묻고 haven't로 답한 자연스러운 대화입니다.
+- A: How long have you had a cat? B: Since last spring. :: 얼마나 오래인지 묻고 since로 답한 자연스러운 대화입니다.
+- A: Has the train arrived? B: Not yet. :: '아직 안 왔다'는 자연스러운 대답입니다.

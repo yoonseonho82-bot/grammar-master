@@ -1,0 +1,84 @@
+@1
+- 탈 버스 :: 앞에 꾸밀 명사가 없으므로 '탈 버스'가 아닙니다.
+- 버스를 타는 것을 :: ran은 '~을'이 필요한 동사가 아닙니다.
+- 버스를 타서 :: 버스를 타서 뛴 것이 아니라, 타려고 뛴 것입니다.
+@2
+- wake :: to 없이 원형만 붙일 수 없습니다.
+- woke :: 과거형으로는 목적을 나타낼 수 없습니다.
+- for wake :: '~하기 위해'는 for가 아니라 to를 씁니다.
+@3
+- don't wake :: in order 뒤에는 to가 있어야 합니다.
+- to not waking :: to 뒤에는 동사원형이 와야 하고 not은 to 앞에 놓습니다.
+- not wake :: to가 빠졌습니다.
+@4
+- 우주 센터를 방문하는 것 :: 신난 까닭을 말하는 자리이지 '~하는 것'이 아닙니다.
+- 우주 센터를 방문하기 위해 :: 신이 난 것은 목적이 있어서 한 일이 아닙니다.
+- 방문할 우주 센터 :: 앞에 꾸밀 명사가 없습니다.
+@5
+- 수영하는 것을 :: is dangerous 뒤에는 '~을'이 오지 않습니다.
+- 수영하기 위해 :: 강이 수영하려고 위험한 것은 아닙니다.
+- 수영해서 :: 수영했기 때문에 위험해진 것은 아닙니다.
+@6
+- seeing to :: -ing 뒤에 to를 붙이는 모양은 없습니다.
+- for see :: '볼 곳'은 for가 아니라 to + 동사원형으로 씁니다.
+- see :: to가 없으면 엔진이 두 개가 됩니다.
+@7
+- to eat something sweet of :: 꾸밈을 받는 something이 맨 앞에 와야 합니다.
+- something to eat sweet :: 형용사 sweet이 to eat보다 앞에 와야 합니다.
+- sweet something to eat :: something은 형용사가 뒤에서 꾸밉니다.
+@8
+- with | on | to :: '아파트 안에서' 살므로 in이어야 합니다.
+@9
+- I sat down [to write] a letter. :: '편지를 쓰기 위해' 앉았다는 목적입니다.
+- My job is [to write] letters. :: '편지를 쓰는 것'이라는 보어입니다.
+- I want [to write] a letter. :: '편지를 쓰기를'이라는 목적어입니다.
+@10
+- 새 가게는 금요일에 여는 것이다. :: 가게와 '여는 것'은 같은 것이 아닙니다.
+- 새 가게는 금요일마다 문을 연다. :: '마다'라는 뜻은 없습니다.
+- 새 가게는 금요일에 문을 열었다. :: is to는 이미 끝난 일을 말하지 않습니다.
+@11
+- He hopes [to study] art. | He needs [to study] art. | He decided [to study] art. :: '공부하기를'이라는 목적어입니다.
+@12
+- He has a dream [to follow]. :: '따를 꿈'으로 a dream을 꾸밉니다.
+- I stopped at the store [to buy] milk. :: '우유를 사기 위해'라는 목적입니다.
+- She likes [to hear] stories. :: '이야기 듣는 것을'이라는 목적어입니다.
+@13
+- She called me to say thanks. :: to say가 '말하기 위해'라는 목적을 바르게 나타냅니다.
+- She called me and said thanks. :: and가 called와 said를 바르게 이었습니다.
+- She called me in order to say thanks. :: in order to + 동사원형으로 바르게 썼습니다.
+@14
+- I bought a magazine to reading on the train. :: to 뒤에는 -ing가 아니라 동사원형이 옵니다.
+- I bought a magazine for read on the train. :: '읽을'은 for가 아니라 to + 동사원형으로 씁니다.
+- I bought a magazine to reads on the train. :: to 뒤에는 s가 붙지 않은 동사원형이 옵니다.
+@15
+- a bed to sleep ___ :: sleep in a bed이므로 in이 들어갑니다.
+- a room to stay ___ :: stay in a room이므로 in이 들어갑니다.
+- a pool to swim ___ :: swim in a pool이므로 in이 들어갑니다.
+@16
+- I'm glad [to meet you]. (너를 만나서) :: 만나서 기쁘다는 까닭이므로 바른 해석입니다.
+- It's time [to go]. (갈) :: '갈 시간'으로 time을 꾸미므로 바른 해석입니다.
+- She saves money [to travel]. (여행하기 위해) :: 돈을 모으는 목적이므로 바른 해석입니다.
+@17
+- We hurried because we were on time. :: 제시간에 갔기 때문에 서두른 것이 아닙니다.
+- We were happy to be on time. :: 기뻤다는 말은 없습니다.
+- We hurried after we were on time. :: 제시간에 간 다음에 서두른 것이 아닙니다.
+@18
+- talking - to help :: '이야기할 사람'은 to talk로 꾸밉니다.
+- talk - help :: 둘 다 to가 빠졌습니다.
+- to talk - helping to :: '도와줄 친구'는 to help로 꾸밉니다.
+@19
+- Can you give me a hot drink? :: a + 형용사 + 명사의 바른 순서입니다.
+- Can you give me something hot to drink? :: something + 형용사 + to부정사의 바른 순서입니다.
+- Can you give me something to drink? :: something을 to drink가 바르게 꾸밉니다.
+@20
+- We went [to] meet him. :: '만나기 위해'라는 to부정사입니다.
+- We were happy [to] meet him. :: '만나서'라는 to부정사입니다.
+- We had a guest [to] meet. :: '만날'이라는 to부정사입니다.
+@34
+- They decided [to move] to Daejeon. :: '이사하기를'이라는 목적어입니다.
+- I have some work [to finish]. :: '끝낼'이라는 뜻으로 some work를 꾸밉니다.
+- My plan is [to travel] alone. :: '여행하는 것'이라는 보어입니다.
+@35
+- ⓐ, ⓑ :: ⓑ는 to 뒤에 s가 붙어 틀립니다.
+- ⓑ, ⓓ :: ⓑ와 ⓓ 모두 틀립니다.
+- ⓒ, ⓓ :: ⓓ는 형용사 warm이 anything 뒤에 와야 합니다.

@@ -98,7 +98,7 @@ to부정사가 나타내는 일을 **누가** 하는지는 to 바로 앞에 **fo
 @c 빈칸에 알맞은 말은? The rain made it hard ___ the road. :: to see | see | saw | seen :: make + it + 형용사 + to부정사입니다.
 =2
 @c 밑줄 친 It의 쓰임이 나머지와 다른 것은? :: [It] is an old song. | [It] is nice to meet you. | [It] is wrong to cheat. | [It] is exciting to travel. :: '그것은 옛날 노래다'라는 대명사입니다. 나머지는 가짜 주어입니다.
-@c 빈칸에 들어갈 말이 나머지와 다른 것은? :: It was foolish ___ you to say that. | It is possible ___ us to finish today. | It is important ___ students to read. | It is dangerous ___ kids to play here. :: foolish는 성격이므로 of, 나머지는 for입니다.
+@C 빈칸에 들어갈 말이 나머지와 다른 것은? :: It is dangerous ___ kids to play here. | It is important ___ students to read. | *It was rude ___ you to say that. | It is possible ___ us to finish today. :: rude는 성격이므로 of, 나머지는 for입니다.
 @c 어법상 틀린 문장은? :: I think important to exercise. | I think it important to exercise. | It is important to exercise. | I think that exercise is important. :: 짐칸에 it이 빠졌습니다.
 @c 어법상 바른 문장은? :: The map made it easy to find the hotel. | The map made easy to find the hotel. | The map made it easily to find the hotel. | The map made it easy find the hotel. :: make + it + 형용사 + to부정사입니다.
 @c 밑줄 친 it과 쓰임이 같은 것은? I find [it] interesting to study history. :: He thought [it] wise to wait. | I bought [it] last week. | [It] is seven o'clock. | Is [it] far from here? :: 둘 다 뒤의 to부정사를 대신하는 가짜 목적어입니다.
@@ -113,7 +113,7 @@ to부정사가 나타내는 일을 **누가** 하는지는 to 바로 앞에 **fo
 @w 틀린 부분을 고쳐 다시 쓰세요. I found it easily to make bread. :: I found it easy to make bread. :: 목적어를 설명하는 자리이므로 형용사입니다.
 @w 빈칸에 알맞은 한 단어를 쓰세요. The fog made ___ dangerous to drive. :: it :: 진짜 목적어 to drive를 대신합니다.
 @w It으로 시작하여 다시 쓰세요. That he forgot my birthday is sad. :: It is sad that he forgot my birthday. :: that절도 뒤로 보냅니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. It is polite for her to say hello first. :: It is polite of her to say hello first. :: She is polite.가 말이 되므로 of입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. It is kind for her to help me. :: It is kind of her to help me. :: She is kind.가 말이 되므로 of입니다.
 @o 물을 충분히 마시는 것은 중요하다. :: It is important to drink enough water. :: 긴 주어를 뒤로 보내고 It is + 형용사 + to부정사로 씁니다.
 @o 네가 그렇게 말하다니 친절하구나. :: It is kind of you to say so. :: kind는 사람의 성격이므로 of + 사람을 씁니다.
 @o 나는 그 문제를 푸는 것이 쉽다는 것을 알았다. :: I found it easy to solve the problem. :: find 뒤에 it을 앉히고 형용사와 to부정사를 차례로 놓습니다.
@@ -123,4 +123,4 @@ to부정사가 나타내는 일을 **누가** 하는지는 to 바로 앞에 **fo
 @w 조건에 맞게 영어로 쓰세요. '그 다리는 우리가 강을 건너는 것을 가능하게 했다.'\n조건: The bridge로 시작하고 make, it, possible, for, cross를 쓰되 필요하면 모양을 바꿀 것 :: The bridge made it possible for us to cross the river. :: make + it + 형용사 + for + 사람 + to부정사입니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nIt was careless for you to leave the door open. :: It was careless of you to leave the door open. :: You were careless.가 말이 되므로 of입니다.
 @c 밑줄 친 it의 쓰임이 같은 것끼리 묶은 것은?\nⓐ [It] is rude to talk with your mouth full.\nⓑ He found [it] on the bus.\nⓒ We believe [it] necessary to change the rule.\nⓓ [It] is clear that they need help. :: ⓐ, ⓓ | ⓐ, ⓑ | ⓑ, ⓒ | ⓒ, ⓓ :: ⓐ와 ⓓ는 가짜 주어입니다. ⓑ는 '그것을', ⓒ는 가짜 목적어입니다.
-@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nIt is natural (A)[for / of] teenagers to need more sleep. However, homework makes (B)[it / that] hard to go to bed early. It is wise (C)[for / of] you to plan your time. :: for - it - of | for - that - of | of - it - for | for - it - for :: (A) natural은 성격이 아님, (B) to go를 대신하는 가짜 목적어, (C) You are wise.가 말이 되므로 of입니다.
+@C (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nIt is natural (A)[for / of] teenagers to need more sleep. However, homework makes (B)[it / that] hard to go to bed early. It was kind (C)[for / of] our teacher to give us less homework. :: for - it - for | for - that - of | of - it - for | *for - it - of :: (A) natural은 성격이 아님, (B) to go를 대신하는 가짜 목적어, (C) Our teacher was kind.가 말이 되므로 of입니다.

@@ -1,0 +1,85 @@
+@1
+- enough :: enough는 형용사 뒤에 놓습니다.
+- too :: too 뒤에는 that이 아니라 to부정사가 이어집니다.
+- such :: such 뒤에는 명사가 있어야 합니다.
+@2
+- too :: too 뒤에는 that이 아니라 to부정사가 이어집니다.
+- so :: so 뒤에는 a가 아니라 형용사가 바로 옵니다.
+- very :: very는 뒤의 that과 짝을 이루지 못합니다.
+@3
+- 물이 차갑지 않아 수영할 수 있다. :: cold인데 '차갑지 않아'라고 했습니다.
+- 물이 차가워서 수영하기 좋다. :: too는 '너무'라서 좋다는 뜻이 아닙니다.
+- 물이 수영할 만큼 차갑다. :: '~할 만큼'은 enough to입니다.
+@4
+- enough of long :: long enough 사이에 of를 쓰지 않습니다.
+- too long enough :: too와 enough는 함께 쓰지 않습니다.
+- enough long :: enough는 형용사 뒤에 와야 합니다.
+@5
+- too chairs :: too는 명사 앞에 바로 쓰지 않습니다.
+- much chairs :: 셀 수 있는 chairs 앞에는 much를 쓰지 않습니다.
+- so chairs :: so는 명사 앞에 바로 쓰지 않습니다.
+@6
+- mine :: mine은 '나의 것'입니다.
+- my :: my 뒤에는 명사가 와야 합니다.
+- I :: 전치사 for 뒤에는 목적격이 옵니다.
+@7
+- He is so sick that he can go to school. :: '갈 수 있다'가 되어 뜻이 반대입니다.
+- He is sick enough to go to school. :: enough to는 '~할 만큼'이라 뜻이 반대입니다.
+- He is so sick that he doesn't like school. :: 학교를 좋아하는지는 말하지 않았습니다.
+@8
+- with :: with는 '~와 함께'입니다.
+- to :: to부정사의 일을 하는 사람 앞에는 to를 쓰지 않습니다.
+- for :: for는 사람의 성격을 말하지 않을 때 씁니다.
+@9
+- 그녀는 무용수인 것 같다. :: 지금 무용수라면 to be를 씁니다.
+- 그녀는 무용수가 될 것 같다. :: 앞으로의 일이 아닙니다.
+- 그녀는 무용수였던 적이 없다. :: '아니다'라는 말이 없습니다.
+@10
+- Needless to say :: '말할 필요도 없이'라는 뜻입니다.
+- To be honest :: '솔직히 말하면'이라는 뜻입니다.
+- Strange to say :: '이상한 말이지만'이라는 뜻입니다.
+@11
+- The bag is too heavy to carry. :: too + 형용사 + to의 바른 문장입니다.
+- The bag is so light that I can carry it. :: so + 형용사 + that의 바른 문장입니다.
+- The bag is light enough to carry. :: 형용사 + enough + to의 바른 문장입니다.
+@12
+- The song was ___ good that I sang it every day. :: 뒤에 형용사 good이 바로 오므로 so입니다.
+- He sang ___ well that everyone clapped. :: 뒤에 부사 well이 바로 오므로 so입니다.
+- The room was ___ quiet that I heard the clock. :: 뒤에 형용사 quiet이 바로 오므로 so입니다.
+@13
+- It was [so] cold [that] we stayed in. :: '너무 추워서 안에 있었다'입니다.
+- He spoke [so] fast [that] I couldn't understand. :: '너무 빨리 말해서 알아듣지 못했다'입니다.
+- She was [so] happy [that] she danced. :: '너무 기뻐서 춤을 추었다'입니다.
+@14
+- The bed was too small for me not to sleep in. :: not이 더 들어가 뜻이 달라집니다.
+- The bed was small enough for me to sleep in. :: '잘 수 있을 만큼 작았다'가 되어 뜻이 반대입니다.
+- The bed was not too small to sleep in. :: '너무 작지는 않았다'가 되어 뜻이 반대입니다.
+@15
+- The story is such long that I can't read it in a day. :: 형용사 long만 있으므로 such가 아니라 so입니다.
+- The story is so long that I can't read in a day it. :: 목적어 it이 read 바로 뒤에 와야 합니다.
+- The story is too long to read it in a day. :: too ~ to 뒤에서는 주어가 목적어이므로 it을 빼야 합니다.
+@16
+- I was too full to eat dessert. / I was so full that I couldn't eat dessert. :: 둘 다 '너무 배불러서 먹을 수 없었다'입니다.
+- It's too dark to see. / It's so dark that I can't see. :: 둘 다 '너무 어두워서 볼 수 없다'입니다.
+- He seems to be angry. / It seems that he is angry. :: 둘 다 '화난 것 같다'입니다.
+@17
+- of - of :: important는 성격이 아니므로 of를 쓰지 않습니다.
+- of - for :: for와 of가 서로 바뀌었습니다.
+- for - for :: kind는 사람의 성격이므로 for를 쓰지 않습니다.
+@18
+- He is too busy to seem. :: seem은 '~인 것 같다'라서 to seem으로 쓸 자리가 아닙니다.
+- He seemed to be busy tomorrow. :: tomorrow는 어제의 일과 맞지 않습니다.
+- He seems to be busy yesterday. :: to be는 seems와 같은 때를 나타내므로 yesterday와 맞지 않습니다.
+@19
+- It's [too] late to call her. | The box is [too] small to use. | He was [too] shy to say hello. :: 형용사 앞에서 '너무'라는 뜻입니다.
+@20
+- 고칠 필요 없음 :: 엔진 was가 과거인데 can은 현재입니다.
+- can climbed | could climbed :: 조동사 뒤에는 동사원형 climb이 와야 합니다.
+@34
+- ⓒ, ⓓ :: ⓒ는 them을 빼야 합니다.
+- ⓑ, ⓒ :: ⓑ와 ⓒ 모두 틀립니다.
+- ⓐ, ⓑ :: ⓑ는 enough가 brave 뒤에 와야 합니다.
+@35
+- It is too dark to read. = It is so dark that we can't read. :: 둘 다 '너무 어두워서 읽을 수 없다'입니다.
+- It seems that he is busy. = He seems to be busy. :: 둘 다 '바쁜 것 같다'입니다.
+- She was too weak to stand. = She was so weak that she couldn't stand. :: 둘 다 '너무 약해서 설 수 없었다'입니다.

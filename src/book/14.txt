@@ -67,7 +67,7 @@
 |near|가까운|가까이|near**ly** 거의|
 * She studies hard. = 그녀는 열심히 공부한다.
 * She hardly studies. = 그녀는 거의 공부하지 않는다.
-? He came home (late / lately). >> late :: '늦게'입니다. lately는 '요즘에'입니다.
+? He came home (late / lately). '늦게 왔다'이면? >> late :: '늦게'입니다. lately는 '요즘에'입니다.
 ? Birds fly (high / highly) in the sky. >> high :: '높이'입니다.
 ## 얼마나 자주: 빈도부사의 자리
 |always|usually|often|sometimes|seldom, rarely, hardly|never|
@@ -77,7 +77,7 @@
 * You must never lie. = 너는 절대 거짓말하면 안 된다. (조동사 뒤)
 * I usually walk to school. = 나는 보통 걸어서 학교에 간다. (일반동사 앞)
 & **비조뒤 일앞.** be동사와 조동사는 뒤, 일반동사는 앞. not이 들어가는 자리와 같다고 생각해도 됩니다.
-? She (is often / often is) late. >> is often :: be동사 뒤입니다.
+? often의 보통 자리는? She (is often / often is) late. >> is often :: be동사 뒤입니다.
 ? We (eat sometimes / sometimes eat) out. >> sometimes eat :: 일반동사 앞입니다.
 ## too와 either, already와 yet
 |말|뜻|쓰는 곳|
@@ -99,7 +99,7 @@
 |빈칸에 들어갈 수 **없는 말**은? (many ___)|뒤 명사가 셀 수 있는지 보기|
 |빈도부사의 **위치가 틀린** 것은?|be동사, 조동사, 일반동사 가운데 무엇이 있는지 보기|
 |밑줄 친 hard의 **쓰임이 다른 것**은?|명사를 꾸미거나 등호가 되면 형용사, 동사를 꾸미면 부사|
-? 자리가 틀린 것은? (She never is angry. / She never gets angry.) >> She never is angry. :: be동사 뒤에 와야 하므로 is never입니다.
+? 자리가 틀린 것은? (She is angry never. / She never gets angry.) >> She is angry never. :: be동사 바로 뒤에 와야 하므로 is never angry입니다.
 ? There are a few ___. 빈칸에 들어갈 수 없는 것은? (eggs / salt) >> salt :: 소금은 셀 수 없습니다.
 ## 끊어 읽기
 / There were / only a few people / on the bus. = 있었다 / 몇 사람만 / 버스에 = 버스에는 몇 사람만 있었다.

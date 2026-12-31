@@ -61,7 +61,7 @@ and, but, or는 앞뒤에 **같은 모양**을 잇습니다. 명사면 명사끼
 * I stayed home because I was sick. = 나는 아파서 집에 있었다.
 * If you are tired, take a rest. = 피곤하면 쉬어라.
 ? (Because / If) it is cold, close the window. 뜻이 '추우면'이면? >> If :: 조건입니다.
-? I was late (because / so) I missed the bus. >> because :: 뒤가 까닭입니다. so 뒤에는 결과가 옵니다.
+? I was happy (because / so) I won the game. >> because :: 뒤가 까닭입니다. so 뒤에는 결과가 옵니다.
 ## 때와 조건에서는 내일 일도 현재형
 **when, before, after, until, if**가 붙은 곁가지에서는 앞으로의 일이라도 **will을 쓰지 않고 현재형**을 씁니다.
 * If it rains tomorrow, we will stay home. = 내일 비가 오면 우리는 집에 있을 것이다. (will rain은 틀림)

@@ -1,0 +1,79 @@
+@1
+- heavier | more heavy :: 비교급은 as와 as 사이에 쓰지 않습니다.
+- heaviest :: 최상급은 as와 as 사이에 쓰지 않습니다.
+@2
+- better :: 비교급은 as와 as 사이에 쓰지 않습니다.
+- good :: good은 형용사라 동사 swim을 꾸미지 못합니다.
+- best :: 최상급은 as와 as 사이에 쓰지 않습니다.
+@3
+- Jisu :: not as tall as이므로 지수가 더 작습니다.
+- 둘이 같다 :: 같다면 not이 없어야 합니다.
+- 알 수 없다 :: 두 사람을 견주었으므로 알 수 있습니다.
+@4
+- This tree is four times high as that one. :: high 앞에 as가 빠졌습니다.
+- This tree is as high four times as that one. :: four times가 as ~ as 앞에 와야 합니다.
+- This tree is as four times high as that one. :: four times가 as와 high 사이에 끼어들 수 없습니다.
+@5
+- the soonest :: 뒤쪽도 최상급이 아니라 비교급이어야 합니다.
+- soon :: the도 없고 비교급도 아닙니다.
+- sooner :: 비교급 앞에 the가 빠졌습니다.
+@6
+- The sound got more loud and loud. :: loud의 비교급은 more loud가 아니라 louder입니다.
+- The sound got loudest and loudest. :: 최상급을 되풀이하지 않습니다.
+- The sound got loud and loud. :: 원래 모양이 아니라 비교급을 되풀이합니다.
+@7
+- the lake :: any other 뒤에는 the를 쓰지 않습니다.
+- lakes' :: '~의'를 나타내는 모양은 필요 없습니다.
+- lakes :: any other 뒤에는 여럿을 나타내는 모양을 쓰지 않습니다.
+@8
+- Other students are faster than Dain. | Dain is not as fast as others. :: 다인이가 더 느리다는 뜻이 되어 반대입니다.
+- Dain is the slowest student. :: '가장 느리다'는 반대의 뜻입니다.
+@9
+- could :: as와 as possible이 짝입니다. '할 수 있는'에 해당하는 말이 필요합니다.
+- can :: can 앞에 주어 you가 있어야 합니다.
+- the possible :: possible 앞에 the를 쓰지 않습니다.
+@10
+- this one :: of Seoul이 뒤에서 꾸미므로 this one을 쓰지 않습니다.
+- it :: it은 뒤에서 of로 꾸밀 수 없습니다.
+- those :: climate는 하나이므로 those를 쓰지 않습니다.
+@11
+- Your room isn't as clean as mine. :: not as + 원래 모양 + as의 바른 문장입니다.
+- Your room is as clean as mine. :: as + 원래 모양 + as의 바른 문장입니다.
+- Your room is cleaner than mine. :: 비교급 + than의 바른 문장입니다.
+@12
+- Russia is larger than all the other countries. | Russia is the largest country in the world. | No other country is larger than Russia. :: 러시아가 가장 크다는 뜻입니다.
+@13
+- The more water you drink, healthier you become. :: 뒤쪽 비교급 앞에 the가 빠졌습니다.
+- More water you drink, healthier you become. :: 양쪽 비교급 앞에 the가 빠졌습니다.
+- The more water you drink, you become the healthier. :: the healthier가 뒤쪽의 맨 앞에 와야 합니다.
+@14
+- An apple is not as cheap as a melon. :: 사과가 더 싸므로 표와 다릅니다.
+- A melon is as expensive as an apple. :: 두 값이 같다는 뜻이라 표와 다릅니다.
+- An apple is five times as expensive as a melon. :: 사과와 멜론이 서로 바뀌었습니다.
+@15
+- Your bike is as new as mine. :: 둘이 똑같이 새것이라는 뜻입니다.
+- My bike is newer than yours. :: 내 것이 더 새것이라는 반대의 뜻입니다.
+- My bike is the newest. :: 내 것이 가장 새것이라는 뜻이라 맞지 않습니다.
+@16
+- The voice of a lion is louder than ___ of a cat. :: 앞의 The voice가 하나이므로 that입니다.
+- The price of gold is higher than ___ of silver. :: 앞의 The price가 하나이므로 that입니다.
+- The size of my room is similar to ___ of yours. :: 앞의 The size가 하나이므로 that입니다.
+@17
+- I prefer books to movies. | I prefer reading to watching TV. :: prefer A to B로 바르게 썼습니다.
+- I like reading better than watching TV. :: like A better than B로 바르게 썼습니다.
+@18
+- He is as busy [as] a bee. | Run as fast [as] you can. | He is as old [as] my dad. :: 앞의 as와 짝을 이루는 '~만큼'입니다.
+@19
+- no longer - possible :: 뒤에 주어 she가 있으므로 possible이 아니라 can입니다.
+- any longer - can :: any longer는 not과 함께 써야 합니다.
+- not longer - can :: not longer는 없는 표현입니다.
+@20
+- as coins many as :: as many가 coins 앞에 와야 합니다.
+- many as coins as :: 맨 앞에 as가 빠졌습니다.
+- 고칠 필요 없음 :: coins가 두 번째 as보다 앞에 와야 합니다.
+@34
+- The Nile is the longest river. | The Nile is longer than any other river. | No other river is as long as the Nile. :: 나일강이 가장 길다는 뜻입니다.
+@35
+- ⓒ, ⓓ :: ⓒ는 much를 many로 고쳐야 합니다.
+- ⓑ, ⓒ :: ⓑ와 ⓒ 모두 틀립니다.
+- ⓐ, ⓑ :: ⓑ는 as와 as 사이에 비교급 more를 써서 틀립니다.

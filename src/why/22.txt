@@ -1,0 +1,86 @@
+@1
+- whose :: whose 뒤에는 명사가 바로 붙어야 합니다.
+- he :: he는 두 문장을 이어 주지 못합니다.
+- which :: which는 사람이 아닌 것에 씁니다.
+@2
+- whose :: whose 뒤에는 명사가 바로 붙어야 합니다.
+- it :: it은 두 문장을 이어 주지 못합니다.
+- who :: who는 사람에게 씁니다.
+@3
+- which :: which는 앞의 명사를 받는 관계대명사입니다.
+- windows :: windows는 clean의 목적어입니다.
+- She :: She는 큰 문장의 주어입니다. 청소하는 것은 그녀가 아니라 로봇입니다.
+@4
+- I met a boy speaks four languages. :: 이어 주는 말 who가 없어 엔진 met과 speaks가 부딪칩니다.
+- I met a boy who he speaks four languages. :: who가 이미 '그는'이므로 he를 또 쓰지 않습니다.
+- I met a boy which speaks four languages. :: which는 사람에게 쓰지 않습니다.
+@5
+- people plant who trees :: who가 people 바로 뒤에 와야 합니다.
+- trees who plant people :: '사람을 심는 나무'라는 뜻이 됩니다.
+- who plant trees people :: 꾸밈을 받는 people이 맨 앞에 와야 합니다.
+@6
+- sits :: sits는 선행사가 하나일 때 씁니다.
+- is sitting :: is는 선행사가 하나일 때 씁니다.
+- sitting :: sitting만으로는 엔진이 될 수 없습니다.
+@7
+- make :: make는 선행사가 여럿일 때 씁니다.
+- making :: making만으로는 엔진이 될 수 없습니다.
+- are making :: are는 선행사가 여럿일 때 씁니다.
+@8
+- who :: who는 '그의'라는 뜻이 없어 명사 father와 이어지지 않습니다.
+- whom :: whom은 목적어 자리에 쓰므로 뒤에 주어 + 동사가 와야 합니다.
+- which :: which는 사람에게 쓰지 않고, 뒤의 father와도 이어지지 않습니다.
+@9
+- which :: which는 사람에게 쓰지 않습니다.
+- she :: she는 두 문장을 이어 주지 못합니다.
+- whose :: whose 뒤에는 명사가 바로 붙어야 합니다.
+@10
+- playing :: playing을 빼면 무엇을 하는 소년들인지 알 수 없습니다.
+- who :: who만 빼면 are가 남아 엔진이 두 개가 됩니다.
+- are my :: are는 큰 문장의 엔진이라 뺄 수 없습니다.
+@11
+- The nurse [who] helped me was kind. :: The nurse를 꾸미는 관계대명사입니다.
+- I like people [who] tell the truth. :: people을 꾸미는 관계대명사입니다.
+- The boy [who] won the race is my brother. :: The boy를 꾸미는 관계대명사입니다.
+@12
+- A genius fixed my computer. | The man fixed my computer. :: 주어 하나에 엔진 fixed 하나인 바른 문장입니다.
+- The man who fixed my computer is a genius. :: who fixed my computer를 묶으면 The man is a genius.가 남는 바른 문장입니다.
+@13
+- I have a dog [which] can dance. | I have a friend [who] can dance. :: 주격 관계대명사는 that으로 바꿀 수 있습니다.
+- She is the girl [whom] I like. :: 목적격 관계대명사는 that으로 바꿀 수 있습니다.
+@14
+- The cup which on the floor broke. :: which 뒤에 엔진이 없습니다. which was on the floor가 되어야 합니다.
+- The cup fell on the floor broke. :: 이어 주는 말이 없는데 엔진이 fell과 broke 두 개입니다.
+- The cup that fell on the floor. :: 설명만 있고 큰 문장의 엔진이 없습니다.
+@15
+- Anyone ___ wants to come is welcome. :: Anyone은 사람이므로 who를 씁니다.
+- The man ___ stands by the gate is a guard. :: The man은 사람이므로 who를 씁니다.
+- I saw a child ___ was crying. :: a child는 사람이므로 who를 씁니다.
+@16
+- My cousin likes hiking. :: 주어가 하나이므로 likes가 맞습니다.
+- I have a cousin who likes hiking. :: 선행사 a cousin이 하나이므로 likes가 맞습니다.
+- I have two cousins who like hiking. :: 선행사 two cousins가 여럿이므로 like가 맞습니다.
+@17
+- 그 개는 배가 고파서 나를 따라왔다. :: '배가 고파서'라는 까닭은 문장에 없습니다.
+- 나를 따라온 것은 배고픈 개였다. :: '따라온 것은 개였다'가 아니라 '개는 배가 고팠다'가 큰 줄기입니다.
+- 나는 배고픈 개를 집까지 따라갔다. :: 따라간 쪽은 내가 아니라 개입니다.
+@18
+- which - who :: 사람과 새의 관계대명사가 서로 바뀌었습니다.
+- who - whose :: whose 뒤에는 명사가 와야 하는데 sings가 있습니다.
+- whose - which :: whose 뒤에는 명사가 와야 하는데 lives가 있습니다.
+@19
+- The woman holding a baby my aunt. :: 큰 문장의 엔진 is까지 빼 버렸습니다.
+- The woman is holding a baby my aunt. :: holding 앞의 is가 아니라 my aunt 앞의 is를 뺐습니다.
+- The woman hold a baby is my aunt. :: who is를 빼면 holding이 남아야 하는데 hold로 바뀌었습니다.
+@20
+- whose :: whose 뒤에는 명사가 와야 합니다.
+- whom :: whom은 사람에게 쓰고 뒤에 주어 + 동사가 옵니다.
+- 고칠 필요 없음 :: 영화는 사람이 아니므로 who를 그대로 둘 수 없습니다.
+@34
+- ⓐ, ⓒ :: 둘 다 '누가'라는 의문사입니다.
+- ⓐ, ⓑ :: ⓐ는 '누가'라는 의문사입니다.
+- ⓒ, ⓓ :: ⓒ는 '누가'라는 의문사입니다.
+@35
+- who - which - see :: hobby라는 명사 앞이므로 (A)에 who를 쓸 수 없습니다.
+- whose - which - sees :: People이 여럿이므로 (C)에 sees를 쓸 수 없습니다.
+- whose - who - sees :: (B)의 물고기는 사람이 아니고, (C)의 People은 여럿입니다.

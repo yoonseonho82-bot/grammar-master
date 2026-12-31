@@ -113,10 +113,10 @@ excite는 '신나게 **하다**', bore는 '지루하게 **하다**'라는 동사
 @o 창가에 앉아 있는 노인은 우리 할아버지이다. :: The old man sitting by the window is my grandfather. :: sitting by the window가 명사를 뒤에서 꾸밉니다.
 @o 우리는 눈으로 덮인 산을 보았다. :: We saw a mountain covered with snow. :: 산은 덮인 것이므로 covered입니다.
 @o 그 긴 회의는 피곤하게 하는 것이었다. :: The long meeting was tiring. :: 회의가 피곤함을 주므로 -ing입니다.
-@o 그 소년은 울면서 집에 왔다. :: The boy came home crying. :: 분사가 보어 칸에서 소년을 설명합니다.
+@o 그 소년은 울면서 집에 왔다. :: The boy came home crying. / Crying the boy came home. :: 분사가 보어 칸에서 소년을 설명합니다.
 =4
 @w 분사를 써서 한 문장으로 쓰세요.\nThe boy is Minho. He is carrying a big box.\n조건: 관계대명사를 쓰지 말 것 :: The boy carrying a big box is Minho. :: 뒤에 딸린 말이 있으므로 carrying을 The boy 뒤에 붙입니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe stories telling by my grandfather were interested. (두 곳) :: The stories told by my grandfather were interesting. :: 이야기는 들려지는 것이므로 told, 재미를 주는 쪽이므로 interesting입니다.
-@w 조건에 맞게 영어로 쓰세요. '1950년에 지어진 그 학교는 매우 오래되어 보인다.'\n조건: The school로 시작하고 build, look을 쓰되 필요하면 모양을 바꿀 것 :: The school built in 1950 looks very old. :: '지어진'이므로 p.p. built, 엔진은 looks입니다.
-@c 밑줄 친 부분이 어법상 바른 것은? :: The [crying] child wanted his mom. | We saw the [exciting] fans running into the stadium. | The [breaking] cup was on the floor. | This is a picture [drawing] by a kid. :: 아이가 울고 있으므로 crying입니다. 차례로 excited, broken, drawn이 맞습니다.
+@w 조건에 맞게 영어로 쓰세요. '1950년에 지어진 그 학교는 매우 오래되어 보인다.'\n조건: The school로 시작하고 build, look을 쓰되 필요하면 모양을 바꿀 것 :: The school built in 1950 looks very old. / The school which was built in 1950 looks very old. / The school that was built in 1950 looks very old. :: '지어진'이므로 p.p. built, 엔진은 looks입니다.
+@c 밑줄 친 부분이 어법상 바른 것은? :: The [crying] child wanted his mom. | We were [exciting] about the trip. | The [breaking] cup was on the floor. | This is a picture [drawing] by a kid. :: 아이가 울고 있으므로 crying입니다. 신이 난 사람은 excited, 깨진 컵은 broken, 그려진 그림은 drawn이 맞습니다.
 @c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nThe concert (A)[held / holding] last night was amazing. The band (B)[played / playing] first was from Japan. Everyone looked (C)[satisfied / satisfying]. :: held - playing - satisfied | held - played - satisfying | holding - playing - satisfied | holding - played - satisfied :: (A) 콘서트는 열리는 것, (B) 밴드가 연주함, (C) 만족을 느낀 쪽입니다.

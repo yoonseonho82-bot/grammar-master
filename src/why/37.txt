@@ -1,0 +1,81 @@
+@1
+- During :: during 뒤에는 명사가 옵니다.
+- Because of :: because of 뒤에는 명사가 옵니다.
+- Despite :: despite 뒤에는 명사가 옵니다.
+@2
+- for :: for는 '~ 동안'일 때 뒤에 길이가 옵니다.
+- despite :: despite 뒤에는 명사가 옵니다.
+- during :: during 뒤에는 명사가 옵니다.
+@3
+- while | although | because :: 접속사 뒤에는 주어 + 동사가 와야 합니다.
+@4
+- nor :: nor는 neither와 짝입니다.
+- or :: or는 either와 짝입니다.
+- but :: but은 not only나 not과 짝입니다.
+@5
+- but :: but은 not only나 not과 짝입니다.
+- nor :: nor는 neither와 짝입니다.
+- and :: and는 both와 짝입니다.
+@6
+- ~하는 동안 :: '~하는 동안'은 while입니다.
+- ~한 뒤로 쭉 :: '~한 뒤로 쭉'은 현재완료와 함께 쓸 때입니다.
+- ~할 때까지 :: '~할 때까지'는 until입니다.
+@7
+- and | or :: but 바로 뒤에 접속사를 또 쓰지 않습니다.
+- too :: too는 문장 끝에 놓습니다.
+@8
+- Because | While | Although :: 접속사 뒤에는 주어 + 동사가 와야 합니다.
+@9
+- or :: or는 either와 짝입니다.
+- but :: but은 not only나 not과 짝입니다.
+- and :: and는 both와 짝입니다.
+@10
+- despite | because of :: 전치사라서 뒤에 주어 + 동사가 올 수 없습니다.
+- while :: '읽을 수 있는 동안'이 되어 불을 켜는 까닭과 맞지 않습니다.
+@11
+- Someone knocked [while] we were eating. :: '우리가 먹는 동안'입니다.
+- He sang [while] he was cooking. :: '그가 요리하는 동안'입니다.
+- I hurt my leg [while] I was skiing. :: '내가 스키를 타는 동안'입니다.
+@12
+- In spite of his hunger, he didn't eat. :: in spite of 뒤에 명사가 온 바른 문장입니다.
+- Although he was hungry, he didn't eat. :: although 뒤에 주어 + 동사가 온 바른 문장입니다.
+- Despite his hunger, he didn't eat. :: despite 뒤에 명사가 온 바른 문장입니다.
+@13
+- Neither you or he is wrong. :: neither의 짝은 or가 아니라 nor입니다.
+- Neither you nor he isn't wrong. :: neither에 이미 부정이 있으므로 isn't를 쓰지 않습니다.
+- Neither you nor he are wrong. :: 가까운 he에 맞춰 is를 씁니다.
+@14
+- I'll go alone [since] you're busy. :: '네가 바쁘니까'라는 까닭입니다.
+- [Since] you asked, I'll tell you. :: '네가 물었으니까'라는 까닭입니다.
+- [Since] it's hot, open the window. :: '더우니까'라는 까닭입니다.
+@15
+- During - During :: they are sleeping은 주어 + 동사이므로 During을 쓸 수 없습니다.
+- While - During :: 두 말이 서로 바뀌었습니다.
+- While - While :: the winter는 명사이므로 While을 쓸 수 없습니다.
+@16
+- 고칠 필요 없음 :: enjoy 뒤에는 to부정사를 쓰지 않습니다.
+- ski :: enjoy 뒤에는 동사원형을 쓰지 않습니다.
+- skied :: enjoy 뒤에는 과거형을 쓰지 않습니다.
+@17
+- Both he and I are late. - Neither he nor I am late. :: 앞은 '둘 다 늦었다', 뒤는 '둘 다 늦지 않았다'입니다.
+- Not he but I did it. - Both he and I did it. :: 앞은 '그가 아니라 내가', 뒤는 '둘 다'입니다.
+- Either you or I am right. - Both you and I are right. :: 앞은 '둘 가운데 하나', 뒤는 '둘 다'입니다.
+@18
+- [As] he is young, he can't vote. :: '어리기 때문에'라는 까닭입니다.
+- [As] it was dark, I turned on the light. :: '어두웠기 때문에'라는 까닭입니다.
+- [As] I was sick, I stayed home. :: '아팠기 때문에'라는 까닭입니다.
+@19
+- He skipped lunch because he was busy. :: because로 까닭을 바르게 이었습니다.
+- He was so busy that he skipped lunch. :: so ~ that을 바르게 썼습니다.
+- He was busy, so he skipped lunch. :: so로 결과를 바르게 이었습니다.
+@20
+- be :: 원형 be는 혼자 엔진이 될 수 없습니다.
+- were | are :: 가까운 the principal이 한 명이므로 여럿에 쓰는 말은 맞지 않습니다.
+@34
+- Despite - so that - was :: (A) despite 뒤에는 주어 + 동사가 올 수 없습니다.
+- Though - because of - were :: (B) because of 뒤에는 주어 + 동사가 올 수 없고, (C)는 가까운 snow에 맞춰 was입니다.
+- Despite - because of - were :: (A), (B), (C) 모두 맞지 않습니다.
+@35
+- ⓐ, ⓑ :: ⓑ는 both와 or가 짝이 아니라 틀립니다.
+- ⓑ, ⓒ :: ⓑ와 ⓒ 모두 틀립니다.
+- ⓒ, ⓓ :: ⓒ는 while 뒤에 명사만 있어 틀립니다.

@@ -122,18 +122,18 @@ There is와 There are의 현재완료는 **There has been**, **There have been**
 @c 밑줄 친 부분을 바르게 고친 것은? How long [do you know] each other? - Since elementary school. :: have you known | have you knew | did you know | 고칠 필요 없음 :: 초등학교 때부터 지금까지 이어지므로 현재완료입니다.
 =3
 @w 괄호 안의 동사를 현재완료로 쓰세요. (두 단어) My aunt ___ us a big box of apples. (send) :: has sent :: 주어가 한 명이므로 has, send의 p.p.는 sent입니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. I have never ate Indian food. :: I have never eaten Indian food. / I've never eaten Indian food. :: eat - ate - eaten, 세 번째 모양을 씁니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. Did you ever been to Gyeongju? :: Have you ever been to Gyeongju? :: 뒤에 p.p. been이 있으므로 Have로 묻습니다.
+@w have는 그대로 두고 틀린 부분을 고쳐 다시 쓰세요. I have never ate Indian food. :: I have never eaten Indian food. / I've never eaten Indian food. :: eat - ate - eaten, 세 번째 모양을 씁니다.
+@w been은 그대로 두고 틀린 부분을 고쳐 다시 쓰세요. Did you ever been to Gyeongju? :: Have you ever been to Gyeongju? :: 뒤에 p.p. been이 있으므로 Have로 묻습니다.
 @w 부정문으로 바꾸세요. (줄임말 사용) The package has arrived. :: The package hasn't arrived. :: has 뒤에 not을 붙입니다.
 @w 현재완료를 써서 한 문장으로 쓰세요. My dad left for work. He isn't here now. → My dad ___ to work. (두 단어) :: has gone :: '가고 없다'는 has gone to입니다.
 @w 빈칸에 for와 since 가운데 알맞은 것을 쓰세요. We have used this computer ___ my sister was born. :: since :: 뒤에 시작한 때를 나타내는 주어 + 동사가 왔습니다.
 @o 나는 막 저녁을 다 먹었다. :: I have just finished dinner. :: just는 have와 p.p. 사이에 놓습니다.
-@o 그녀는 일곱 살 때부터 안경을 써 왔다. :: She has worn glasses since she was seven. :: wear의 p.p.는 worn, 시작한 때 앞에 since입니다.
+@o 그녀는 일곱 살 때부터 안경을 써 왔다. :: She has worn glasses since she was seven. / Since she was seven she has worn glasses. :: wear의 p.p.는 worn, 시작한 때 앞에 since입니다.
 @o 너는 유명한 사람을 만난 적이 있니? :: Have you ever met anyone famous? :: Have + 주어 + ever + p.p. 순서입니다.
-@o 우리는 아직 답을 찾지 못했다. :: We haven't found the answer yet. :: yet은 부정문 끝에 놓습니다.
+@o 우리는 아직 답을 찾지 못했다. :: We haven't found the answer yet. / We haven't yet found the answer. :: yet은 부정문 끝에 놓습니다.
 =4
 @w 두 문장을 현재완료를 써서 한 문장으로 쓰세요.\nI started to learn Chinese three years ago. I still learn it.\n조건: I have로 시작하고 for를 쓸 것 :: I have learned Chinese for three years. / I have learnt Chinese for three years. / I have been learning Chinese for three years. :: 3년이라는 길이이므로 for를 씁니다.
-@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nMy uncle has went to Canada, so he isn't here now. :: My uncle has gone to Canada, so he isn't here now. / My uncle has gone to Canada, so he is not here now. :: has 뒤에는 p.p.가 옵니다. go - went - gone입니다.
+@w has는 그대로 두고 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nMy uncle has went to Canada, so he isn't here now. :: My uncle has gone to Canada, so he isn't here now. / My uncle has gone to Canada, so he is not here now. :: has 뒤에는 p.p.가 옵니다. go - went - gone입니다.
 @w 조건에 맞게 영어로 쓰세요. '너는 전에 말을 타 본 적이 있니?'\n조건: ever, ride a horse, before를 쓰되 필요하면 모양을 바꿀 것 :: Have you ever ridden a horse before? :: 경험을 묻는 Have you ever + p.p.이고, ride의 p.p.는 ridden입니다.
-@c 밑줄 친 부분의 쓰임이 [보기]와 같은 것은?\n[보기] She [has worked] here since 2015. :: We [have had] this car for a long time. | I [have read] the book twice. | He [has just finished] dinner. | They [have gone] to Japan. :: 보기와 이 문장은 '쭉 해 왔다'는 계속입니다. 나머지는 차례로 경험, 완료, 결과입니다.
+@c 밑줄 친 부분의 쓰임이 [보기]와 같은 것은?\n[보기] She [has worked] here since 2015. :: We [have had] this car for a long time. | I [have read] the book twice. | He [has just finished] dinner. | They [have gone] to Japan. :: 보기와 have had는 '쭉 해 왔다'는 계속입니다. have read는 경험, has just finished는 완료, have gone은 결과입니다.
 @c 대화의 흐름상 어색한 것은? :: A: Is Mina home? B: No, she has been to the store. She isn't back yet. | A: Have you met Mr. Lee? B: No, I haven't. | A: How long have you had a cat? B: Since last spring. | A: Has the train arrived? B: Not yet. :: 가고 없는 사람에게는 has gone to를 씁니다.

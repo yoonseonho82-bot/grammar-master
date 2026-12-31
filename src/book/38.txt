@@ -93,7 +93,7 @@
 @c 'therefore'의 뜻은? :: 그러므로 | 그러나 | 게다가 | 예를 들어 :: 결과를 나타냅니다.
 @c 다음 중 '반대'를 나타내는 연결어는? :: on the other hand | moreover | thus | for instance :: '반면에'입니다.
 @c 'in other words'의 뜻은? :: 다시 말해 | 그 결과 | 그 대신 | 반면에 :: 앞의 말을 쉽게 풀어 줄 때 씁니다.
-@c 빈칸에 알맞은 말은? He didn't go out. ___, he read a book at home. :: Instead | Therefore | For example | Moreover :: '나가지 않고 그 대신'입니다.
+@C 빈칸에 알맞은 말은? She didn't order pizza. ___, she ordered pasta. :: *Instead | For example | Therefore | Moreover :: '피자를 시키지 않고 그 대신'입니다.
 @c 두 문장을 한 문장으로 묶을 수 있는 접속사는? :: but | however | therefore | moreover :: 나머지는 표지판 노릇을 하는 연결어입니다.
 @c 다음 중 '덧붙임'을 나타내는 연결어가 아닌 것은? :: thus | besides | moreover | furthermore :: thus는 '따라서'라는 결과입니다.
 =2
@@ -102,13 +102,13 @@
 @c 빈칸에 들어갈 수 없는 말은? She studied very hard. ___, she passed the exam. :: On the other hand | As a result | Therefore | Thus :: 결과를 나타내는 말이 와야 합니다.
 @c 밑줄 친 연결어의 쓰임이 어색한 것은? :: It was cold. [As a result], we went swimming in the sea. | It was cold. [Therefore], I wore a coat. | It was cold. [Nevertheless], he wore shorts. | It was cold. [Moreover], it was windy. :: 추운 것과 바다에서 수영한 것은 까닭과 결과로 이어지지 않습니다.
 @c 'For example' 뒤에 이어질 문장으로 알맞은 것은? People celebrate New Year in different ways. For example, ___ :: Koreans eat rice cake soup. | New Year is in January. | people like holidays. | I was born in winter. :: '여러 가지 방법' 가운데 하나를 들어야 합니다.
-@c 빈칸에 알맞은 말은? Owls are active at night. ___, they sleep during the day. :: In other words | However | Instead | Nevertheless :: 앞 문장을 다른 말로 풀었습니다.
+@C 빈칸에 알맞은 말은? My uncle never eats meat or fish. ___, he is a vegetarian. :: Nevertheless | Instead | *In other words | However :: '고기도 생선도 먹지 않는다'를 '채식주의자'라는 다른 말로 풀었습니다.
 @c 우리말 관계와 연결어를 잘못 짝지은 것은? :: 덥다 - 게다가 습하다 (however) | 비가 왔다 - 그래서 경기가 취소되었다 (therefore) | 싸다 - 게다가 튼튼하다 (moreover) | 운동은 좋다 - 예를 들어 수영은 허리에 좋다 (for instance) :: '게다가'는 however가 아니라 moreover입니다.
 @c 빈칸에 알맞은 말은? The plan sounds good. ___, it costs too much money. :: However | Thus | In short | For instance :: 좋은 점에서 문제점으로 꺾였습니다.
 @c 밑줄 친 말을 바르게 고친 것은? The food was cold. [Beside], it was expensive. :: Besides | Because | Despite | 고칠 필요 없음 :: '게다가'는 besides입니다. beside는 '~ 옆에'입니다.
 @c however의 자리가 바르지 않은 것은? :: The test was easy, however, many failed. | The test was easy. However, many failed. | The test was easy. Many, however, failed. | The test was easy. Many failed, however. :: 쉼표만으로는 두 문장을 이을 수 없습니다.
 =3
-@w 빈칸에 알맞은 한 단어를 쓰세요. (But으로 시작하는 문장과 같은 뜻) He is rich. ___, he lives in a small house. :: However :: 반대로 꺾이는 연결어입니다. 뒤에 쉼표가 있습니다.
+@w 빈칸에 알맞은 한 단어를 쓰세요. (But으로 시작하는 문장과 같은 뜻) He is rich. ___, he lives in a small house. :: However / Nevertheless / Still :: 반대로 꺾이는 연결어입니다. 뒤에 쉼표가 있습니다.
 @w 연결어 However를 써서 두 문장으로 나누어 쓰세요. The shop is small, but it sells everything. :: The shop is small. However, it sells everything. :: 앞 문장을 마침표로 끝냅니다.
 @w 연결어 Therefore를 써서 두 문장으로 나누어 쓰세요. She had a fever, so she saw a doctor. :: She had a fever. Therefore, she saw a doctor. :: so는 접속사, therefore는 연결어입니다.
 @w 빈칸에 알맞은 두 단어를 쓰세요. '예를 들어' Many words come from Greek. ___ ___, "photo" means light. :: For example / For instance :: 보기를 들 때 씁니다.

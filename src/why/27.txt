@@ -1,0 +1,83 @@
+@1
+- This | That :: '이것', '저것'이라는 뜻이 있어 가짜 주어로 쓸 수 없습니다.
+- There :: There는 '~이 있다'라고 할 때 씁니다.
+@2
+- played :: 과거형은 진짜 주어가 될 수 없습니다.
+- plays :: s가 붙은 동사는 진짜 주어가 될 수 없습니다.
+- play :: to가 빠졌습니다.
+@3
+- is hard :: 엔진과 보어입니다.
+- hard :: '힘든'이라는 보어입니다.
+- It :: 자리만 채운 가짜 주어입니다.
+@4
+- to :: to부정사의 일을 하는 사람 앞에는 to를 쓰지 않습니다.
+- of :: of는 사람의 성격을 말할 때 씁니다.
+- with :: with는 '~와 함께'입니다.
+@5
+- to :: to부정사의 일을 하는 사람 앞에는 to를 쓰지 않습니다.
+- with :: with는 '~와 함께'입니다.
+- for :: for는 사람의 성격을 말하지 않을 때 씁니다.
+@6
+- this | that :: 가짜 목적어로는 it만 쓸 수 있습니다.
+- him :: '그를'이라는 뜻이 되어 to answer를 대신하지 못합니다.
+@7
+- to :: to 뒤에는 동사원형이 와야 하는데 주어 she가 있습니다.
+- of | for :: 전치사 뒤에는 주어 + 동사가 바로 오지 않습니다.
+@8
+- That is dangerous to walk alone at night. :: 가짜 주어로는 That이 아니라 It을 씁니다.
+- It is dangerously to walk alone at night. :: be동사 뒤 보어 칸에는 부사를 쓸 수 없습니다.
+- It is dangerous walk alone at night. :: to가 빠졌습니다.
+@9
+- 그것은 | 그것을 | 그녀는 :: 가리키는 것이 없으므로 뜻을 넣어 읽지 않습니다.
+@10
+- saw :: 과거형은 진짜 목적어가 될 수 없습니다.
+- seen :: p.p.는 진짜 목적어가 될 수 없습니다.
+- see :: to가 빠졌습니다.
+@11
+- [It] is nice to meet you. :: to meet you를 대신하는 가짜 주어입니다.
+- [It] is wrong to cheat. :: to cheat를 대신하는 가짜 주어입니다.
+- [It] is exciting to travel. :: to travel을 대신하는 가짜 주어입니다.
+@12
+- It is dangerous ___ kids to play here. :: dangerous는 성격이 아니므로 for입니다.
+- It is important ___ students to read. :: important는 성격이 아니므로 for입니다.
+- It is possible ___ us to finish today. :: possible은 성격이 아니므로 for입니다.
+@13
+- It is important to exercise. :: 가짜 주어 It을 쓴 바른 문장입니다.
+- I think it important to exercise. :: 가짜 목적어 it을 쓴 바른 문장입니다.
+- I think that exercise is important. :: that 뒤에 주어 + 동사가 온 바른 문장입니다.
+@14
+- The map made easy to find the hotel. :: make 뒤에 가짜 목적어 it이 빠졌습니다.
+- The map made it easy find the hotel. :: find 앞에 to가 빠졌습니다.
+- The map made it easily to find the hotel. :: 목적어의 상태를 말하는 자리에 부사를 쓸 수 없습니다.
+@15
+- Is [it] far from here? :: 거리를 나타내는 뜻 없는 it입니다.
+- I bought [it] last week. :: '그것을'이라는 대명사입니다.
+- [It] is seven o'clock. :: 시간을 나타내는 뜻 없는 it입니다.
+@16
+- to :: to부정사의 일을 하는 사람 앞에는 to를 쓰지 않습니다.
+- that :: that 뒤에는 주어 + 동사가 와야 합니다.
+- for :: for는 사람의 성격을 말하지 않을 때 씁니다.
+@17
+- that - of :: hard는 사람의 성격이 아니므로 of를 쓰지 않습니다.
+- to - for :: the store is는 주어 + 동사이므로 to를 쓸 수 없습니다.
+- to - of :: to 뒤에 주어 + 동사가 올 수 없고, hard에는 of를 쓰지 않습니다.
+@18
+- Getting up at five is not easy. :: 동명사가 주어인 바른 문장입니다.
+- It is not easy to get up at five. :: 가짜 주어 It을 쓴 바른 문장입니다.
+- To get up at five is not easy. :: to부정사가 주어인 바른 문장입니다.
+@19
+- [It] is important to be kind. :: to be kind를 대신하는 가짜 주어입니다.
+- [It] is true that he is rich. :: that 뒤의 내용을 대신하는 가짜 주어입니다.
+- [It] is my favorite cup. :: '그것은'이라는 대명사입니다.
+@20
+- 그것은 그녀가 나를 공부하게 만들었다. :: 주어는 '그것'이 아니라 She입니다.
+- 그녀는 나를 위해 그것을 만들었다. :: for me는 '나를 위해'가 아니라 공부하는 사람이 나라는 뜻입니다.
+- 그녀는 외국에서 공부할 수 있었다. :: 외국에서 공부하는 사람은 그녀가 아니라 나입니다.
+@34
+- ⓑ, ⓒ :: ⓑ는 '그것을'이라는 대명사이고 ⓒ는 가짜 목적어입니다.
+- ⓒ, ⓓ :: ⓒ는 가짜 목적어이고 ⓓ는 가짜 주어입니다.
+- ⓐ, ⓑ :: ⓑ는 '그것을'이라는 대명사입니다.
+@35
+- for - it - for :: (C) kind는 사람의 성격이므로 for를 쓰지 않습니다.
+- for - that - of :: (B) that은 가짜 목적어로 쓸 수 없습니다.
+- of - it - for :: (A)와 (C)의 for와 of가 서로 바뀌었습니다.

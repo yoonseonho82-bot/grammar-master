@@ -79,7 +79,7 @@ twice는 보통 as ~ as하고만 씁니다. 절반은 **half as ~ as**입니다.
 ! **any other 뒤에 여럿을 쓰지 마세요.** any other **boys**(X) → any other **boy**(O)
 ! **the 비교급 문장에서 명사를 떼어 놓지 마세요.** The more you eat **vegetables**(X) → The more **vegetables** you eat(O)
 ? 바른 말은? (as many books as / as many as books) >> as many books as :: many와 명사는 붙어 다닙니다.
-? She is as (kindly / kind) as her sister. >> kind :: is의 보어이므로 형용사입니다.
+? She is as (kindness / kind) as her sister. >> kind :: is의 보어이므로 형용사입니다.
 ## 시험에는 이렇게 나옵니다
 |시험에서 묻는 말|푸는 방법|
 |나머지와 **뜻이 다른 것**은?|최상급의 다섯 모양인지, 주인공이 바뀌지 않았는지 보기|
@@ -107,12 +107,12 @@ twice는 보통 as ~ as하고만 씁니다. 절반은 **half as ~ as**입니다.
 @c '그 소리는 점점 더 커졌다'를 바르게 쓴 것은? :: The sound got louder and louder. | The sound got loud and loud. | The sound got loudest and loudest. | The sound got more loud and loud. :: 비교급 + and + 비교급이 '점점 더 ~한'입니다.
 @c 빈칸에 알맞은 말은? This lake is deeper than any other ___ in Korea. :: lake | lakes | the lake | lakes' :: any other 뒤에는 하나를 나타내는 명사가 옵니다.
 @c 다음 문장과 뜻이 같은 것은? No other student is as fast as Dain. :: Dain is the fastest student. | Dain is not as fast as others. | Other students are faster than Dain. | Dain is the slowest student. :: 다인이만큼 빠른 학생이 없으니 다인이가 가장 빠릅니다.
-@c 빈칸에 알맞은 말은? Please answer me as quickly as ___. :: possible | can | you | the possible :: as ~ as possible이 '가능한 한 ~하게'입니다.
+@c 빈칸에 알맞은 말은? Please answer me as quickly as ___. :: possible | can | could | the possible :: as ~ as possible이 '가능한 한 ~하게'입니다.
 @c 빈칸에 알맞은 말은? The climate of Jeju is milder than ___ of Seoul. :: that | those | it | this one :: the climate를 되풀이하지 않으려고 that을 씁니다.
 =2
 @c 어법상 틀린 문장은? :: Your room is as cleaner as mine. | Your room is as clean as mine. | Your room is cleaner than mine. | Your room isn't as clean as mine. :: as와 as 사이에는 비교급을 쓸 수 없습니다.
 @c 나머지와 뜻이 다른 문장은? :: Russia is not as large as other countries. | Russia is the largest country in the world. | No other country is larger than Russia. | Russia is larger than all the other countries. :: 러시아가 덜 크다는 뜻입니다. 나머지는 가장 크다는 뜻입니다.
-@c 어법상 바른 문장은? :: The more water you drink, the healthier you become. | The more you drink water, the healthier you become. | The more water you drink, you become the healthier. | More water you drink, healthier you become. :: 비교급이 꾸미던 명사 water도 함께 앞으로 나옵니다.
+@c 어법상 바른 문장은? :: The more water you drink, the healthier you become. | The more water you drink, healthier you become. | The more water you drink, you become the healthier. | More water you drink, healthier you become. :: 비교급이 꾸미던 명사 water도 함께 앞으로 나옵니다.
 @c 표의 내용과 맞는 문장은? (사과 1,000원, 멜론 5,000원) :: A melon is five times as expensive as an apple. | An apple is five times as expensive as a melon. | A melon is as expensive as an apple. | An apple is not as cheap as a melon. :: 멜론 값이 사과 값의 다섯 배입니다.
 @c 다음 문장과 뜻이 같은 것은? My bike isn't as new as yours. :: Your bike is newer than mine. | My bike is newer than yours. | Your bike is as new as mine. | My bike is the newest. :: 내 것이 네 것만큼 새것이 아니므로 네 것이 더 새것입니다.
 @c 빈칸에 들어갈 말이 나머지와 다른 것은? (that 또는 those) :: The leaves of this tree are bigger than ___ of that tree. | The price of gold is higher than ___ of silver. | The voice of a lion is louder than ___ of a cat. | The size of my room is similar to ___ of yours. :: 앞의 leaves가 여럿이므로 those이고, 나머지는 하나이므로 that입니다.
@@ -122,9 +122,9 @@ twice는 보통 as ~ as하고만 씁니다. 절반은 **half as ~ as**입니다.
 @c 밑줄 친 부분을 바르게 고친 것은? He has [as many as coins] his brother. :: as many coins as | as coins many as | many as coins as | 고칠 필요 없음 :: many와 명사 coins는 붙어 다니고, 그 뒤에 as가 옵니다.
 =3
 @w as ~ as를 써서 한 문장으로 쓰세요. Mina is 15 years old. Yuri is 15 years old, too. → Mina is ___ Yuri. (세 단어) :: as old as :: 나이가 같으므로 as + 원래 모양 + as입니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. Soccer is more popular than any other sports here. :: Soccer is more popular than any other sport here. :: any other 뒤에는 하나입니다.
+@w any other는 그대로 두고 틀린 부분을 고쳐 다시 쓰세요. Soccer is more popular than any other sports here. :: Soccer is more popular than any other sport here. :: any other 뒤에는 하나입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. The more careful you are, the few mistakes you make. :: The more careful you are, the fewer mistakes you make. :: 뒤쪽도 the + 비교급이어야 합니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. The eyes of an owl are bigger than that of a hawk. :: The eyes of an owl are bigger than those of a hawk. :: eyes가 여럿이므로 those입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The eyes of an owl are bigger than that of a hawk. :: The eyes of an owl are bigger than those of a hawk. / The eyes of an owl are bigger than a hawk's. :: eyes가 여럿이므로 those입니다.
 @w 빈칸에 알맞은 한 단어를 쓰세요. '내 책가방은 네 것보다 두 배 무겁다.' My backpack is ___ as heavy as yours. :: twice :: '두 배'는 twice를 씁니다.
 @w No other로 시작하는 문장으로 바꿔 쓰세요. Hallasan is the highest mountain in South Korea. → No other mountain in South Korea is ___ than Hallasan. (한 단어) :: higher :: 뒤에 than이 있으므로 비교급입니다.
 @o 이 시험은 지난 시험만큼 어렵지 않았다. :: This test was not as hard as the last one. :: not as + 원래 모양 + as입니다.
@@ -132,8 +132,8 @@ twice는 보통 as ~ as하고만 씁니다. 절반은 **half as ~ as**입니다.
 @o 네가 더 많이 웃을수록 더 행복해진다. :: The more you smile, the happier you become. :: the 비교급 + 주어 + 동사를 두 번 씁니다.
 @o 가능한 한 일찍 나에게 전화해라. :: Call me as early as possible. :: as ~ as possible입니다.
 =4
-@w 같은 뜻이 되도록 as ~ as를 써서 바꿔 쓰세요.\nThe red bag is heavier than the blue bag.\n조건: The blue bag으로 시작할 것 :: The blue bag is not as heavy as the red bag. / The blue bag isn't as heavy as the red bag. / The blue bag is not so heavy as the red bag. :: 파란 가방이 덜 무거우므로 not as ~ as입니다.
+@w 같은 뜻이 되도록 as ~ as를 써서 바꿔 쓰세요.\nThe red bag is heavier than the blue bag.\n조건: The blue bag으로 시작할 것 :: The blue bag is not as heavy as the red bag. / The blue bag isn't as heavy as the red bag. / The blue bag is not so heavy as the red bag. / The blue bag isn't so heavy as the red bag. :: 파란 가방이 덜 무거우므로 not as ~ as입니다.
 @w 조건에 맞게 영어로 쓰세요. '높이 올라갈수록 더 멀리 볼 수 있다.'\n조건: The higher로 시작하고 you, go up, far, can, see를 쓰되 필요하면 모양을 바꿀 것 :: The higher you go up, the farther you can see. / The higher you go up, the further you can see. :: far의 비교급은 farther(further)입니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe tail of a fox is thicker than a dog. :: The tail of a fox is thicker than that of a dog. / The tail of a fox is thicker than a dog's. :: 꼬리와 개가 아니라 꼬리와 꼬리를 견주어야 합니다.
-@c 나머지와 뜻이 다른 문장은? :: The Nile is not longer than other rivers. | The Nile is the longest river. | No other river is as long as the Nile. | The Nile is longer than any other river. :: 첫 문장만 '나일강이 다른 강보다 길지 않다'는 뜻입니다.
+@c 나머지와 뜻이 다른 문장은? :: The Nile is not longer than other rivers. | The Nile is the longest river. | No other river is as long as the Nile. | The Nile is longer than any other river. :: '나일강은 다른 강보다 길지 않다'는 뜻입니다. 나머지는 모두 '나일강이 가장 길다'는 뜻입니다.
 @c 어법상 바른 것끼리 묶은 것은?\nⓐ This tower is three times taller than that one.\nⓑ She has as more friends as her brother.\nⓒ Eat as much vegetables as you can.\nⓓ The harder you train, the stronger you will become. :: ⓐ, ⓓ | ⓐ, ⓑ | ⓑ, ⓒ | ⓒ, ⓓ :: ⓑ는 as many friends as, ⓒ는 vegetables가 여럿이므로 as many입니다.

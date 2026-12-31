@@ -1,0 +1,84 @@
+@1
+- have been visiting | have visited :: last weekend는 지난 때를 콕 찍는 말이라 현재완료와 쓰지 않습니다.
+- visit :: 지난 주말의 일이므로 현재형을 쓰지 않습니다.
+@2
+- is living | lives :: since가 있으면 지금까지 이어진 일이므로 현재형으로 쓰지 않습니다.
+- lived :: 과거형은 끝난 일이라 since 2016과 어울리지 않습니다.
+@3
+- snows :: been 뒤에는 s가 붙은 동사가 올 수 없습니다.
+- snowed :: has been 뒤의 p.p.는 '되다'라는 뜻이라 맞지 않습니다.
+- snow :: been 뒤에 동사원형이 올 수 없습니다.
+@4
+- since :: since는 시작한 때 앞에 놓습니다.
+- yet :: yet은 '아직'이라는 뜻이라 an hour와 이어지지 않습니다.
+- for :: for는 an hour 앞에 놓습니다.
+@5
+- Since when :: Since when은 '언제부터'라서 지금까지 이어진 일에 씁니다.
+- What :: 목적어 this letter가 이미 있으므로 What을 쓸 수 없습니다.
+- How long :: How long은 길이를 묻는 말인데 편지를 받는 일은 한순간입니다.
+@6
+- 앞으로 할 것이다 :: 앞으로의 일은 will이나 be going to를 씁니다.
+- 이제 막 끝냈다 :: '막 끝냈다'는 have just + p.p.입니다.
+- 한 적이 있다 :: '한 적이 있다'는 have + p.p.입니다.
+@7
+- been knowing :: know는 상태를 나타내므로 -ing로 쓰지 않습니다.
+- knew :: knew는 과거형입니다. p.p.는 known입니다.
+- know :: have 뒤에는 원래 모양이 올 수 없습니다.
+@8
+- yet :: yet은 현재완료와 함께 씁니다.
+- since Friday :: since는 현재완료와 함께 씁니다.
+- so far :: so far는 '지금까지'라서 현재완료와 함께 씁니다.
+@9
+- did | do :: been이 있으므로 did나 do로 묻지 않습니다.
+- are :: been 앞에는 be동사가 아니라 have가 옵니다.
+@10
+- 내년에 파리에 간다. :: 앞으로의 일이 아닙니다.
+- 파리에 간 적이 없다. :: 1년 동안 살았으므로 간 적이 있습니다.
+- 지금도 파리에 산다. :: 지금도 산다면 have lived로 씁니다.
+@11
+- I saw that movie yesterday. :: yesterday와 과거형이 바르게 어울립니다.
+- I have already seen that movie. :: already는 현재완료와 함께 쓸 수 있습니다.
+- I have seen that movie before. :: '전에 본 적이 있다'라는 바른 현재완료입니다.
+@12
+- He has been slept for ten hours. :: been 뒤에 slept를 쓰면 '되다'라는 뜻이 되어 맞지 않습니다.
+- He is sleeping for ten hours. :: 열 시간째 이어진 일이므로 is sleeping으로 쓰지 않습니다.
+- He has sleeping for ten hours. :: has와 sleeping 사이에 been이 빠졌습니다.
+@13
+- have been - have been :: since 뒤는 시작한 때이므로 과거형 were입니다.
+- were - have been :: 큰 줄기와 시작점의 모양이 서로 바뀌었습니다.
+- are - were :: 지금까지 이어진 일이므로 are를 쓰지 않습니다.
+@14
+- twice :: '두 번'은 경험을 말하므로 쓸 수 있습니다.
+- before :: '전에'는 경험을 말하므로 쓸 수 있습니다.
+- many times :: '여러 번'은 경험을 말하므로 쓸 수 있습니다.
+@15
+- try :: 2년 전 일이므로 현재형을 쓰지 않습니다.
+- have tried | have been trying :: two years ago는 현재완료와 함께 쓰지 않습니다.
+@16
+- It has been a year since we met. (우리가 만난 지 1년이 되었다.) :: since we met은 '만난 뒤로'이므로 바른 뜻입니다.
+- He has taught here for five years. (그는 5년째 여기서 가르치고 있다.) :: 현재완료 + for는 지금까지 이어진 일이므로 바른 뜻입니다.
+- I have just eaten. (나는 막 먹었다.) :: just는 '막'이므로 바른 뜻입니다.
+@17
+- He is working since nine. :: since가 있으므로 is working으로 쓰지 않습니다.
+- He worked since nine. :: 과거형은 지금도 일한다는 뜻이 없습니다.
+- He has been working for nine. :: nine은 시작한 때이므로 for가 아니라 since입니다.
+@18
+- She [has had] a cat for a year. :: '가지고 있다'를 have + p.p.로 바르게 썼습니다.
+- She [has known] the cat for a year. :: know를 have + p.p.로 바르게 썼습니다.
+- She [has been feeding] the cat for an hour. :: 먹이를 주는 것은 동작이므로 진행형이 맞습니다.
+@19
+- ago :: ago는 때를 나타내는 말 뒤에 붙습니다.
+- before :: before는 '~ 전에'라서 이어진 기간을 나타내지 못합니다.
+- for :: for 뒤에는 길이가 옵니다.
+@20
+- When did you arrive? :: When과 과거형이 바르게 어울립니다.
+- How long have you been here? :: How long과 현재완료가 바르게 어울립니다.
+- Have you arrived yet? :: yet과 현재완료가 바르게 어울립니다.
+@34
+- opened - makes - never took :: since then과 so far가 있으므로 (B)와 (C)는 현재완료입니다.
+- has opened - has made - never took :: in 2012가 있으므로 (A)는 과거형이고, so far가 있으므로 (C)는 현재완료입니다.
+- has opened - makes - has never taken :: in 2012가 있으므로 (A)는 과거형이고, since then이 있으므로 (B)는 현재완료입니다.
+@35
+- ⓐ, ⓓ :: ⓐ와 ⓓ 모두 틀립니다.
+- ⓐ, ⓑ :: ⓐ는 last night이 있어 과거형으로 물어야 합니다.
+- ⓒ, ⓓ :: ⓓ의 like는 상태이므로 -ing로 쓰지 않습니다.

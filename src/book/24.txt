@@ -108,7 +108,7 @@ be동사 바로 뒤의 to부정사가 '~하는 것'으로 해석되지 않으면
 @c 밑줄 친 to부정사의 쓰임이 나머지와 다른 것은? :: He went to France [to study] art. | He hopes [to study] art. | He decided [to study] art. | He needs [to study] art. :: '공부하기 위해'입니다. 나머지는 '공부하기를'이라는 목적어입니다.
 @c 밑줄 친 to부정사가 감정의 까닭을 나타내는 것은? :: I was sorry [to hear] that. | I stopped at the store [to buy] milk. | He has a dream [to follow]. | She likes [to hear] stories. :: '그 말을 들어서 안됐다'입니다. 감정을 나타내는 말 sorry 뒤에 왔습니다.
 @c 어법상 틀린 문장은? :: She called me for say thanks. | She called me to say thanks. | She called me in order to say thanks. | She called me and said thanks. :: '~하기 위해'는 for가 아니라 to + 동사원형으로 씁니다.
-@c 어법상 바른 문장은? :: I bought a magazine to read on the train. | I bought a magazine to read it on the train. | I bought a magazine read on the train. | I bought a magazine for read on the train. :: '읽을 잡지'이므로 목적어 it을 되풀이하지 않습니다.
+@c 어법상 바른 문장은? :: I bought a magazine to read on the train. | I bought a magazine to reads on the train. | I bought a magazine to reading on the train. | I bought a magazine for read on the train. :: '읽을 잡지'이므로 magazine 뒤에 to + 동사원형을 붙입니다.
 @c 빈칸에 들어갈 전치사가 나머지와 다른 것은? :: a knife to cut ___ | a bed to sleep ___ | a room to stay ___ | a pool to swim ___ :: cut with a knife이므로 with입니다. 나머지는 모두 in이 들어갈 수 있습니다.
 @c 밑줄 친 부분의 해석이 바르지 않은 것은? :: He lived [to be ninety]. (아흔 살이 되기 위해) | I'm glad [to meet you]. (너를 만나서) | She saves money [to travel]. (여행하기 위해) | It's time [to go]. (갈) :: '살아서 아흔 살이 되었다'라는 결과입니다. 목적이 아닙니다.
 @c 다음 문장과 뜻이 같은 것은? We hurried to be on time. :: We hurried in order to be on time. | We hurried because we were on time. | We hurried after we were on time. | We were happy to be on time. :: '제시간에 가기 위해'라는 목적이므로 in order to로 바꿀 수 있습니다.
@@ -116,19 +116,19 @@ be동사 바로 뒤의 to부정사가 '~하는 것'으로 해석되지 않으면
 @c 어법상 틀린 문장은? :: Can you give me hot something to drink? | Can you give me something hot to drink? | Can you give me something to drink? | Can you give me a hot drink? :: something은 형용사가 뒤에서 꾸밉니다.
 @c 밑줄 친 to의 쓰임이 나머지와 다른 것은? :: We drove [to] the airport. | We went [to] meet him. | We were happy [to] meet him. | We had a guest [to] meet. :: 뒤에 명사가 온 전치사입니다. 나머지는 뒤에 동사원형이 온 to부정사입니다.
 =3
-@w to부정사를 써서 한 문장으로 쓰세요. She went to the bakery. She wanted to buy a cake. → She went to the bakery ___. :: to buy a cake / She went to the bakery to buy a cake. :: 간 목적을 to부정사로 붙입니다.
+@w to부정사를 써서 한 문장으로 쓰세요. She went to the bakery. She wanted to buy a cake. → She went to the bakery ___. :: to buy a cake / She went to the bakery to buy a cake. / in order to buy a cake :: 간 목적을 to부정사로 붙입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. The old man needs a chair to sit. :: The old man needs a chair to sit on. / The old man needs a chair to sit in. :: sit on a chair이므로 전치사를 끝에 남깁니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. I have interesting something to show you. :: I have something interesting to show you. :: 씽 형 투 순서입니다.
 @w to부정사를 써서 한 문장으로 쓰세요. He was surprised because he saw me there. → He was surprised ___ me there. (두 단어) :: to see :: 감정의 까닭을 to부정사로 나타냅니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. My mom uses this pan for make pancakes. :: My mom uses this pan to make pancakes. :: '만들기 위해'이므로 to + 동사원형입니다.
+@w to부정사를 써서 틀린 부분을 고쳐 다시 쓰세요. My mom uses this pan for make pancakes. :: My mom uses this pan to make pancakes. :: '만들기 위해'이므로 to + 동사원형입니다.
 @w 빈칸에 알맞은 전치사를 쓰세요. The children need toys to play ___. :: with :: play with toys에서 with가 끝에 남습니다.
-@o 우리는 별을 보기 위해 산에 올랐다. :: We climbed the mountain to see the stars. :: '~하기 위해'는 문장 뒤에 덧붙입니다.
-@o 나는 오늘 써야 할 이메일이 세 통 있다. :: I have three emails to write today. :: to write가 emails를 뒤에서 꾸밉니다.
+@o 우리는 별을 보기 위해 산에 올랐다. :: We climbed the mountain to see the stars. / To see the stars we climbed the mountain. :: '~하기 위해'는 문장 뒤에 덧붙입니다.
+@o 나는 오늘 써야 할 이메일이 세 통 있다. :: I have three emails to write today. / Today I have three emails to write. :: to write가 emails를 뒤에서 꾸밉니다.
 @o 그 소년은 상을 받아서 자랑스러웠다. :: The boy was proud to get the prize. :: 감정을 나타내는 proud 뒤에 to부정사가 까닭을 말합니다.
 @o 이 질문은 대답하기에 어렵다. :: This question is hard to answer. :: to answer가 형용사 hard를 꾸밉니다.
 =4
-@w in order to를 써서 한 문장으로 쓰세요.\nI turned on the light. I wanted to find my phone. :: I turned on the light in order to find my phone. :: '전화기를 찾기 위해'가 불을 켠 까닭입니다.
+@w in order to를 써서 한 문장으로 쓰세요.\nI turned on the light. I wanted to find my phone. :: I turned on the light in order to find my phone. / In order to find my phone, I turned on the light. / I turned the light on in order to find my phone. :: '전화기를 찾기 위해'가 불을 켠 까닭입니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe children need a yard to play. :: The children need a yard to play in. :: 원래 play in a yard이므로 전치사 in을 남깁니다.
 @w 조건에 맞게 영어로 쓰세요. '너에게 말할 중요한 것이 있어.'\n조건: I have로 시작하고 something, important, tell을 쓸 것 :: I have something important to tell you. :: something + 형용사 + to부정사 순서입니다.
-@c 밑줄 친 to부정사의 쓰임이 [보기]와 같은 것은?\n[보기] He went to the market [to buy] some flowers. :: She sat down [to take] a rest. | I have some work [to finish]. | My plan is [to travel] alone. | They decided [to move] to Daejeon. :: 보기와 이 문장은 '~하기 위해'입니다. 나머지는 차례로 ~할, ~하는 것, ~하기를입니다.
+@c 밑줄 친 to부정사의 쓰임이 [보기]와 같은 것은?\n[보기] He went to the market [to buy] some flowers. :: She sat down [to take] a rest. | I have some work [to finish]. | My plan is [to travel] alone. | They decided [to move] to Daejeon. :: 보기와 to take는 '~하기 위해'입니다. to finish는 '끝낼', to travel은 '여행하는 것', to move는 '이사하기를'입니다.
 @c 어법상 바른 것끼리 묶은 것은?\nⓐ I need a spoon to eat with.\nⓑ She was glad to finds her ring.\nⓒ He practiced every day in order not to lose.\nⓓ Do you have warm anything to wear? :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓑ는 to find, ⓓ는 anything warm to wear가 맞습니다.

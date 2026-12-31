@@ -111,12 +111,12 @@ all, every, both에 not을 붙이면 '**모두가 ~한 것은 아니다**'입니
 @c 빈칸에 알맞은 말은? I have two cats. One is gray, and ___ is brown. :: the other | another | others | the others :: 둘 가운데 남은 하나입니다.
 @c 빈칸에 알맞은 말은? I lost my umbrella. I have to buy ___. :: one | it | them | ones :: 같은 종류의 우산 하나입니다.
 @c 빈칸에 알맞은 말은? This juice is delicious. Can I have ___ glass? :: another | other | others | the others :: '한 잔 더'입니다.
-@c 빈칸에 알맞은 말은? He cut ___ with a knife while cooking. :: himself | his | hisself | he :: 동작이 주어에게 돌아왔습니다.
-@c they의 재귀대명사는? :: themselves | theirselves | themself | theyselves :: them + selves입니다.
+@c 빈칸에 알맞은 말은? He cut ___ with a knife while cooking. :: himself | himselves | hisself | he :: 동작이 주어에게 돌아왔습니다.
+@c they의 재귀대명사는? :: themselves | theirselves | theyself | theyselves :: them + selves입니다.
 @c 빈칸에 알맞은 말은? Some kids like apples, and ___ like bananas. :: others | another | the other | other :: 다른 아이들, 여럿이고 뒤에 명사가 없습니다.
 @c 'by oneself'의 뜻은? :: 혼자서 | 저절로 즐겁게 | 서로 | 마음껏 :: by myself는 '나 혼자서'입니다.
-@c 빈칸에 알맞은 말은? I don't like these gloves. Show me some other ___. :: ones | one | it | them :: 장갑은 여럿이므로 ones입니다.
-@c 빈칸에 알맞은 말은? They looked at each ___ and smiled. :: other | another | others | one :: each other는 '서로'입니다.
+@c 빈칸에 알맞은 말은? I don't like these gloves. Show me some other ___. :: ones | another | it | them :: 장갑은 여럿이므로 ones입니다.
+@c 빈칸에 알맞은 말은? They looked at each ___ and smiled. :: other | another | others | the other :: each other는 '서로'입니다.
 @c 빈칸에 알맞은 말은? Each of the boys ___ a cap. :: has | have | are having | having :: each는 단수입니다.
 =2
 @c 빈칸에 차례로 알맞은 말은? There are three flags. One is Korean, ___ is French, and ___ is Italian. :: another - the other | the other - another | other - the others | another - others :: 두 번째는 another, 마지막은 the other입니다.
@@ -132,17 +132,17 @@ all, every, both에 not을 붙이면 '**모두가 ~한 것은 아니다**'입니
 =3
 @w 빈칸에 알맞은 말을 쓰세요. I have two hands. One is clean, but ___ ___ is dirty. :: the other :: 둘 가운데 남은 하나입니다.
 @w 빈칸에 알맞은 말을 쓰세요. (she) She is talking to ___. '그녀는 혼잣말을 하고 있다.' :: herself :: 말하는 사람과 듣는 사람이 같습니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. My camera is too old. I want to buy a new it. :: My camera is too old. I want to buy a new one. / I want to buy a new one. :: 같은 종류의 하나이므로 one입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. My camera is too old. I want to buy a new it. :: My camera is too old. I want to buy a new one. / I want to buy a new one. / My camera is too old. I want to buy a new camera. / I want to buy a new camera. :: 같은 종류의 하나이므로 one입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. Neither of the answers are right. :: Neither of the answers is right. :: neither of는 단수로 받습니다.
 @w 빈칸에 알맞은 한 단어를 쓰세요. Would you like ___ piece of cake? (한 조각 더) :: another :: '하나 더'입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. He made the desk hisself. :: He made the desk himself. :: him + self입니다.
-@o 우리는 서로 매일 전화한다. :: We call each other every day. :: '서로'는 each other이고, call의 목적어 칸에 앉습니다.
+@o 우리는 서로 매일 전화한다. :: We call each other every day. / Every day we call each other. :: '서로'는 each other이고, call의 목적어 칸에 앉습니다.
 @o 나는 이 사진들을 직접 찍었다. :: I took these pictures myself. / I myself took these pictures. :: 힘주는 말은 보통 끝에 놓습니다.
 @o 모든 꽃이 향기가 좋은 것은 아니다. :: Not every flower smells good. :: '모두가 ~한 것은 아니다'는 Not every이고, 뒤에는 단수 명사가 옵니다.
 @o 파티에서 즐거운 시간 보내셨나요? :: Did you enjoy yourself at the party? :: enjoy oneself가 '즐거운 시간을 보내다'입니다.
 =4
 @w 빈칸을 채워 문장 전체를 다시 쓰세요.\nMy aunt has three sons. ___ is a farmer, ___ is a pilot, and ___ is still a student. :: My aunt has three sons. One is a farmer, another is a pilot, and the other is still a student. / One is a farmer, another is a pilot, and the other is still a student. :: 셋은 one - another - the other 차례입니다.
 @w 조건에 맞게 영어로 쓰세요. '그 노인은 종종 혼자서 저녁을 먹는다.'\n조건: The old man, often, dinner, by를 쓸 것 :: The old man often eats dinner by himself. / The old man often has dinner by himself. :: 빈도부사는 일반동사 앞, '혼자서'는 by himself입니다.
-@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nSome of the eggs were broken, but the other were fine. :: Some of the eggs were broken, but the others were fine. :: 나머지 달걀 모두이므로 the others입니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nSome of the eggs were broken, but the other were fine. :: Some of the eggs were broken, but the others were fine. / Some of the eggs were broken, but the other ones were fine. / Some of the eggs were broken, but the other eggs were fine. :: 나머지 달걀 모두이므로 the others입니다.
 @c 밑줄 친 재귀대명사의 쓰임이 같은 것끼리 묶은 것은?\nⓐ The mayor [himself] opened the door.\nⓑ Please take care of [yourself].\nⓒ I baked the bread [myself].\nⓓ The cat was washing [itself]. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓒ | ⓒ, ⓓ :: ⓐ와 ⓒ는 '직접'이라고 힘준 말이라 뺄 수 있고, ⓑ와 ⓓ는 목적어라 뺄 수 없습니다.
 @c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nI have two umbrellas, but both are old. I want a new (A)[it / one]. One has a hole, and (B)[another / the other] doesn't open. I tried to fix them (C)[me / myself], but I failed. :: one - the other - myself | one - another - me | it - the other - myself | it - another - me :: (A) 새것 하나, (B) 둘 가운데 남은 하나, (C) 직접 고치려 했습니다.

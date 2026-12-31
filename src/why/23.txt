@@ -1,0 +1,82 @@
+@1
+- who | whom :: 케이크는 사람이 아니므로 쓸 수 없습니다.
+- whose :: whose 뒤에는 명사가 바로 붙어야 합니다.
+@2
+- which :: which는 사람에게 쓰지 않습니다.
+- whose :: whose 뒤에는 명사가 바로 붙어야 합니다.
+- what :: what은 앞에 명사가 있으면 쓰지 않습니다.
+@3
+- whom | who :: 자전거는 사람이 아니므로 쓸 수 없습니다.
+- whose :: whose 뒤에는 명사가 바로 붙어야 합니다.
+@4
+- which :: which는 사람에게 쓰지 않습니다.
+- what :: what은 앞에 명사가 있으면 쓰지 않습니다.
+- whose :: whose 뒤에는 명사가 바로 붙어야 합니다.
+@5
+- This is the hat I lost it. :: which는 뺄 수 있지만, 그때도 it은 지워야 합니다.
+- This is the hat which I lost it. :: which가 이미 '그것을'이므로 it을 또 쓰지 않습니다.
+- This is the hat who I lost. :: 모자는 사람이 아니므로 who를 쓸 수 없습니다.
+@6
+- 관계대명사가 아님 :: 앞의 The boy를 꾸미므로 관계대명사입니다.
+- 주격 :: 주격이면 who 바로 뒤에 동사가 와야 합니다.
+- 소유격 :: 소유격은 whose이고 뒤에 명사가 붙습니다.
+@7
+- ① :: The와 shoes는 한 덩어리라 사이에 들어갈 수 없습니다.
+- ③ :: you bought는 주어와 동사로 이어진 말입니다.
+- ④ :: 관계대명사는 꾸미는 말 you bought의 앞에 있어야 합니다.
+@8
+- 나에게 전화한 친구 :: 전화한 사람은 친구가 아니라 나(I)입니다.
+- 내가 부르는 노래 :: friend는 노래가 아니라 친구입니다.
+- 친구가 전화한 나 :: 꾸밈을 받는 말은 '나'가 아니라 the friend입니다.
+@9
+- there :: which가 이미 방을 가리키므로 there를 또 쓰지 않습니다.
+- at it :: it을 지우고 전치사만 남겨야 하고, '방에서'는 in입니다.
+- it :: which가 이미 '그것'이므로 it을 또 쓰지 않습니다.
+@10
+- the boy who runs fast | the bag that is new :: 뒤에 바로 동사가 오는 주격이라 혼자 뺄 수 없습니다.
+- the man whose car is red :: 소유격 whose는 뺄 수 없습니다.
+@11
+- I like the shirt [which] you are wearing. :: 뒤에 you are wearing이 오는 목적격이라 뺄 수 있습니다.
+- The bread [that] she baked was soft. :: 뒤에 she baked가 오는 목적격이라 뺄 수 있습니다.
+- The boy [whom] you met is my brother. :: 뒤에 you met이 오는 목적격이라 뺄 수 있습니다.
+@12
+- The game which we played was fun. | The game that we played was fun. :: 관계대명사가 목적어이고 it을 지운 바른 문장입니다.
+- The game we played was fun. :: 목적격 관계대명사를 뺀 바른 문장입니다.
+@13
+- The books whom I borrowed are interesting. :: 책은 사람이 아니므로 whom을 쓸 수 없습니다.
+- The books I borrowed is interesting. :: 주어 The books가 여럿이므로 is가 아니라 are입니다.
+- The books I borrowed them are interesting. :: 숨은 which가 목적어이므로 them을 또 쓰지 않습니다.
+@14
+- The boy [who] sits there is Ben. :: 뒤에 동사 sits가 바로 오는 주격입니다.
+- She is the nurse [who] helped my mom. :: 뒤에 동사 helped가 바로 오는 주격입니다.
+- I know a man [who] speaks five languages. :: 뒤에 동사 speaks가 바로 오는 주격입니다.
+@15
+- The pizza [that] we ordered is cold. :: 앞의 The pizza를 꾸미는 관계대명사입니다.
+- The story [that] he told us was true. :: 앞의 The story를 꾸미는 관계대명사입니다.
+- Here is the key [that] you wanted. :: 앞의 the key를 꾸미는 관계대명사입니다.
+@16
+- whom :: The man 뒤에 동사 lives가 바로 오므로 whom을 쓸 수 없습니다.
+- which :: The man은 사람이므로 which를 쓸 수 없습니다.
+- who :: The computer는 사람이 아니므로 who를 쓸 수 없습니다.
+@17
+- She is the girl whom I told you about. :: about의 목적어 자리이므로 whom이 맞습니다.
+- She is the girl that I like. :: that은 목적격으로 쓸 수 있습니다.
+- She is the girl who sings well. :: 뒤에 동사 sings가 있으므로 주격 who가 맞습니다.
+@18
+- am listening it :: to가 없고, which가 이미 목적어이므로 it을 또 쓰지 않습니다.
+- 고칠 필요 없음 :: listen은 to가 있어야 '~을 듣다'가 됩니다.
+- listen it :: am과 -ing가 사라졌고 to도 없습니다.
+@19
+- The boy Tom hit is Ben. | The boy whom Tom hit is Ben. | The boy that Tom hit is Ben. :: 때린 쪽은 톰이고 맞은 쪽이 벤입니다.
+@20
+- The man who was tall sat down. :: 관계대명사 who가 그대로 있습니다.
+- The man next to me was very tall. :: next to me는 전치사로 꾸민 말이라 생략된 관계대명사가 없습니다.
+- The tall man sat next to me. :: 주어와 동사가 하나뿐이라 관계대명사가 들어갈 곳이 없습니다.
+@34
+- ⓑ, ⓓ :: ⓑ는 주격이고 ⓓ는 소유격이라 둘 다 뺄 수 없습니다.
+- ⓒ, ⓓ :: ⓓ의 소유격 whose는 뺄 수 없습니다.
+- ⓐ, ⓑ :: ⓑ는 주격이라 혼자 뺄 수 없습니다.
+@35
+- we played it - which - was :: (A)에 it을 또 썼습니다.
+- we played - who - were :: (B)의 상은 사람이 아니고, (C)의 주어는 한 명입니다.
+- we played it - who - were :: (A), (B), (C) 모두 맞지 않습니다.

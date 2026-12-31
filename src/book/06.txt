@@ -94,7 +94,7 @@
 ! **play the piano와 play soccer를 짝으로 외우세요.** 악기에는 the, 운동에는 없음입니다.
 ! **a에는 '~마다'라는 뜻도 있습니다.** once **a** week는 일주일에 한 번, two glasses **a** day는 하루에 두 잔입니다.
 ? I have a lot of (homework / homeworks). >> homework :: 숙제는 셀 수 없습니다.
-? He plays (guitar / the guitar) in a band. >> the guitar :: 악기 앞에는 the를 씁니다.
+? He plays (an / the) guitar in a band. >> the :: 악기 앞에는 the를 씁니다.
 ## 시험에는 이렇게 나옵니다
 |시험에서 묻는 말|푸는 방법|
 |여럿을 나타내는 모양이 **잘못된 것**은?|끝소리 → y 앞 글자 → 제멋대로 명사 순서로 보기|

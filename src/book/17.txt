@@ -19,7 +19,7 @@
 * I decided not to go. = 나는 가지 않기로 결정했다.
 to부정사, 다음 단원의 동명사, 나중에 배울 분사를 묶어 **준동사**라고 합니다. 동사에서 나왔지만 이제 **엔진이 아닌 말**입니다.
 ? She likes to (reads / read). >> read :: to 뒤에는 동사원형입니다.
-? He promised (to not / not to) be late. >> not to :: not은 to 앞에 옵니다.
+? He promised (don't / not to) be late. >> not to :: not은 to 앞에 옵니다.
 ? They plan (travel / to travel) next year. >> to travel :: plan이 엔진이므로 travel에는 to를 씌웁니다.
 ## 목적어 칸: ~하기를
 가장 많이 쓰는 자리입니다. 아래 동사들은 뒤에 to부정사를 좋아합니다.

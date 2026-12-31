@@ -50,7 +50,7 @@ famous, useful, difficult처럼 두 마디 이상인 단어는 대개 more, most
 * February is the shortest month of the year. = 2월은 일 년 가운데 가장 짧은 달이다.
 **one of the + 최상급 + 여럿**은 '가장 ~한 것들 **가운데 하나**'입니다.
 * He is one of the most popular singers in Korea. = 그는 한국에서 가장 인기 있는 가수 가운데 한 명이다.
-? She is the smartest student (in / of) our school. >> in :: 학교는 장소입니다.
+? 장소 앞에는? She is the smartest student (in / of) our school. >> in :: 학교는 장소입니다.
 ? one of the best (movie / movies) >> movies :: 여럿 가운데 하나이므로 여럿입니다.
 ## 자주 틀리는 것
 ! **두 번 표시하지 마세요.** **more** tall**er**(X), the **most** big**gest**(X) more나 -er 가운데 하나만 씁니다.

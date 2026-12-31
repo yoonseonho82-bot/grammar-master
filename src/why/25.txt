@@ -1,0 +1,85 @@
+@1
+- People :: 부르는 사람을 나타내는 주어입니다.
+- the city :: 부르는 대상인 목적어입니다.
+- call :: 문장의 엔진인 동사입니다.
+@2
+- to tired :: make 뒤에는 to를 쓰지 않습니다.
+- be tire :: 우리의 상태이므로 be 없이 형용사 tired만 씁니다.
+- tiredly :: 부사는 목적어의 상태를 설명하지 못합니다.
+@3
+- quietly :: 부사는 목적어의 상태를 설명하지 못합니다.
+- to quiet :: 형용사 앞에 to를 붙이지 않습니다.
+- quietness :: quietness는 '조용함'이라는 명사라 교실과 같지 않습니다.
+@4
+- They named the baby to Hana. :: 이름 앞에 to를 쓰지 않습니다.
+- They named the baby as is Hana. :: 목적어와 이름 사이에는 아무 말도 넣지 않습니다.
+- They named Hana the baby. :: 목적어 the baby가 이름보다 먼저 와야 합니다.
+@5
+- reading :: advise 뒤의 사람 다음에는 -ing를 쓰지 않습니다.
+- read :: to가 빠졌습니다.
+- that read :: 목적어 me 뒤에 that을 바로 붙이지 않습니다.
+@6
+- not make :: to가 빠졌습니다.
+- to not making :: to 뒤에는 동사원형이 와야 하고 not은 to 앞에 놓습니다.
+- don't make :: 명령문의 don't를 그대로 옮길 수 없습니다.
+@7
+- 알 수 없음 :: 목적어 him이 to play를 할 사람임을 알 수 있습니다.
+- 두 사람 모두 :: 그녀는 바라기만 합니다.
+- 그녀(She) :: 그녀는 바라는 사람이고, 치는 사람은 him입니다.
+@8
+- used :: let 뒤의 동사는 과거형으로 바꾸지 않습니다.
+- to use :: let은 목적어 뒤에 to를 쓰지 않습니다.
+- using to :: -ing 뒤에 to를 붙이는 모양은 없습니다.
+@9
+- goes down :: 목적어 뒤의 동사에는 s를 붙이지 않습니다.
+- to go down :: watch는 목적어 뒤에 to를 쓰지 않습니다.
+- went down :: 목적어 뒤의 동사는 과거형으로 바꾸지 않습니다.
+@10
+- to fix :: have는 목적어 뒤에 to를 쓰지 않습니다.
+- fix | fixing :: 자전거가 스스로 고치는 뜻이 됩니다.
+@11
+- encouraged | wanted | allowed :: 목적어 뒤에 to부정사를 쓰는 동사라 들어갈 수 있습니다.
+@12
+- You helped me. :: 목적어 하나만 온 바른 문장입니다.
+- I asked you to help me. :: ask + 사람 + to부정사의 바른 문장입니다.
+- I want you to help me. :: want + 사람 + to부정사의 바른 문장입니다.
+@13
+- He made me angry. :: 나 = 화난 상태인 5형식입니다.
+- He made me his partner. :: 나 = 그의 짝인 5형식입니다.
+- He made his mom proud. :: 엄마 = 자랑스러운 상태인 5형식입니다.
+@14
+- This blanket keeps the baby to warm. :: 형용사 앞에 to를 붙이지 않습니다.
+- This blanket keeps the baby warmly. :: 상태를 설명하는 자리이므로 부사 warmly를 쓸 수 없습니다.
+- This blanket keeps warm the baby to. :: 목적어 the baby가 warm보다 먼저 와야 합니다.
+@15
+- The guard told the man to stop. :: tell + 사람 + to부정사의 바른 문장입니다.
+- The guard made the man stop. :: make + 사람 + 동사원형의 바른 문장입니다.
+- The guard ordered the man to stop. :: order + 사람 + to부정사의 바른 문장입니다.
+@16
+- My sister told me to not touching her cake. :: to 뒤에 -ing를 썼습니다.
+- My sister told me don't touch her cake. :: 명령문의 don't를 그대로 옮길 수 없습니다.
+- My sister told not me to touch her cake. :: not은 me 앞이 아니라 to 앞에 놓습니다.
+@17
+- 나는 빈 상자를 찾아 주었다. :: '찾아 주었다'와 empty box가 아닙니다. empty가 목적어 뒤에 있습니다.
+- 나는 그 상자를 비웠다. :: 비운 것이 아니라 비어 있는 상태를 알게 된 것입니다.
+- 나는 상자에게 빈 것을 주었다. :: 상자에게 무엇을 준 것이 아닙니다.
+@18
+- to pick - to sit :: make 뒤에는 to를 쓰지 않습니다.
+- pick - to sit :: get에는 to가 필요하고 make에는 to를 쓰지 않습니다.
+- pick - sit :: get은 목적어 뒤에 to가 필요합니다.
+@19
+- I heard my friend shout. :: hear + 목적어 + 동사원형의 바른 문장입니다.
+- I heard my friend shouting. :: hear + 목적어 + -ing의 바른 문장입니다.
+- I heard my friend's voice. :: 목적어 하나만 온 바른 문장입니다.
+@20
+- finished :: 우리가 직접 끝내므로 p.p.를 쓰지 않습니다.
+- 고칠 필요 없음 :: expect는 목적어 뒤에 to가 필요합니다.
+- finishing :: expect는 목적어 뒤에 -ing를 쓰지 않습니다.
+@34
+- ⓒ, ⓓ :: ⓓ의 시계는 받은 물건인 두 번째 목적어입니다.
+- ⓑ, ⓓ :: 엽서와 시계는 둘 다 두 번째 목적어입니다.
+- ⓐ, ⓑ :: ⓑ의 엽서는 받은 물건인 두 번째 목적어입니다.
+@35
+- walk - easy - to laugh :: (A)에 to가 빠졌고 (C)에는 to를 쓰지 않습니다.
+- to walk - easy - to laugh :: (C) make 뒤에는 to를 쓰지 않습니다.
+- to walk - easily - laugh :: (B) 상태를 설명하는 자리에 부사를 쓸 수 없습니다.

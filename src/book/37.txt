@@ -128,19 +128,19 @@ A와 B는 **같은 모양**이어야 합니다. 명사면 명사, -ing면 -ing, 
 @c 어법상 틀린 문장은? :: He was so busy so that he skipped lunch. | He was so busy that he skipped lunch. | He skipped lunch because he was busy. | He was busy, so he skipped lunch. :: '너무 ~해서'는 so ~ that입니다.
 @c 빈칸에 알맞은 말은? Not only the teachers but also the principal ___ at the festival. :: was | were | are | be :: 가까운 the principal에 맞춥니다.
 =3
-@w 틀린 부분을 고쳐 다시 쓰세요. Although her illness, she smiled. :: Despite her illness, she smiled. / In spite of her illness, she smiled. :: 뒤에 명사만 있으므로 전치사가 필요합니다.
-@w both ~ and를 써서 한 문장으로 쓰세요. My mom likes jazz. My dad likes jazz, too. :: Both my mom and my dad like jazz. / Both my mom and dad like jazz. / Both my dad and my mom like jazz. :: 여럿이므로 like입니다.
+@w Although를 알맞은 전치사로 고쳐 다시 쓰세요. Although her illness, she smiled. :: Despite her illness, she smiled. / In spite of her illness, she smiled. :: 뒤에 명사만 있으므로 전치사가 필요합니다.
+@w both ~ and를 써서 한 문장으로 쓰세요. My mom likes jazz. My dad likes jazz, too. :: Both my mom and my dad like jazz. / Both my mom and dad like jazz. / Both my dad and my mom like jazz. / Both my dad and mom like jazz. :: 여럿이므로 like입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. Either my friends or my brother have the ticket. :: Either my friends or my brother has the ticket. :: 가까운 my brother에 맞춥니다.
 @w 빈칸에 알맞은 두 단어를 쓰세요. I set the alarm ___ ___ I could wake up early. :: so that :: '일찍 일어나려고'라는 목적입니다.
 @w because of를 because로 바꿔 다시 쓰세요. We couldn't sleep because of the noise. (it, noisy를 쓸 것) :: We couldn't sleep because it was noisy. :: because 뒤에는 주어 + 동사입니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. I met her during I was traveling. :: I met her while I was traveling. :: 뒤에 주어 + 동사가 있습니다.
+@w during을 알맞은 말로 고쳐 다시 쓰세요. I met her during I was traveling. :: I met her while I was traveling. / I met her when I was traveling. :: 뒤에 주어 + 동사가 있습니다.
 @o 그는 부자이지만 돈을 거의 쓰지 않는다. :: Although he is rich, he rarely spends money. / He rarely spends money although he is rich. :: '~이지만'이고 뒤에 주어 + 동사가 오므로 접속사 Although입니다.
-@o 나는 그 영화도 그 책도 좋아하지 않는다. :: I like neither the movie nor the book. :: neither A nor B에는 이미 부정이 들어 있습니다.
+@o 나는 그 영화도 그 책도 좋아하지 않는다. :: I like neither the movie nor the book. / I like neither the book nor the movie. :: neither A nor B에는 이미 부정이 들어 있습니다.
 @o 설령 네가 틀리더라도 나는 네 편이다. :: Even if you are wrong, I am on your side. / I am on your side even if you are wrong. :: 아직 정해지지 않은 일을 가정하므로 even if를 씁니다.
 @o 형은 운동을 좋아하는 반면 나는 독서를 좋아한다. :: My brother likes sports, while I like reading. / While my brother likes sports, I like reading. :: 두 사람의 다른 점을 견주므로 '~하는 반면에'의 while입니다.
 =4
 @w 같은 뜻이 되도록 despite를 써서 바꿔 쓰세요.\nAlthough the weather was bad, they enjoyed the trip. :: Despite the bad weather, they enjoyed the trip. / They enjoyed the trip despite the bad weather. :: despite 뒤에는 명사가 오므로 the bad weather로 줄입니다.
 @w 조건에 맞게 영어로 쓰세요. '이 앱은 무료일 뿐만 아니라 쓰기 쉽다.'\n조건: This app으로 시작하고 not only, but also, free, easy to use를 쓸 것 :: This app is not only free but also easy to use. :: free와 easy가 같은 형용사로 나란히 놓입니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe island is famous for both its beaches and that it has good food. :: The island is famous for both its beaches and its good food. / The island is famous for both its beaches and good food. :: both A and B에서 A가 명사이므로 B도 명사로 맞춥니다.
-@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\n(A)[Though / Despite] many people doubted her, she never gave up. She practiced every day (B)[so that / so] she could be the best. Neither rain nor snow (C)[was / were] a problem for her. :: Though - so that - was | Though - so - were | Despite - so that - was | Despite - so - were :: (A) 뒤에 주어 + 동사, (B) '되려고'라는 목적, (C) 가까운 snow에 맞춥니다.
+@C (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\n(A)[Though / Despite] many people doubted her, she never gave up. She practiced every day (B)[so that / because of] she could be the best. Neither rain nor snow (C)[was / were] a problem for her. :: Despite - so that - was | Though - because of - were | *Though - so that - was | Despite - because of - were :: (A) 뒤에 주어 + 동사, (B) '되려고'라는 목적, (C) 가까운 snow에 맞춥니다.
 @c 어법상 바른 것끼리 묶은 것은?\nⓐ The flight was delayed due to fog.\nⓑ She is loved by both children or adults.\nⓒ He fell asleep while the lesson.\nⓓ Even though I had a map, I got lost. :: ⓐ, ⓓ | ⓐ, ⓑ | ⓑ, ⓒ | ⓒ, ⓓ :: ⓑ는 both ~ and, ⓒ는 during the lesson이 맞습니다.
