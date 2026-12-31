@@ -53,6 +53,7 @@ def f(s):
     s=re.sub(r"((?:<b>)?[A-Za-z](?:[A-Za-z0-9'’ ,-]|</?b>|\.(?! ))*[.?]?)\(X\)",r'<s>\1</s><i class="x">✕</i>',s)
     s=re.sub(r'(\(?)___([.?!,)]+)',r'<span class="nw">\1___\2</span>',s)
     return s.replace('(O)','<i class="o">○</i>').replace('___','<u class="bl"></u>')
+ht=lambda x:re.sub(r'([가-힣]+·[가-힣]+,?)',r'<span class="nw">\1</span>',nw(x)) if UN[0]>55 else nw(x)   # 4권부터 가운뎃점으로 묶인 말은 제목에서 한 줄에
 nw=lambda x:re.sub(r'(~[가-힣]+(?: 위해)?|-ing)',r'<span class="nw">\1</span>',x)   # 물결표나 -ing가 줄 끝에서 갈라지지 않게
 hd=lambda x:re.sub(r'(had been <span class="nw">-ing</span>|w(?:ill|ould) have p\.p\.|were to, should)',r'<span class="nw">\1</span>',x) if UN[0]>38 and re.search(r'had been <|have p\.p\.|were to, should',x) else nw(x)   # 제목의 영어 덩어리는 한 줄에
 _f=f
@@ -142,7 +143,7 @@ def unit(n):
     G={h:L for h,L in S}
     warm='' if '되짚기' not in G else ck([b for b in G.get('되짚기',[]) if b[0]=='c']).replace('>바로 확인<','>앞 단원 되짚기<')
     first=[(h,L) for h,L in S if h.startswith('먼저 보기')][0]
-    op=f'<section class="open"><div class="hero"><div class="no1"><small>UNIT</small>{n:02d}</div><div class="tt"><h1 style="--z:{44 if len(U["title"])<9 else 35 if len(U["title"])<15 else 30}pt">{nw(U["title"])}</h1><p>{f(U["goal"])}</p></div><div class="ow">{owl("ok")}</div></div><div class="in"><div class="see"><h2><small>먼저 보기</small>{f(first[0].split(": ",1)[-1])}</h2>{body(first[1])}</div>{warm and f"<div class=warm>{warm}</div>"}</div></section>'
+    op=f'<section class="open"><div class="hero"><div class="no1"><small>UNIT</small>{n:02d}</div><div class="tt"><h1 style="--z:{44 if len(U["title"])<9 else 35 if len(U["title"])<15 else 30}pt">{ht(U["title"])}</h1><p>{f(U["goal"])}</p></div><div class="ow">{owl("ok")}</div></div><div class="in"><div class="see"><h2><small>먼저 보기</small>{f(first[0].split(": ",1)[-1])}</h2>{body(first[1])}</div>{warm and f"<div class=warm>{warm}</div>"}</div></section>'
     o='';pt=0
     for h,L in S:
         if h=='되짚기' or h.startswith('먼저 보기'):continue

@@ -62,3 +62,9 @@
 59|svo/mmm smmm/vom svo/mmmm
 60|smm/vm smsvo/vc smm/mvo
 61|svo/vocc svo/oom svmm
+62|msvo/vsvo mvsm svm/sm
+63|svccmsvom svmsvom svmsvoc
+64|smmvo svoc/vmsv svom/mmsvc
+65|osv/vmsv mmosv/sv svo/msvo
+66|smm/vmcoo svcmm svmmsv
+67|svom/vcsv mssvm/vom smm/vvm

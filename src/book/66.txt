@@ -12,6 +12,7 @@
 %+ s | 📦 | a *quick* answer | 명사를 꾸밈 → 형용사
 %+ c | 🟰 | The answer is *quick*. | 보어 → 형용사
 %+ v | 🏃 | He answered *quickly*. | 동사를 꾸밈 → 부사
+## 세 번만 차례로 묻기
 |차례|묻는 것|답|
 |1|명사를 꾸미나?|형용사|
 |2|주어나 목적어를 설명하는 보어 자리인가?|형용사|
@@ -93,8 +94,8 @@ every, each는 하나로 세지만 their로 받는 것도 요즘은 바른 말�
 ## 대동사: 동사를 대신하는 do, be, 조동사
 앞에 나온 동사를 되풀이하지 않으려고 쓰는 말입니다. **앞의 동사가 무엇인지**가 기준입니다.
 %proverb|앞이 일반동사면 do, be동사면 be, 조동사면 그 조동사|rows
-%+ 일반동사 | He:s runs:v faster_than:m I:s do.:c
-%+ be동사 | He:s is:v taller_than:m I:s am.:c
+%+ 일반동사 | He:s runs:v faster_than:m I:s do.:v
+%+ be동사 | He:s is:v taller_than:c I:s am.:v
 |앞의 동사|대신하는 말|
 |일반동사 (runs, went)|do, does, did|
 |be동사|be동사|

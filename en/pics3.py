@@ -414,3 +414,73 @@ SPOT.update({56:{'엔진과 가짜':'fakeeng','공식':'eqplus','끊는 자리':
 59:{'무엇을 꾸미는지':'nextdoor','앞에서도':'bothside','겹친 관계사':'tail2','I think가':'ithinkp','문장을 꾸미는':'askq','한 겹씩':'onionp'},
 60:{'끼어드는 말':'handle','모든 쉼표가':'comma3','동격':'appo','줄표와':'dashcol','문장 가운데':'howfront','끼어든 말과 수':'liftagr'},
 61:{'나란히 놓을':'balance','to는 한':'toab','짝을 찾는':'backand','셋 이상':'abc3','짝 접속사의':'bothand','비교에도':'athanb'}})
+# 62~67단원
+eleph=lambda x,y,k=1,e='':g(x,y,k,pa('M112 40Q134 40 134 70Q134 92 122 92Q116 92 118 84Q124 84 122 70Q120 60 108 62Z','#b9c4d3' if not e else '#fff',e)+pa('M8 58Q8 22 52 20H84Q118 22 118 50Q118 70 100 72V98H82V78H40V98H20V76Q8 70 8 58Z','#b9c4d3' if not e else '#fff',e)+pa('M66 28Q58 62 80 62Q98 60 94 32Q82 20 66 28Z','#d5dde8' if not e else '#fff',e)+f'<circle cx="104" cy="42" r="3.500" fill="{D}"/>')
+hole=lambda x,y,k=1:g(x,y,k,rr(2,22,42,46,'#ff8f8f',5)+rr(44,36,44,32,'#ff8f8f',5)+rr(12,30,22,16,'#dff1fb',2)+f'<circle cx="66" cy="50" r="15" fill="#fff" stroke="{D}" stroke-width="4" stroke-dasharray="6 6"/>'+tx(66,58,'?',22,'#ff7a3d')+ci(20,74,10,'#fff')+ci(66,78,8,'#fff'))
+mirror=lambda x,y,k=1:g(x,y,k,f'<ellipse cx="40" cy="44" rx="34" ry="40" fill="#dff1fb" {O}/>'+pa('M22 40L40 20M28 58L56 28','none').replace(D,'#fff')+pa('M40 84V104M22 106H58','none','stroke-width="7"'))
+new7={
+# 62
+'firstbox':s(tag(0,30,84,'?','#fff',30,52,dash)+pa('M90 56H102','none')+tag(106,30,58,'동사','#ffd0c4',22,52)+pa('M168 56H178','none')+tag(182,30,58,'주어','#dbe8ff',22,52)+xx(66,8,.62),244,106),
+'compfront':tile([('보어','c'),('be','v'),('주어','s')],25),
+'objfront':tile([('목적어','o'),('주어','s'),('동사','v')],25),
+'objback':s(tag(0,40,58,'동사','#ffd0c4',22,48)+tag(66,40,46,'…','#fff',24,48,dash)+tag(120,40,98,'긴 목적어','#d3f2dd',21,48)+hop(90,196,34),222,94),
+'overlay':s(tag(0,6,70,'Tom','#dbe8ff',23,42)+tag(76,6,74,'likes','#ffd0c4',23,42)+tag(0,60,70,'Jane','#dbe8ff',23,42)+tag(76,60,74,'likes','#fff',23,42,dash).replace(f'fill="{D}">likes','fill="#9aa5b8">likes')+pa('M160 28Q184 54 162 80','none','stroke-width="6"')+pa('M172 72L152 86L174 94Z','#ff7a3d'),190,108),
+'glueback':s(inn('glue')[:inn('glue').rindex('<text')]+tag(82,46,96,'which','#fff',26,52,dash).replace(f'fill="{D}">which','fill="#9aa5b8">which'),182,118),
+# 63
+'findown':s(tag(0,40,86,'Bees','#dbe8ff',25,48)+tag(112,40,80,'They','#dbe8ff',25,48)+hop(152,52,34),196,94),
+'sumup':s(''.join(limb(f'M8 {y}H{w}','#c9d3df',7) for y,w in ((18,92),(42,84),(66,92),(90,60)))+arrow(104,56,18)+tag(150,30,84,'This ~','#ffedb5',23,52),238,110),
+'signs6':s(limb('M56 6V110','#c98a4e',8)+pa('M10 12H88L104 26L88 40H10Z','#ffd0c4')+pa('M102 48H26L10 62L26 76H102Z','#d3f2dd')+tx(52,34,'but',20)+tx(60,70,'also',20),112,114),
+'vs2':s(tag(0,6,150,'on the other hand','#fff',16,42)+tag(0,58,150,'on the contrary','#ffedb5',17,42),154,106),
+'hidlink':s(loco(4,14)+tag(98,44,62,'왜?','#fff',22,44,dash)+loco(168,14),262,104),
+'ordertag':s(tag(0,30,56,'a','#dbe8ff',27,52)+arrow(66,56,14)+tag(108,30,64,'the','#dbe8ff',26,52)+arrow(182,56,14)+tag(224,30,52,'it','#dbe8ff',27,52),280,106),
+'rl1':s(eleph(0,2),138,106),'rl2':s(tag(0,28,58,'It','#dbe8ff',28,50)+pa('M64 54H80M64 66H80','none','stroke-width="6"').replace('54H','48H').replace('66H','60H')+eleph(86,4,.92),214,104),
+'rl3':s(tag(0,28,72,'But','#ffedb5',27,50)+pa('M88 80H128Q154 78 154 54Q154 32 128 30H104','none','stroke-width="8"')+pa('M110 12L84 30L110 48Z','#ff7a3d'),162,104),
+# 64
+'trueverb':s(loco(0,16,.95)+tag(94,36,62,'to ~','#fff',22,46,dash)+tag(162,36,64,'-ing','#fff',22,46,dash),230,104),
+'four4s':s(''.join(g(i*50,0,1,rr(2,78-i*18,48,30+i*18,c,4)+tx(26,70-i*18,str(i+1),22,'#e2540f')) for i,c in enumerate(('#dbe8ff','#b9d2fb','#8fb6f7','#5b9bf0'))),204,112),
+'twoface':s(tag(46,2,76,'-ed','#fff',26,42)+pa('M66 48L44 64M102 48L124 64','none','stroke-width="6"')+tag(0,66,80,'~했다','#ffd0c4',21,40)+tag(90,66,80,'~된','#fff',21,40,dash),174,110),
+'pickv3':tile([('-ing','w'),('p.p.','w'),('to','w')],27),
+'engchk':tile([('수','v'),('때','v'),('태','v')],28),
+'headv':s(tag(0,30,72,'Eat','#ffd0c4',26,52)+tag(80,30,88,'Eating','#dbe8ff',24,52)+tag(176,30,88,'To eat','#fff',24,52,dash),268,106),
+'commano':s(loco(0,14)+tx(110,92,',',66,'#ff7a3d')+loco(136,14)+xx(98,0,.7),232,104),
+# 65
+'bh1':s(loco(4,14)+tick(82,0,.85),122,102),'bh2':s(g(0,0,1,rr(6,30,92,70,'#e8b87a',5)+rr(0,18,104,20,'#d9a066',4)+rr(44,18,16,82,'#f3dcb8',1)),108,106),'bh3':s(hole(4,14),98,102),
+'pairs2':s(tag(0,6,88,'while','#fff',23,42)+loco(96,-10,.72)+tag(0,58,88,'during','#fff',22,42)+tag(98,58,64,'명사','#dbe8ff',22,42),168,106),
+'that4':s(face('think','#fff')+face('happy','#dbe8ff',96)+face('smile','#d3f2dd',192)+face('wink','#ffedb5',288),400,112),
+'twice':s(tag(0,28,60,'명사?','#dbe8ff',20,50)+tag(76,28,62,'what','#fff',22,50)+tag(154,28,62,'빠짐?','#d3f2dd',20,50,dash)+pa('M66 53H70M144 53H148','none'),220,104),
+'holechk':s(hole(0,10,.95)+g(96,8,.86,inn('lens')),196,108),
+'inwhich2':s(tag(0,40,46,'in','#fff',25,48)+tag(52,40,84,'which','#d3f2dd',24,48)+tag(164,40,46,'in','#fff',25,48,dash)+hop(188,30,34),214,94),
+'whetherq':tile([('whether','w'),('?','w')],27),
+'howno':s(loco(0,14)+tag(98,40,104,'however','#fff',22,44)+loco(210,14)+xx(166,4,.62),306,104),
+# 66
+'aj1':s(tag(0,30,78,'quick','#fff',23,50)+arrow(86,55,12)+tag(124,30,92,'answer','#dbe8ff',23,50),220,106),
+'aj2':tile([('answer','s'),('=','w'),('quick','c')],25),
+'aj3':s(run(4,8,.98)+pa('M112 40H146M118 58H146M112 76H146','none','stroke-width="6"').replace(D,'#9bb4d8'),152,112),
+'ask3':tile([('명사?','s'),('보어?','c'),('나머지','w')],24),
+'lookc':tile([('look','v'),('형용사','c')],26),
+'advpp':tile([('newly','w'),('built','w'),('명사','s')],24),
+'hardly2':s(tag(0,30,78,'hard','#fff',25,50)+pa('M86 48H104M86 62H104','none','stroke-width="6"')+limb('M88 76L102 34','#e5352b',5)+tag(112,30,92,'hardly','#ffedb5',24,50),208,106),
+'mostall':tile([('most','w'),('almost all','w')],24),
+'pronum':tile([('it','o'),('them','o'),('-self','o')],25),
+'rest3':s(ci(24,56,20,'#5b9bf0')+ci(72,56,20,'#fff')+pa('M94 56H106','none')+ci(132,56,20,'#5b9bf0')+ci(178,56,20,'#fff')+ci(224,56,20,'#fff'),248,106),
+'mirrorself':s(kid(0,14,.86,'#5b9bf0')+mirror(100,2,.98)+g(118,22,.44,kid(0,0,1,'#5b9bf0')),182,114),
+'doam':tile([('runs','v'),('do','v'),('is','v'),('am','v')],23),
+# 67
+'tk4':s(tag(0,40,86,'fruits','#d3f2dd',23,48)+tag(112,40,82,'them','#d3f2dd',24,48)+hop(152,48,34),198,94),
+'tk3':s(tag(0,30,84,'what','#fff',25,50)+hole(90,8,.95),182,104),
+'checkl':s(rr(6,4,96,106,'#fff',6)+rr(34,-2,40,16,'#c9d3df',4)+''.join(rr(18,y,14,14,'#dbe8ff',2)+limb(f'M44 {y+7}H88','#c9d3df',5) for y in (26,52,78))+tick(16,16,.6)+tick(16,42,.6),110,114),
+'abcbox':tile([('A','v'),('B','o'),('C','c')],29),
+'abcbox2':tile([('A','o'),('B','c'),('C','v')],29),
+'trap':s(tag(0,30,86,'number','#dbe8ff',20,50)+tag(92,30,84,'people','#fff',20,50,dash)+tag(182,30,58,'is','#ffd0c4',25,50)+xx(118,6,.6),244,104),
+'timer90':s(g(0,2,.92,inn('clock'))+tag(108,30,92,'1분 30초','#ffedb5',19,50),204,108),
+'againcal':s(cal(2,8,.98,dots)+pa('M118 74Q146 78 148 54Q148 32 124 32','none','stroke-width="7"')+pa('M130 16L106 32L130 48Z','#ff7a3d'),156,112),
+}
+for _k in new7:assert _k not in P,_k
+P.update(new7)
+CARD.update({'relay':['rl1','rl2','rl3'],'behind':['bh1','bh2','bh3'],'adjadv':['aj1','aj2','aj3'],'ticket':['fm1','ap3','tk3','tk4']})
+SPOT.update({62:{'문장의 첫 칸이':'firstbox','형용사나 분사가':'compfront','목적어가 앞에':'objfront','긴 목적어가':'objback','빠진 말 채우기 1':'overlay','빠진 말 채우기 2':'dropsb','빠진 말 채우기 3':'glueback'},
+63:{'대신하는 말의':'findown','this + 명사':'sumup','연결어 여섯':'signs6','헷갈리는 짝':'vs2','연결어가 없는데':'hidlink','글의 순서':'ordertag'},
+64:{'진짜 동사와':'trueverb','푸는 순서':'four4s','-ed의':'twoface','준동사로 정했다면':'pickv3','엔진으로 정했다면':'engchk','문장 맨 앞':'headv','쉼표만으로는':'commano'},
+65:{'접속사와 전치사':'pairs2','that의 네':'that4','결정표':'twice','뒤가 빠졌는지':'holechk','전치사 + 관계':'inwhich2','의문사, ':'whetherq','연결 부사는':'howno'},
+66:{'세 번만':'ask3','보어를 부르는':'lookc','분사와 명사':'advpp','-ly가':'hardly2','조심할 모양':'mostall','대명사':'pronum','하나, 나머지':'rest3','-self가':'mirrorself','대동사':'doam'},
+67:{'밑줄 모양별':'checkl','다섯 걸음':'five','섞어 풀기 연습 1':'abcbox','섞어 풀기 연습 2':'abcbox2','함정':'trap','시간 관리':'timer90','틀린 문제':'againcal'}})

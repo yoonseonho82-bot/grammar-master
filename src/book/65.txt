@@ -45,8 +45,8 @@
 |**없다**|**빠졌다**|**what**|
 |**없다**|**온전하다**|**that**, whether, if, how, when 들|
 %decide|앞에 명사가 있는지, 뒤가 온전한지 두 번 묻는다|rows
-%+ what | I_know:m what:c he:s wants.:v
-%+ that | I_know:m that:c he:s wants:v money.:o
+%+ what | I:s know:v what:o he:s wants.:v
+%+ that | I:s know:v that:m he:s wants:v money.:o
 & 앞을 보고 **'명사 있어?'**, 뒤를 보고 **'빠졌어?'** 두 번이면 끝입니다.
 ? This is the reason (which / why) he left. >> why :: he left가 온전합니다.
 ? She gave me (that / what) I needed. >> what :: 앞의 me는 꾸밈을 받는 말이 아니고 needed의 목적어가 빠졌습니다.
