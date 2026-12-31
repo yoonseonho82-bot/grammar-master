@@ -130,16 +130,16 @@ though 무리 말고도 이런 모양이 있습니다.
 @c 'He didn't realize his mistake until he got home.'의 뜻은? :: 그는 집에 가고 나서야 실수를 깨달았다. | 그는 집에 갈 때까지 실수하지 않았다. | 그는 실수를 깨닫고 집에 갔다. | 그는 집에 가서도 실수를 몰랐다. :: not A until B는 'B하고 나서야 A하다'입니다.
 @c 빈칸에 들어갈 수 없는 말은? She spoke slowly ___ everyone could understand. :: in case of | so that | in order that | so :: in case of 뒤에는 명사만 옵니다.
 =3
-@w unless를 써서 바꿔 쓰세요. If you don't wear a helmet, you can't ride here. :: Unless you wear a helmet, you can't ride here. :: not을 뺍니다.
+@w unless를 써서 바꿔 쓰세요. If you don't wear a helmet, you can't ride here. :: Unless you wear a helmet, you can't ride here. / You can't ride here unless you wear a helmet. :: not을 뺍니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. Once you will try it, you will like it. :: Once you try it, you will like it. :: 때와 조건의 곁가지에는 현재형입니다.
 @w 빈칸에 알맞은 두 단어를 쓰세요. '추울까 봐' Take gloves ___ ___ it gets cold. :: in case :: 미리 준비합니다.
 @w Though로 시작하여 다시 쓰세요. Rich as he is, he is not happy. :: Though he is rich, he is not happy. / Although he is rich, he is not happy. :: 앞으로 나간 형용사를 제자리로 돌립니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. In case an accident, call this number. :: In case of an accident, call this number. :: 명사 앞에는 in case of입니다.
 @w 빈칸에 알맞은 세 단어를 쓰세요. '~하기만 하면' You can use my computer ___ ___ ___ you ask first. :: as long as / so long as :: 허락의 조건입니다.
-@o 이제 봄이 왔으니 꽃을 심자. :: Now that spring is here, let's plant flowers. :: '이제 ~하니까'는 now that이고 뒤에 주어 + 동사가 옵니다.
+@o 이제 봄이 왔으니 꽃을 심자. :: Now that spring is here, let's plant flowers. / Let's plant flowers now that spring is here. :: '이제 ~하니까'는 now that이고 뒤에 주어 + 동사가 옵니다.
 @o 나는 늦지 않으려고 택시를 탔다. :: I took a taxi so that I wouldn't be late. :: '~하지 않으려고'이므로 so that을 쓰고, took에 맞춰 wouldn't입니다.
-@o 그녀는 울 때마다 나에게 전화한다. :: Every time she cries, she calls me. :: every time이 접속사 노릇을 합니다.
-@o 네가 사과하지 않는 한 나는 말하지 않을 것이다. :: I won't talk unless you say sorry. :: unless에 not이 들어 있으므로 뒤는 긍정으로 씁니다.
+@o 그녀는 울 때마다 나에게 전화한다. :: Every time she cries, she calls me. / She calls me every time she cries. :: every time이 접속사 노릇을 합니다.
+@o 네가 사과하지 않는 한 나는 말하지 않을 것이다. :: I won't talk unless you say sorry. / Unless you say sorry, I won't talk. :: unless에 not이 들어 있으므로 뒤는 긍정으로 씁니다.
 =4
 @w not ~ until을 써서 같은 뜻의 문장으로 바꿔 쓰세요.\nI understood the joke only after my friend explained it. :: I didn't understand the joke until my friend explained it. / I did not understand the joke until my friend explained it. :: '설명하고 나서야 이해했다'입니다.
 @w 조건에 맞게 영어로 쓰세요. '배터리가 다 될 경우에 대비해 나는 충전기를 가지고 다닌다.'\n조건: I carry a charger로 시작하고 my battery, run out을 쓰되 필요하면 모양을 바꿀 것 :: I carry a charger in case my battery runs out. :: 미리 준비하는 뜻이므로 in case, 뒤에는 현재형입니다.

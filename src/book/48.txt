@@ -116,10 +116,10 @@ be동사는 주어가 무엇이든 **were**를 씁니다. 말할 때는 was도 �
 @w As로 시작하는 같은 뜻의 문장으로 바꿔 쓰세요. If I weren't sleepy, I would read more. :: As I am sleepy, I don't read more. / As I'm sleepy, I don't read more. / As I am sleepy, I won't read more. :: 졸리지 않다는 것이 상상이므로 사실은 졸립니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. If he studied, he could passed the test. :: If he studied, he could pass the test. :: 조동사 뒤에는 동사원형입니다.
 @w 빈칸에 알맞은 한 단어를 쓰세요. '내가 너라면 그 말을 믿지 않을 텐데.' If I were you, I ___ believe it. :: wouldn't :: were와 짝을 이루는 would의 부정입니다.
-@o 내가 투명 인간이라면 공짜로 여행할 텐데. :: If I were invisible, I would travel for free. :: 상상이므로 were와 would를 씁니다.
-@o 그가 바쁘지 않다면 우리와 함께할 수 있을 텐데. :: If he weren't busy, he could join us. :: if 쪽은 weren't, 큰 줄기는 could + 원형입니다.
-@o 우리에게 지도가 있다면 길을 찾을 수 있을 텐데. :: If we had a map, we could find the way. :: had와 could가 짝입니다.
-@o 너는 타임머신이 있다면 어디로 가겠니? :: Where would you go if you had a time machine? :: 의문사 + would + 주어 + 원형 순서입니다.
+@o 내가 투명 인간이라면 공짜로 여행할 텐데. :: If I were invisible, I would travel for free. / I would travel for free if I were invisible. :: 상상이므로 were와 would를 씁니다.
+@o 그가 바쁘지 않다면 우리와 함께할 수 있을 텐데. :: If he weren't busy, he could join us. / He could join us if he weren't busy. :: if 쪽은 weren't, 큰 줄기는 could + 원형입니다.
+@o 우리에게 지도가 있다면 길을 찾을 수 있을 텐데. :: If we had a map, we could find the way. / We could find the way if we had a map. :: had와 could가 짝입니다.
+@o 너는 타임머신이 있다면 어디로 가겠니? :: Where would you go if you had a time machine? / If you had a time machine, where would you go? :: 의문사 + would + 주어 + 원형 순서입니다.
 =4
 @w As로 시작하는 같은 뜻의 문장으로 바꿔 쓰세요.\nIf I had enough money, I could buy the bike. :: As I don't have enough money, I can't buy the bike. / As I do not have enough money, I cannot buy the bike. :: 긍정을 부정으로, 과거형을 현재형으로 바꿉니다.
 @w If로 시작하는 가정법 문장으로 바꿔 쓰세요.\nAs she lives far away, I don't see her often. :: If she didn't live far away, I would see her often. / If she did not live far away, I would see her often. / If she didn't live far away, I could see her often. :: 긍정과 부정을 서로 뒤집고 때를 한 칸 뒤로 보냅니다.

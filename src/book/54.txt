@@ -132,7 +132,7 @@ who, which, that 바로 뒤의 동사는 **앞의 명사**에 맞춥니다. **on
 @o 이 신발들의 가격은 너무 비싸다. :: The price of these shoes is too high. :: 핵심은 The price 하나입니다.
 @o 학생들의 절반은 안경을 쓴다. :: Half of the students wear glasses. :: of 뒤의 students가 여럿입니다.
 @o 내가 어제 산 신발은 편하다. :: The shoes that I bought yesterday are comfortable. :: 관계사 덩어리를 묶으면 The shoes가 여럿입니다.
-@o 강 옆에 오래된 집 한 채가 서 있다. :: Beside the river stands an old house. :: 주어 an old house가 동사 뒤에 있으므로 stands입니다.
+@o 강 옆에 오래된 집 한 채가 서 있다. :: Beside the river stands an old house. / An old house stands beside the river. :: 주어 an old house가 동사 뒤에 있으므로 stands입니다.
 =4
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe houses built by the old carpenter is still strong. :: The houses built by the old carpenter are still strong. :: built by the old carpenter를 묶으면 The houses가 남습니다.
 @w 다음 글에서 어법상 틀린 문장을 찾아 바르게 고쳐 쓰세요.\nA number of birds visit this lake in winter. The number of visitors also increase then. Both the birds and the lake are beautiful. :: The number of visitors also increases then. :: 늘어나는 것은 '수' 하나입니다.

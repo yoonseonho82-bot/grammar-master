@@ -31,6 +31,7 @@
 |더 앞선 때 + 당함|(**Having been**) **p.p.**|(Having been) **Born** in Canada, she speaks English.|
 * Having finished the work, he went home. = 일을 끝내고 나서 그는 집에 갔다.
 * Having lost my key, I couldn't open the door. = 열쇠를 잃어버려서 나는 문을 열 수 없었다. (= Because I had lost my key)
+had lost처럼 **had p.p.**는 과거보다 **한 칸 더 앞선 때**입니다. 46단원에서 자세히 배웁니다.
 부정은 **Not having p.p.**입니다. Not having slept well, I was tired.
 ? (Reading / Having read) the book before, I knew the ending. >> Having read :: before가 있으므로 먼저 일어난 일입니다.
 ? As she had lived in China, she spoke Chinese. → ___ ___ in China, she spoke Chinese. >> Having lived :: had p.p.는 Having p.p.로 줄입니다.
@@ -113,9 +114,9 @@ with + 명사 + 분사도 명사가 하면 -ing, 당하면 p.p.
 @w 틀린 부분을 고쳐 다시 쓰세요. He was lying on the bed with his eyes closing. (뜻: 눈을 감은 채) :: He was lying on the bed with his eyes closed. :: 눈은 감기는 것이므로 closed입니다.
 @w 빈칸에 알맞은 한 단어를 쓰세요. '솔직히 말해서 나는 그 계획이 마음에 들지 않는다.' ___ speaking, I don't like the plan. :: Frankly / Honestly :: frankly speaking이 '솔직히 말해서'입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. Shocking by the news, she couldn't speak. :: Shocked by the news, she couldn't speak. / Being shocked by the news, she couldn't speak. :: 그녀가 충격을 받은 쪽입니다.
-@o 창문이 깨진 채 그 차는 길가에 서 있었다. :: The car stood by the road with its windows broken. :: 창문은 깨진 것이므로 with + 명사 + p.p.입니다.
+@o 창문이 깨진 채 그 차는 길가에 서 있었다. :: The car stood by the road with its windows broken. / With its windows broken, the car stood by the road. :: 창문은 깨진 것이므로 with + 명사 + p.p.입니다.
 @o 열심히 연습하고 나서 그 팀은 대회에서 우승했다. :: Having practiced hard, the team won the contest. :: 우승보다 앞선 일이므로 Having p.p.입니다.
-@o 그의 얼굴로 판단하건대 그는 화가 났다. :: Judging from his face, he is angry. :: Judging from이 '~으로 판단하건대'입니다.
+@o 그의 얼굴로 판단하건대 그는 화가 났다. :: Judging from his face, he is angry. / He is angry, judging from his face. :: Judging from이 '~으로 판단하건대'입니다.
 @o 돌로 지어져서 그 집은 여름에 시원하다. :: Built of stone, the house is cool in summer. :: 집은 지어진 것이므로 Built로 시작합니다.
 =4
 @w 분사구문으로 바꿔 쓰세요.\nBecause it was made of glass, the vase broke easily. :: Made of glass, the vase broke easily. / Being made of glass, the vase broke easily. :: 꽃병은 만들어진 쪽이고, Being은 보통 뺍니다.

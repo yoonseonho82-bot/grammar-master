@@ -119,10 +119,10 @@ no matter how로 바꿔 쓸 수 있습니다. **No matter how** hard it is, ...
 @w 틀린 부분을 고쳐 다시 쓰세요. Whoever need help can come to my office. :: Whoever needs help can come to my office. :: whoever가 주어이면 단수로 봅니다.
 @w 복합관계사를 써서 바꿔 쓰세요. Every time I visit her, she is busy. → ___ I visit her, she is busy. (한 단어) :: Whenever :: '~할 때마다'는 whenever입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. However strongly the wind is, the tree will not fall. :: However strong the wind is, the tree will not fall. :: is의 보어이므로 형용사 strong입니다.
-@o 네가 어디에 있든지 나는 너를 찾을 것이다. :: Wherever you are, I will find you. :: 뒤가 온전하므로 wherever입니다.
-@o 누가 이기더라도 우리는 기쁠 것이다. :: Whoever wins, we will be happy. :: 쉼표로 떨어진 '~더라도'입니다.
+@o 네가 어디에 있든지 나는 너를 찾을 것이다. :: Wherever you are, I will find you. / I will find you wherever you are. :: 뒤가 온전하므로 wherever입니다.
+@o 누가 이기더라도 우리는 기쁠 것이다. :: Whoever wins, we will be happy. / We will be happy whoever wins. :: 쉼표로 떨어진 '~더라도'입니다.
 @o 이 방을 마지막에 나가는 사람은 누구든지 불을 꺼야 한다. :: Whoever leaves this room last must turn off the light. :: Whoever 덩어리가 주어이고 엔진은 must turn입니다.
-@o 아무리 천천히 걸어도 너는 도착할 것이다. :: However slowly you walk, you will arrive. :: however 바로 뒤에 부사 slowly가 옵니다.
+@o 아무리 천천히 걸어도 너는 도착할 것이다. :: However slowly you walk, you will arrive. / You will arrive however slowly you walk. :: however 바로 뒤에 부사 slowly가 옵니다.
 =4
 @w 복합관계사를 써서 같은 뜻의 문장으로 바꿔 쓰세요.\nAnyone who breaks a window has to pay for it. :: Whoever breaks a window has to pay for it. :: anyone who = whoever입니다.
 @w 조건에 맞게 영어로 쓰세요. '아무리 비싸도 나는 그 카메라를 살 것이다.'\n조건: However로 시작하고 expensive, will, the camera를 쓸 것 :: However expensive it is, I will buy the camera. / However expensive it may be, I will buy the camera. / However expensive the camera is, I will buy it. :: however 바로 뒤에 형용사 expensive를 놓습니다.

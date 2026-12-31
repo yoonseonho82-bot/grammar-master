@@ -130,10 +130,10 @@ if를 빼면 그 표시로 **were, had, should가 주어 앞으로** 나옵니�
 @w if를 생략한 문장으로 바꿔 쓰세요. If he had asked, we would have helped him. :: Had he asked, we would have helped him. :: had가 주어 앞으로 나옵니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. It's time we go home. (go만 고칠 것) :: It's time we went home. :: It's time 뒤의 주어 + 동사에서는 과거형을 씁니다.
 @w If로 시작하는 가정법 문장으로 바꿔 쓰세요. As I didn't have a key, I couldn't get in. :: If I had had a key, I could have gotten in. / If I had had a key, I could have got in. :: 과거의 반대이므로 had had와 could have p.p.입니다.
-@o 그때 네가 거기 있었더라면 웃었을 텐데. :: If you had been there, you would have laughed. :: had p.p.와 would have p.p.가 짝입니다.
+@o 그때 네가 거기 있었더라면 웃었을 텐데. :: If you had been there, you would have laughed. / You would have laughed if you had been there. :: had p.p.와 would have p.p.가 짝입니다.
 @o 오늘이 내 생일이라면 좋을 텐데. :: I wish today were my birthday. :: 지금의 아쉬움이므로 were입니다.
 @o 그는 마치 모든 것을 아는 것처럼 말한다. :: He talks as if he knew everything. :: as if + 과거형은 사실과 반대입니다.
-@o 네가 없다면 내 삶은 지루할 것이다. :: Without you, my life would be boring. :: 큰 줄기가 would + 원형이므로 지금의 상상입니다.
+@o 네가 없다면 내 삶은 지루할 것이다. :: Without you, my life would be boring. / My life would be boring without you. :: 큰 줄기가 would + 원형이므로 지금의 상상입니다.
 =4
 @w I wish를 써서 같은 뜻의 문장으로 바꿔 쓰세요.\nI'm sorry that I didn't bring my camera. :: I wish I had brought my camera. / I wish that I had brought my camera. :: 부정을 긍정으로, 과거형을 had p.p.로 바꿉니다.
 @w if를 생략한 문장으로 바꿔 쓰세요.\nIf I had seen the sign, I would have stopped. :: Had I seen the sign, I would have stopped. :: if를 빼고 had를 주어 앞으로 보냅니다.

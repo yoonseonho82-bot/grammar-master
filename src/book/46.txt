@@ -98,7 +98,7 @@ know, like, have(가지다)처럼 상태를 나타내는 동사는 -ing를 쓰�
 @c 다음 문장의 뜻은? When we arrived, the party had ended. :: 우리가 도착했을 때 파티는 이미 끝나 있었다. | 우리가 도착하자 파티가 끝났다. | 우리가 도착한 뒤에 파티가 끝났다. | 파티가 끝나기 전에 우리가 도착했다. :: 파티가 끝난 것이 먼저입니다.
 @c 빈칸에 알맞은 말은? They had been ___ for an hour when the rain stopped. :: walking | walked | walk | walks :: 그때까지 계속 하던 중이므로 had been -ing입니다.
 @c 빈칸에 알맞은 말은? I will have ___ this book by Sunday. :: read | reading | reads | to read :: will have 뒤에는 p.p.입니다. read의 p.p.는 read입니다.
-@c 과거형으로 충분한 문장은? :: I ___ a good movie yesterday. (watch) | I knew the story because I ___ the book. (read) | He was sad because he ___ the game. (lose) | When I got home, everyone ___ to bed. (go) :: 견줄 다른 과거가 없으므로 watched입니다. 나머지는 먼저 일어난 일이므로 had p.p.를 쓸 수 있습니다.
+@c 빈칸에 had p.p.를 쓸 수 없는 문장은? :: I ___ a good movie yesterday. (watch) | I knew the story because I ___ the book. (read) | He was sad because he ___ the game. (lose) | When I got home, everyone ___ to bed. (go) :: 견줄 다른 과거가 없으므로 watched입니다. 나머지는 먼저 일어난 일이므로 had p.p.가 어울립니다.
 @c 빈칸에 알맞은 말은? He told me that he ___ the vase. '깨뜨렸다고' :: had broken | has broken | breaks | had broke :: 말한 것보다 깨뜨린 것이 먼저입니다.
 =2
 @c 어법상 틀린 문장은? :: When I had arrived, the bus already left. | When I arrived, the bus had already left. | The bus left before I arrived. | The bus had left before I arrived. :: 나중에 일어난 '도착'에 had를 붙였습니다.
@@ -118,10 +118,10 @@ know, like, have(가지다)처럼 상태를 나타내는 동사는 -ing를 쓰�
 @w 두 문장을 because로 이을 때 빈칸에 알맞은 두 단어를 쓰세요. (과거완료) I forgot my umbrella. I got wet. → I got wet because I ___ ___ my umbrella. :: had forgotten :: 먼저 일어난 일에 had p.p.를 씁니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. We have been playing for two hours when it got dark. :: We had been playing for two hours when it got dark. :: 어두워진 과거까지 이어진 일이므로 had been입니다.
 @w 괄호 안의 동사를 알맞은 모양으로 쓰세요. (세 단어) By six o'clock tomorrow, we ___ the work. (finish) :: will have finished :: 앞날의 한 때까지는 will have p.p.입니다.
-@o 그들이 도착했을 때 우리는 이미 저녁을 먹었다. :: We had already eaten dinner when they arrived. :: 먼저 일어난 일에 had p.p.를 씁니다.
+@o 그들이 도착했을 때 우리는 이미 저녁을 먹었다. :: We had already eaten dinner when they arrived. / When they arrived, we had already eaten dinner. :: 먼저 일어난 일에 had p.p.를 씁니다.
 @o 그는 전에 그 도시를 방문한 적이 있다고 말했다. :: He said that he had visited the city before. :: 말한 것보다 방문한 것이 먼저입니다.
-@o 버스가 왔을 때 나는 삼십 분째 서 있었다. :: I had been standing for thirty minutes when the bus came. :: 그때까지 계속 하던 중입니다.
-@o 그녀는 학교에 책을 두고 왔기 때문에 공부할 수 없었다. :: She couldn't study because she had left her book at school. :: 책을 두고 온 것이 먼저입니다.
+@o 버스가 왔을 때 나는 삼십 분째 서 있었다. :: I had been standing for thirty minutes when the bus came. / When the bus came, I had been standing for thirty minutes. :: 그때까지 계속 하던 중입니다.
+@o 그녀는 학교에 책을 두고 왔기 때문에 공부할 수 없었다. :: She couldn't study because she had left her book at school. / Because she had left her book at school, she couldn't study. :: 책을 두고 온 것이 먼저입니다.
 =4
 @w 두 일을 when을 써서 한 문장으로 쓰세요.\n(1) The rain stopped. (2) We left the house.\n조건: The rain으로 시작하고 과거완료를 쓸 것 :: The rain had stopped when we left the house. / The rain had already stopped when we left the house. :: 먼저 일어난 (1)에 had p.p.를 씁니다.
 @w 조건에 맞게 영어로 쓰세요. '나는 그 노래를 전에 들은 적이 없었기 때문에 따라 부를 수 없었다.'\n조건: I couldn't sing along because로 시작하고 never, hear, the song, before를 쓰되 필요하면 모양을 바꿀 것 :: I couldn't sing along because I had never heard the song before. :: 부르지 못한 때보다 앞선 때까지의 경험이므로 had never heard입니다.
