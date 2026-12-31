@@ -1,4 +1,5 @@
 import json,re
+from pron import en
 U=json.load(open('../build/units.json'));X=json.load(open('../app/exams.json'));A=json.load(open('../app/units.json'));K=json.load(open('../app/book.json'))
 def clean(t):return t.replace('**','')
 def jobs():
@@ -15,6 +16,7 @@ def jobs():
             if q['t']=='o':J.setdefault(clean(q['a'][0]),99)
     return J
 def spoken(t):
+    t=en(t)
     for x,y in(('as(so)','as'),('20th','twentieth'),('1443','fourteen forty-three'),('Hangeul','Hangul'),(' / ',' '),(' - ',' '),(';','.')):t=t.replace(x,y)
     return re.sub(r'\s+',' ',re.sub(r'[()]','',t)).strip()
 if __name__=='__main__':

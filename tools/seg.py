@@ -1,10 +1,10 @@
 # 해설 속 영어 문장은 같은 선생님 목소리의 영어 음성으로 따로 읽어 이어 붙인다
 import re,hashlib
-from pron import ko,KEEP
+from pron import ko,KEEP,en
 S=sorted(KEEP,key=len,reverse=True)
 PAT=re.compile(r"('?(?:%s)'?[.?!]?(?=[ ,.?!']|$)|'?(?:%s)'?[.?!])"%('|'.join(map(re.escape,S)),'|'.join(map(re.escape,S))))
 def segs(ty,x):
-    if ty=='e':return [('en',5,x)]
+    if ty=='e':return [('en',5,en(x))]
     o=[]
     for p in PAT.split(x):
         if not p or not re.search('[가-힣A-Za-z]',p):continue

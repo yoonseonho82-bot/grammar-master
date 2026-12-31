@@ -1,0 +1,117 @@
+= 틀린 문장 하나
+- 안녕하세요. 오늘의 틀린 문장이에요.
+@x I **didn't ate** lunch.
+- '나는 점심을 안 먹었다'예요. 지난 일이니까 didn't, 지난 일이니까 ate. 둘 다 과거로 잘 바꿨는데 틀렸대요. 너무 열심히 바꿔서 틀린 문장이에요. 무슨 말인지 곧 알게 돼요.
+=# 되짚기
+= 지난 시간 떠올리기
+@? 과거형은? buy, see, sleep >> bought, saw, slept
+- 지난 시간에 배운 제멋대로 동사예요. 사다, 보다, 자다. 과거형을 소리 내서 말해 보세요.
+! bought, saw, slept. 오늘은 이 과거형을 다시 원래 모양으로 돌리는 연습을 많이 할 거예요.
+=# 먼저 보기: 도우미가 과거를 들고 갑니다
+= 도우미 do의 과거, did
+@p did
+- 맨 윗줄은 '그는 집에 갔다'예요. 아래 두 줄에서 went가 어떻게 됐는지 보세요. 다시 go로 돌아갔죠?
+- 일반동사는 도우미 do를 부른다고 했어요. 지난 일이면 do와 does가 did 하나로 합쳐져요. did가 '지난 일'이라는 표시를 들고 가니까, 뒤의 동사는 원래 모양으로 돌아가요.
+=# 부정문과 의문문
+= 누구든 did 하나
+@ She **didn't call** me.
+"" She didn't call me.
+- 그녀는 나에게 전화하지 않았어요. did와 not을 줄여서 didn't예요. 그녀든 그들이든 모두 did 하나예요. 외울 것이 오히려 줄었죠?
+@ We **didn't have** time.
+"" We didn't have time.
+- 우리는 시간이 없었어요. had가 have로 돌아갔어요.
+@s Did Tom win the game?=톰이 경기에서 이겼니? / Yes, he did.=응, 이겼어
+" Did Tom win the game?
+"" Yes, he did.
+- 톰이 경기에서 이겼니? 응, 이겼어. 물을 때는 Did를 맨 앞에. did로 물으면 did로 답해요.
+@? He found his key. (부정문으로) >> He didn't find his key.
+- 바꿔 볼까요? 그는 열쇠를 찾았다. '찾지 못했다'로 만들어 보세요.
+! didn't를 넣고, found를 원래 모양 find로 돌려요.
+"" He didn't find his key.
+=# 과거 표시는 한 번만
+= 과거 도장은 한 개
+@ He **went** home.
+" He went home.
+@ He **didn't go** home.
+"" He didn't go home.
+@ **Did** he **go** home?
+"" Did he go home?
+- 그는 집에 갔다. 집에 안 갔다. 집에 갔니? 과거를 알려 주는 곳이 문장마다 딱 한 군데예요.
+@n 과거 도장은 **한 번만** 찍는다
+- 과거 도장이 하나 있다고 생각해 보세요. did에 찍었으면 동사에는 못 찍어요. s 스티커가 한 장뿐이었던 것과 같아요.
+@x I **didn't ate** lunch.
+@o I **didn't eat** lunch.
+"" I didn't eat lunch.
+- 처음 문장이 이제 보이죠? 도장을 두 번 찍었어요.
+=# was, were와 가려 쓰기
+= 엔진이 벌써 있나요?
+@t 문장|부정문|의문문
+@t She **was** busy.|She **wasn't** busy.|**Was** she busy?
+@t She **worked**.|She **didn't work**.|**Did** she work?
+- 고르는 방법은 현재와 똑같아요. 일반동사가 있으면 did. 없으면 was나 were. be동사는 이번에도 혼자서 다 해요.
+@ I **wasn't** at home yesterday.
+"" I wasn't at home yesterday.
+- 나는 어제 집에 없었어요. 일반동사가 없죠? 그래서 wasn't예요.
+@ **Were** you tired last night?
+"" Were you tired last night?
+- 너는 어젯밤에 피곤했니? tired는 '피곤한'이라는 형용사예요. 역시 일반동사가 없어요.
+@? (Did / Was) the test easy? >> Was
+- 시험은 쉬웠니? '쉬운'은 어떤 말인지 생각해 보세요.
+! 형용사죠? 일반동사가 없으니까 Was예요.
+@? (Did / Was) the baby cry? >> Did
+- 하나 더. 아기가 울었니?
+! cry, '울다'라는 일반동사가 있어요. 그래서 Did예요.
+=# used to: 예전에는 그랬지만 지금은 아니다
+= 숨은 뜻이 있어요
+@p usedto
+@ I **used to live** in Daegu.
+"" I used to live in Daegu.
+- 나는 예전에 대구에 살았어요. 그림을 보면 긴 막대가 지금보다 앞에서 끝났죠? 지금은 안 산다는 뜻이 숨어 있어요.
+@ There **used to be** a tree here.
+"" There used to be a tree here.
+- 예전에는 여기에 나무가 있었어요. 지금은 없겠죠. used to 뒤에는 언제나 동사원형이에요. 그래서 was가 아니라 be를 썼어요.
+@n used to = **예전엔 그랬지** (지금은 아님)
+- 그냥 과거형은 지금 어떤지 말해 주지 않아요. used to는 '지금은 아니야'까지 말해 줘요.
+=# 자주 틀리는 것
+= 도장 두 번, 엔진 없음
+@x Did you **found** it?
+@o Did you **find** it?
+"" Did you find it?
+- 그것을 찾았니? 물을 때도 도장은 한 번. did가 앞에 있으면 동사는 원형이에요.
+@x **Did** you tired?
+@o **Were** you tired?
+"" Were you tired?
+- 형용사 앞에 did를 쓰면 엔진이 없는 문장이 돼요. were로 바꿔 주세요.
+@x I didn't my homework.
+@o I didn't **do** my homework.
+"" I didn't do my homework.
+- 나는 숙제를 안 했어요. didn't는 도우미일 뿐이에요. '하다'라는 진짜 동사 do가 또 있어야 해요.
+=# 시험에는 이렇게 나옵니다
+= 시험 문제 풀어 보기
+@? 틀린 것은? (1) He didn't came. (2) Did it snow? (3) We weren't late. >> (1) come
+- 어법상 틀린 것 고르기예요. did가 보이면 바로 뒤의 동사부터 확인하세요.
+! 첫 번째예요. didn't 뒤에 came이 왔죠? 원형 come이어야 해요.
+@? 질문은? ___ your parents busy? - No, they weren't. >> Were
+- 대답을 보고 질문을 만드는 문제예요. 대답의 마지막 단어를 보세요.
+! weren't로 답했으니까 Were로 물었겠죠. 질문과 대답은 늘 짝이에요.
+@? 의문문으로: Sora wrote this poem. >> Did Sora write this poem?
+- 서술형이에요. 소라가 이 시를 썼다. 묻는 말로 바꿔 보세요.
+! 엔진은 wrote, 일반동사예요. Did를 앞에 놓고 wrote를 write로 돌려요.
+"" Did Sora write this poem?
+=# 끊어 읽기
+= 앞에서부터 차례로
+@s Did=~했니 / the woman=그 여자분은 / with the red bag=빨간 가방을 든 / leave=떠나다 / early?=일찍
+"" Did the woman with the red bag leave early?
+- Did가 먼저 나오면 '지난 일을 묻는구나' 하고 준비하세요. 여자분은, 빨간 가방을 든, 떠났니, 일찍? 진짜 동사 leave는 뒤에 나와요.
+@s My father=우리 아버지는 / used to play=예전에 치셨다 / the drums=드럼을 / in a band.=밴드에서
+"" My father used to play the drums in a band.
+- 우리 아버지는 예전에 밴드에서 드럼을 치셨어요. 지금은 안 치신다는 뜻이에요.
+=# 한눈에 정리
+= 삼십 초 정리
+@t 엔진|부정문|의문문
+@t was, were|wasn't, weren't|**Was, Were**를 앞으로
+@t 일반동사|**didn't** + 원형|**Did**를 맨 앞에
+- 삼십 초 정리예요. 일반동사가 있으면 did, 없으면 was나 were.
+@@ did가 나오면 동사는 **원형**, 과거 도장은 **한 번만**
+- did가 나오면 동사는 원형으로. 과거 도장은 한 번만 찍어요.
+- 다음 시간에는 지금 한창 하고 있는 일, 진행형을 배울게요.

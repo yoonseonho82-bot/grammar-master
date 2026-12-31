@@ -1,0 +1,152 @@
+= 틀린 문장 하나
+- 안녕하세요. 오늘의 틀린 문장부터 볼게요.
+@x She likes Tom and **I**.
+- '그녀는 톰과 나를 좋아한다'예요. 나는 영어로 I니까 맞는 것 같죠? 그런데 틀렸어요. 오늘은 '나'가 자리에 따라 모습을 바꾸는 이야기예요.
+=# 되짚기
+= 지난 시간 떠올리기
+@? two (glass of milks / glasses of milk) >> glasses of milk
+- 지난 시간 내용부터 떠올려 볼게요. 우유 두 잔은 어느 쪽일까요?
+! 우유는 못 세지만 잔은 세죠? 그래서 잔에 es를 붙인 두 번째예요.
+=# 먼저 보기: 앉는 칸이 바뀌면 모양도 바뀝니다
+= 나는, 나의, 나를
+@p pron3
+- 세 문장에 모두 '나'가 있어요. 그런데 영어 모양이 다 달라요. I, my, me.
+- 우리말은 '나' 뒤에 꼬리표를 바꿔 달아요. 나는, 나의, 나를. 영어에는 그런 꼬리표가 없어요. 그래서 단어가 통째로 옷을 갈아입어요.
+=# I, my, me, mine
+= 노래처럼 외우기
+@t ~은, 는|~의|~을, 에게|~의 것
+@t I|my|me|mine
+@t you|your|you|yours
+@t he|his|him|his
+@t she|her|her|hers
+- 이름 대신 쓰는 이런 말을 대명사라고 해요. 자리에 따라 모양이 네 가지예요. 첫 줄은 나는, 나의, 나를, 나의 것이에요.
+"" I, my, me, mine.
+"" You, your, you, yours.
+"" He, his, him, his.
+"" She, her, her, hers.
+- 가로로 노래하듯 따라 하는 것이 가장 빨라요. 뜻을 하나하나 따지는 것은 그다음이에요.
+= 그것, 우리, 그들
+@t ~은, 는|~의|~을, 에게|~의 것
+@t it|its|it|없음
+@t we|our|us|ours
+@t they|their|them|theirs
+"" We, our, us, ours.
+"" They, their, them, theirs.
+- 그것의 것이라는 말은 쓰지 않아서 빈칸이에요. 그리고 나와 우리는 말하는 사람이니까 일인칭, 너는 듣는 사람이니까 이인칭, 나머지는 모두 삼인칭이라고 불러요.
+=# 자리로 고르기
+= 동사 앞, 명사 앞, 동사 뒤
+@ **She** loves **her** dog.
+"" She loves her dog.
+- 그녀는 자기 개를 사랑해요. 동사 앞은 주어 자리니까 she. 개라는 명사 앞은 '그녀의'니까 her예요.
+@ Our teacher likes **us**.
+"" Our teacher likes us.
+- 우리 선생님은 우리를 좋아하세요. 동사 뒤니까 '우리를', us예요.
+@ I go to school with **him**.
+"" I go to school with him.
+- 나는 그와 함께 학교에 가요. with 같은 전치사 뒤에도 동사 뒤와 같은 모양을 써요. 시험에 자주 나와요.
+@ This book is **mine**.
+"" This book is mine.
+- 이 책은 내 것이에요. mine은 my book을 한 단어로 줄인 말이에요. 그래서 뒤에 명사가 또 오면 안 돼요.
+= 이름에는 어깨 위 점 하나
+@ This is Tom**'s** bike.
+"" This is Tom's bike.
+- 이것은 톰의 자전거예요. 이름이나 명사는 어깨 위에 점을 찍고 s를 붙이면 '누구의'가 돼요.
+@ It is my parents**'** room.
+"" It is my parents' room.
+- 그것은 우리 부모님의 방이에요. 벌써 s로 끝난 여럿이면 점만 찍어요. s가 또 붙으면 시끄러우니까요.
+@? I often write to (she / her). >> her
+- 확인해 볼게요. 나는 자주 그녀에게 편지를 써요. 빈칸이 어디 뒤에 있는지 보세요.
+! 전치사 to 뒤죠? 그래서 her예요.
+=# this와 that
+= 가까운 것과 먼 것
+@p thisthat
+- 손이 닿을 만큼 가까우면 this, 손가락으로 가리킬 만큼 멀면 that. 여럿이면 these와 those로 바뀌어요.
+@ **These** are my gloves.
+"" These are my gloves.
+- 이것들은 내 장갑이에요. 장갑은 두 짝이니까 여럿이죠.
+@ **That** building is a hospital.
+"" That building is a hospital.
+- 저 건물은 병원이에요. 명사 앞에 붙으면 '저 건물'처럼 읽어요.
+@s Is this your cap?=이것이 네 모자니? / Yes, it is.=응, 그래
+" Is this your cap?
+"" Yes, it is.
+- 이것이 네 모자니? 응, 그래. 대답할 때는 하나면 it, 여럿이면 they로 받아요. 대답에서는 this를 되풀이하지 않아요.
+=# There is와 There are: ~이 있다
+= 뒤로 가서 세어 보세요
+@ There **is** a cat on the roof.
+"" There is a cat on the roof.
+- 지붕 위에 고양이가 한 마리 있어요. there는 원래 '거기에'라는 뜻이지만, 여기서는 뜻 없이 앞자리만 채워요.
+@ There **are** five people in my family.
+"" There are five people in my family.
+- 우리 가족은 다섯 명이에요. 진짜 주어는 뒤에 오는 명사예요. 고양이 한 마리면 is, 다섯 명이면 are예요.
+@n There가 나오면 **뒤로 가서 센다**
+- 그러니까 there가 나오면 뒤로 가서 세어 보세요.
+@ There **isn't** any water.
+"" There isn't any water.
+- 물이 전혀 없어요. 물은 못 세니까 하나로 봐요. 그래서 is, 아니라고 하면 isn't예요.
+@s Are there any questions?=질문 있나요? / Yes, there are.=네, 있어요
+" Are there any questions?
+"" Yes, there are.
+- 질문 있나요? 네, 있어요. be동사가 앞으로 나가면 묻는 말이 돼요. 대답에도 there를 그대로 써요.
+@? There (is / are) some money in my bag. >> is
+- 내 가방에 돈이 조금 있어요. 뒤에 온 명사를 셀 수 있는지 생각해 보세요.
+! 돈은 못 세는 명사였죠? 하나로 보니까 is예요.
+=# 뜻이 없는 it: 날씨와 시간
+= 빈자리를 채우는 it
+- 우리말로 '비가 온다'라고 할 때, 누가 오게 하는 걸까요? 딱히 주인공이 없죠. 그런데 영어 문장에는 주어가 꼭 있어야 해요. 그래서 it을 앉혀요.
+@ **It**'s raining.
+"" It's raining.
+- 비가 와요. '그것이 비 온다'라고 읽지 않아요. 이 it은 뜻이 없어요.
+@ **It** is three o'clock.
+"" It is three o'clock.
+- 시계가 세 시를 가리켜요.
+@ **It** is two kilometers to the station.
+"" It is two kilometers to the station.
+- 역까지 이 킬로미터예요. 날씨, 시간, 요일, 거리, 밝기. 이런 말을 할 때는 it으로 시작하세요.
+=# 자주 틀리는 것
+= 그리고 앞을 가려 보세요
+@x She likes Tom and **I**.
+@o She likes Tom and **me**.
+"" She likes Tom and me.
+- 처음 문장이에요. '톰과'를 손으로 가려 보세요. 그녀는 나를 좋아한다. 동사 뒤니까 me가 맞죠? 이 방법이면 절대 안 틀려요.
+= 점이 있는 it's, 점이 없는 its
+@s its=그것의 / it's=it is를 줄인 말
+@ The dog wags **its** tail.
+"" The dog wags its tail.
+- 개가 꼬리를 흔들어요. 헷갈리면 it is로 풀어 보세요. '개가 그것은 꼬리를'? 말이 안 되니까 점 없는 its예요.
+= 묶어서 바꾸기, 물건을 앞에 두기
+@s Mina and I=우리 → we / Mina and you=너희 → you / Mina and Tom=그들 → they
+- 두 사람을 대명사로 바꿀 때는 '나'가 끼면 우리, '너'만 있으면 너희, 둘 다 없으면 그들이에요.
+@ My bag **is on the desk**.
+"" My bag is on the desk.
+- 내 가방은 책상 위에 있어요. 이미 아는 물건이 어디 있는지 말할 때는 there 없이 그 물건을 주어로 쓰는 것이 자연스러워요.
+=# 시험에는 이렇게 나옵니다
+= 시험 문제 풀어 보기
+@? it의 쓰임이 다른 것은? (1) **It** is Friday. (2) **It** is very dark. (3) **It** is a good song. >> (3) 그것
+- it의 쓰임이 다른 것 고르기예요. '그것은'이라고 읽어 보고, 말이 되는 것을 찾으세요.
+! 세 번째만 '그것은 좋은 노래다'가 돼요. 나머지는 요일과 밝기를 말하는 뜻 없는 it이에요.
+@? her의 쓰임이 다른 것은? (1) We miss **her**. (2) **Her** hair is long. (3) He helps **her**. >> (2) 그녀의
+- 이번에는 her예요. 바로 뒤에 명사가 있는지만 보면 돼요.
+! 두 번째는 뒤에 머리카락이라는 명사가 있죠? '그녀의'예요. 나머지는 '그녀를'이에요.
+@? is와 are를 넣으면? There ___ a pen and there ___ two books on the desk. >> is, are
+- 마지막이에요. 빈칸마다 바로 뒤로 가서 세어 보세요.
+! 펜 하나는 is, 책 두 권은 are. 쉽죠?
+"" There is a pen and there are two books on the desk.
+=# 끊어 읽기
+= 앞에서부터 차례로
+@s There are=있다 / many tall trees=키 큰 나무가 많이 / in our school.=우리 학교에
+"" There are many tall trees in our school.
+- 있다, 키 큰 나무가 많이, 우리 학교에. there는 해석하지 말고 바로 '있다'로 읽으세요.
+@s His older sister=그의 누나는 / often helps=자주 도와준다 / me=나를 / with my homework.=내 숙제를 할 때
+"" His older sister often helps me with my homework.
+- 그의 누나는 자주 내 숙제를 도와줘요. 대명사가 세 개나 나왔네요. 그의, 나를, 나의.
+=# 한눈에 정리
+= 삼십 초 정리
+@t 자리|모양
+@t 동사 앞|I, he, she
+@t 명사 앞|my, his, her
+@t 동사 뒤, 전치사 뒤|me, him, her
+- 삼십 초 정리예요. 대명사는 뜻보다 자리예요. 동사 앞인지, 명사 앞인지, 동사나 전치사 뒤인지 보세요.
+@@ There는 **뒤를 센다**, 날씨와 시간은 **It**
+- there가 나오면 뒤를 세고, 날씨와 시간은 it으로 시작해요.
+- 다음 시간에는 어제 있었던 일, 과거형을 배울게요.
