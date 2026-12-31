@@ -359,3 +359,58 @@ SPOT.update({51:{'시제 일치':'downst','따라 내려가지':'stayg','말 옮
 53:{'조건을 나타내는':'doors2','조건과 때':'nowill','목적':'aim','때를 나타내는':'moment','양보':'yetgo','까닭':'nowthat'},
 54:{'괄호로':'paren','하나로':'one1','여럿으로':'many3','of 뒤를':'ofback','짝 접속사':'nearb','자리가':'invsv','관계대명사 뒤':'whoverb2'},
 55:{'힘주기 1':'spotl','힘주는 문장과':'puzzle','힘주기 2':'dothe','뒤집기 1':'negf','뒤집기 2':'invsv','빼기':'dropsb','끼어든':'appo'}})
+# 56~61단원
+loco=lambda x,y,k=1,e='':g(x,y,k,rr(2,22,42,46,'#ff8f8f' if not e else '#fff',5,e)+rr(44,36,44,32,'#ff8f8f' if not e else '#fff',5,e)+rr(62,18,14,18,'#c9d3df',2,e)+rr(12,30,22,16,'#dff1fb',2)+ci(20,74,10,'#fff')+ci(66,74,10,'#fff'))
+link=lambda x,y:g(x,y,1,f'<rect x="0" y="0" width="28" height="16" rx="8" fill="none" stroke="#ff7a3d" stroke-width="6"/><rect x="18" y="0" width="28" height="16" rx="8" fill="none" stroke="{D}" stroke-width="6"/>')
+hop=lambda a,b,y=26:pa(f'M{a} {y}Q{(a+b)/2} {y-34} {b} {y-10}','none','stroke-width="6"')+(pa(f'M{b-2} {y-24}L{b+18} {y+2}L{b-14} {y}Z','#ff7a3d') if b>a else pa(f'M{b+2} {y-24}L{b-18} {y+2}L{b+14} {y}Z','#ff7a3d'))
+new6={
+# 56
+'fakeeng':s(loco(0,20,.95)+tick(66,2,.8)+loco(112,20,.95,dash)+xx(178,2,.6),212,108),
+'eqplus':tile([('엔진','v'),('=','w'),('고리+1','w')],24),
+'slash':s(tag(0,28,70,'I met','#ffd0c4',23,50)+limb('M86 88L100 18','#ff7a3d',7)+tag(114,28,96,'in the …','#fff',23,50,dash),214,104),
+'eyefwd':s(eyes(0,26,.86)+arrow(130,52,42),198,104),
+'five':s(''.join(g(i*40,0,1,rr(2,84-i*15,38,28+i*15,c,4)+tx(21,76-i*15,str(i+1),21,'#e2540f')) for i,c in enumerate(('#dbe8ff','#b9d2fb','#8fb6f7','#b9d2fb','#dbe8ff'))),204,116),
+'fm1':s(loco(4,14),98,102),'fm2':s(loco(4,14)+link(94,58)+loco(142,14),236,102),'fm3':s(loco(4,14)+link(94,58)+loco(142,14)+link(232,58)+loco(280,14),374,102),
+# 57
+'two57':s(tag(0,6,70,'명사','#dbe8ff',24,44)+tag(76,6,84,'…','#fff',26,44,dash)+tag(0,60,160,'What ~','#dbe8ff',25,44),164,110),
+'nounmod':s(tag(0,40,74,'명사','#dbe8ff',25,50)+tag(84,40,104,'꾸미는 말','#fff',22,50,dash)+hop(136,56,34),192,96),
+'lump1':s(tag(0,30,118,'What ~','#dbe8ff',27,52)+limb('M132 92L146 16','#ff7a3d',7)+tag(160,30,58,'is','#ffd0c4',27,52),222,106),
+'ingfork':way('~ is','~ ,'),
+'ap1':s(pa('M50 104Q14 62 14 40A36 36 0 0 1 86 40Q86 62 50 104Z','#ff8f8f')+ci(50,40,14,'#fff'),100,110),
+'ap2':s(tag(0,30,64,'to','#ffedb5',29,54)+arrow(78,57,40),150,112),
+'ap3':s(run(4,8,1),112,112),
+# 58
+'preview':s(tag(0,28,82,'asked','#ffd0c4',24,50)+arrow(96,53,16)+tag(140,28,58,'?','#d3f2dd',30,50,dash),202,104),
+'hidthat':s(tag(0,40,92,'think','#ffd0c4',26,50)+tag(102,40,76,'that','#fff',26,50,dash).replace(f'fill="{D}">that','fill="#9aa5b8">that')+g(142,0,.62,inn('lens')),214,108),
+'telld':tile([('told','v'),('사람','o'),('why ~','o')],24),
+'eqthat':tile([('주어','s'),('=','w'),('that ~','c')],24),
+'nest':s(rr(4,8,204,98,'#d3f2dd',12)+tx(36,66,'that',25)+tag(66,32,58,'주어','#dbe8ff',20,50)+tag(132,32,64,'동사','#ffd0c4',20,50),212,114),
+# 59
+'nextdoor':s(tag(0,40,66,'명사','#dbe8ff',23,48)+tag(74,40,66,'명사','#dbe8ff',23,48)+tag(148,40,66,'who','#fff',25,48,dash)+hop(178,120,34),218,94),
+'bothside':s(tag(0,40,52,'…','#fff',26,48,dash)+tag(78,40,72,'명사','#dbe8ff',25,48)+tag(176,40,52,'…','#fff',26,48,dash)+hop(26,88,34)+hop(202,140,34),232,94),
+'tail2':s(tag(0,40,46,'A','#dbe8ff',26,48)+tag(52,40,62,'who','#fff',23,48,dash)+tag(120,40,46,'B','#dbe8ff',26,48)+tag(172,40,82,'which','#fff',23,48,dash)+hop(80,42,34)+hop(210,162,34),258,94),
+'ithinkp':s(tag(0,28,66,'who','#fff',25,50)+tx(82,66,'(',42,'#ff7a3d')+tag(92,28,88,'I think','#fff',23,50,dash)+tx(190,66,')',42,'#ff7a3d')+tag(202,28,46,'is','#ffd0c4',25,50),252,100),
+'askq':tile([('언제','w'),('어디','w'),('왜','w')],25),
+'onionp':s(pa('M60 14Q58 2 48 0M60 14Q64 2 74 2','none','stroke-width="6"')+pa('M60 12Q74 26 92 38Q112 54 106 78Q98 106 60 106Q22 106 14 78Q8 54 28 38Q46 26 60 12Z','#ffc98f')+pa('M60 28Q88 50 84 74Q80 96 60 96Q40 96 36 74Q32 50 60 28Z','#fff0dc')+pa('M60 50Q72 62 70 74Q68 84 60 84Q52 84 50 74Q48 62 60 50Z','#fff'),120,112),
+# 60
+'handle':s(tx(14,82,',',64,'#ff7a3d')+tag(32,30,120,'끼어든 말','#fff',23,50,dash)+tx(170,82,',',64,'#ff7a3d'),184,104),
+'comma3':s(tag(0,28,62,', ,','#ffedb5',34,52)+tag(72,28,82,'A, B','#fff',26,52)+tag(164,28,64,'~ ,','#fff',28,52),232,106),
+'dashcol':tile([('—','w'),(':','w'),(';','w')],32),
+'howfront':s(tag(0,44,62,'…','#fff',26,48,dash)+tag(72,44,112,'however','#fff',24,48)+hop(128,42,38),188,98),
+'liftagr':s(tag(0,56,86,'My sis.','#dbe8ff',22,46).replace('My sis.','주어')+tag(150,56,64,'is','#ffd0c4',26,46)+tag(54,2,128,'with friends','#fff',19,38,dash)+pa('M94 80H142','none','stroke-dasharray="3 10" stroke-width="5"'),218,108),
+# 61
+'balance':s(pa('M100 20V92M70 98H130M34 30H166','none','stroke-width="7"')+ci(100,18,8,'#ff7a3d')+pa('M34 30L14 62M34 30L54 62M166 30L146 62M166 30L186 62','none','stroke-width="4"')+pa('M6 62H62Q56 82 34 82Q12 82 6 62ZM138 62H194Q188 82 166 82Q144 82 138 62Z','#ffd873')+tx(34,56,'A',21)+tx(166,56,'A',21),200,106),
+'toab':s(tag(0,30,58,'to','#d3f2dd',28,52)+tag(104,2,82,'quit','#d3f2dd',25,44)+tag(104,62,82,'travel','#d3f2dd',24,44)+pa('M62 50L98 26M62 62L98 84','none','stroke-width="6"'),190,110),
+'backand':s(tag(0,40,70,'-ing','#d3f2dd',25,48)+tag(80,40,66,'and','#fff',24,48)+tag(156,40,70,'-ing','#d3f2dd',25,48)+hop(190,52,34),230,94),
+'abc3':s(tag(0,28,46,'A','#d3f2dd',26,50)+tx(54,74,',',36)+tag(64,28,46,'B','#d3f2dd',26,50)+tx(118,74,',',36)+tag(128,28,62,'and','#fff',24,50)+tag(198,28,46,'C','#d3f2dd',26,50),248,100),
+'athanb':tile([('A','s'),('than','w'),('B','s')],27),
+}
+for _k in new6:assert _k not in P,_k
+P.update(new6)
+CARD.update({'formula':['fm1','fm2','fm3'],'after4':['ap1','ap2','ap3','gwho']})
+SPOT.update({56:{'엔진과 가짜':'fakeeng','공식':'eqplus','끊는 자리':'slash','앞에서부터':'eyefwd','다섯 걸음':'five'},
+57:{'주어가 길어지는':'two57','명사 + 꾸미는':'nounmod','덩어리 자체가':'lump1','가주어 it':'itfor','-ing로 시작하는':'ingfork'},
+58:{'동사를 보면':'preview','숨은 that':'hidthat','사람 + 문장':'telld','목적어를 설명하는':'oeqc','it을 앞세운':'makeit','보어가 긴':'eqthat','칸 안의':'nest'},
+59:{'무엇을 꾸미는지':'nextdoor','앞에서도':'bothside','겹친 관계사':'tail2','I think가':'ithinkp','문장을 꾸미는':'askq','한 겹씩':'onionp'},
+60:{'끼어드는 말':'handle','모든 쉼표가':'comma3','동격':'appo','줄표와':'dashcol','문장 가운데':'howfront','끼어든 말과 수':'liftagr'},
+61:{'나란히 놓을':'balance','to는 한':'toab','짝을 찾는':'backand','셋 이상':'abc3','짝 접속사의':'bothand','비교에도':'athanb'}})

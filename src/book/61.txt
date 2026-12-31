@@ -9,8 +9,8 @@
 ? want 뒤에는? (to go / going) >> to go :: 앞으로의 일입니다.
 ## 먼저 보기: 저울의 두 접시
 %para|and 앞뒤에는 같은 모양이 온다. swimming and running|rows
-%+ 맞음 | I:s like:v swimming:o and:c running.:o
-%+ 틀림 | I:s like:v swimming:o and:c to_run.:m
+%+ 맞음 | I:s like:v swimming:o and:m running.:o
+%+ 틀림 | I:s like:v swimming:o and:m to_run.:o
 and는 저울의 한가운데입니다. 양쪽 접시에 **같은 종류**를 올려야 균형이 맞습니다. 명사에는 명사, -ing에는 -ing, to부정사에는 to부정사. 이것을 **병렬**이라고 합니다.
 * I like swimming and running. = 나는 수영하는 것과 달리는 것을 좋아한다.
 ## 나란히 놓을 수 있는 것
@@ -30,7 +30,7 @@ and는 저울의 한가운데입니다. 양쪽 접시에 **같은 종류**를 �
 to부정사를 이을 때 **두 번째 to는 빼도 됩니다.** 그래서 동사원형만 남습니다.
 * He decided to quit his job and travel around the world. = 그는 직장을 그만두고 세계를 여행하기로 결심했다.
 %quittravel|to quit and travel에서 to가 하나로 둘을 거느린다|rows
-%+ 이음 | He:s decided:v to:c quit_his_job:o and:m travel.:o
+%+ 이음 | He:s decided:v to:o quit_his_job:o and:m travel.:o
 조동사도 마찬가지입니다. You can **sit** here and **wait**.
 ? I plan to visit my aunt and (stay / stayed) for a week. >> stay :: to (visit) and (stay)입니다.
 ? You should eat less and (exercise / exercising) more. >> exercise :: should가 둘을 거느립니다.

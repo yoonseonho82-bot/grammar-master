@@ -12,7 +12,7 @@
 %+ 0겹 | the_book:o
 %+ 1겹 | the_book:o on_the_desk:m
 %+ 2겹 | the_book:o on_the_desk:m in_my_room:m
-%+ 3겹 | the_book:o on_the_desk:m in_my_room:m that_you_like:c
+%+ 3겹 | the_book:o on_the_desk:m in_my_room:m that_you_like:m
 영어는 꾸미는 말을 **명사 뒤에** 계속 이어 붙일 수 있습니다. 우리말은 '네가 좋아하는, 내 방의, 책상 위의 책'처럼 앞에 쌓지요. 겁먹지 말고 **앞에서부터 한 겹씩** 벗기면 됩니다.
 ## 무엇을 꾸미는지 묻기
 꾸미는 말을 만날 때마다 '**무엇을 꾸미지?**' 하고 묻습니다. 대개 **바로 앞의 명사**입니다. 뜻이 이상하면 한 칸 더 앞으로 갑니다.
@@ -45,8 +45,8 @@ who는 사람, which는 사물이라는 것과 **동사의 -s**가 길을 알려
 ## I think가 끼어든 관계사
 who, which 바로 뒤에 **I think, I believe, you know, they say**가 끼어들 때가 있습니다. **괄호로 묶어 버리세요.**
 %ithink|the man who I think is a spy에서 I think를 묶는다|rows
-%+ 원래 | the_man:o who:c is:v a_spy:o
-%+ 끼어듦 | the_man:o who:c I_think:m is:v a_spy:o
+%+ 원래 | the_man:m who:s is:v a_spy:c
+%+ 끼어듦 | the_man:m who:s I_think:m is:v a_spy:c
 * He is the man who I think is a spy. = 그는 내가 생각하기에 스파이인 사람이다.
 이때 who는 is의 **주어**이므로 whom이 아니라 **who**입니다.
 ? She is the girl (who / whom) I believe will win. >> who :: I believe를 묶으면 who will win이 남습니다.

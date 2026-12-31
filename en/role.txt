@@ -55,3 +55,10 @@
 53|svcmsvo svomsvo svommsvo
 54|smmvc smmvm smmvc
 55|mmmmsvm mvsvosvo mvsm
+# 4권은 긴 문장이 많아 기차를 나누는 자리를 /로 직접 정한다. 주로 큰 줄기의 엔진 앞
+56|smm/vcc msvm/svomm smv/msvm
+57|smm/vc msvvo smm/vo
+58|svo/msvom svsmvc sv/msmv
+59|svo/mmm smmm/vom svo/mmmm
+60|smm/vm smsvo/vc smm/mvo
+61|svo/vocc svo/oom svmm

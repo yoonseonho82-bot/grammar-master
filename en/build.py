@@ -39,6 +39,7 @@ def pic(k,alt):
     if k in CARD:
         L=TEXT.get(k) or [(a[0],a[2],a[3]) for a in R]
         W=[1.35 if 'viewBox="0 0 2' in P[p] and len(L)==3 else 1 for p in CARD[k]]
+        if k=='formula':W=[.72,1.35,1.95]
         return f'<div class="cards n{len(L)}" style="grid-template-columns:{" ".join(f"{w}fr" for w in W)}">'+''.join(f'<div class="cd k-{c}">{P[p]}<b>{f(x)}</b><span>{f(d)}</span></div>' for (c,x,d),p in zip(L,CARD[k]))+'</div>'
     if kind=='rows':
         o='';lab=any(len(a)>1 for a in R)
@@ -71,9 +72,10 @@ def tb(R,c=''):
     return f'<table class="t{w} {c}"><tr>'+''.join(f'<th>{f(x)}</th>' for x in H)+'</tr>'+''.join('<tr>'+''.join(f'<td{TD(i,x)}>{f(x)}</td>' for i,x in enumerate(r))+'</tr>' for r in B)+'</table>'
 ROLE={int(l.split('|')[0]):l.split('|')[1].split() for l in open('en/role.txt') if l[0].isdigit()}
 def train(b,C):
-    E,K,S=b[1:4];assert len(C)==len(E),(C,E)
+    # 칸 색의 /는 기차를 두 대로 나누는 자리(주로 큰 줄기의 엔진 앞)
+    E,K,S=b[1:4];cut=C.find('/');C=C.replace('/','');assert len(C)==len(E),(C,E)
     # 두 문장이면 기차도 두 대 (22단원부터)
-    o=''.join(f'<div class="car c-{c}"><b>{f(e)}</b><span>{f(k)}</span></div>'+('</div><div class="cars">' if UN[0]>21 and e.endswith('.') and i<len(E)-1 else '') for i,(e,k,c) in enumerate(zip(E,K,C)))
+    o=''.join(f'<div class="car c-{c}"><b>{f(e)}</b><span>{f(k)}</span></div>'+('</div><div class="cars">' if UN[0]>21 and e.endswith('.') and i<len(E)-1 or i+1==cut else '') for i,(e,k,c) in enumerate(zip(E,K,C)))
     return f'<div class="train"><div class="cars">{o}</div><p>{f(S)}</p></div>'
 def body(L):
     o='';i=0
@@ -168,7 +170,7 @@ def unit(n):
 
     assert not RO,n
     if n>21:o=o.replace('class="bu"','class="bu kp"')
-    return f'<article style="page:u{n:02d}"{" class=v3" if n>38 else ""}>{op.replace("<div class=\"hero\">",f"<div class=hero><i class=mk>@@u{n:02d}@@</i>",1)}{o}</article>',A,U
+    return f'<article style="page:u{n:02d}"{(" class=\"v3 v4\"" if n>55 else " class=v3") if n>38 else ""}>{op.replace("<div class=\"hero\">",f"<div class=hero><i class=mk>@@u{n:02d}@@</i>",1)}{o}</article>',A,U
 AN='';BO=''
 for n in NS:
     h,a,U=unit(n);BO+=h
