@@ -250,8 +250,12 @@ const drill=(N,l)=>{const q=LQ(N,l),r=q.filter(x=>!st1(x));t=([id,i])=>rec[id].q
 const min=d=>`${Math.max(1,Math.round(d/60))}분`, clk=t=>`${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
 const hand=s=>bold(s).replace(/~~(.+?)~~/g,'<s>$1</s>');
 let L=null, wantPlay=false;
+// 강의가 나오는 동안에는 화면이 꺼지지 않게 한다. 멈추거나 다른 화면으로 가면 놓아 준다
+let scrLock=null,scrBusy=0;const talking=()=>!!L?.a&&!L.a.paused&&!document.hidden;
+async function stayOn(){if(scrBusy||!navigator.wakeLock)return;scrBusy=1;try{while(talking()!==!!scrLock){if(scrLock){const x=scrLock;scrLock=null;await x.release()}else{const x=scrLock=await navigator.wakeLock.request('screen');x.addEventListener('release',()=>{if(scrLock===x)scrLock=null})}}}catch{}scrBusy=0}
+document.addEventListener('visibilitychange',stayOn);
 // 재생기는 하나만 쓴다. 누른 순간 소리 없는 음성을 한 번 틀어 두면 아이폰에서도 자료를 받은 뒤 바로 재생된다.
-const AU=new Audio(), MUTE='data:audio/wav;base64,UklGRiwAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQgAAAAAAAAAAAAAAA==';
+const AU=new Audio(), MUTE='data:audio/wav;base64,UklGRiwAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQgAAAAAAAAAAAAAAA==';['play','pause','ended'].forEach(k=>AU.addEventListener(k,stayOn));
 const wake=()=>{wantPlay=true;if(!L)AU.src=MUTE;AU.play().catch(()=>{})};
 const openLec=n=>{lecStop();wake();{const h='lecture-'+n;location.hash==='#'+h?route():location.hash=h}};
 function lecSave(end){
