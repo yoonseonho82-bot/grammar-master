@@ -1,0 +1,84 @@
+@1
+- on :: on은 요일이나 날짜에 씁니다.
+- in :: in은 월, 계절, 해처럼 긴 시간에 씁니다.
+- during :: during 뒤에는 방학, 식사처럼 이름 있는 기간이 옵니다.
+@2
+- at :: at은 시각에 씁니다.
+- until :: until은 '~까지 쭉'입니다. 토요일마다 가지 않는다는 뜻이 되지 않습니다.
+- in :: in은 월, 계절, 해처럼 긴 시간에 씁니다.
+@3
+- at :: at은 시각에 씁니다.
+- by the :: 월 이름 앞에는 the를 쓰지 않습니다.
+- on :: on은 요일이나 날짜에 씁니다.
+@4
+- by :: by는 '~까지' 끝내는 때를 나타냅니다.
+- until :: until 뒤에는 기간이 아니라 끝나는 때가 옵니다.
+- during :: during 뒤에는 숫자로 센 기간이 오지 않습니다.
+@5
+- at | for :: 뒤에 you come back이라는 주어 + 동사가 바로 올 수 없습니다.
+- by :: by는 한 번에 끝나는 일에 쓰고, 뒤에 주어 + 동사가 오지 않습니다.
+@6
+- in :: in은 안쪽을 나타냅니다. 층은 바닥에 닿는 면으로 봅니다.
+- at :: at은 콕 집은 곳에 씁니다. 층에는 쓰지 않습니다.
+- into :: into는 안으로 들어가는 움직임입니다.
+@7
+- through :: '~을 통과하여'라는 움직임입니다.
+- into :: '~ 안으로'라는 움직임입니다.
+- among :: among은 셋 이상 사이에 씁니다.
+@8
+- out :: 상자 밖으로 나오면 거기에 숨을 수 없습니다.
+- along :: '~을 따라서'라는 뜻입니다.
+- across :: '~을 가로질러'라는 뜻입니다. 거기에 숨었다는 말과 맞지 않습니다.
+@9
+- by :: by는 교통수단이나 방법에 씁니다. 손에 든 도구에는 with입니다.
+- as :: '~로서'라는 뜻입니다.
+- like :: '~처럼'이라는 뜻입니다.
+@10
+- took :: 전치사 뒤에 과거형을 쓰지 않습니다.
+- take :: 전치사 뒤에 동사를 그대로 쓰지 않습니다.
+- to take :: 전치사 뒤에는 to부정사를 쓰지 않습니다.
+@11
+- ___ 2030 :: 해는 긴 시간이므로 in입니다.
+- ___ the evening :: the evening은 in과 함께 씁니다.
+- ___ spring :: 계절은 긴 시간이므로 in입니다.
+@12
+- I'll see you next Friday. :: next Friday를 전치사 없이 쓴 바른 문장입니다.
+- I'll see you on Friday. :: 요일 앞에 on을 쓴 바른 문장입니다.
+- I'll see you in the afternoon. :: the afternoon 앞에 in을 쓴 바른 문장입니다.
+@13
+- until :: 바다까지 쭉 있다는 말이 되어 첫 문장에 맞지 않습니다.
+- on | at :: tomorrow 앞에는 쓰지 못합니다.
+@14
+- We watched TV for dinner time. | We watched TV for the vacation. :: for 뒤에는 숫자로 센 기간이 옵니다.
+- We watched TV during two hours. :: 숫자로 센 기간 앞에는 for를 씁니다.
+@15
+- She acts [like] a baby. :: '아기처럼'이라는 전치사입니다.
+- He runs [like] the wind. :: '바람처럼'이라는 전치사입니다.
+- Your bag looks [like] mine. :: '내 것 같은'이라는 전치사입니다.
+@16
+- I came here early. :: here도 '여기로'라는 부사이므로 to 없이 쓴 바른 문장입니다.
+- I went home early. :: home을 to 없이 쓴 바른 문장입니다.
+- I went to the park early. :: the park는 명사이므로 to를 쓴 바른 문장입니다.
+@17
+- He spoke like a doctor. (의사로서 말했다) :: like는 '의사처럼'입니다. 진짜 의사라는 뜻이 아닙니다.
+- Wait until six. (여섯 시 전에 끝내라) :: until은 '여섯 시까지 쭉 기다려라'입니다.
+- Come by six. (여섯 시까지 계속 와라) :: by는 '늦어도 여섯 시까지는 와라'입니다.
+@18
+- among - into :: 햇빛은 창문을 통과하고, 길은 가로질러 건넙니다. 둘 다 맞지 않습니다.
+- through - between :: 길 하나에는 '둘 사이' between을 쓰지 않습니다.
+- across - through :: 두 칸이 서로 바뀌었습니다.
+@19
+- to cook :: 전치사 뒤에는 to부정사를 쓰지 않습니다.
+- 고칠 필요 없음 :: 전치사 뒤에 동사를 그대로 둘 수 없습니다.
+- cooks :: 전치사 뒤에는 -s를 붙인 동사도 올 수 없습니다.
+@20
+- Until to :: until과 to를 겹쳐 쓰지 않습니다.
+- When | While :: 뒤에 주어 + 동사가 와야 합니다. the concert는 명사뿐입니다.
+@34
+- for - until - in :: (B)는 돌려주면 끝나는 일이므로 by입니다.
+- during - by - on :: (A)는 숫자로 센 기간이므로 for, (C)는 책 안쪽이므로 in입니다.
+- during - until - on :: (A)는 for, (B)는 by, (C)는 in입니다.
+@35
+- She went shopping [with] her mom. :: '엄마와 함께'입니다.
+- Do you want to play [with] me? :: '나와 함께'입니다.
+- I live [with] my grandparents. :: '조부모님과 함께'입니다.

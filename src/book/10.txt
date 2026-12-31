@@ -103,7 +103,7 @@ be동사도 보통은 진행형으로 쓰지 않습니다. 다만 **평소와 �
 @c 대화의 빈칸에 알맞은 말은?\nA: Was he sleeping at that time?\nB: No, ___. He was watching a movie. :: he wasn't | he didn't | he isn't | he doesn't :: was로 물었으므로 was로 답합니다.
 @c 빈칸에 차례대로 알맞은 말은?\nSora usually ___ jeans, but today she ___ a skirt. :: wears - is wearing | is wearing - wears | wears - wears | wearing - is wearing :: usually는 습관, today는 지금 입고 있는 모습입니다.
 @c 어법상 틀린 문장은? :: Do you waiting for the bus? | Are you waiting for the bus? | Were you waiting for the bus? | You are waiting for the bus. :: 진행형의 엔진은 be동사이므로 Are로 묻습니다.
-@c 밑줄 친 말의 쓰임이 나머지와 다른 것은? :: He [is] a farmer. | He [is] digging a hole. | They [are] planting trees. | I [am] watering the plants. :: 첫 문장은 '~이다'라는 뜻이고, 나머지는 -ing와 함께 진행형을 만듭니다.
+@c 밑줄 친 말의 쓰임이 나머지와 다른 것은? :: He [is] a farmer. | He [is] digging a hole. | They [are] planting trees. | I [am] watering the plants. :: He is a farmer.의 is는 '~이다'라는 뜻이고, 나머지는 -ing와 함께 진행형을 만듭니다.
 @c 밑줄 친 부분을 바르게 고친 것은? The students [was talking] when the teacher came in. :: were talking | are talking | was talk | 고칠 필요 없음 :: 학생들은 여럿이고 지난 일이므로 were talking입니다.
 @c '너는 무엇을 찾고 있니?'를 바르게 쓴 것은? :: What are you looking for? | What do you looking for? | What you are looking for? | What are you look for? :: What 다음에 be동사 + 주어 + -ing 순서입니다.
 =3
@@ -112,14 +112,14 @@ be동사도 보통은 진행형으로 쓰지 않습니다. 다만 **평소와 �
 @w 틀린 부분을 고쳐 다시 쓰세요. I am wanting some water. :: I want some water. :: 원하는 마음은 진행형으로 쓰지 않습니다.
 @w 부정문으로 바꾸세요. (줄임말 사용) We were listening to music. :: We weren't listening to music. :: 엔진 were 뒤에 not을 답니다.
 @w 괄호 안의 말을 알맞은 모양으로 쓰세요. Look! The sun ___ behind the mountain. (set, 진행형으로 두 단어) :: is setting :: 해는 하나이므로 is, set은 t를 한 번 더 씁니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. My sister taking a picture now. :: My sister is taking a picture now. :: -ing는 엔진이 아니므로 is가 필요합니다.
+@w 빠진 말을 넣어 다시 쓰세요. My sister taking a picture now. :: My sister is taking a picture now. :: -ing는 엔진이 아니므로 is가 필요합니다.
 @o 그 아기는 엄마를 보고 웃고 있다. :: The baby is smiling at his mother. :: is + smiling, smile은 e를 뺍니다.
-@o 그들은 지금 아침을 먹고 있지 않다. :: They are not having breakfast now. :: have가 '먹다'라는 뜻이므로 진행형으로 쓸 수 있습니다.
-@o 너는 어젯밤 열 시에 자고 있었니? :: Were you sleeping at ten last night? :: Were를 맨 앞에 놓고 sleeping을 씁니다.
+@o 그들은 지금 아침을 먹고 있지 않다. :: They are not having breakfast now. / Now they are not having breakfast. :: have가 '먹다'라는 뜻이므로 진행형으로 쓸 수 있습니다.
+@o 너는 어젯밤 열 시에 자고 있었니? :: Were you sleeping at ten last night? / Were you sleeping last night at ten? :: Were를 맨 앞에 놓고 sleeping을 씁니다.
 @o 우리 형은 거실에서 책을 읽고 있었다. :: My brother was reading in the living room. :: was + reading, 장소는 뒤에 놓습니다.
 =4
-@w 주어진 말을 넣어 진행형 문장으로 바꿔 쓰세요.\nJina writes a letter. (now) :: Jina is writing a letter now. :: 지금 하는 일이므로 is + -ing, write는 e를 빼고 writing입니다.
+@w 주어진 말을 넣어 진행형 문장으로 바꿔 쓰세요.\nJina writes a letter. (now) :: Jina is writing a letter now. / Now Jina is writing a letter. / Jina is now writing a letter. :: 지금 하는 일이므로 is + -ing, write는 e를 빼고 writing입니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nWhat did you doing at ten last night? :: What were you doing at ten last night? :: doing이 있으므로 엔진은 be동사, 지난밤이므로 were입니다.
-@w 조건에 맞게 영어로 쓰세요. '그 소녀들은 지금 수영하고 있지 않다.'\n조건: 줄임말을 쓰고, 여섯 단어 이내로 쓸 것 :: The girls aren't swimming now. / The girls aren't swimming right now. :: 소녀들은 여럿이므로 aren't, swim은 m을 한 번 더 써서 swimming입니다.
+@w 조건에 맞게 영어로 쓰세요. '그 소녀들은 지금 수영하고 있지 않다.'\n조건: 줄임말을 쓰고, 여섯 단어 이내로 쓸 것 :: The girls aren't swimming now. / The girls aren't swimming right now. / Now the girls aren't swimming. :: 소녀들은 여럿이므로 aren't, swim은 m을 한 번 더 써서 swimming입니다.
 @c 밑줄 친 현재진행형이 가까운 미래를 나타내는 것은? :: We [are leaving] for Busan tomorrow morning. | Be quiet. The baby [is sleeping]. | Look! It [is snowing]. | I [am looking] for my glasses now. :: tomorrow morning은 앞으로의 일입니다. 정해 둔 계획을 진행형으로 말했습니다.
 @c 어법상 바른 것끼리 묶은 것은?\nⓐ I'm knowing his name.\nⓑ She is tying her shoes.\nⓒ They were having dinner at seven.\nⓓ He is having two brothers. :: ⓑ, ⓒ | ⓐ, ⓑ | ⓐ, ⓓ | ⓒ, ⓓ :: ⓐ의 know와 ⓓ의 '형제가 있다'는 상태이므로 진행형으로 쓰지 않습니다. ⓒ의 have는 '먹다'입니다.

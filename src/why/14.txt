@@ -1,0 +1,79 @@
+@1
+- heavy something :: 형용사가 something 앞에 왔습니다.
+- heavily something :: 부사는 something을 꾸미지 못하고, 자리도 틀렸습니다.
+- something heavily :: something을 꾸미는 말은 부사가 아니라 형용사입니다.
+@2
+- I saw an [alive] fish. :: 명사 fish 앞에는 alive를 쓰지 못합니다.
+- She is an [alone] woman. :: 명사 woman 앞에는 alone을 쓰지 못합니다.
+- Look at the [asleep] dog. :: 명사 dog 앞에는 asleep을 쓰지 못합니다.
+@3
+- little | a little :: 동전은 셀 수 있으므로 little을 쓰지 않습니다.
+- few :: few는 '거의 없다'이므로 간식을 살 수 있다는 말과 맞지 않습니다.
+@4
+- a few | few | many :: 셀 수 있는 것에 쓰는 말입니다. 설탕은 셀 수 없습니다.
+@5
+- some of :: some of 뒤에는 the나 these 같은 말이 와야 합니다.
+- much | a little :: 셀 수 없는 것에 쓰는 말입니다. 식당은 셀 수 있습니다.
+@6
+- the streets | streets :: every 뒤에는 여럿을 나타내는 명사가 오지 않습니다.
+- many street :: every 뒤에 many를 쓰지 않습니다.
+@7
+- sad - sadily :: 그냥 -ly를 붙여 sadly입니다.
+- good - goodly :: good의 부사는 well입니다.
+- lucky - luckyly :: 자음 + y이므로 luckily입니다.
+@8
+- latest :: '가장 늦은, 최신의'라는 뜻입니다.
+- lately :: '요즘에'라는 뜻입니다.
+- hardly :: '거의 ~않다'라는 뜻입니다.
+@9
+- Always he is on time. :: always는 be동사 is 뒤에 놓습니다.
+- I drink always water in the morning. :: always는 일반동사 drink 앞에 놓습니다.
+- You can call always me. :: always는 조동사 can 바로 뒤에 놓습니다.
+@10
+- also :: also는 문장 끝이 아니라 가운데에 씁니다.
+- already :: '이미'라는 뜻입니다.
+- too :: too는 '아니다'가 없는 문장 끝에 씁니다.
+@11
+- She tried [hard] to win. :: '열심히'라는 뜻으로 tried를 꾸밉니다.
+- It rained [hard] last night. :: '세게'라는 뜻으로 rained를 꾸밉니다.
+- They worked [hard] all day. :: '열심히'라는 뜻으로 worked를 꾸밉니다.
+@12
+- He hardly tells lies. :: hardly 하나로 '거의 ~않다'를 나타낸 바른 문장입니다.
+- He never tells lies. :: never 하나로 '결코 ~않다'를 나타낸 바른 문장입니다.
+- He doesn't tell lies. :: doesn't 하나로 부정한 바른 문장입니다.
+@13
+- A few people came to the party. :: '몇 사람이 왔다'이므로 거의 없다는 상황과 다릅니다.
+- Little people came to the party. :: 사람은 셀 수 있으므로 little을 쓰지 않습니다.
+- A lot of people came to the party. :: '많은 사람이 왔다'이므로 반대입니다.
+@14
+- These socks are wet. Take it off. :: 양말은 여럿이므로 it이 아니라 them입니다.
+- These socks are wet. Take off them. :: 대명사 them은 take와 off 가운데에 넣습니다.
+- These socks are wet. Take off it. :: them을 써야 하고, 자리도 가운데여야 합니다.
+@15
+- homework | rain | time :: 셀 수 없으므로 much와 함께 쓸 수 있습니다.
+@16
+- All students have lockers. :: all 뒤에 여럿을 쓰고 have를 쓴 바른 문장입니다.
+- Each student has a locker. :: each 뒤에 하나를 쓰고 has를 쓴 바른 문장입니다.
+- Every student has a locker. :: every 뒤에 하나를 쓰고 has를 쓴 바른 문장입니다.
+@17
+- (A) 거의 일하지 않는다 (B) 열심히 일한다 :: (A)와 (B)가 서로 바뀌었습니다.
+- 둘 다 거의 일하지 않는다 :: (A)의 hard는 '열심히'입니다.
+- 둘 다 열심히 일한다 :: (B)의 hardly는 '거의 ~않다'입니다.
+@18
+- I don't have ___ brothers. | There isn't ___ snow today. | She didn't buy ___ fruit. :: 부정문이므로 any를 씁니다.
+@19
+- is need :: is와 need, 엔진이 두 개입니다.
+- needing :: -ing만으로는 엔진이 될 수 없습니다.
+- 고칠 필요 없음 :: 가난한 사람들은 여럿이므로 -s를 붙이지 않습니다.
+@20
+- good - good :: 둘째 칸은 동사 cooks를 꾸미므로 well입니다.
+- well - good :: 두 칸이 서로 바뀌었습니다.
+- well - well :: 첫 칸은 보어 자리이므로 good입니다.
+@34
+- The plane flew [high]. (높이) :: high는 '높이'라는 뜻이 맞습니다.
+- It is [nearly] six. (거의) :: nearly는 '거의'라는 뜻이 맞습니다.
+- I could [hardly] sleep. (거의 ~않다) :: hardly는 '거의 ~않다'라는 뜻이 맞습니다.
+@35
+- some - a few - too :: (A)는 any, (C)는 either입니다.
+- any - a few - too :: (C)는 부정문 끝이므로 either입니다.
+- any - a little - either :: (B)의 책은 셀 수 있으므로 a few입니다.

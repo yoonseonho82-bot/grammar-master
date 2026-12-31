@@ -74,16 +74,16 @@
 @c 빈칸에 알맞은 말은? We ___ go to the beach yesterday. It was too cold. :: didn't | don't | weren't | doesn't :: go라는 일반동사가 있고 어제 일이므로 didn't입니다.
 @c 부정문으로 바르게 바꾼 것은? He told me the truth. :: He didn't tell me the truth. | He didn't told me the truth. | He wasn't told me the truth. | He doesn't told me the truth. :: did가 과거 표시를 가져가므로 원형 tell입니다.
 @c 의문문으로 바르게 바꾼 것은? They lost the game. :: Did they lose the game? | Did they lost the game? | Were they lost the game? | Do they lost the game? :: lost는 원형 lose로 돌아갑니다.
-@c 빈칸에 알맞은 말은? A: Did Mina call you last night? B: Yes, ___. :: she did | she called | she was | I did :: did로 물으면 did로 답하고, Mina는 she로 받습니다.
+@c 빈칸에 알맞은 말은? A: Did Mina call you last night? B: Yes, ___. :: she did | she does | she was | I did :: did로 물으면 did로 답하고, Mina는 she로 받습니다.
 @c 빈칸에 알맞은 말은? Did you ___ my message? :: get | got | gets | getting :: Did 뒤에는 동사원형입니다.
-@c 빈칸에 알맞은 말은? ___ the shops open last Sunday? :: Were | Did | Was | Do :: 여기서 open은 '열려 있는'이라는 형용사입니다. 가게가 여럿이므로 Were입니다.
-@c 빈칸에 알맞은 말은? The water ___ warm, so we didn't swim. :: wasn't | didn't | weren't | doesn't :: warm은 형용사이므로 was의 부정 wasn't입니다.
+@C 빈칸에 알맞은 말은? ___ the shops busy last Sunday? :: Did | Do | *Were | Was :: busy는 '바쁜, 붐비는'이라는 형용사입니다. 가게가 여럿이므로 Were입니다.
+@C 빈칸에 알맞은 말은? The weather ___ sunny, so we didn't swim. :: doesn't | *wasn't | didn't | weren't :: sunny는 형용사이므로 was의 부정 wasn't입니다.
 @c 빈칸에 알맞은 말은? My mom used to ___ in a bank. :: work | worked | works | was work :: used to 뒤에는 동사원형을 씁니다.
 @c 다음 문장에 숨은 뜻은? He used to have long hair. :: 지금은 머리가 길지 않다. | 지금도 머리가 길다. | 앞으로 머리를 기를 것이다. | 머리가 긴 적이 없다. :: used to에는 '지금은 그렇지 않다'는 뜻이 숨어 있습니다.
 @c '나는 어제 설거지를 하지 않았다'를 바르게 쓴 것은? :: I didn't do the dishes yesterday. | I didn't the dishes yesterday. | I wasn't do the dishes yesterday. | I didn't did the dishes yesterday. :: 도우미 didn't 뒤에 '하다'라는 원형 do가 또 필요합니다.
 =2
 @c 어법상 틀린 문장은? :: Did she wrote this story? | Did she write this story? | She wrote this story. | She didn't write this story. :: 과거 도장은 한 번만 찍습니다. did가 있으면 write입니다.
-@c 빈칸에 들어갈 말이 나머지와 다른 것은? :: ___ your room clean yesterday? | ___ you clean your room yesterday? | ___ Tom find his key? | ___ they enjoy the show? :: 첫 문장의 clean은 '깨끗한'이라는 형용사이므로 Was이고, 나머지는 Did입니다.
+@c 빈칸에 들어갈 말이 나머지와 다른 것은? :: ___ your room clean yesterday? | ___ you clean your room yesterday? | ___ Tom find his key? | ___ they enjoy the show? :: '네 방은 어제 깨끗했니?'라고 묻는 문장의 clean은 '깨끗한'이라는 형용사이므로 Was이고, 나머지는 Did입니다.
 @c 대화가 자연스러운 것은? :: A: Was the movie long? B: No, it wasn't. | A: Was the movie long? B: No, it didn't. | A: Did you like it? B: Yes, I was. | A: Did you like it? B: No, I don't. :: was로 물으면 was로, did로 물으면 did로 답합니다.
 @c 어법상 바른 문장은? :: My friends weren't at the party. | My friends didn't at the party. | My friends wasn't at the party. | My friends didn't were at the party. :: 뒤에 장소만 있고 일반동사가 없으므로 were의 부정입니다.
 @c 밑줄 친 did의 쓰임이 나머지와 다른 것은? :: She [did] her best in the race. | [Did] you sleep well? | He [did] not say a word. | [Did] it snow last night? :: '최선을 다했다'에서 '했다'에 해당하는 일반동사입니다. 나머지는 도우미입니다.
@@ -96,7 +96,7 @@
 @w 부정문으로 바꾸세요. (줄임말 사용) The bus came on time. :: The bus didn't come on time. :: came은 원형 come으로 돌아갑니다.
 @w 의문문으로 바꾸세요. Your sister made this cake. :: Did your sister make this cake? :: Did가 과거 표시를 가져가므로 make입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. We didn't found the answer. :: We didn't find the answer. :: did 뒤에는 원형 find입니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. Did your brother sick last week? :: Was your brother sick last week? :: sick은 형용사이고 형은 한 명이므로 Was입니다.
+@w 틀린 부분을 be동사로 고쳐 다시 쓰세요. Did your brother sick last week? :: Was your brother sick last week? :: sick은 형용사이고 형은 한 명이므로 Was입니다.
 @w used to를 써서 바꿔 쓰세요. I drank milk every day, but now I don't. → I ___ every day. (빈칸에 들어갈 말만) :: used to drink milk :: 예전 습관은 used to + 동사원형으로 씁니다.
 @w 부정문으로 바꾸세요. (줄임말 사용) The questions were easy. :: The questions weren't easy. :: 일반동사가 없으므로 were 뒤에 not을 답니다.
 @o 너는 어제 숙제를 끝냈니? :: Did you finish your homework yesterday? :: Did + 주어 + 원형 finish 순서입니다.
@@ -105,7 +105,7 @@
 @o 그 영화는 재미있지 않았다. :: The movie was not interesting. :: interesting은 형용사이므로 was not을 씁니다.
 =4
 @w 의문문으로 바꿔 쓰세요.\nThe boy in the blue shirt broke the window. :: Did the boy in the blue shirt break the window? :: Did를 맨 앞에 놓고, broke를 원형 break로 되돌립니다.
-@w 대답을 보고 질문을 완성하세요. 네 단어로 쓰세요.\nA: ___\nB: No, she wasn't. She was at the library. (home을 쓸 것) :: Was she at home? :: wasn't로 답했으므로 Was로 묻습니다. '집에'는 at home입니다.
+@w 대답을 보고 질문을 완성하세요. 네 단어로 쓰세요.\nA: ___\nB: No, she wasn't. She was at the library. (at home을 쓸 것) :: Was she at home? :: wasn't로 답했으므로 Was로 묻습니다. '집에'는 at home입니다.
 @w 조건에 맞게 영어로 쓰세요. '이 자리에 예전에는 은행이 있었다.'\n조건: There로 시작하고 used to, here를 쓸 것 :: There used to be a bank here. :: used to 뒤에는 동사원형 be를 씁니다. 지금은 은행이 없다는 뜻이 들어 있습니다.
 @c 빈칸에 Did가 들어가는 것끼리 묶은 것은?\nⓐ ___ you see the rainbow?\nⓑ ___ the test difficult?\nⓒ ___ your team lose the game?\nⓓ ___ they late again? :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓐ에는 see, ⓒ에는 lose라는 일반동사가 있습니다. ⓑ는 Was, ⓓ는 Were입니다.
 @c 다음 일기에서 어법상 틀린 부분은?\nYesterday I ①[didn't have] any homework. So I ②[visited] my cousin. We ③[were played] games together. It ④[was] a great day. :: ③ | ① | ② | ④ :: played가 엔진이므로 were를 빼고 played로 고칩니다.

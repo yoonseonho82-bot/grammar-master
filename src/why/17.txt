@@ -1,0 +1,80 @@
+@1
+- to buys :: to 뒤에는 -s를 뗀 buy를 씁니다.
+- buys | buy :: wants가 이미 엔진이므로 동사를 하나 더 바로 쓸 수 없습니다.
+@2
+- not cry :: to가 없습니다.
+- don't cry :: don't는 엔진을 부정할 때 씁니다. 여기의 엔진은 tried입니다.
+- to cry not :: not은 cry 뒤가 아니라 to 앞에 놓습니다.
+@3
+- must | can | will :: 조동사 뒤에는 to 없이 동사원형이 옵니다. '기대한다'라는 뜻도 없습니다.
+@4
+- 정오에 만난 :: 앞에 꾸밈을 받을 명사가 없습니다.
+- 정오에 만나서 :: agreed는 '~하기로 동의했다'이므로 '만나서'가 아닙니다.
+- 정오에 만나면 :: '~하면'은 if로 나타냅니다.
+@5
+- is :: '~이다'에 해당하는 동사입니다.
+- Her job :: '무엇이'에 해당하는 주어입니다.
+- animals :: take care of 뒤에 온 말로, 보어의 일부일 뿐입니다.
+@6
+- do :: do로는 helpful을 이을 수 없습니다.
+- be :: be는 원래 모양이라 주어에 맞게 바꾸어야 합니다.
+- are :: books에 맞춘 모양입니다. 주어는 '읽는 것' 하나입니다.
+@7
+- It is not safe park here. :: park 앞에 to가 없습니다.
+- It to park here is not safe. :: 주어를 뒤로 보내지 않고 It만 덧붙였습니다.
+- It is to park not safe here. :: to park가 갈라졌습니다.
+@8
+- [It] is snowing outside. :: 날씨를 말하는 뜻 없는 주어입니다. 뒤에 진짜 주어가 없습니다.
+- [It] is under the chair. | [It] is my new bike. :: '그것'이라는 대명사입니다.
+@9
+- how use :: use 앞에 to가 없습니다.
+- how using :: how 뒤에는 -ing가 아니라 to부정사를 씁니다.
+- to how use :: to가 how 앞에 있습니다.
+@10
+- 왜 머물렀는지 :: why는 '왜'입니다.
+- 머무는 방법 :: '머무는 방법'은 how to stay입니다.
+- 언제 머물러야 할지 :: '언제 머물러야 할지'는 when to stay입니다.
+@11
+- His plan is [to open] a cafe. :: 계획 = 카페를 여는 것이므로 보어입니다.
+- Our goal is [to help] sick animals. :: 목표 = 동물을 돕는 것이므로 보어입니다.
+- My dream is [to dance] on a big stage. :: 꿈 = 춤추는 것이므로 보어입니다.
+@12
+- She likes [to] walk. :: 뒤에 walk가 온 to부정사입니다.
+- She hopes [to] live near the beach. :: 뒤에 live가 온 to부정사입니다.
+- She wants [to] see the beach. :: 뒤에 see가 온 to부정사입니다.
+@13
+- He wants to study music. :: 현재형 wants 뒤에 to study를 쓴 바른 문장입니다.
+- He wanted to study music. :: 과거형 wanted 뒤에 to study를 쓴 바른 문장입니다.
+- He studied music. :: 엔진이 studied 하나인 바른 문장입니다.
+@14
+- Learn new things is exciting. :: 동사를 그대로 주어 칸에 앉힐 수 없습니다.
+- To learn new things are exciting. :: '배우는 것' 하나이므로 are가 아니라 is입니다.
+- To learns new things is exciting. :: to 뒤에는 원형 learn을 씁니다.
+@15
+- I know how to swim. / I can't swim. :: 앞은 '할 줄 안다', 뒤는 '할 수 없다'로 반대입니다.
+- I decided not to eat it. / I decided to eat it. :: 앞은 '안 먹기로', 뒤는 '먹기로'로 반대입니다.
+- I want to go. / I went there. :: 앞은 가고 싶다는 바람, 뒤는 이미 간 일입니다.
+@16
+- want | plan | hope :: 뒤에 to부정사가 오는 동사입니다.
+@17
+- [It] is nice to meet you. :: 진짜 주어는 to meet you입니다.
+- [It] is good to be home. :: 진짜 주어는 to be home입니다.
+- [It] is hard to say goodbye. :: 진짜 주어는 to say goodbye입니다.
+@18
+- They plan to build a house. :: plan 뒤에 to build를 쓴 바른 문장입니다.
+- They are building a house. :: are building이라는 진행형을 쓴 바른 문장입니다.
+- They will build a house. :: will 뒤에 원형을 쓴 바른 문장입니다.
+@19
+- want - studies | want - study :: 주어가 한 명이므로 wants입니다.
+- wants - to study :: '매일 공부한다'라는 새 엔진이 필요하므로 studies입니다.
+@20
+- when start to :: to가 start 앞에 와야 합니다.
+- 고칠 필요 없음 :: to 뒤에 -ing를 둘 수 없습니다.
+- to when start :: 의문사 when이 to보다 앞에 와야 합니다.
+@34
+- ⓒ, ⓓ :: ⓓ는 주어입니다.
+- ⓐ, ⓑ :: ⓑ는 보어입니다.
+- ⓑ, ⓓ :: ⓑ는 보어, ⓓ는 주어입니다.
+@35
+- 1개 | 2개 :: 틀린 문장은 ⓐ, ⓒ, ⓓ입니다.
+- 4개 :: ⓑ는 바른 문장이므로 넷이 다 틀린 것은 아닙니다.

@@ -1,0 +1,83 @@
+@1
+- cooks is :: cooks와 is, 엔진이 두 개입니다.
+- cooking :: -ing만으로는 엔진이 될 수 없습니다.
+- is cook :: is 뒤의 동사에 -ing가 없습니다.
+@2
+- are fly :: are 뒤의 동사에 -ing가 없습니다.
+- is flying :: 새가 여럿이므로 is가 아니라 are입니다.
+- flying :: -ing만으로는 엔진이 될 수 없습니다.
+@3
+- was take :: was 뒤의 동사에 -ing가 없습니다.
+- am taking :: 네가 전화한 때는 지난 때이므로 am이 아니라 was입니다.
+- were taking :: 주어가 I이므로 were가 아니라 was입니다.
+@4
+- write - writting :: t를 겹쳐 쓰지 않고 writing입니다.
+- lie - lieing :: ie를 y로 바꾸어 lying입니다.
+- swim - swiming :: m을 한 번 더 써서 swimming입니다.
+@5
+- ride - riding :: 소리 없는 e를 빼고 -ing를 붙였습니다.
+- get - getting :: t를 한 번 더 쓰고 -ing를 붙였습니다.
+- tie - tying :: ie를 y로 바꾸고 -ing를 붙였습니다.
+@6
+- It not is raining. :: not은 is 뒤에 와야 합니다.
+- It isn't rain. :: rain에 -ing가 없습니다.
+- It doesn't raining. :: 진행형은 does로 부정하지 않습니다.
+@7
+- Are they play chess? :: play에 -ing가 없습니다.
+- Do they are playing chess? :: Do와 are를 함께 쓸 수 없습니다.
+- Do they playing chess? :: 진행형은 do로 묻지 않습니다.
+@8
+- played :: 지금 들리는 소리를 말하므로 과거형이 아닙니다.
+- plays :: 현재형은 습관을 말합니다. 지금 들리는 소리에는 진행형을 씁니다.
+- is play :: is 뒤의 동사에 -ing가 없습니다.
+@9
+- drinking :: -ing만으로는 엔진이 될 수 없습니다.
+- is drinking :: every afternoon은 습관이므로 진행형을 쓰지 않습니다.
+- is drink :: is와 drink, 엔진이 두 개입니다.
+@10
+- I run in the park. | I write a letter. | I clean my desk. :: 눈에 보이는 움직임이므로 진행형으로 쓸 수 있습니다.
+@11
+- This book belongs to me. :: 상태를 현재형으로 말한 바른 문장입니다.
+- I was reading this book. | I am reading this book. :: 읽는 것은 눈에 보이는 움직임이므로 진행형이 맞습니다.
+@12
+- I'm [having] dinner now. :: now가 있으므로 지금 하는 일입니다.
+- Look! He's [dancing]. :: Look!이 있으므로 지금 보이는 일입니다.
+- I'm [doing] my homework right now. :: right now가 있으므로 지금 하는 일입니다.
+@13
+- We are have fun at the pool. :: are 뒤에 have를 그대로 썼습니다. having이어야 합니다.
+- We are having a big house. :: 집을 '가지고 있다'는 상태이므로 We have입니다.
+- We having fun at the pool. :: be동사가 없습니다.
+@14
+- 둘 다 습관 :: (B)는 지금 하는 일입니다.
+- (A)는 지금 하는 일, (B)는 습관 :: (A)와 (B)가 서로 바뀌었습니다.
+- 둘 다 지금 하는 일 :: (A)의 on Saturdays는 토요일마다 하는 습관입니다.
+@15
+- he isn't :: 지난 때를 물었으므로 isn't가 아니라 wasn't입니다.
+- he doesn't | he didn't :: be동사로 물었으므로 do나 did로 답하지 않습니다.
+@16
+- is wearing - wears :: 두 칸이 서로 바뀌었습니다.
+- wearing - is wearing :: 첫 칸의 -ing는 혼자 엔진이 될 수 없습니다.
+- wears - wears :: 오늘 입고 있는 모습이므로 둘째 칸은 is wearing입니다.
+@17
+- Were you waiting for the bus? :: Were로 지난 때 하고 있던 일을 물은 바른 문장입니다.
+- Are you waiting for the bus? :: Are로 물은 바른 문장입니다.
+- You are waiting for the bus. :: are + waiting을 쓴 바른 문장입니다.
+@18
+- He [is] digging a hole. :: digging과 함께 진행형을 만듭니다.
+- They [are] planting trees. :: planting과 함께 진행형을 만듭니다.
+- I [am] watering the plants. :: watering과 함께 진행형을 만듭니다.
+@19
+- was talk :: 학생들은 여럿이고, talk에 -ing가 없습니다.
+- 고칠 필요 없음 :: 학생들은 여럿이므로 was를 둘 수 없습니다.
+- are talking :: 선생님이 들어온 때는 지난 때이므로 were입니다.
+@20
+- What do you looking for? :: -ing가 있으므로 do가 아니라 are로 묻습니다.
+- What you are looking for? :: are가 주어 앞으로 와야 합니다.
+- What are you look for? :: look에 -ing가 없습니다.
+@34
+- Be quiet. The baby [is sleeping]. | I [am looking] for my glasses now. :: 지금 하고 있는 일입니다.
+- Look! It [is snowing]. :: Look!이 있으므로 지금 보이는 일입니다.
+@35
+- ⓒ, ⓓ :: ⓓ는 He has two brothers.로 써야 합니다.
+- ⓐ, ⓑ :: ⓐ는 I know his name.으로 써야 합니다.
+- ⓐ, ⓓ :: ⓐ와 ⓓ는 둘 다 상태를 진행형으로 썼습니다.

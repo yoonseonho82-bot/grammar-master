@@ -117,10 +117,10 @@
 @c 빈칸에 알맞은 말은? The dentist looks at my ___. :: teeth | tooths | teeths | toothes :: tooth는 oo가 ee로 바뀝니다.
 @c 여럿을 나타내는 모양이 잘못된 것은? :: deer - deers | knife - knives | woman - women | mouse - mice :: deer는 하나든 여럿이든 모양이 같습니다.
 @c 셀 수 없는 명사는? :: homework | question | orange | child :: homework에는 a도 -s도 붙이지 않습니다.
-@c 빈칸에 알맞은 말은? I need two ___ for my drawing. :: pieces of paper | piece of papers | papers | piece of paper :: 종이는 못 세고 조각(piece)을 셉니다. -s는 piece에 붙습니다.
+@c 빈칸에 알맞은 말은? I need two ___ for my drawing. :: pieces of paper | piece of papers | paper | piece of paper :: 종이는 못 세고 조각(piece)을 셉니다. -s는 piece에 붙습니다.
 @c 빈칸에 알맞은 말은? The bread ___ still warm. :: is | are | am | be :: 셀 수 없는 명사는 하나로 생각합니다.
 @c 빈칸에 알맞은 말은? She works as ___ engineer. :: an | a | two | 필요 없음 :: engineer의 첫소리가 '에'이므로 an입니다.
-@c 빈칸에 알맞은 말은? He goes to ___ university in Seoul. :: a | an | two | 필요 없음 :: university는 '유'로 시작하므로 a입니다.
+@C 빈칸에 알맞은 말은? My city has ___ university. :: two | *a | an | 필요 없음 :: university는 '유'로 시작하므로 a입니다.
 @c 빈칸에 알맞은 말은? I have a bag. ___ bag is very old. :: The | A | An | 필요 없음 :: 앞에서 말한 바로 그 가방이므로 The입니다.
 @c 빈칸에 관사가 필요 없는 것은? :: We go there by ___ subway. | Look at ___ moon. | Open ___ window, please. | She plays ___ violin. :: by + 교통수단에는 관사를 쓰지 않습니다. 나머지는 모두 the가 들어갑니다.
 =2
@@ -133,14 +133,14 @@
 @c '우유 세 잔'을 바르게 쓴 것은? :: three glasses of milk | three glass of milk | three glass of milks | three milks of glass :: 우유는 못 세고 잔을 셉니다. glass는 스 소리로 끝나므로 -es를 붙입니다.
 @c 빈칸에 차례대로 알맞은 말은?\nThe news ___ good, and my parents ___ happy. :: is - are | are - is | is - is | are - are :: news는 셀 수 없어서 is, 부모님은 두 분이므로 are입니다.
 @c 밑줄 친 부분을 바르게 고친 것은? The [leafs] on the tree are red. :: leaves | leaf | leafes | 고칠 필요 없음 :: -f로 끝나는 leaf는 leaves로 바뀝니다.
-@c 밑줄 친 부분의 뜻이 바른 것은? She goes to the gym twice [a week]. :: 일주일마다 | 어떤 한 주에 | 일주일 동안 | 지난주에 :: a에는 '~마다'라는 뜻도 있습니다. twice a week는 일주일에 두 번입니다.
+@c 밑줄 친 부분의 뜻이 바른 것은? She goes to the gym twice [a week]. :: 일주일마다 | 어떤 한 주에 | 다음 주에 | 지난주에 :: a에는 '~마다'라는 뜻도 있습니다. twice a week는 일주일에 두 번입니다.
 =3
 @w 괄호 안의 말을 여럿을 나타내는 모양으로 쓰세요. There are five ___ in the photo. (woman) :: women :: 가운데 소리가 바뀌어 women이 됩니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. I want an cup of hot tea. :: I want a cup of hot tea. :: cup의 첫소리가 '아, 에, 이, 오, 우'가 아니므로 a입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. The furnitures in this room are old. :: The furniture in this room is old. :: furniture는 셀 수 없으므로 -s를 빼고 is를 씁니다.
-@w 빈칸에 a, an, the 가운데 알맞은 것을 쓰세요. My brother is ___ honest student. :: an :: honest는 h가 소리 나지 않아 '아'로 시작합니다.
+@w 빈칸에 a, an 가운데 알맞은 것을 쓰세요. My brother is ___ honest student. :: an :: honest는 h가 소리 나지 않아 '아'로 시작합니다.
 @w 괄호 안의 말을 써서 빈칸을 채우세요. '빵 네 조각' four ___ bread (slice) :: slices of :: 빵은 못 세고 조각을 셉니다. slice에 -s를 붙입니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. She plays piano every evening. :: She plays the piano every evening. :: 악기 앞에는 the를 씁니다.
+@w 빠진 관사를 넣어 다시 쓰세요. She plays piano every evening. :: She plays the piano every evening. :: 악기 앞에는 the를 씁니다.
 @o 우리 언니는 작은 사무실에서 일한다. :: My sister works in a small office. :: 셀 수 있는 명사 office가 하나이므로 a를 붙입니다.
 @o 그 쥐들은 부엌에 있다. :: The mice are in the kitchen. :: mouse가 여럿이면 mice이므로 are입니다.
 @o 그는 버스를 타고 학교에 간다. :: He goes to school by bus. :: go to school과 by bus에는 관사를 쓰지 않습니다.
@@ -149,5 +149,5 @@
 @w 어법상 틀린 곳을 두 군데 고쳐 문장 전체를 다시 쓰세요.\nThe childs have a lot of homeworks today. :: The children have a lot of homework today. :: child의 여럿은 children, homework는 셀 수 없으므로 -s를 붙이지 않습니다.
 @w 조건에 맞게 영어로 쓰세요. '나는 하루에 물 여섯 잔을 마신다.'\n조건: glass와 day를 쓰되 필요하면 모양을 바꿀 것 :: I drink six glasses of water a day. / I drink six glasses of water every day. :: 물은 셀 수 없으므로 잔을 셉니다. a day는 '하루에'입니다.
 @w 빈칸에 a, an, the 가운데 알맞은 것을 차례대로 쓰세요. (예: a, the, an)\nI have ___ umbrella and ___ hat. ___ umbrella is yellow. :: an, a, the :: umbrella는 '어'로 시작하므로 an, hat은 h가 소리 나므로 a, 다시 말한 우산은 the입니다.
-@c 어법상 바른 것끼리 묶은 것은?\nⓐ My feet are cold.\nⓑ This news are true.\nⓒ She plays violin well.\nⓓ He is an honest man. :: ⓐ, ⓓ | ⓐ, ⓑ | ⓑ, ⓒ | ⓒ, ⓓ :: ⓑ의 news는 -s로 끝나도 셀 수 없는 명사라 is, ⓒ는 악기이므로 the violin입니다.
+@C 어법상 바른 것끼리 묶은 것은?\nⓐ My feet are cold.\nⓑ This news are true.\nⓒ I go to school by a bus.\nⓓ He is an honest man. :: *ⓐ, ⓓ | ⓒ, ⓓ | ⓐ, ⓑ | ⓑ, ⓒ :: ⓑ의 news는 -s로 끝나도 셀 수 없는 명사라 is, ⓒ는 by + 교통수단이라 관사 없이 by bus입니다.
 @c 밑줄 친 말이 그 종류 전체를 나타내는 것은? :: [Dolphins] are smart animals. | [A dolphin] is near our boat. | [The dolphin] in this picture is cute. | Two [dolphins] swim around us. :: 관사 없이 여럿으로 써서 돌고래라는 동물 전체를 말합니다. 나머지는 어떤 한 마리, 바로 그 돌고래, 두 마리입니다.

@@ -1,0 +1,85 @@
+@1
+- He drives the bus. :: '버스를'이라는 목적어가 있습니다.
+- The bus was late. :: 버스 = 늦은 상태이므로 late는 보어입니다.
+- He became a bus driver. :: 그 = 버스 기사이므로 a bus driver는 보어입니다.
+@2
+- My aunt :: 주어라서 뗄 수 없습니다.
+- 없음 :: 장소를 덧붙인 말이 있으므로 '없음'이 아닙니다.
+- works :: 동사라서 뗄 수 없습니다.
+@3
+- to cold :: turn과 형용사 사이에 to를 넣지 않습니다.
+- coldness :: '추위'라는 명사입니다. 날씨 = 추위가 되지 않습니다.
+- coldly :: 부사는 보어 칸에 탈 수 없습니다.
+@4
+- like smooth :: like 뒤에는 명사가 옵니다.
+- smoothness :: '매끄러움'이라는 명사입니다. 천 = 매끄러움이 되지 않습니다.
+- smoothly :: 부사는 보어 칸에 탈 수 없습니다.
+@5
+- looks at like :: at과 like를 겹쳐 쓰지 않습니다.
+- sees :: 구름이 토끼를 본다는 이상한 말이 됩니다.
+- looks :: looks 바로 뒤에는 형용사가 옵니다. 명사 앞에는 like가 필요합니다.
+@6
+- We reached at the hotel at ten. | We reached in the hotel at ten. | We reached to the hotel at ten. :: reach 뒤에는 전치사를 붙이지 않습니다.
+@7
+- He lent I some money. :: 동사 뒤이므로 I가 아니라 me입니다.
+- He lent to me some money. :: 사람을 먼저 쓸 때는 to를 붙이지 않습니다.
+- He lent some money me. :: 물건을 먼저 쓰면 me 앞에 to가 필요합니다.
+@8
+- of :: of는 ask와 함께 씁니다.
+- with :: teach의 '~에게'에는 with를 쓰지 않습니다.
+- for :: for는 상대를 위해 수고하는 make, buy 같은 동사에 씁니다.
+@9
+- of :: of는 ask와 함께 씁니다.
+- to :: to는 건네주는 give, send 같은 동사에 씁니다.
+- at :: make의 '~에게'에는 at을 쓰지 않습니다.
+@10
+- with | at :: ask a question 뒤의 '~에게'에는 쓰지 않습니다.
+- for :: for는 상대를 위해 수고하는 make, buy 같은 동사에 씁니다.
+@11
+- He passed a ticket ___ me. :: pass는 건네주는 일이므로 to입니다.
+- He showed a ticket ___ me. :: show는 보여 주는 일이므로 to입니다.
+- He sent a ticket ___ me. :: send는 보내 주는 일이므로 to입니다.
+@12
+- You look strange. :: look 뒤에 형용사 strange가 온 바른 문장입니다.
+- Your voice sounds strange. :: sound 뒤에 형용사 strange가 온 바른 문장입니다.
+- You speak strangely. :: speak를 부사 strangely가 꾸미는 바른 문장입니다.
+@13
+- She became famous. :: 그녀 = 유명한 상태이므로 보어입니다.
+- She is a dancer. :: 그녀 = 무용수이므로 보어입니다.
+- She seems nice. :: 그녀 = 친절한 상태이므로 보어입니다.
+@14
+- She introduced her brother us. :: us 앞에 to가 없습니다.
+- She introduced to us of her brother. :: introduce 뒤에는 소개할 사람이 바로 오고, of는 필요 없습니다.
+- She introduced us her brother. :: introduce는 목적어를 둘 쓰지 못합니다.
+@15
+- He cooked us lunch. / He cooked lunch for us. :: 둘 다 '우리에게 점심을 만들어 주었다'입니다.
+- I sent Ann a gift. / I sent a gift to Ann. :: 둘 다 '앤에게 선물을 보냈다'입니다.
+- She told me the news. / She told the news to me. :: 둘 다 '나에게 그 소식을 말해 주었다'입니다.
+@16
+- He knows [the boy] well. :: '그 소년을' 아는 것입니다.
+- He met [the boy] yesterday. :: '그 소년을' 만난 것입니다.
+- He helped [the boy]. :: '그 소년을' 도운 것입니다.
+@17
+- We discussed the plan. :: discuss 뒤에 목적어를 바로 쓴 바른 문장입니다.
+- We made a plan. :: '계획을 세우다'라는 바른 문장입니다.
+- We talked about the plan. :: talk은 about이 필요하므로 바른 문장입니다.
+@18
+- careful - tired :: look at은 보는 움직임이므로 첫 칸은 부사 carefully입니다.
+- careful - tiredly :: 두 칸이 서로 반대입니다.
+- carefully - tiredly :: 둘째 칸은 보어 자리이므로 형용사 tired입니다.
+@19
+- me for it :: 물건 it이 사람보다 먼저 와야 합니다.
+- it to me :: buy는 to가 아니라 for를 씁니다.
+- 고칠 필요 없음 :: it은 사람 뒤에 두지 않습니다.
+@20
+- The teacher closed the door. :: '문을'이라는 목적어 하나인 3형식입니다.
+- The teacher looked angry. :: 선생님 = 화난 상태인 2형식입니다.
+- The teacher sat on the chair. :: 주어와 동사에 장소만 덧붙인 1형식입니다.
+@34
+- ⓒ, ⓓ :: ⓒ는 전치사 like 뒤에 온 말입니다.
+- ⓐ, ⓑ :: ⓐ는 그 = 과학자이므로 보어입니다.
+- ⓐ, ⓒ :: ⓐ는 보어, ⓒ는 전치사 뒤에 온 말입니다.
+@35
+- ⓒ, ⓓ :: ⓓ는 to가 아니라 for his son입니다.
+- ⓐ, ⓑ :: ⓐ는 enter 뒤의 into를 빼야 합니다.
+- ⓐ, ⓓ :: ⓐ와 ⓓ는 둘 다 틀렸습니다.

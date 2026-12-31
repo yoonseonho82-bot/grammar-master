@@ -1,0 +1,80 @@
+@1
+- because :: 비싼 것은 사고 싶었던 까닭이 되지 않습니다.
+- so :: 비싼 것은 사고 싶어서 생긴 결과가 아닙니다.
+- or :: 둘 중 하나를 고르는 말이 아닙니다.
+@2
+- because :: 불을 켠 것은 어두웠던 까닭이 아니라 결과입니다.
+- if :: '불을 켰다면 어두웠다'가 되어 뜻이 통하지 않습니다.
+- or :: 둘 중 하나를 고르는 말이 아닙니다.
+@3
+- be camping | to camp | camp :: fishing과 모양이 다릅니다. and는 같은 모양을 잇습니다.
+@4
+- is | was :: 고양이와 개, 둘이므로 하나일 때 쓰는 모양이 아닙니다.
+- be :: be는 원래 모양이라 주어에 맞게 바꾸어야 합니다.
+@5
+- to cook :: to cook은 엔진이 될 수 없습니다.
+- cook :: my parents에 맞춘 모양입니다. 가까운 쪽은 my brother입니다.
+- are cooking :: 가까운 my brother에는 are를 쓰지 않습니다.
+@6
+- So was I. :: be동사 문장이 아니므로 was가 아닙니다.
+- Neither did I. :: 상대가 부정으로 말하지 않았습니다.
+- So do I. :: 지난 일이므로 do가 아니라 did입니다.
+@7
+- because :: 자는 것은 이를 닦는 까닭이 되지 않습니다.
+- after :: 잠자리에 든 뒤에 이를 닦으라는 말이 됩니다.
+- though :: '비록 ~이지만'은 뜻이 통하지 않습니다.
+@8
+- So :: So는 앞말의 결과를 이을 때 씁니다. 문장 맨 앞에서 두 문장을 잇지 못합니다.
+- Because :: 피곤한 것은 일을 멈추지 않은 까닭이 되지 않습니다.
+- Or :: Or는 둘 중 하나를 고를 때 씁니다. 문장 맨 앞에서 두 문장을 잇지 못합니다.
+@9
+- pressing :: -ing만으로는 엔진이 될 수 없습니다.
+- will be press | will press :: 조건의 곁가지에는 will을 쓰지 않습니다.
+@10
+- so :: so는 결과를 이끌고, 뒤에 주어 + 동사가 옵니다.
+- though | because :: 뒤에 주어 + 동사가 와야 합니다. the storm은 명사뿐입니다.
+@11
+- We drove slowly because the road was icy. | Because the road was icy, we drove slowly. :: because 하나로 이은 바른 문장입니다.
+- The road was icy, so we drove slowly. :: so 하나로 이은 바른 문장입니다.
+@12
+- He was happy [when] he saw me. :: '나를 보았을 때'라는 접속사입니다.
+- [When] I am sad, I listen to music. :: '내가 슬플 때'라는 접속사입니다.
+- Call me [when] you need help. :: '도움이 필요할 때'라는 접속사입니다.
+@13
+- Because you leave now, you will miss the train. :: '떠나기 때문에'가 됩니다.
+- Though you leave now, you will miss the train. :: '떠나지만'이 됩니다.
+- If you leave now, you will miss the train. :: '떠난다면'이 되어 반대입니다.
+@14
+- Not only the players but also the coach were excited. :: but also 뒤의 the coach에 맞춰 was입니다.
+- The coach as well as the players were excited. :: 앞의 The coach에 맞춰 was입니다.
+- Both the coach and the players was excited. :: both A and B는 여럿이므로 were입니다.
+@15
+- such that :: such 뒤에는 명사가 옵니다. 바로 뒤에 that이 오지도 않습니다.
+- very :: very는 that과 짝이 되지 않습니다.
+- too :: too는 that이 아니라 to부정사와 짝이 됩니다.
+@16
+- Neither do I. :: 상대가 I'm not이라고 했으므로 do가 아니라 am입니다.
+- So am I. | So do I. :: 상대가 부정으로 말했으므로 So가 아니라 Neither입니다.
+@17
+- When will she come back? :: '언제'라고 묻는 문장이므로 will을 써도 됩니다.
+- I will tell her when she comes back. | When she comes back, I will tell her. :: 때의 곁가지에 현재형을 쓴 바른 문장입니다.
+@18
+- Until :: '~할 때까지'라는 뜻입니다.
+- If :: '만약 ~라면'이라는 뜻입니다.
+- Though :: '비록 ~이지만'이라는 뜻입니다.
+@19
+- Until - Before :: 설거지할 때까지, 끝내기 전에가 되어 순서가 맞지 않습니다.
+- If - Though :: 이미 있었던 일이므로 '만약'이 맞지 않습니다.
+- After - While :: 두 칸이 서로 바뀌었습니다.
+@20
+- 1개 :: 접속사가 둘이나 있으므로 엔진이 하나일 수 없습니다.
+- 4개 :: don't remember는 도우미와 동사를 합쳐 엔진 하나로 셉니다.
+- 2개 :: 접속사 둘은 엔진 셋을 잇습니다.
+@34
+- Though - was - because of :: (B)는 가까운 his friends에 맞추므로 were입니다.
+- Though - were - because :: (C) 뒤에는 명사만 있으므로 because of입니다.
+- Because - was - because :: (A)는 어려웠지만 잘했으므로 Though입니다.
+@35
+- ⓒ, ⓓ :: ⓒ는 Although와 but을 함께 썼습니다.
+- ⓐ, ⓒ :: ⓐ와 ⓒ는 둘 다 틀렸습니다.
+- ⓐ, ⓑ :: ⓐ는 가까운 his sisters에 맞춰 have입니다.

@@ -84,6 +84,22 @@ def parse(f):
         elif l[:2]=='~ ': u['body'].append(['s',l[2:]])
         else: u['body'].append(['p',l])
     return u
+def whys(qs,key):
+    """src/why/key.txt: 틀린 보기마다 아닌 까닭. '@문제 번호' 아래에 '- 보기 | 보기 :: 까닭'. 파일이 있으면 빠진 보기가 하나도 없어야 한다"""
+    p=R+f'src/why/{key}.txt'
+    if not __import__('os').path.exists(p): return
+    W={}; n=0
+    for l in open(p,encoding='utf8').read().strip().split('\n'):
+        if l[0]=='@': n=int(l[1:]); W[n]={}; continue
+        a,b=l[2:].split(' :: ')
+        for x in a.split(' | '): W[n][x]=b
+        if not re.search(r'[다요]\.$',b): errs.append(f'까닭 {key}-{n}: 끝맺음 {b[-15:]}')
+    for i,x in enumerate(qs,1):
+        if x['t']!='c': continue
+        w=W.pop(i,{}); need=[o for k,o in enumerate(x['o']) if k!=x['a']]
+        if set(w)!=set(need): errs.append(f'까닭 {key}-{i}: 빠짐 {set(need)-set(w)} 남음 {set(w)-set(need)}')
+        x['x']=[w.get(o,'') for o in x['o']]
+    if W: errs.append(f'까닭 {key}: 없는 문제 {list(W)}')
 def exam(f):
     d={}
     for n,l in enumerate(open(f,encoding='utf8'),1):
@@ -96,6 +112,7 @@ def exam(f):
             x=q(l[:m.start()],w)
             if x: x['q']=split(x['q']); x['u']=int(m[1]); d['qs'].append(x)
         else: errs.append(f'{w}: {l[:40]}')
+    whys(d['qs'],f.split('/')[-1][:-4])
     return d
 if __name__=='__main__':
     # 72단원의 본문과 문제 35개는 src/book/NN.txt, 시험은 src/e0~e5.txt. 시험 문항 끝의 #N은 그것을 배우는 단원 번호

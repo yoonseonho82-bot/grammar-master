@@ -105,17 +105,17 @@ to 뒤에 **동사가 오면 '~할 예정'**, **장소가 오면 '~에 가는 �
 =3
 @w will을 넣어 미래 문장으로 바꾸세요. She is fourteen. (next year) :: She will be fourteen next year. / Next year she will be fourteen. :: is의 원형 be를 will 뒤에 씁니다.
 @w 의문문으로 바꾸세요. You are going to invite him. :: Are you going to invite him? :: be동사를 맨 앞으로 보냅니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. Dad will comes home late. :: Dad will come home late. :: will 뒤에는 동사원형입니다.
+@w will은 그대로 두고 틀린 부분을 고쳐 다시 쓰세요. Dad will comes home late. :: Dad will come home late. :: will 뒤에는 동사원형입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. We are going watch a play tonight. :: We are going to watch a play tonight. :: going 뒤에 to를 빠뜨리지 않습니다.
 @w be going to를 써서 바꿔 쓰세요. I will wash the car. :: I am going to wash the car. / I'm going to wash the car. :: 주어 I에 맞는 am을 씁니다.
 @w 빈칸에 알맞은 한 단어를 쓰세요. '기차는 5분 뒤에 도착할 것이다.' The train will arrive ___ five minutes. :: in :: '지금부터 ~ 뒤에'는 in을 씁니다.
-@o 우리는 오늘 밤에 불꽃놀이를 볼 예정이다. :: We are going to watch fireworks tonight. :: are going to + 원형 watch입니다.
+@o 우리는 오늘 밤에 불꽃놀이를 볼 예정이다. :: We are going to watch fireworks tonight. / Tonight we are going to watch fireworks. :: are going to + 원형 watch입니다.
 @o 그 수업은 어렵지 않을 것이다. :: The class will not be difficult. :: will not 뒤에 be + 형용사를 씁니다.
 @o 너는 나를 도와줄 거니? :: Will you help me? :: Will을 맨 앞에 놓습니다.
-@o 우리 사촌은 이번 주말에 이사할 예정이다. :: My cousin is going to move this weekend. :: 사촌 한 명이므로 is going to입니다.
+@o 우리 사촌은 이번 주말에 이사할 예정이다. :: My cousin is going to move this weekend. / This weekend my cousin is going to move. :: 사촌 한 명이므로 is going to입니다.
 =4
 @w will을 be going to로 바꿔 문장 전체를 다시 쓰세요.\nMy sister won't eat meat. :: My sister is not going to eat meat. / My sister isn't going to eat meat. :: won't는 will not입니다. be동사 뒤에 not을 붙입니다.
-@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe next train will is very crowded. :: The next train will be very crowded. :: will 뒤에는 동사원형을 씁니다. is의 원형은 be입니다.
+@w will은 그대로 두고 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe next train will is very crowded. :: The next train will be very crowded. :: will 뒤에는 동사원형을 씁니다. is의 원형은 be입니다.
 @w 조건에 맞게 영어로 쓰세요. '너는 내일 무엇을 할 예정이니?'\n조건: be going to를 쓰고 일곱 단어로 쓸 것 :: What are you going to do tomorrow? :: 의문사 What 뒤에 be동사, 주어 순서로 놓고 '하다' do를 씁니다.
 @c 대화의 빈칸에 알맞은 말을 고르세요.\nA: Do you have any plans for Saturday?\nB: Yes, I do. I ___ my grandparents. I already bought the train ticket. :: am going to visit | will visiting | am going visit | visited :: 표를 벌써 샀으니 이미 정해 둔 계획입니다.
 @c 밑줄 친 부분이 '~할 예정이다'라는 뜻인 것끼리 묶은 것은?\nⓐ We [are going to] have a party.\nⓑ They [are going to] the museum.\nⓒ [Is] he [going to] call her?\nⓓ I [am going to] my room. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓐ와 ⓒ는 to 뒤에 동사원형이 있습니다. ⓑ와 ⓓ는 장소가 있어 '가는 중'입니다.

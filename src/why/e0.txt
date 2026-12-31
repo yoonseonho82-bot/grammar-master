@@ -1,0 +1,101 @@
+@1
+- 동사 :: 움직임을 나타내지 않습니다.
+- 명사 :: 이름이 아니라 키가 어떤지 나타냅니다.
+- 부사 :: 부사는 명사를 꾸미지 않습니다.
+@2
+- she's :: '그녀는 ~이다'를 줄인 말입니다.
+- she :: 주어 자리에 쓰는 말입니다.
+- hers :: '그녀의 것'이라는 뜻입니다. 생일 카드를 받은 것은 사람입니다.
+@3
+- am :: am은 I에만 씁니다.
+- be :: be는 원래 모양이라 주어에 맞게 바꾸어야 합니다.
+- is :: 사촌이 여럿이므로 is가 아닙니다.
+@4
+- go :: 삼촌 한 명이므로 -es를 붙입니다.
+- going :: -ing만으로는 동사 역할을 할 수 없습니다.
+- is go :: is와 go, 동사를 두 개 겹쳐 썼습니다.
+@5
+- There is some children in the yard. :: 아이들이 여럿이므로 is가 아니라 are입니다.
+- There are a child in the yard. :: 아이가 한 명이므로 are가 아니라 is입니다.
+- There are some childs in the yard. :: childs라는 모양은 없습니다.
+@6
+- maked :: maked라는 모양은 없습니다.
+- are making | make :: yesterday가 있으므로 과거형이어야 합니다.
+@7
+- plays :: Did 뒤에는 -s를 붙이지 않습니다.
+- played :: 과거 표시는 Did가 이미 했습니다.
+- playing :: -ing는 be동사와 함께 씁니다.
+@8
+- ran | runs :: is가 이미 있으므로 동사를 하나 더 바로 쓸 수 없습니다.
+- runing :: n을 한 번 더 써야 합니다.
+@9
+- You can't hurry. :: '서두를 수 없다'입니다.
+- You should hurry. :: '서두르는 게 좋겠다'입니다.
+- You must not hurry. :: '서두르면 안 된다'입니다.
+@10
+- few | many :: 셀 수 있는 것에 씁니다. 우유는 셀 수 없습니다.
+- long :: 길이나 기간을 묻는 말입니다.
+@11
+- wonder | wonders :: 명사나 동사 모양입니다. 냄새가 어떤지 나타내지 못합니다.
+- wonderfully :: smell 뒤에는 부사를 쓰지 않습니다.
+@12
+- ran :: made가 이미 지난 일을 나타내므로 원형을 씁니다.
+- running :: make는 목적어 뒤에 -ing를 쓰지 않습니다.
+- to run :: make는 목적어 뒤에 to를 쓰지 않습니다.
+@13
+- more :: cheaper가 이미 비교급이므로 more를 겹쳐 쓰지 않습니다.
+- very :: very는 비교급 앞에 쓰지 않습니다.
+- most :: most는 최상급에 씁니다.
+@14
+- Do you know where does she live? :: 문장 안에서는 does를 쓰지 않습니다.
+- Do you know where lives she? :: 주어 she가 동사보다 앞에 와야 합니다.
+- Do you know where she live? :: she에 맞춰 lives로 써야 합니다.
+@15
+- snowed :: 뒤에 will cancel이 있으므로 과거형과 맞지 않습니다.
+- snowing :: -ing만으로는 동사 역할을 할 수 없습니다.
+- will snow :: if가 이끄는 부분에는 will을 쓰지 않습니다.
+@16
+- do | does | did :: have가 이미 동사이므로 동사를 하나 더 바로 쓸 수 없습니다.
+@17
+- to answer :: avoid 뒤에는 to부정사를 쓰지 않습니다.
+- answered | answer :: avoided가 이미 동사이므로 동사를 하나 더 바로 쓸 수 없습니다.
+@18
+- injures | injure :: was taken이 이미 동사이므로 동사를 하나 더 바로 쓸 수 없습니다.
+- injuring :: '다치게 하는' 남자가 되어 뜻이 반대입니다.
+@19
+- I have live in Daejeon since 2019. :: have 뒤에는 lived를 씁니다.
+- I have lived in Daejeon for 2019. :: for 뒤에는 시작한 때가 아니라 기간이 옵니다.
+- I lived in Daejeon since 2019. :: since가 있으므로 과거형이 아니라 have lived입니다.
+@20
+- has written | is writing | wrote :: 소설이 스스로 쓴 것이 되어 버립니다. 소설은 쓰인 것입니다.
+@21
+- who | whom :: 뒤에 '누구의'에 해당하는 명사 car가 바로 오므로 맞지 않습니다.
+- which :: which는 사람인 the woman을 받지 않고, '누구의'라는 뜻도 없습니다.
+@22
+- Which :: '어느 것이 나를 놀라게 했는지'라는 물음이 되어 '목소리였다'와 이어지지 않습니다.
+- That :: That 뒤에는 빠진 것 없는 문장이 와야 하는데 주어가 없습니다.
+- Whose :: Whose 뒤에는 명사가 와야 합니다.
+@23
+- what :: 앞에 the office가 있으므로 what을 쓰지 않습니다.
+- which :: which를 쓰려면 works 뒤에 in이 있어야 합니다.
+- whom :: whom은 사람을 받는 말입니다.
+@24
+- have been | am | will be :: 뒤의 would와 짝이 되어 사실이 아닌 일을 말하려면 과거 모양이 와야 합니다.
+@25
+- 너는 나에게 말할 것이다. :: 앞으로의 일이 아니라 지난 일입니다.
+- 너는 나에게 일찍 말했다. :: 일찍 말하지 않아서 아쉬워하는 말입니다.
+- 너는 나에게 말하지 않아도 된다. :: '말할 필요가 없다'가 아니라 '말했어야 했다'입니다.
+@26
+- was | is :: experiment에 맞춘 모양입니다. 주어의 핵심은 results입니다.
+- being :: being만으로는 동사 역할을 할 수 없습니다.
+@27
+- those :: those는 여럿을 대신합니다. the price는 하나입니다.
+- one | it :: 뒤에서 of wheat가 꾸밀 때는 that을 씁니다.
+@28
+- noise | noises :: 학생들 = 소음이 되지 않습니다.
+- noisily :: 학생들이 어떤 상태인지 나타내므로 부사가 아니라 형용사입니다.
+@29
+- to believe | believing :: to부정사나 -ing만으로는 동사 역할을 할 수 없습니다.
+- believe :: 과학자 한 사람이므로 believes입니다.
+@30
+- Because | Although | While :: 뒤에 주어 + 동사가 와야 합니다. his illness는 명사뿐입니다.

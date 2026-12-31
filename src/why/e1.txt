@@ -1,0 +1,79 @@
+@1
+- We learn [science] at school. :: '과학을' 배우는 것이므로 목적어입니다.
+- She teaches [science]. :: '과학을' 가르치는 것이므로 목적어입니다.
+- I study [science] every day. :: '과학을' 공부하는 것이므로 목적어입니다.
+@2
+- He has a [lovely] voice. :: 명사 voice를 꾸미는 형용사입니다.
+- The street looks [lonely]. :: 거리 = 쓸쓸한 상태이므로 형용사입니다.
+- It is a [friendly] dog. :: 명사 dog를 꾸미는 형용사입니다.
+@3
+- The book in my bags are heavy. :: 책이 한 권이므로 are가 아니라 is입니다.
+- The books in my bag am heavy. :: am은 I에만 씁니다.
+- The books in my bag is heavy. :: 책이 여럿이므로 is가 아니라 are입니다.
+@4
+- No, I'm not. :: 둘을 물었으므로 '나'만으로 답하지 않습니다.
+- Yes, we are. :: 두 살 더 많다고 했으므로 쌍둥이가 아닙니다.
+- No, they aren't. :: '너와 여동생'은 they가 아니라 we로 답합니다.
+@5
+- He ___ his face. :: he이므로 washes입니다.
+- The machine ___ clothes. :: 기계 하나이므로 washes입니다.
+- My sister ___ the car. :: 한 명이므로 washes입니다.
+@6
+- My cat doesn't sleep much. :: doesn't 뒤에 원형 sleep을 쓴 바른 문장입니다.
+- Do your cats sleep a lot? :: 여럿이므로 Do로 물은 바른 문장입니다.
+- My cats sleep a lot. :: 여럿이므로 sleep을 쓴 바른 문장입니다.
+@7
+- two pieces of cakes :: cake에는 -s를 붙이지 않습니다.
+- two piece of cakes :: -s가 piece가 아니라 cake에 붙었습니다.
+- two cake pieces of :: 순서가 틀렸습니다. 단위 + of + 명사입니다.
+@8
+- She plays ___ cello. :: 악기 앞이므로 the가 필요합니다.
+- Look at ___ moon. :: 달은 하나뿐이므로 the가 필요합니다.
+- He is ___ honest boy. :: 소년 한 명이고 honest가 '아'로 시작하므로 an이 필요합니다.
+@9
+- I - Us :: Us는 목적어 자리에 씁니다. 명사 앞은 Our입니다.
+- me - Our :: 주어 자리이므로 me가 아니라 I입니다.
+- me - We :: 주어 자리는 I, 명사 앞은 Our입니다.
+@10
+- [It] is Saturday today. :: 요일을 말하는 뜻 없는 주어입니다.
+- [It] was foggy this morning. :: 날씨를 말하는 뜻 없는 주어입니다.
+- [It] is ten to nine. :: 시간을 말하는 뜻 없는 주어입니다.
+@11
+- was - was :: 나무가 여럿이므로 둘째 칸은 were입니다.
+- is - are :: last night이 있으므로 과거형이어야 합니다.
+- were - was :: 두 칸이 서로 바뀌었습니다.
+@12
+- bring - brang, catch - caught :: brang이라는 모양은 없습니다.
+- bring - bringed, catch - catched :: 둘 다 -ed를 붙이지 않는 동사입니다.
+- bring - brought, catch - catched :: catch의 과거형은 caught입니다.
+@13
+- You went there alone. :: 과거형 went를 쓴 바른 문장입니다.
+- Did you go there alone? :: Did 뒤에 원형 go를 쓴 바른 문장입니다.
+- Why did you go there alone? :: did 뒤에 원형 go를 쓴 바른 문장입니다.
+@14
+- take :: rang이 지난 일이므로 현재형을 쓸 수 없습니다.
+- was take :: was 뒤의 동사에 -ing가 없습니다.
+- am taking :: 전화가 울린 때는 지난 때이므로 was입니다.
+@15
+- I'm leaving for Busan tonight. :: 오늘 밤으로 정해 둔 앞으로의 일입니다.
+- I'll go to the bank tomorrow. :: will로 내일 일을 말했습니다.
+- I'm going to go to the bank. :: to 뒤에 동사원형 go가 있어 '갈 예정'입니다.
+@16
+- had to :: '~해야 했다'라는 뜻입니다.
+- is able to :: 지난 일이므로 is가 아니라 was입니다.
+- may :: '~일지도 모른다, ~해도 된다'라는 뜻입니다.
+@17
+- must not | mustn't :: '하면 안 된다'가 되어 내일 해도 된다는 말과 맞지 않습니다.
+- have to :: No로 답했으므로 '해야 한다'가 올 수 없습니다.
+@18
+- How long is the tower? :: 길이를 묻는 말입니다.
+- How far is the tower? :: 거리를 묻는 말입니다.
+- How old is the tower? :: 나이를 묻는 말입니다.
+@19
+- We don't have [many] time. → much :: time은 셀 수 없으므로 much로 고친 것이 맞습니다.
+- I have [few] money. → little :: money는 셀 수 없으므로 little로 고친 것이 맞습니다.
+- He has [a little] friends. → a few :: friends는 셀 수 있으므로 a few로 고친 것이 맞습니다.
+@20
+- He often goes to the library. :: 일반동사 goes 앞에 있어 바릅니다.
+- He is often in the library. :: be동사 is 뒤에 있어 바릅니다.
+- We should often wash our hands. :: 조동사 should 뒤에 있어 바릅니다.

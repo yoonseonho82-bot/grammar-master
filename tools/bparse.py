@@ -12,7 +12,7 @@ def book():
         if not os.path.exists(f):continue
         s=re.sub(r'^%\+ .*\n','',open(f,encoding='utf8').read(),flags=re.M);s=re.sub(r'^(%\w+\|.+)\|(rows|pan|time)$',r'\1',s,flags=re.M);s=re.sub(r'^(#U[^|\n]*\|[^|\n]*)$',r'\1|1',s,flags=re.M)
         t=os.path.join(tempfile.gettempdir(),f"b{c['n']:02d}.txt");open(t,'w',encoding='utf8').write(s)
-        u=P.parse(t);u['N']=c['n'];O[c['n']]=u;e=lambda x:P.errs.append(f"{c['n']}단원: {x}")
+        u=P.parse(t);P.whys(u['qs'],f"{c['n']:02d}");u['N']=c['n'];O[c['n']]=u;e=lambda x:P.errs.append(f"{c['n']}단원: {x}")
         H=[b[1] for b in u['body'] if b[0]=='h'];k=collections.Counter(q['l'] for q in u['qs'])
         if u['title']!=c['title']:e(f"제목 다름 {u['title']} / {c['title']}")
         for h in NEED:

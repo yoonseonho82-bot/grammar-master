@@ -102,12 +102,12 @@ and, but, or는 앞뒤에 **같은 모양**을 잇습니다. 명사면 명사끼
 =1
 @c 빈칸에 알맞은 접속사는? I wanted to buy the coat, ___ it was too expensive. :: but | so | or | because :: 사고 싶었다는 말과 비쌌다는 말이 서로 반대되므로 but입니다.
 @c 빈칸에 알맞은 접속사는? It was very dark, ___ we turned on the light. :: so | because | or | if :: 뒤가 어두워서 생긴 결과이므로 so입니다.
-@c 빈칸에 알맞은 말은? My uncle enjoys fishing and ___. :: camping | to camp | camp | camps :: and는 같은 모양을 이으므로 -ing끼리 맞춥니다.
+@c 빈칸에 알맞은 말은? My uncle enjoys fishing and ___. :: camping | to camp | camp | be camping :: and는 같은 모양을 이으므로 -ing끼리 맞춥니다.
 @c 빈칸에 알맞은 말은? Both the cat and the dog ___ asleep. :: are | is | was | be :: both A and B는 언제나 여럿입니다.
 @c 빈칸에 알맞은 말은? Either my parents or my brother ___ dinner on Fridays. :: cooks | cook | are cooking | to cook :: either A or B는 동사에서 가까운 my brother에 맞춥니다.
 @c 대화의 빈칸에 알맞은 말은? A: I finished the book. B: ___ :: So did I. | So do I. | Neither did I. | So was I. :: 상대가 일반동사의 과거형을 긍정으로 말했으므로 So did I입니다.
 @c 빈칸에 알맞은 접속사는? Brush your teeth ___ you go to bed. :: before | after | because | though :: 이를 닦는 일이 자기 전에 일어나므로 before입니다.
-@c 빈칸에 알맞은 접속사는? ___ the soup was hot, he ate it quickly. :: Though | Because | If | So :: 뜨거웠지만 빨리 먹었다는 반대의 뜻입니다.
+@C 빈칸에 알맞은 접속사는? ___ she was very tired, she didn't stop working. :: So | Because | Or | *Though :: 피곤했지만 일을 멈추지 않았다는 반대의 뜻입니다.
 @c 빈칸에 알맞은 말은? If you ___ the red button, the machine will stop. :: press | will press | pressing | will be press :: 조건의 곁가지에서는 앞으로의 일도 현재형으로 씁니다.
 @c 빈칸에 알맞은 말은? The flight was late ___ the storm. :: because of | because | so | though :: 뒤에 명사만 있으므로 because of입니다.
 =2
@@ -117,7 +117,7 @@ and, but, or는 앞뒤에 **같은 모양**을 잇습니다. 명사면 명사끼
 @c 어법상 바른 문장은? :: The coach as well as the players was excited. | The coach as well as the players were excited. | Both the coach and the players was excited. | Not only the players but also the coach were excited. :: as well as는 앞의 The coach에, not only A but also B는 뒤의 말에 맞춥니다.
 @c 빈칸에 알맞은 말은? The box was ___ heavy that I couldn't lift it. :: so | very | too | such that :: so ~ that은 '너무 ~해서 …하다'입니다.
 @c 대화의 빈칸에 알맞은 말은? A: I'm not good at drawing. B: ___ My pictures look terrible. :: Neither am I. | So am I. | Neither do I. | So do I. :: 상대가 be동사를 부정으로 말했으므로 Neither am I입니다.
-@c 어법상 틀린 문장은? :: I will tell her when she will come back. | I will tell her when she comes back. | When she comes back, I will tell her. | When will she come back? :: 때의 곁가지에는 will을 쓰지 않습니다. 마지막 문장의 When은 묻는 말이므로 will을 써도 됩니다.
+@c 어법상 틀린 문장은? :: I will tell her when she will come back. | I will tell her when she comes back. | When she comes back, I will tell her. | When will she come back? :: 때의 곁가지에는 will을 쓰지 않습니다. When will she come back?의 When은 묻는 말이므로 will을 써도 됩니다.
 @c 밑줄 친 Since와 뜻이 같은 것은? [Since] we had no money, we walked home. :: Because | Though | Until | If :: 돈이 없었던 것이 걸어간 까닭입니다.
 @c 빈칸에 차례대로 알맞은 말은?\n___ I was washing the dishes, my dad cleaned the floor. ___ we finished, we had some ice cream. :: While - After | After - While | Until - Before | If - Though :: '~하는 동안'은 while, '~한 뒤에'는 after입니다.
 @c 다음 문장에 있는 엔진(동사)의 수는? I know the man, but I don't remember his name because we met long ago. :: 3개 | 1개 | 2개 | 4개 :: know, don't remember, met입니다. 접속사가 but과 because 둘이므로 엔진은 셋입니다.
@@ -128,10 +128,10 @@ and, but, or는 앞뒤에 **같은 모양**을 잇습니다. 명사면 명사끼
 @w 틀린 부분을 고쳐 다시 쓰세요. Unless you don't practice, you won't get better. :: Unless you practice, you won't get better. / If you don't practice, you won't get better. :: unless에 이미 not이 들어 있습니다.
 @w both를 써서 두 문장을 한 문장으로 쓰세요. Jimin is from Busan. Sora is from Busan. :: Both Jimin and Sora are from Busan. / Both Sora and Jimin are from Busan. :: both A and B는 여럿이므로 are입니다.
 @w 괄호 안의 말을 알맞은 모양으로 쓰세요. We will start the game after the rain ___. (stop) :: stops :: after가 붙은 곁가지에서는 앞으로의 일도 현재형입니다.
-@o 우리 엄마가 나를 부르셨을 때 나는 자고 있었다. :: I was sleeping when my mom called me. :: 큰 줄기 뒤에 when이 이끄는 곁가지를 붙입니다.
-@o 이 문을 열면 정원이 보일 것이다. :: If you open this door, you will see a garden. :: 곁가지는 현재형, 큰 줄기에만 will을 씁니다.
+@o 우리 엄마가 나를 부르셨을 때 나는 자고 있었다. :: I was sleeping when my mom called me. / When my mom called me, I was sleeping. :: 큰 줄기 뒤에 when이 이끄는 곁가지를 붙입니다.
+@o 이 문을 열면 정원이 보일 것이다. :: If you open this door, you will see a garden. / You will see a garden if you open this door. :: 곁가지는 현재형, 큰 줄기에만 will을 씁니다.
 @o 이 휴대전화는 작지만 매우 빠르다. :: This phone is small but very fast. :: but이 형용사와 형용사를 잇습니다.
-@o 그는 집에 오자마자 손을 씻었다. :: He washed his hands as soon as he came home. :: as soon as 뒤에 주어 + 동사가 옵니다.
+@o 그는 집에 오자마자 손을 씻었다. :: He washed his hands as soon as he came home. / As soon as he came home, he washed his hands. :: as soon as 뒤에 주어 + 동사가 옵니다.
 =4
 @w unless를 써서 같은 뜻의 문장으로 바꿔 쓰세요.\nIf you don't water the plant, it will die. :: Unless you water the plant, it will die. :: unless에 not이 들어 있으므로 don't를 뺍니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nWe will go hiking if the weather will be nice. :: We will go hiking if the weather is nice. :: if가 붙은 곁가지에서는 will 대신 현재형을 씁니다.

@@ -143,7 +143,7 @@ be동사 문장은 바꾸기가 쉽습니다. '아니다'는 **엔진 뒤에 not
 =3
 @w 빈칸에 알맞은 be동사를 쓰세요. The leaves on the tree ___ yellow. :: are :: on the tree를 묶으면 주어는 The leaves로 여럿입니다.
 @w 줄임말을 써서 부정문으로 바꾸세요. It is my umbrella. :: It isn't my umbrella. / It's not my umbrella. :: be동사와 not을 줄이거나, 주어와 be동사를 줄입니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. Do you nervous? :: Are you nervous? :: nervous는 형용사이므로 be동사 문장입니다. do를 부르지 않습니다.
+@w 틀린 부분을 be동사로 고쳐 다시 쓰세요. Do you nervous? :: Are you nervous? :: nervous는 형용사이므로 be동사 문장입니다. do를 부르지 않습니다.
 @w 대화의 빈칸에 알맞은 말을 두세 단어로 쓰세요.\nA: Are your sisters in high school?\nB: No, ___. They are in middle school. :: they aren't / they are not / they're not :: 자매들이므로 they로 받습니다. No로 답했으니 not이 필요합니다.
 @w 의문문으로 바꿔 쓰세요.\nThe boy next to the window is your classmate. :: Is the boy next to the window your classmate? :: 창문 옆에 있는 소년이 통째로 주어입니다. is만 맨 앞으로 보냅니다.
 @w 조건에 맞게 영어로 쓰세요. '이 가방들은 비싸지 않다.'\n조건: 줄임말을 하나 넣어 네 단어로 쓰고, these와 expensive를 쓸 것 :: These bags aren't expensive. :: 가방들은 여럿이므로 are not, 네 단어로 쓰려면 aren't로 줄입니다.
@@ -152,7 +152,7 @@ be동사 문장은 바꾸기가 쉽습니다. '아니다'는 **엔진 뒤에 not
 @o 너의 남동생은 집에 있니? :: Is your brother at home? :: 엔진 Is가 앞장서고 주어가 바로 뒤에 섭니다.
 @o 냉장고 안에 있는 우유는 신선하지 않다. :: The milk in the fridge is not fresh. :: The milk (in the fridge)에 맞추어 is를 씁니다.
 =4
-@w 어법상 틀린 단어를 하나 고쳐 문장 전체를 다시 쓰세요.\nThe pictures in this old book is very beautiful. :: The pictures in this old book are very beautiful. :: in this old book을 괄호로 묶으면 주어의 핵심은 여럿인 The pictures입니다. book에 속지 마세요.
+@w 주어는 그대로 두고 동사를 바르게 고쳐 문장 전체를 다시 쓰세요.\nThe pictures in this old book is very beautiful. :: The pictures in this old book are very beautiful. :: in this old book을 괄호로 묶으면 주어의 핵심은 여럿인 The pictures입니다. book에 속지 마세요.
 @w 조건에 맞게 영어로 쓰세요. '우리 부모님은 지금 부엌에 계신다.'\n조건: 일곱 단어로 쓰고, parents와 now를 쓸 것 :: My parents are in the kitchen now. / Now my parents are in the kitchen. :: 부모님은 두 분이므로 are, '~에 있다'는 be동사 + 장소입니다.
 @w 다음 글에서 어법상 틀린 문장을 찾아 바르게 고쳐 쓰세요.\nThis is my friend Yuna. She is very kind. Yuna and I is in the same club. :: Yuna and I are in the same club. :: Yuna와 나, 둘이므로 are입니다. 바로 앞의 I만 보고 am으로 고쳐도 틀립니다.
 @c 대화가 자연스러운 것끼리 묶은 것은?\nⓐ A: Is your teacher kind? B: Yes, he is.\nⓑ A: Are you and Ben twins? B: Yes, I am.\nⓒ A: Are these your socks? B: No, they aren't.\nⓓ A: Is that a hotel? B: Yes, that's. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓑ는 둘을 물었으므로 Yes, we are.이고, ⓓ는 that을 it으로 받아 Yes, it is.라고 답합니다.

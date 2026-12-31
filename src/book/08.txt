@@ -97,12 +97,12 @@
 @c 다음 중 현재형과 과거형의 글자가 같은 동사는? :: cut | run | buy | say :: cut은 과거에도 cut입니다. 나머지는 ran, bought, said입니다.
 @c 빈칸에 알맞은 말은? She ___ her phone on the bus yesterday. :: lost | loses | losed | was lost :: lose의 과거형은 lost입니다.
 @c 빈칸에 들어갈 수 없는 말은? We ate at that restaurant ___. :: next week | last week | two days ago | yesterday :: ate는 과거형이므로 앞으로의 일을 나타내는 next week와 함께 쓸 수 없습니다.
-@c 빈칸에 알맞은 말은? The Korean War ___ in 1950. :: began | begins | is begin | was begin :: 역사 속 사실은 과거형으로 씁니다. begin의 과거형은 began입니다.
+@c 빈칸에 알맞은 말은? The Korean War ___ in 1950. :: began | begin | is begin | was begin :: 역사 속 사실은 과거형으로 씁니다. begin의 과거형은 began입니다.
 @c '그는 버스를 타고 왔다'를 바르게 쓴 것은? :: He came by bus. | He comed by bus. | He was came by bus. | He cames by bus. :: come의 과거형은 came이고, he여도 s를 붙이지 않습니다.
 =2
 @c 어법상 틀린 문장은? :: My father was drove to work. | My father drove to work. | My father was at work. | My father drives to work. :: was와 drove, 엔진이 두 개입니다.
 @c 어법상 바른 문장은? :: There were many cars on the road. | There was many cars on the road. | There were a big car on the road. | There are many cars on the road last night. :: 뒤에 오는 차가 여럿이므로 were입니다. last night이 있으면 are를 쓸 수 없습니다.
-@c 밑줄 친 read가 과거형인 것은? :: He [read] the letter twice. | We [read] books every night. | They often [read] the news. | I always [read] before bed. :: he인데 s가 없으므로 과거형입니다.
+@c 밑줄 친 read가 과거형인 것은? :: He [read] the letter twice. | Does she [read] books every night? | Do they [read] the news? | I don't [read] before bed. :: he인데 s가 없으므로 과거형입니다.
 @c 과거형이 바르게 짝지어진 것끼리 묶은 것은?\nⓐ catch - caught\nⓑ fall - felt\nⓒ make - made\nⓓ find - founded :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: fall은 fell, find는 found입니다. felt는 feel의 과거형입니다.
 @c 다음 문장을 yesterday를 넣어 바르게 바꾼 것은? She has a cold. :: She had a cold yesterday. | She has a cold yesterday. | She haded a cold yesterday. | She was had a cold yesterday. :: has의 과거형은 had입니다.
 @c 빈칸에 들어갈 말이 나머지와 다른 것은? (was 또는 were) :: The boys in the band ___ great. | The singer in the band ___ great. | The music ___ loud. | It ___ my first concert. :: The boys는 여럿이므로 were이고, 나머지는 was입니다.
@@ -113,17 +113,17 @@
 =3
 @w 괄호 안의 동사를 알맞은 모양으로 쓰세요. The baby ___ all night. (cry) We didn't sleep. :: cried :: 지난밤 일이고 y 앞이 자음 r이므로 cried입니다.
 @w 과거 문장으로 바꾸세요. My uncle sends us a gift. :: My uncle sent us a gift. :: s를 떼고 과거형 sent로 바꿉니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. The cookies was delicious. :: The cookies were delicious. :: 쿠키가 여럿이므로 were입니다.
+@w 주어는 그대로 두고 동사를 바르게 고쳐 다시 쓰세요. The cookies was delicious. :: The cookies were delicious. :: 쿠키가 여럿이므로 were입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. I buyed these shoes last week. :: I bought these shoes last week. :: buy의 과거형은 bought입니다.
 @w 과거 문장으로 바꾸세요. There is a small lake near my house. :: There was a small lake near my house. :: is의 과거형은 was입니다.
 @w 빈칸에 알맞은 한 단어를 쓰세요. '나는 석 달 전에 이 학교에 왔다.' I came to this school three months ___. :: ago :: '~ 전에'는 시간 뒤에 ago를 씁니다.
-@o 우리는 지난 금요일에 박물관을 방문했다. :: We visited the museum last Friday. :: visit은 두 소리마디이고 뒤에 힘이 없으므로 visited입니다.
+@o 우리는 지난 금요일에 박물관을 방문했다. :: We visited the museum last Friday. / Last Friday we visited the museum. :: visit은 두 소리마디이고 뒤에 힘이 없으므로 visited입니다.
 @o 그 소년은 울타리를 뛰어넘고 달렸다. :: The boy jumped the fence and ran. :: jumped와 ran을 and로 이었습니다.
-@o 우리 할머니는 오래전에 교사이셨다. :: My grandmother was a teacher long ago. :: '오래전에'를 나타내는 long ago가 있으므로 was입니다.
+@o 우리 할머니는 오래전에 교사이셨다. :: My grandmother was a teacher long ago. / Long ago my grandmother was a teacher. :: '오래전에'를 나타내는 long ago가 있으므로 was입니다.
 @o 그녀는 창문을 닫고 자리에 앉았다. :: She closed the window and sat down. :: close는 -e로 끝나 -d만 붙이고, sit은 sat입니다.
 =4
 @w 주어진 말을 넣어 과거 문장으로 다시 쓰세요.\nMy mom buys vegetables and makes soup. (yesterday) :: My mom bought vegetables and made soup yesterday. / Yesterday my mom bought vegetables and made soup. :: and로 이어진 두 동사를 모두 과거형으로 바꿉니다. buy는 bought, make는 made가 됩니다.
-@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nWe were enjoyed the party last night. :: We enjoyed the party last night. :: enjoyed가 엔진이므로 were를 뺍니다.
+@w 동사를 과거형 하나로 고쳐 문장 전체를 다시 쓰세요.\nWe were enjoyed the party last night. :: We enjoyed the party last night. :: enjoyed가 엔진이므로 were를 뺍니다.
 @w 조건에 맞게 영어로 쓰세요. '한 시간 전에 부엌에 쥐 두 마리가 있었다.'\n조건: There로 시작하고, mouse와 ago를 쓰되 필요하면 모양을 바꿀 것 :: There were two mice in the kitchen an hour ago. / There were two mice in the kitchen one hour ago. :: 두 마리이므로 mice와 were, '한 시간 전에'는 an hour ago입니다.
-@c 과거의 일을 나타내는 문장끼리 묶은 것은?\nⓐ Tom read this book.\nⓑ Tom reads this book.\nⓒ She put the key on the table.\nⓓ They put the bags here every day. :: ⓐ, ⓒ | ⓐ, ⓓ | ⓑ, ⓒ | ⓑ, ⓓ :: ⓐ와 ⓒ는 한 명인데 동사에 s가 없으므로 과거형입니다. ⓓ는 every day가 있어 현재의 습관입니다.
+@c 과거의 일을 나타내는 문장끼리 묶은 것은?\nⓐ Tom read this book.\nⓑ Tom reads this book.\nⓒ She put the key on the table.\nⓓ Does she put the bags here every day? :: ⓐ, ⓒ | ⓐ, ⓓ | ⓑ, ⓒ | ⓑ, ⓓ :: ⓐ와 ⓒ는 한 명인데 동사에 s가 없으므로 과거형입니다. ⓓ는 Does로 물었으므로 현재의 일입니다.
 @c 다음 글의 (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nLast Saturday I (A)[go / went] camping with my family. The stars (B)[was / were] beautiful. We (C)[sleep / slept] in a tent. :: went - were - slept | went - was - slept | go - were - sleep | went - were - sleep :: 지난 토요일 일이므로 모두 과거형입니다. 별은 여럿이므로 were입니다.

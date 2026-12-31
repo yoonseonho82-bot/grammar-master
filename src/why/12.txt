@@ -1,0 +1,82 @@
+@1
+- She cans drive a truck. :: can에는 -s를 붙이지 않습니다.
+- She can to drive a truck. :: can 뒤에는 to를 쓰지 않습니다.
+- She can drives a truck. :: can 뒤에는 -s를 뗀 drive를 씁니다.
+@2
+- Does he can play the drums? | Do he can play the drums? :: can은 do나 does를 부르지 않습니다.
+- Can he plays the drums? :: Can으로 물어도 뒤의 동사는 원형 play입니다.
+@3
+- ~할 수 없다 :: not이 없으므로 '할 수 없다'가 아닙니다.
+- ~해야 한다 :: '~해야 한다'는 must나 have to입니다.
+- ~일 리 없다 :: '~일 리 없다'는 can't입니다.
+@4
+- ~해도 된다 :: 추위에게 허락하는 말이 되어 뜻이 통하지 않습니다.
+- ~해야 한다 :: '~해야 한다'는 must나 have to입니다.
+- ~할 수 있다 :: '~할 수 있다'는 can입니다. 여기서는 날씨를 짐작합니다.
+@5
+- have to :: 언니 한 명이므로 have to가 아닙니다.
+- must to :: must 뒤에는 to를 쓰지 않습니다.
+- having to :: -ing만으로는 엔진이 될 수 없습니다.
+@6
+- must | can | should :: 뒤에 to 없이 바로 동사원형이 와야 합니다.
+@7
+- 돈을 낼 수 없다. :: '~할 수 없다'는 can't입니다.
+- 돈을 내야 한다. :: '~해야 한다'는 have to입니다.
+- 돈을 내면 안 된다. :: '~하면 안 된다'는 must not입니다.
+@8
+- must | have to :: 도서관에서 크게 떠들어야 한다는 말이 됩니다.
+- don't have to :: '떠들 필요가 없다'는 금지가 아니라서 도서관 규칙에 맞지 않습니다.
+@9
+- has to :: '배고파야 한다'는 말이 되어 앞 문장과 맞지 않습니다.
+- should :: '배고플 것이다'라는 말이 되어 앞 문장과 맞지 않습니다.
+- must :: '배고픈 것이 틀림없다'이므로 반대입니다.
+@10
+- to see :: had better 뒤에는 to를 쓰지 않습니다.
+- seeing :: had better 뒤에는 -ing를 쓰지 않습니다.
+- saw :: had better 뒤에는 과거형을 쓰지 않습니다.
+@11
+- Students [must] bring their books. | We [must] be on time. | You [must] stop at the red light. :: 지켜야 할 일을 말하는 '~해야 한다'입니다.
+@12
+- You need not hurry. / You don't have to hurry. :: 둘 다 '서두를 필요가 없다'입니다.
+- May I come in? / Can I come in? :: 둘 다 '들어가도 될까요?'입니다.
+- You can swim. / You are able to swim. :: 둘 다 '수영할 수 있다'입니다.
+@13
+- I'm able to help you now. :: be able to로 지금 할 수 있음을 말한 바른 문장입니다.
+- I can help you tomorrow. :: can 뒤에 원형을 쓴 바른 문장입니다.
+- I will be able to help you tomorrow. :: will 뒤에 can 대신 be able to를 쓴 바른 문장입니다.
+@14
+- She [may] be at home. :: 집에 있는지 짐작하는 말입니다.
+- It [may] snow tomorrow. :: 날씨를 짐작하는 말입니다.
+- They [may] not know the way. :: 길을 모를 수도 있다고 짐작하는 말입니다.
+@15
+- You had better don't eat this. :: had better는 don't로 부정하지 않습니다.
+- You had not better eat this. :: not은 had 뒤가 아니라 better 뒤에 옵니다.
+- You had better not ate this. :: not 뒤에는 원형 eat을 씁니다.
+@16
+- He doesn't have to leave now. :: have to는 doesn't로 부정하므로 바른 문장입니다.
+- He has to leave now. :: he에 맞춰 has to를 쓴 바른 문장입니다.
+- He must leave now. :: must는 he여도 모양이 그대로인 바른 문장입니다.
+@17
+- should :: '그 사람일 것이다'가 되어 캐나다에 있다는 말과 맞지 않습니다.
+- can :: can은 이렇게 '틀림없이 아니다'라는 짐작에 쓰지 않습니다.
+- must :: '그 사람이 틀림없다'이므로 반대입니다.
+@18
+- You don't have to swim here. :: '수영할 필요가 없다'이므로 금지가 아닙니다.
+- You may swim here. :: '수영해도 된다'라는 허락입니다.
+- You should swim here. :: '수영하는 게 좋겠다'라는 충고입니다.
+@19
+- must - can't :: must는 지난 일에 쓰지 못하고, can't도 지금의 일입니다.
+- had to - can't :: 지난밤 일이므로 can't가 아니라 couldn't입니다.
+- must - couldn't :: must는 지난 일에 쓰지 못하므로 had to입니다.
+@20
+- 고칠 필요 없음 :: careful은 형용사라서 must 바로 뒤에 올 수 없습니다.
+- carefully :: 부사로 바꾸어도 동사가 없습니다.
+- are careful :: must 뒤에는 are가 아니라 원형 be입니다.
+@34
+- ⓐ, ⓑ :: ⓐ는 '~해야 한다'입니다.
+- ⓒ, ⓓ :: ⓓ는 '~해야 한다'입니다.
+- ⓐ, ⓒ :: ⓐ는 '~해야 한다', ⓒ는 '~임에 틀림없다'입니다.
+@35
+- must not :: '매면 안 된다'이므로 '무엇이든 입어도 된다'와 맞지 않습니다.
+- can't :: '맬 수 없다'이므로 '무엇이든 입어도 된다'와 맞지 않습니다.
+- had better not :: '매지 않는 게 좋겠다'이므로 '무엇이든 입어도 된다'와 맞지 않습니다.

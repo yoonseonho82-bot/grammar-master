@@ -1,0 +1,86 @@
+@1
+- don't :: yesterday가 있으므로 don't가 아니라 didn't입니다.
+- doesn't :: 주어가 We이고 지난 일입니다.
+- weren't :: 일반동사 go는 be동사로 부정하지 않습니다.
+@2
+- He didn't told me the truth. :: didn't 뒤에는 원형 tell을 씁니다.
+- He wasn't told me the truth. :: 일반동사 tell은 be동사로 부정하지 않습니다.
+- He doesn't told me the truth. :: 지난 일이므로 didn't이고, 뒤에는 원형 tell입니다.
+@3
+- Do they lost the game? :: 지난 일이므로 Do가 아니라 Did입니다.
+- Did they lost the game? :: Did 뒤에는 원형 lose를 씁니다.
+- Were they lost the game? :: 일반동사 문장은 be동사로 묻지 않습니다.
+@4
+- she was :: did로 물었으므로 was로 답하지 않습니다.
+- I did :: '너'가 아니라 미나가 했는지 물었습니다.
+- she does :: 지난밤 일을 물었으므로 does가 아니라 did입니다.
+@5
+- got :: 과거 표시는 Did가 이미 가져갔습니다.
+- gets :: Did 뒤에는 -s를 붙이지 않습니다.
+- getting :: -ing는 be동사와 함께 씁니다.
+@6
+- Did | Do :: busy는 형용사라서 do나 did를 부르지 않습니다.
+- Was :: 가게가 여럿이므로 Was가 아닙니다.
+@7
+- doesn't | didn't :: sunny는 형용사라서 일반동사처럼 부정하지 않습니다.
+- weren't :: 날씨는 하나로 보므로 weren't가 아닙니다.
+@8
+- worked :: used to 뒤에는 과거형을 쓰지 않습니다.
+- works :: used to 뒤에는 -s를 붙이지 않습니다.
+- was work :: work가 이미 동사이므로 was를 넣지 않습니다.
+@9
+- 앞으로 머리를 기를 것이다. :: 앞으로의 일이 아니라 지난날의 일입니다.
+- 지금도 머리가 길다. :: 지금은 그렇지 않다는 뜻이 숨어 있습니다.
+- 머리가 긴 적이 없다. :: 예전에는 머리가 길었습니다.
+@10
+- I didn't did the dishes yesterday. :: didn't 뒤에는 원형 do를 씁니다.
+- I wasn't do the dishes yesterday. :: 일반동사 do는 be동사로 부정하지 않습니다.
+- I didn't the dishes yesterday. :: '하다'라는 동사 do가 빠졌습니다.
+@11
+- Did she write this story? :: Did 뒤에 원형 write를 쓴 바른 문장입니다.
+- She wrote this story. :: 과거형 wrote를 쓴 바른 문장입니다.
+- She didn't write this story. :: didn't 뒤에 원형 write를 쓴 바른 문장입니다.
+@12
+- ___ they enjoy the show? :: 일반동사 enjoy가 있으므로 Did입니다.
+- ___ you clean your room yesterday? :: 여기서 clean은 '청소하다'라는 일반동사이므로 Did입니다.
+- ___ Tom find his key? :: 일반동사 find가 있으므로 Did입니다.
+@13
+- A: Did you like it? B: Yes, I was. :: Did로 물었으므로 Yes, I did.입니다.
+- A: Did you like it? B: No, I don't. :: Did로 물었으므로 No, I didn't.입니다.
+- A: Was the movie long? B: No, it didn't. :: Was로 물었으므로 No, it wasn't.입니다.
+@14
+- My friends didn't at the party. :: didn't 뒤에 동사가 없습니다.
+- My friends didn't were at the party. :: be동사는 didn't를 부르지 않고 바로 not을 붙입니다.
+- My friends wasn't at the party. :: 친구들은 여럿이므로 weren't입니다.
+@15
+- He [did] not say a word. :: say를 부정하는 도우미입니다.
+- [Did] you sleep well? :: sleep을 돕는 도우미입니다.
+- [Did] it snow last night? :: snow를 돕는 도우미입니다.
+@16
+- 여기 학교는 자주 쓰인다. :: used to는 '쓰인다'라는 뜻이 아닙니다.
+- 여기에는 지금도 학교가 있다. :: 지금은 없다는 뜻이 숨어 있습니다.
+- 여기에 학교가 생길 것이다. :: 앞으로가 아니라 지난날의 일입니다.
+@17
+- I didn't walk for long. :: 일반동사 walk를 didn't로 부정한 바른 문장입니다.
+- I wasn't tired after the walk. :: 형용사 tired를 wasn't로 부정한 바른 문장입니다.
+- Were you tired after the walk? :: 형용사 tired를 Were로 물은 바른 문장입니다.
+@18
+- did - remember :: 어제 = 내 생일이므로 첫 칸은 was입니다.
+- was - remember :: 지난 일이므로 둘째 칸은 remembered입니다.
+- did - remembered :: my birthday는 보어이므로 첫 칸은 was입니다.
+@19
+- Yes, I did. :: 의문사로 물으면 Yes나 No로 답하지 않습니다.
+- I buy it at the market. :: did로 지난 일을 물었는데 현재형으로 답했습니다.
+- I was bought it at the market. :: 내가 산 것이므로 was를 붙이지 않습니다.
+@20
+- She doesn't ate lunch. :: doesn't를 didn't로 바꾸지 않았고, 뒤도 원형이 아닙니다.
+- She didn't ate lunch. :: didn't 뒤에는 원형 eat을 씁니다.
+- She wasn't eat lunch. :: 일반동사 eat은 be동사로 부정하지 않습니다.
+@34
+- ⓐ, ⓑ :: ⓑ는 difficult가 형용사이므로 Was입니다.
+- ⓒ, ⓓ :: ⓓ는 late가 형용사이므로 Were입니다.
+- ⓑ, ⓓ :: ⓑ는 Was, ⓓ는 Were입니다.
+@35
+- ① :: didn't 뒤에 원형 have를 쓴 바른 말입니다.
+- ② :: visit의 과거형으로 바른 말입니다.
+- ④ :: It에 맞춰 was를 쓴 바른 말입니다.

@@ -97,7 +97,7 @@ he가 오니까 like가 **likes**로 바뀌었습니다. 나(I)도 아니고 너
 =1
 @c 일반동사가 아닌 것은? :: are | walk | know | want :: are는 be동사입니다. 나머지는 움직임이나 마음, 상태를 나타내는 일반동사입니다.
 @c 현재형으로 말하기에 가장 알맞은 일은? :: 토요일마다 수영을 한다 | 지금 수영을 하고 있다 | 어제 수영을 했다 | 내일 수영을 할 것이다 :: 되풀이하는 습관은 현재형으로 말합니다.
-@c 빈칸에 알맞은 말은? My brother ___ reads comics before bed. He reads them every night. :: always | once | now | yesterday :: 매일 밤 하는 일이므로 '항상'이 어울립니다.
+@c 빈칸에 알맞은 말은? My brother ___ reads comics before bed. He reads them every night. :: always | once | tomorrow | yesterday :: 매일 밤 하는 일이므로 '항상'이 어울립니다.
 @c 빈칸에 알맞은 말은? She ___ English at a middle school. :: teaches | teach | teachs | is teach :: she이고 teach는 치 소리로 끝나므로 -es를 붙입니다.
 @c he로 바꿔 쓸 수 있어서 동사에 -s를 붙이는 주어는? :: my uncle | my uncles | Ben and I | you and Ben :: '우리 삼촌' 한 명은 he와 같습니다.
 @c -s, -es를 바르게 붙인 것은? :: mix - mixes | cry - crys | enjoy - enjoies | do - dos :: 스 소리로 끝나는 mix에는 -es를 붙입니다. 나머지는 cries, enjoys, does입니다.
@@ -111,7 +111,7 @@ he가 오니까 like가 **likes**로 바뀌었습니다. 나(I)도 아니고 너
 @c 어법상 틀린 문장은? :: He is walks to school. | He walks to school. | He is at school. | They walk to school. :: is와 walks, 엔진이 두 개입니다.
 @c 어법상 바른 문장은? :: The birds in the tree sing loudly. | The birds in the tree sings loudly. | The bird in the tree sing loudly. | The birds in the tree are sing loudly. :: in the tree를 묶으면 주어는 The birds, 여럿입니다.
 @c 문장이 나타내는 것이 나머지와 다른 것은? :: Water boils at 100°C. | I wake up at six. | We eat rice every day. | She takes a bus to work. :: 물이 끓는 온도는 늘 변하지 않는 사실이고, 나머지는 습관입니다.
-@c 주어를 바꿔 쓴 것이 바른 것은? I miss my mom. → Jane으로 :: Jane misses her mom. | Jane miss her mom. | Jane misses my mom. | Jane is miss her mom. :: 스 소리로 끝나는 miss에 -es를 붙이고, my도 her로 바꿉니다.
+@c 주어를 바꿔 쓴 것이 바른 것은? I miss my mom. → Jane으로 :: Jane misses her mom. | Jane miss her mom. | Jane miss my mom. | Jane is miss her mom. :: 스 소리로 끝나는 miss에 -es를 붙이고, my도 her로 바꿉니다.
 @c 밑줄 친 부분을 바르게 고친 것은? My sister usually [wash] the dishes. :: washes | washs | is wash | 고칠 필요 없음 :: she와 같고 쉬 소리로 끝나므로 washes입니다.
 @c 빈칸에 들어갈 말이 나머지와 다른 것은? (have 또는 has) :: My parents ___ a farm. | My dog ___ brown eyes. | The room ___ two windows. | Amy ___ long hair. :: 부모님은 두 분이므로 have이고, 나머지는 has입니다.
 @c 어법상 틀린 문장은? :: Everyone know the answer. | Everyone knows the answer. | We all know the answer. | The students know the answer. :: everyone은 한 사람 한 사람을 따로 보므로 knows입니다.
@@ -119,17 +119,17 @@ he가 오니까 like가 **likes**로 바뀌었습니다. 나(I)도 아니고 너
 =3
 @w 괄호 안의 동사를 알맞은 모양으로 쓰세요. The baby ___ his toys to the kitchen. (carry) :: carries :: 주어가 he와 같고 y 앞이 자음 r이므로 carries입니다.
 @w 괄호 안의 동사를 알맞은 모양으로 쓰세요. My little sister ___ her homework after dinner. (do) :: does :: -o로 끝나는 do에는 -es를 붙입니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. The girls at the bus stop wears school uniforms. :: The girls at the bus stop wear school uniforms. :: at the bus stop을 묶으면 주어는 The girls, 여럿입니다.
+@w 주어는 그대로 두고 동사를 바른 현재형으로 고쳐 다시 쓰세요. The girls at the bus stop wears school uniforms. :: The girls at the bus stop wear school uniforms. :: at the bus stop을 묶으면 주어는 The girls, 여럿입니다.
 @w 주어를 He로 바꿔 다시 쓰세요. I go to bed at ten. :: He goes to bed at ten. :: go는 -o로 끝나므로 goes입니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. My father haves a cold. :: My father has a cold. :: have는 has로 모양이 바뀝니다.
+@w 동사를 바른 현재형으로 고쳐 다시 쓰세요. My father haves a cold. :: My father has a cold. :: have는 has로 모양이 바뀝니다.
 @w 주어를 My friends로 바꿔 다시 쓰세요. Jinho studies in the library. :: My friends study in the library. :: 여럿이면 원래 모양 study를 씁니다.
-@o 우리 할아버지는 매일 아침 신문을 읽으신다. :: My grandfather reads the newspaper every morning. :: '누가 한다 + 무엇을' 다음에 '언제'를 놓습니다.
+@o 우리 할아버지는 매일 아침 신문을 읽으신다. :: My grandfather reads the newspaper every morning. / Every morning my grandfather reads the newspaper. :: '누가 한다 + 무엇을' 다음에 '언제'를 놓습니다.
 @o 저 가게는 과일과 채소를 판다. :: That store sells fruit and vegetables. / That store sells vegetables and fruit. :: 가게 하나이므로 sells입니다.
 @o 우리 반 학생들은 음악을 좋아한다. :: The students in my class like music. :: The students (in my class)에 맞추어 like를 씁니다.
-@o 우리 엄마는 가끔 산책하러 가신다. :: My mother sometimes goes for a walk. :: '얼마나 자주'를 나타내는 sometimes는 일반동사 앞에 놓습니다.
+@o 우리 엄마는 가끔 산책하러 가신다. :: My mother sometimes goes for a walk. / Sometimes my mother goes for a walk. / My mother goes for a walk sometimes. :: '얼마나 자주'를 나타내는 sometimes는 일반동사 앞에 놓습니다.
 =4
 @w 주어를 My sister로 바꿔 문장 전체를 다시 쓰세요.\nI wash my face and have breakfast at eight. :: My sister washes her face and has breakfast at eight. :: 바꿀 곳이 세 군데입니다. wash → washes, my → her, have → has. and 뒤의 동사도 주어가 같습니다.
-@w 어법상 틀린 단어를 하나 고쳐 문장 전체를 다시 쓰세요.\nThe boy with blue glasses know my name. :: The boy with blue glasses knows my name. :: with blue glasses를 괄호로 묶으면 주어는 The boy 한 명입니다.
+@w 주어는 그대로 두고 동사를 바른 현재형으로 고쳐 문장 전체를 다시 쓰세요.\nThe boy with blue glasses know my name. :: The boy with blue glasses knows my name. :: with blue glasses를 괄호로 묶으면 주어는 The boy 한 명입니다.
 @w 조건에 맞게 영어로 쓰세요. '그 아기는 밤에 많이 운다.'\n조건: cry, a lot, at night을 쓰되 필요하면 모양을 바꿀 것 :: The baby cries a lot at night. / At night the baby cries a lot. / At night, the baby cries a lot. :: 아기 한 명이므로 cry의 y를 i로 바꾸고 -es를 붙입니다.
 @c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nMy father (A)[teach / teaches] music. His students (B)[like / likes] him. He also (C)[have / has] a small band. :: teaches - like - has | teaches - likes - has | teach - like - have | teaches - like - have :: (A) 아버지 한 명, (B) 학생들은 여럿, (C) He이므로 has입니다. (B) 앞의 His에 속지 마세요.
 @c 어법상 바른 것끼리 묶은 것은?\nⓐ The girls in the park plays tennis.\nⓑ My brother fixes old bikes.\nⓒ Everyone in my family loves music.\nⓓ She buies milk every day. :: ⓑ, ⓒ | ⓐ, ⓑ | ⓐ, ⓓ | ⓒ, ⓓ :: ⓐ는 소녀들이므로 play, ⓓ는 y 앞이 모음 u이므로 buys입니다. ⓒ의 everyone은 한 명으로 셉니다.

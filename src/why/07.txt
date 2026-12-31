@@ -1,0 +1,88 @@
+@1
+- Hers :: '그녀의 것'이라는 뜻이라 주어가 되면 말이 통하지 않습니다.
+- It :: 사람인 이 선생님은 It으로 받지 않습니다.
+- Her :: '그녀의, 그녀를'이라는 뜻이라 주어 자리에 올 수 없습니다.
+@2
+- theirs :: '그들의 것'이라는 뜻입니다. 모르는 것은 그 소년들입니다.
+- their :: their 뒤에는 명사가 있어야 합니다.
+- they :: they는 주어 자리에 씁니다.
+@3
+- Theirs :: '그들의 것'이라는 뜻이라 뒤에 명사가 오지 않습니다.
+- They :: 주어 자리에 쓰는 말입니다.
+- Them :: 목적어 자리에 쓰는 말입니다.
+@4
+- me :: 우산 = 나를이 되지 않습니다.
+- I :: I는 주어 자리에 씁니다.
+- my :: my 뒤에는 명사가 있어야 합니다.
+@5
+- mine brother's room :: 명사 앞에는 mine이 아니라 my입니다.
+- my brother room :: brother에 's가 없습니다.
+- my room's brother :: '내 방의 형'이 됩니다.
+@6
+- These :: These는 가까이 있을 때 씁니다.
+- This :: This는 가까이 있는 하나에 씁니다.
+- That :: That은 멀리 있는 하나에 씁니다.
+@7
+- be :: be는 원래 모양이라 뒤의 말에 맞게 바꾸어야 합니다.
+- are :: 우체국이 하나이므로 are가 아닙니다.
+- am :: am은 I에만 씁니다.
+@8
+- be :: be는 원래 모양이라 뒤의 말에 맞게 바꾸어야 합니다.
+- is :: 병이 둘이므로 is가 아닙니다.
+- am :: am은 I에만 씁니다.
+@9
+- 시간을 말하는 주어 :: 시간을 말하려면 뒤에 시각이나 요일이 옵니다.
+- '그것'이라는 대명사 :: 가리키는 물건이 없습니다.
+- 거리를 말하는 주어 :: 거리를 말하려면 뒤에 far나 거리가 옵니다.
+@10
+- them :: them은 목적어 자리에 쓰는 말입니다.
+- it :: 열쇠가 여럿이므로 it이 아닙니다.
+- their :: their 뒤에는 명사가 있어야 합니다.
+@11
+- [Her] voice is soft. :: 뒤에 명사 voice가 있어 '그녀의'입니다.
+- I like [her] idea. :: 뒤에 명사 idea가 있어 '그녀의'입니다.
+- [Her] parents are doctors. :: 뒤에 명사 parents가 있어 '그녀의'입니다.
+@12
+- You and I are friends. :: 주어 자리이므로 You and I가 맞습니다.
+- This present is for us. :: 전치사 뒤에 목적격 us가 온 바른 문장입니다.
+- This present is for you and me. :: 전치사 뒤에 목적격 me가 온 바른 문장입니다.
+@13
+- [It] is Sunday today. :: 요일을 말하는 뜻 없는 주어입니다.
+- [It] is far to the beach. :: 거리를 말하는 뜻 없는 주어입니다.
+- [It] is four o'clock. :: 시간을 말하는 뜻 없는 주어입니다.
+@14
+- There ___ no time. :: time은 셀 수 없으므로 is입니다.
+- There ___ some juice in the cup. :: juice는 셀 수 없으므로 is입니다.
+- There ___ a mouse under the bed. :: 쥐가 한 마리이므로 is입니다.
+@15
+- Its a small dog, and it's ears are long. :: 두 자리가 서로 바뀌었습니다.
+- Its a small dog, and its ears are long. :: 첫 자리는 '그것은 ~이다'이므로 It's입니다.
+- It's a small dog, and it's ears are long. :: 둘째 자리는 '그것의'이므로 its입니다.
+@16
+- they :: they는 주어 자리에 씁니다.
+- her :: 두 사람이므로 her 하나로 받을 수 없습니다.
+- us :: '나'가 들어 있지 않으므로 us가 아닙니다.
+@17
+- A: Are there any seats? B: No, they don't. :: Are there로 물었으므로 No, there aren't.입니다.
+- A: Is there a park near here? B: Yes, it does. :: Is there로 물었으므로 Yes, there is.입니다.
+- A: Are there any seats? B: Yes, there is. :: Are there로 물었으므로 Yes, there are.입니다.
+@18
+- We like [his] music. :: 뒤에 명사 music이 있어 '그의'입니다.
+- [His] shoes are wet. :: 뒤에 명사 shoes가 있어 '그의'입니다.
+- I know [his] sister. :: 뒤에 명사 sister가 있어 '그의'입니다.
+@19
+- This shirt is too long for him. :: 셔츠 하나이므로 This와 is가 맞습니다.
+- Those are too long for him. :: Those는 여럿이므로 are가 맞습니다.
+- These pants are too long for him. :: 바지는 여럿으로 세므로 These와 are가 맞습니다.
+@20
+- 공항에 그것이 다섯 개 있다. :: five는 물건의 수가 아니라 거리입니다.
+- 그것은 공항에 5킬로미터이다. :: It을 '그것은'이라고 해석했습니다.
+- 그것은 5킬로미터짜리 공항이다. :: 공항의 크기가 아니라 공항까지의 거리입니다.
+@34
+- ⓒ, ⓓ :: ⓒ는 거리를 말하는 뜻 없는 It입니다.
+- ⓐ, ⓑ :: ⓐ는 요일을 말하는 뜻 없는 It입니다.
+- ⓐ, ⓒ :: ⓐ와 ⓒ는 둘 다 뜻 없는 It입니다.
+@35
+- are - This - mine :: (A)는 is, (B)는 These입니다.
+- is - This - my :: (B)는 These이고, (C)는 뒤에 명사가 없으므로 mine입니다.
+- are - These - mine :: (A)의 눈은 셀 수 없으므로 is입니다.

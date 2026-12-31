@@ -1,0 +1,79 @@
+@1
+- Careful on the ice. :: careful은 형용사이므로 Be가 필요합니다.
+- Are careful on the ice. :: 명령문은 동사원형으로 시작합니다.
+- You careful on the ice. :: 동사가 없습니다.
+@2
+- Doesn't be :: 명령문의 부정에는 Doesn't를 쓰지 않습니다.
+- Don't :: 형용사 afraid 앞에 be가 없습니다.
+- Not be :: 명령문의 부정은 Not이 아니라 Don't로 시작합니다.
+@3
+- but :: 앞뒤가 서로 반대되는 말이 아닙니다.
+- or :: '그렇지 않으면 탈 것이다'가 되어 반대입니다.
+- because :: 버스를 탈 것이라는 말은 떠나라는 까닭으로 맞지 않습니다.
+@4
+- to ride :: 전치사 뒤에는 to부정사를 쓰지 않습니다.
+- rode | ride :: 전치사 뒤에 동사를 그대로 쓰거나 과거형을 쓰지 않습니다.
+@5
+- Which | Who :: 감탄문은 What이나 How로 시작합니다.
+- How :: How 뒤에는 명사 없이 형용사나 부사만 옵니다.
+@6
+- What a | What :: What 뒤에는 명사가 있어야 합니다.
+- Who :: 감탄문은 What이나 How로 시작합니다.
+@7
+- does he :: 앞이 긍정이므로 꼬리는 부정이어야 합니다.
+- isn't he :: speaks는 일반동사이므로 isn't가 아닙니다.
+- don't he :: he에는 don't가 아니라 doesn't입니다.
+@8
+- No, I don't. :: 펜이 없을 때 하는 대답입니다.
+- No, I do. | Yes, I don't. :: Yes는 긍정, No는 부정과만 짝이 됩니다.
+@9
+- where is the restroom | is where the restroom :: is가 주어보다 앞에 있습니다. 문장 안에서는 주어가 먼저입니다.
+- where the restroom :: 동사 is가 없습니다.
+@10
+- what | who :: 뒤의 말이 이미 빠진 것 없는 문장이므로 what이나 who가 들어갈 자리가 없습니다.
+- that :: wonder는 '~인지 궁금하다'이므로 '~인지'를 뜻하는 말이 필요합니다.
+@11
+- What a beautiful flower this is! :: 꽃 하나이므로 a를 쓴 바른 문장입니다.
+- What beautiful flowers these are! :: 꽃이 여럿이므로 a 없이 쓴 바른 문장입니다.
+- How beautiful these flowers are! :: 형용사만 남으므로 How를 쓴 바른 문장입니다.
+@12
+- You can drive, can't you? :: 긍정 can 뒤에 can't you를 쓴 바른 꼬리입니다.
+- They don't know him, do they? :: 부정 don't 뒤에 do they를 쓴 바른 꼬리입니다.
+- It was fun, wasn't it? :: 긍정 was 뒤에 wasn't it을 쓴 바른 꼬리입니다.
+@13
+- Unless you aren't quiet, the baby will wake up. :: unless에 이미 not이 있어 '조용하면 깬다'가 됩니다.
+- If you are quiet, the baby will wake up. :: '조용하면 깬다'가 되어 반대입니다.
+- Because you are quiet, the baby will wake up. :: '조용하기 때문에 깬다'가 되어 반대입니다.
+@14
+- Let's not talking about it now. :: Let's not 뒤에는 원형 talk을 씁니다.
+- Not let's talk about it now. :: not은 Let's 뒤에 옵니다.
+- Let's don't talk about it now. :: Let's의 부정에는 don't를 쓰지 않습니다.
+@15
+- How about cleaning the park? | Why don't we clean the park? | Shall we clean the park? :: '함께 공원을 청소하자'라는 제안입니다.
+@16
+- No, I do. :: No 뒤에는 부정이 와야 합니다.
+- Yes, I do. :: '좋아한다'가 되어 먹지 않는다는 말과 맞지 않습니다.
+- Yes, I don't. :: Yes 뒤에는 긍정이 와야 합니다.
+@17
+- Do you know when the movie start? :: does가 사라지면 영화 하나에 맞춰 starts로 돌아와야 합니다.
+- Do you know when starts the movie? :: 주어 the movie가 동사보다 앞에 와야 합니다.
+- Do you know when does the movie start? :: 문장 안에서는 does를 쓰지 않습니다.
+@18
+- What do you think does he want? :: 뒤에서는 does를 쓰지 않고 he wants로 씁니다.
+- Do you think what does he want? | Do you think what he wants? :: do you think가 들어간 질문에서는 What이 맨 앞으로 가야 합니다.
+@19
+- shall we - do you :: 명령문의 꼬리는 will you입니다.
+- will you - shall we :: 두 칸이 서로 바뀌었습니다.
+- don't we - don't you :: Let's와 명령문의 꼬리는 정해져 있습니다. shall we와 will you입니다.
+@20
+- 고칠 필요 없음 :: never가 이미 부정이므로 부정 꼬리를 둘 수 없습니다.
+- doesn't Mr. Han :: 꼬리에는 이름이 아니라 대명사를 쓰고, 긍정이어야 합니다.
+- is he :: drinks는 일반동사이므로 is가 아닙니다.
+@34
+- ⓑ, ⓓ :: ⓓ는 were로 말했으므로 weren't they입니다.
+- ⓐ, ⓒ :: ⓒ는 앞이 긍정이므로 can't he입니다.
+- ⓒ, ⓓ :: ⓒ와 ⓓ는 둘 다 틀렸습니다.
+@35
+- Yes, I did. :: '했다'가 되어 저녁 먹고 할 것이라는 말과 맞지 않습니다.
+- No, I did. :: No 뒤에는 부정이 와야 합니다.
+- Yes, I didn't. :: Yes 뒤에는 긍정이 와야 합니다.

@@ -120,21 +120,21 @@
 @c 문장과 뜻이 바르게 짝지어진 것은? :: He spoke as a doctor. (의사로서 말했다) | He spoke like a doctor. (의사로서 말했다) | Come by six. (여섯 시까지 계속 와라) | Wait until six. (여섯 시 전에 끝내라) :: as는 진짜 그 신분으로, like는 흉내나 비슷함입니다. by는 끝내는 때, until은 계속하는 때입니다.
 @c 빈칸에 차례대로 알맞은 말은?\nThe sun came ___ the window, and I walked ___ the street to the store. :: through - across | across - through | among - into | through - between :: 창을 통과하여, 길을 가로질러입니다.
 @c 밑줄 친 부분을 바르게 고친 것은? He is interested in [cook] Korean food. :: cooking | to cook | cooks | 고칠 필요 없음 :: 전치사 in 뒤에는 동사-ing가 옵니다.
-@c 빈칸에 알맞은 말은? ___ the concert, all the people were quiet. :: During | While | For | Until to :: 뒤에 명사 the concert만 있으므로 전치사 During입니다. while 뒤에는 주어 + 동사가 옵니다.
+@c 빈칸에 알맞은 말은? ___ the concert, all the people were quiet. :: During | While | When | Until to :: 뒤에 명사 the concert만 있으므로 전치사 During입니다. while 뒤에는 주어 + 동사가 옵니다.
 =3
 @w 빈칸에 알맞은 전치사를 쓰세요. My mom was born ___ July 7th, 1980. :: on :: 날짜는 하루이므로 on입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. We talked during three hours. :: We talked for three hours. :: 숫자로 센 기간 앞에는 for를 씁니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. You must hand in your report until Monday. :: You must hand in your report by Monday. :: 한 번 내면 끝나는 일이므로 by입니다.
+@w '월요일까지 내야 한다'라는 뜻이 되도록 고쳐 다시 쓰세요. You must hand in your report until Monday. :: You must hand in your report by Monday. :: 한 번 내면 끝나는 일이므로 by입니다.
 @w 빈칸에 알맞은 한 단어를 쓰세요. '그 가게는 우체국 뒤에 있다.' The store is ___ the post office. :: behind :: '~ 뒤에'는 behind입니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. My father goes to work by the car. :: My father goes to work by car. :: by + 교통수단에는 관사를 쓰지 않습니다.
+@w by는 그대로 두고 틀린 부분을 고쳐 다시 쓰세요. My father goes to work by the car. :: My father goes to work by car. :: by + 교통수단에는 관사를 쓰지 않습니다.
 @w 괄호 안의 말을 알맞은 모양으로 쓰세요. I am sorry for ___ late. (be) :: being :: 전치사 for 뒤이므로 be에 -ing를 붙입니다.
 @o 우리는 바닷가를 따라 걸었다. :: We walked along the beach. :: '~을 따라서'는 along입니다.
-@o 그녀는 세 시까지 도서관에서 공부했다. :: She studied in the library until three. :: 쭉 계속한 일이므로 until입니다.
+@o 그녀는 세 시까지 도서관에서 공부했다. :: She studied in the library until three. / She studied until three in the library. :: 쭉 계속한 일이므로 until입니다.
 @o 그 열쇠는 문 앞에 있었다. :: The key was in front of the door. :: '~ 앞에'는 in front of입니다.
 @o 그 새는 창문 밖으로 날아갔다. :: The bird flew out of the window. :: '~ 밖으로'는 out of입니다.
 =4
 @w 빈칸에 알맞은 전치사를 차례대로 쓰세요. (예: at, on, in)\nThe concert starts ___ seven ___ Friday. It will last ___ two hours. :: at, on, for :: 시각은 at, 요일은 on, 숫자로 센 기간은 for입니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThank you for invite me to your party. :: Thank you for inviting me to your party. :: 전치사 for 뒤에는 동사-ing가 옵니다. invite는 e를 빼고 -ing입니다.
-@w 조건에 맞게 영어로 쓰세요. '나는 방학 동안 삼촌 댁에 머물렀다.'\n조건: during과 my uncle's house를 쓸 것 :: I stayed at my uncle's house during the vacation. / During the vacation, I stayed at my uncle's house. / I stayed at my uncle's house during vacation. / I stayed in my uncle's house during the vacation. :: '방학'은 이름 있는 기간이므로 during, 집은 콕 집은 곳이므로 at이 자연스럽습니다.
+@w 조건에 맞게 영어로 쓰세요. '나는 방학 동안 삼촌 댁에 머물렀다.'\n조건: during과 my uncle's house를 쓸 것 :: I stayed at my uncle's house during the vacation. / During the vacation, I stayed at my uncle's house. / I stayed at my uncle's house during vacation. / I stayed in my uncle's house during the vacation. / During the vacation, I stayed in my uncle's house. :: '방학'은 이름 있는 기간이므로 during, 집은 콕 집은 곳이므로 at이 자연스럽습니다.
 @c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nYou can borrow this book (A)[for / during] a week. Please bring it back (B)[by / until] next Tuesday. Don't write (C)[in / on] the book. :: for - by - in | during - by - on | for - until - in | during - until - on :: (A) a week은 숫자로 센 기간, (B) 돌려주면 끝나는 일, (C) 책 안쪽에 쓰는 것입니다.
 @c 밑줄 친 with의 뜻이 나머지와 다른 것은? :: Cut the bread [with] this knife. | I live [with] my grandparents. | She went shopping [with] her mom. | Do you want to play [with] me? :: '이 칼을 가지고, 칼로'라는 도구입니다. 나머지는 '~와 함께'입니다.

@@ -401,7 +401,7 @@ async function quiz(){
     clock();tick=setInterval(clock,1000)
   }else{
     if(graded){const ok=s.ok[s.i];
-      $('#fb').innerHTML=`<div class="fb ${ok?'':'x'}"><h3>${owl('face')}${ok?'맞았습니다':'틀렸습니다'}</h3>${q.t!=='c'?`<p><b lang="en">${esc(answer(q))}</b></p>`:''}<p>${bold(q.e)}</p>${!ok&&q.t!=='c'&&has(s.ans[s.i])?'<button class="sec" id="mine">내 답도 맞는 문장이면 정답으로 처리</button>':''}${q.t==='o'?sayBtn(q.a[0]):''}${ok?'':`<p>${toUnit(unitOf(s.list[s.i][0],q))}</p>`}</div>`;
+      $('#fb').innerHTML=`<div class="fb ${ok?'':'x'}"><h3>${owl('face')}${ok?'맞았습니다':'틀렸습니다'}</h3>${q.t!=='c'?`<p><b lang="en">${esc(answer(q))}</b></p>`:''}<p>${bold(q.e)}</p>${oth(q,s.ans[s.i])}${!ok&&q.t!=='c'&&has(s.ans[s.i])?'<button class="sec" id="mine">내 답도 맞는 문장이면 정답으로 처리</button>':''}${q.t==='o'?sayBtn(q.a[0]):''}${ok?'':`<p>${toUnit(unitOf(s.list[s.i][0],q))}</p>`}</div>`;
       if($('#mine'))$('#mine').onclick=()=>{s.ok[s.i]=true;note(...s.list[s.i],true,!s.review);keep();quiz()};
       act.innerHTML=`<button class="pri" id="nx">${s.i<n-1?'다음 문제':'결과 보기'}</button>`;
       $('#nx').onclick=()=>{if(s.i<n-1)go(s.i+1);else{s.done=true;keep();quiz().then(top0)}};$('#nx').focus({preventScroll:true});$('#nx').scrollIntoView({block:'nearest'})
@@ -441,12 +441,15 @@ function result(s,qs){
   if($('#re'))$('#re').onclick=()=>start({title:s.title.replace(/ 다시$/,'')+' 다시',back:s.back,review:true,N:s.N,l:s.l,list:s.list.filter((_,i)=>!s.ok[i])});
   app.querySelectorAll('[data-fix]').forEach(b=>b.onclick=()=>{const i=+b.dataset.fix;s.ok[i]=true;note(...s.list[i],true,true);saveRun(s,qs);keep();const y=scrollY;result(s,qs);scrollTo(0,y)})}
 const CONF=`<svg class="cf" aria-hidden="true">${Array.from({length:30},(_,i)=>`<rect x="${i%2?70+i*37%29:i*41%28+1}%" y="${i*53%88+2}%" width="${7+i%3*3}" height="${11+i%4*2}" rx="2" fill="${['#ffc52e','#3d8bff','#35c79c','#ff7a7a','#a672f0'][i%5]}" style="transform-box:fill-box;transform-origin:center;rotate:${i*41%180}deg"/>`).join('')}</svg>`;
-const card=(q,a,i,no,fix,un)=>`<div class="rev"><div class="q ${longQ(q)?'long':''}">${no}${qh(q)}</div>${vs(q,a)}<p class="why">${bold(q.e)}</p>${fix?`<button class="sec" data-fix="${i}">내 답도 맞는 문장이면 정답으로 처리</button>`:''}${un?`<p>${toUnit(un)}</p>`:''}</div>`;
+const card=(q,a,i,no,fix,un)=>`<div class="rev"><div class="q ${longQ(q)?'long':''}">${no}${qh(q)}</div>${vs(q,a)}<p class="why">${bold(q.e)}</p>${oth(q,a)}${fix?`<button class="sec" data-fix="${i}">내 답도 맞는 문장이면 정답으로 처리</button>`:''}${un?`<p>${toUnit(un)}</p>`:''}</div>`;
 // 내 답과 정답을 나란히
+// 다른 보기는 왜 아닌지: 고른 보기를 맨 앞에
+const oth=(q,a)=>{if(!q.x||q.t!=='c')return'';const D=new Map();q.x.forEach((r,i)=>r&&D.set(r,[...(D.get(r)||[]),i]));const L=[...D].sort((x,y)=>y[1].includes(a)-x[1].includes(a));
+  return `<div class="oth"><b>다른 보기는 왜 아닐까?</b><ul>${L.map(([r,n])=>`<li class="${n.includes(a)?'me':''}"><i>${n.map(i=>CIR[i]).join('')}</i><span>${n.includes(a)?'<em>내 답</em> ':''}${bold(r)}</span></li>`).join('')}</ul></div>`};
 const vs=(q,a)=>`<div class="vs">${a!==undefined?`<p class="x"><b>내 답</b><span>${mark(said(q,a))}</span></p>`:''}<p class="o1"><b>정답</b><span>${mark(answer(q))}</span></p></div>`;
 // 오답노트의 문항: 보기까지 보여 주고 정답은 눌러야 나온다
 const quizCard=(q,un,once,a)=>`<div class="rev cd"><div class="q ${longQ(q)?'long':''}">${qh(q)}</div>${q.t==='c'&&!CIR.includes(q.o[0])?`<ol class="ops">${q.o.map((o,i)=>`<li><i>${CIR[i]}</i><span>${mark(o)}</span></li>`).join('')}</ol>`:q.t==='o'?`<p class="ops">${esc(q.w.join(' / '))}</p>`:''}
-  <details><summary>정답과 해설 보기</summary>${vs(q,a)}<p class="why">${bold(q.e)}</p><p>${toUnit(un)}</p></details>${once?'<p class="once">한 번 맞혔습니다. 한 번 더 맞히면 지워집니다.</p>':''}</div>`;
+  <details><summary>정답과 해설 보기</summary>${vs(q,a)}<p class="why">${bold(q.e)}</p>${oth(q,a)}<p>${toUnit(un)}</p></details>${once?'<p class="once">한 번 맞혔습니다. 한 번 더 맞히면 지워집니다.</p>':''}</div>`;
 
 async function review(){
   nav('review');const w=wrongs();

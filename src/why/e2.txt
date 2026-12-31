@@ -1,0 +1,76 @@
+@1
+- We ski ___ winter. :: 계절 앞이므로 in입니다.
+- I finished it ___ 2021. :: 해 앞이므로 in입니다.
+- He arrived ___ the evening. :: the evening 앞이므로 in입니다.
+@2
+- by - by :: 읽는 것은 자정까지 쭉 계속한 일이므로 until입니다.
+- until - by :: 두 칸이 서로 바뀌었습니다.
+- until - until :: 돌려주는 것은 한 번에 끝나는 일이므로 by입니다.
+@3
+- into :: '~ 안으로'라는 움직임입니다.
+- next :: '~ 옆에'는 next to입니다.
+- among :: among은 셋 이상 사이에 씁니다.
+@4
+- The leaves look lovely. :: 나뭇잎 = 예쁜 상태인 2형식입니다.
+- The leaves turned yellow. :: 나뭇잎 = 노란 상태인 2형식입니다.
+- The leaves became dry. :: 나뭇잎 = 마른 상태인 2형식입니다.
+@5
+- interesting | silly :: sound 뒤에 형용사가 온 알맞은 말입니다.
+- like a dream :: 명사 앞에 like를 붙인 알맞은 말입니다.
+@6
+- She lent me her notes. :: lend는 건네주는 일이므로 to입니다.
+- She told me the truth. :: tell은 전해 주는 일이므로 to입니다.
+- She sent me a parcel. :: send는 보내 주는 일이므로 to입니다.
+@7
+- He explained the reason to me. :: 이유를 먼저 쓰고 to me를 붙인 바른 문장입니다.
+- He gave me the reason. :: give는 목적어를 둘 쓸 수 있습니다.
+- He told me the reason. :: tell은 목적어를 둘 쓸 수 있습니다.
+@8
+- [It] is hard to say goodbye. :: 진짜 주어는 to say goodbye입니다.
+- [It] is fun to bake cookies. :: 진짜 주어는 to bake cookies입니다.
+- [It] is important to drink enough water. :: 진짜 주어는 to drink enough water입니다.
+@9
+- This | That :: 뒤로 보낸 진짜 주어의 빈자리는 It만 지킬 수 있습니다.
+- What :: '무엇이 중요하니?'라고 묻는 문장이 아닙니다.
+@10
+- be - reading :: hope 뒤에 동사를 그대로 쓰지 않습니다.
+- being - to read :: hope 뒤에는 to부정사, enjoy 뒤에는 -ing입니다.
+- to be - to read :: enjoy 뒤에는 to부정사를 쓰지 않습니다.
+@11
+- live - live :: '익숙하다'의 to 뒤에는 -ing이므로 첫 칸은 living입니다.
+- living - living :: '예전에는 ~했다'의 used to 뒤에는 원형이므로 둘째 칸은 live입니다.
+- live - living :: 두 칸이 서로 바뀌었습니다.
+@12
+- We finished to clean the classroom. :: finish 뒤에는 to부정사를 쓰지 않습니다.
+- We finished clean the classroom. | We finished cleaned the classroom. :: finished가 이미 엔진이므로 동사를 하나 더 바로 쓸 수 없습니다.
+@13
+- eat :: my parents에 맞춘 모양입니다. 가까운 쪽은 my brother입니다.
+- are eating :: 가까운 my brother에는 are를 쓰지 않습니다.
+- eating :: -ing만으로는 엔진이 될 수 없습니다.
+@14
+- Neither do I. :: 상대가 can't로 말했으므로 do가 아니라 can입니다.
+- So do I. | So can I. :: 상대가 부정으로 말했으므로 So가 아니라 Neither입니다.
+@15
+- because - When :: 일찍 잔 것은 피곤한 까닭이 아니라 결과입니다.
+- but - Because :: 피곤한 것과 일찍 잔 것은 반대되는 말이 아닙니다.
+- so - If :: 이미 있었던 일이므로 '만약'이 맞지 않습니다.
+@16
+- It is one of the most oldest temples in Korea. :: most와 -est를 함께 쓸 수 없습니다.
+- It is one of oldest temples in Korea. :: 최상급 앞에 the가 없습니다.
+- It is one of the oldest temple in Korea. :: one of 뒤에는 여럿인 temples가 와야 합니다.
+@17
+- My room is much bigger than yours. :: 비교급 앞에 much를 쓴 바른 문장입니다.
+- My room is the biggest in the house. :: the biggest를 쓴 바른 문장입니다.
+- My room is bigger than yours. :: bigger than을 쓴 바른 문장입니다.
+@18
+- What cute puppies are they! :: 감탄문은 they are 순서로 끝납니다.
+- How cute puppies they are! :: 명사 puppies가 있으므로 How가 아니라 What입니다.
+- What a cute puppies they are! :: 강아지가 여럿이므로 a를 쓸 수 없습니다.
+@19
+- Though :: '코트를 입지만'이 됩니다.
+- Because :: '코트를 입기 때문에'가 됩니다.
+- If :: '코트를 입으면 감기에 걸린다'가 되어 반대입니다.
+@20
+- You ate my cake, don't you? :: ate는 과거형이므로 didn't you입니다.
+- Let's order pizza, will you? :: Let's의 꼬리는 shall we입니다.
+- It's sunny, is it? :: 앞이 긍정이므로 isn't it입니다.

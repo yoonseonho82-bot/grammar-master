@@ -28,5 +28,5 @@
 @w 밑줄 친 부분을 묻는 의문문을 쓰세요. He went to Italy [last year]. :: When did he go to Italy? :: 시간은 When으로 묻습니다. #13
 @o 그 아이들은 지금 모래성을 만들고 있다. :: The children are building a sandcastle now. / Now the children are building a sandcastle. / The children are now building a sandcastle. :: 지금 하고 있는 일이므로 be + -ing입니다. 주어가 여럿이라 are를 씁니다. #10
 @o 너희 삼촌은 언제 돌아오실 예정이니? :: When is your uncle going to come back? :: 의문사가 맨 앞에 오고, be동사가 주어 앞으로 나옵니다. #11
-@o 탁자 위에 설탕이 거의 없다. :: There is little sugar on the table. :: 설탕은 셀 수 없으므로 little을 씁니다. '거의 없다'는 뜻입니다. #14
+@o 탁자 위에 설탕이 거의 없다. :: There is little sugar on the table. / On the table there is little sugar. :: 설탕은 셀 수 없으므로 little을 씁니다. '거의 없다'는 뜻입니다. #14
 @o 나는 절대 학교에 지각하지 않는다. :: I am never late for school. :: 빈도부사는 be동사 뒤에 둡니다. never에 이미 '아니다'가 들어 있습니다. #14

@@ -1,0 +1,87 @@
+@1
+- showing :: will 뒤에는 -ing를 쓰지 않습니다.
+- showed :: will 뒤에는 과거형을 쓰지 않습니다.
+- shows :: will 뒤에는 -s를 붙이지 않습니다.
+@2
+- is | are :: will 뒤에는 is나 are가 아니라 원형 be를 씁니다.
+- 필요 없음 :: cold는 형용사이므로 be가 꼭 있어야 합니다.
+@3
+- She willn't tell him. :: willn't라는 말은 없습니다.
+- She doesn't will tell him. :: will은 doesn't를 부르지 않습니다.
+- She won't tells him. :: won't 뒤에는 원형 tell을 씁니다.
+@4
+- Do they will win the game? :: will은 do를 부르지 않습니다.
+- Will they winning the game? :: Will 뒤의 동사는 원형 win입니다.
+- Are they will win the game? :: Are와 will을 함께 쓸 수 없습니다.
+@5
+- are go :: go가 아니라 going입니다.
+- is going :: 주어가 We이므로 are입니다.
+- going :: be동사가 없습니다.
+@6
+- He doesn't going to sell his bike. :: be going to는 be동사로 부정합니다.
+- He won't going to sell his bike. :: won't와 going to를 섞을 수 없습니다.
+- He is going not sell his bike. :: not은 is 바로 뒤에 오고, to도 있어야 합니다.
+@7
+- I'm helped you. :: '내가 도왔다'도 '내가 도울게'도 되지 않는 모양입니다.
+- I help you every day. :: 날마다 하는 습관을 말합니다.
+- I helped you. :: 이미 도와준 일을 말합니다.
+@8
+- 언니는 치과에 다녀왔다. :: 이미 다녀온 일이 아닙니다.
+- 언니는 날마다 치과에 간다. :: 날마다 하는 일은 goes로 말합니다.
+- 언니는 치과 의사가 될 것이다. :: to 뒤에 become 같은 동사원형이 없습니다. dentist는 여기서 가는 곳입니다.
+@9
+- in ten minutes :: '10분 뒤에'는 앞으로의 때입니다.
+- at seven tonight :: '오늘 저녁 일곱 시에'는 앞으로의 때입니다.
+- soon :: '곧'은 앞으로의 때입니다.
+@10
+- I will am busy tomorrow. :: will 뒤에는 am이 아니라 원형 be입니다.
+- I will busy tomorrow. :: 형용사 busy 앞에 be가 없습니다.
+- I be will busy tomorrow. :: will이 be보다 앞에 와야 합니다.
+@11
+- They [are going to] paint the wall. :: 뒤에 paint가 있어 '~할 예정'입니다.
+- I [am going to] take a nap. :: 뒤에 take가 있어 '~할 예정'입니다.
+- He [is going to] cook dinner. :: 뒤에 cook이 있어 '~할 예정'입니다.
+@12
+- I'm not going to study abroad. :: am 뒤에 not을 붙인 바른 문장입니다.
+- I am going to study abroad. :: am going to 뒤에 원형을 쓴 바른 문장입니다.
+- I will study abroad. :: will 뒤에 원형을 쓴 바른 문장입니다.
+@13
+- Will your team going to practice today? :: will과 going to를 섞을 수 없습니다.
+- Is your team going to practices today? :: to 뒤에는 원형 practice를 씁니다.
+- Does your team going to practice today? :: be going to는 does로 묻지 않습니다.
+@14
+- The cup is going to the floor. :: '컵이 바닥에 가는 중이다'가 되어 어색합니다.
+- The cup fell. :: 아직 떨어지지 않았습니다.
+- The cup falls every day. :: 날마다 되풀이되는 일이 아닙니다.
+@15
+- I don't :: Are로 물었으므로 do로 답하지 않습니다.
+- I won't be :: Are로 물었으므로 won't로 답하지 않습니다.
+- I didn't :: 지난 일을 물은 것이 아닙니다.
+@16
+- He is going to be here soon. :: is going to 뒤에 원형 be를 쓴 바른 문장입니다.
+- He will be here soon. :: will 뒤에 원형 be를 쓴 바른 문장입니다.
+- He won't be here today. :: won't 뒤에 원형 be를 쓴 바른 문장입니다.
+@17
+- was - will :: fine은 형용사이므로 will 뒤에 be가 있어야 합니다.
+- were - be :: 주어 I에는 was이고, 내일 일이므로 will be입니다.
+- am - will be :: yesterday는 지난 때이므로 was입니다.
+@18
+- I will meet Ben. / I met Ben. :: 앞은 앞으로의 일, 뒤는 지난 일입니다.
+- I won't call him. / I will call him. :: 앞은 '안 하겠다', 뒤는 '하겠다'입니다.
+- I'm going to the park. / I went to the park. :: 앞은 지금 가는 중, 뒤는 지난 일입니다.
+@19
+- 고칠 필요 없음 :: 부모님은 여럿이므로 is를 둘 수 없습니다.
+- are going travel :: going 뒤에 to가 없습니다.
+- will going to travel :: will과 going to를 섞을 수 없습니다.
+@20
+- Are you thirsty? I'll bring some water. :: 목이 마른 것을 보고 방금 마음먹은 일입니다.
+- It's hot. I'll open the window. :: 더운 것을 느끼고 방금 마음먹은 일입니다.
+- Oh, the phone is ringing. I'll get it. :: 전화 소리를 듣고 방금 마음먹은 일입니다.
+@34
+- will visiting :: will 뒤에는 원형 visit입니다.
+- visited :: 토요일 계획을 물었으므로 과거형이 아닙니다.
+- am going visit :: going 뒤에 to가 없습니다.
+@35
+- ⓐ, ⓑ :: ⓑ는 뒤에 장소가 있어 '가는 중'입니다.
+- ⓒ, ⓓ :: ⓓ는 뒤에 장소가 있어 '가는 중'입니다.
+- ⓑ, ⓓ :: ⓑ와 ⓓ는 둘 다 '가는 중'입니다.

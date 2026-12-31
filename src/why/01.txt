@@ -1,0 +1,85 @@
+@1
+- 주어 :: 주어는 기관사 칸입니다.
+- 목적어 :: 목적어는 짐칸입니다.
+- 수식어 :: 수식어는 떼어 낼 수 있는 칸입니다.
+@2
+- Milk I drink. :: '우유를'이 맨 앞에 왔습니다. 주어 I가 먼저입니다.
+- Drink milk I. :: 동사 drink가 맨 앞에 왔습니다. 주어 I가 먼저입니다.
+- I milk drink. :: 우리말 순서입니다. 영어는 '누가' 바로 다음에 '한다'가 옵니다.
+@3
+- My :: '나의'라는 뜻으로 uncle을 꾸밉니다.
+- a bus :: '무엇을' 운전하는지 알려 주는 목적어입니다.
+- My uncle :: '누가'에 해당하는 주어입니다.
+@4
+- sleeps :: '잔다'라는 동사입니다.
+- sleeps well :: 동사 sleeps에 수식어 well이 붙은 말입니다.
+- well :: '어떻게' 자는지 덧붙인 수식어입니다.
+@5
+- opens :: '연다'라는 동사입니다.
+- Jinho opens :: 주어와 동사를 합친 말입니다.
+- Jinho :: '누가'에 해당하는 주어입니다.
+@6
+- is :: '~이다, ~하다'에 해당하는 동사입니다.
+- The movie is :: 주어와 동사를 합친 말입니다.
+- The movie :: '무엇이'에 해당하는 주어입니다.
+@7
+- We :: 주어라서 빼면 누가 하는지 알 수 없습니다.
+- clean :: 동사라서 빼면 문장이 되지 않습니다.
+- the room :: 목적어라서 빼면 '무엇을' 청소하는지 알 수 없습니다.
+@8
+- The cat :: 묶고 남아야 할 주어의 중심입니다.
+- is white :: 묶고 남아야 할 동사와 보어입니다.
+- The cat on :: on만 묶으면 the sofa가 혼자 남습니다. on the sofa가 한 덩어리입니다.
+@9
+- with :: a red hat 앞에 붙어 man을 꾸미는 말입니다.
+- red :: hat을 꾸미는 말입니다.
+- hat :: with와 한 덩어리인 이름입니다. 동사가 아닙니다.
+@10
+- We live in Korea :: 끝에 마침표가 없습니다.
+- we live in Korea. :: 첫 글자 we를 대문자로 써야 합니다.
+- We live in korea. :: 나라 이름 Korea를 대문자로 써야 합니다.
+@11
+- He knows [a singer]. | He meets [a singer]. | He helps [a singer]. :: 그와 가수가 다른 사람이므로 목적어입니다.
+@12
+- The new teacher smiles. :: 동사 smiles가 있는 문장입니다.
+- The new teacher has a car. :: 동사 has가 있는 문장입니다.
+- The new teacher is tall. :: 동사 is가 있는 문장입니다.
+@13
+- I drink water. :: 엔진 drink 하나로 된 바른 문장입니다.
+- I am thirsty. :: 엔진 am 하나에 보어 thirsty가 온 바른 문장입니다.
+- I want water. :: 엔진 want 하나로 된 바른 문장입니다.
+@14
+- The students in the music room :: 꾸미는 말 in the music room이 아직 붙어 있습니다.
+- the music room :: 꾸미는 말 안에 있는 이름일 뿐입니다. 음악실이 노래하지는 않습니다.
+- every morning :: '언제'를 덧붙인 수식어입니다.
+@15
+- The dog follows the cat. / The cat follows the dog. :: 따라가는 쪽이 개에서 고양이로 바뀝니다.
+- Ben calls Kate. / Kate calls Ben. :: 전화하는 사람이 벤에서 케이트로 바뀝니다.
+- The girl sees the boy. / The boy sees the girl. :: 보는 사람이 소녀에서 소년으로 바뀝니다.
+@16
+- She is [a reader]. :: 보어를 빼면 She is만 남아 무엇인지 알 수 없습니다.
+- [She] reads at night. :: 주어를 빼면 누가 읽는지 알 수 없습니다.
+- She [reads] at night. :: 동사를 빼면 문장이 되지 않습니다.
+@17
+- Hungry. :: 주어와 동사가 모두 없습니다.
+- Am hungry. :: 주어 I가 없습니다.
+- I hungry. :: 동사 am이 없습니다.
+@18
+- 주어 - 동사 - 보어 :: dinner는 아버지와 같지 않으므로 보어가 아닙니다.
+- 주어 - 목적어 - 동사 :: 동사 cooks가 가운데 있으므로 순서가 다릅니다.
+- 동사 - 주어 - 목적어 :: 문장은 주어 My father로 시작합니다.
+@19
+- new :: '새로운'이라는 뜻의 보어입니다.
+- under :: the desk 앞에 붙은 말입니다.
+- in :: the box 앞에 붙은 말입니다.
+@20
+- ⓐ, ⓑ :: ⓑ의 cold water는 내가 좋아하는 것이므로 목적어입니다.
+- ⓒ, ⓓ :: ⓓ의 Suji는 내가 아는 사람이므로 목적어입니다.
+- ⓑ, ⓓ :: ⓑ와 ⓓ는 둘 다 목적어입니다.
+@34
+- near :: the park 앞에 붙은 말입니다.
+- front :: in front of(~ 앞에)라는 한 덩어리의 일부입니다.
+- house :: 꾸미는 말 안에 있는 이름입니다.
+@35
+- ⓒ, ⓓ | ⓑ, ⓒ :: ⓒ에는 주어가 없습니다.
+- ⓐ, ⓑ :: ⓐ에는 동사가 없습니다.

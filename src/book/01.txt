@@ -23,7 +23,7 @@
 * Birds **sing**. = 새들이 노래한다. (노래한다. 누가? 새들이)
 * My sister **plays** the piano. = 내 여동생은 피아노를 친다. (친다. 누가? 내 여동생이)
 주어는 한 단어가 아닐 때가 많습니다. 꾸미는 말까지 모두 기관사 칸에 함께 탑니다.
-* The boy in the park **is** Tom. = 공원에 있는 그 소년은 톰이다. (주어는 The boy in the park)
+* The boy in the park **is** Tom. = 공원에 있는 그 소년은 톰이다. (꾸미는 말을 빼면 주어는 The boy)
 & **엔진은 하나!** 문장 하나에 동사는 하나입니다. 이 한마디가 수능 어법 문제까지 통합니다. (동사를 더 쓰려면 and 같은 이음말이 있어야 합니다.)
 ? The little dog runs fast.에서 동사는? >> runs :: '달린다'라는 움직임입니다.
 ? 같은 문장에서 주어는? >> The little dog :: 누가 달리나요? 그 작은 개입니다.
@@ -101,7 +101,7 @@
 @c 밑줄 친 말의 문장 성분이 나머지와 다른 것은? :: He is [a singer]. | He knows [a singer]. | He meets [a singer]. | He helps [a singer]. :: 그 = 가수가 되는 것은 is가 있는 문장뿐이므로 이것만 보어입니다. 나머지는 목적어입니다.
 @c 문장이 아닌 것은? :: The new teacher from Canada. | The new teacher smiles. | The new teacher is tall. | The new teacher has a car. :: 동사가 없어서 '캐나다에서 온 새 선생님'에서 끝났습니다.
 @c 어법상 틀린 문장은? :: I am want water. | I want water. | I am thirsty. | I drink water. :: am과 want, 엔진이 두 개입니다.
-@C 다음 문장에서 꾸미는 말까지 넣은 주어 전체는? The students in the music room sing every morning. :: *The students in the music room | the music room | every morning | The students :: The students는 주어의 중심이 되는 말이고, 주어 전체는 꾸미는 말 in the music room까지입니다.
+@C 다음 문장에서 수식어를 뺀 주어는? The students in the music room sing every morning. :: The students in the music room | the music room | every morning | *The students :: in the music room을 괄호로 묶으면 The students sing every morning.이 남습니다.
 @c 두 문장의 뜻이 같은 것은? :: I study at home. / I study in my house. | The dog follows the cat. / The cat follows the dog. | Ben calls Kate. / Kate calls Ben. | The girl sees the boy. / The boy sees the girl. :: 영어는 자리가 뜻을 정하므로 주어와 목적어를 바꾸면 뜻이 바뀝니다. at home과 in my house만 뜻이 같습니다.
 @c 밑줄 친 말을 빼도 문장이 되는 것은? :: She reads [at night]. | She [reads] at night. | [She] reads at night. | She is [a reader]. :: at night는 '언제'를 덧붙이는 수식어입니다.
 @c '배고파'를 영어 문장으로 바르게 쓴 것은? :: I am hungry. | Hungry. | Am hungry. | I hungry. :: 우리말에 없어도 주어 I와 동사 am을 넣어야 합니다.
@@ -110,7 +110,7 @@
 @c 밑줄 친 말이 보어인 것끼리 묶은 것은?\nⓐ The water is [cold].\nⓑ I like [cold water].\nⓒ My name is [Suji].\nⓓ I know [Suji]. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: 등호를 넣어 말이 되는 것은 물 = 차가운, 내 이름 = 수지입니다.
 =3
 @w 다음 문장에서 동사를 찾아 쓰세요. The boys near the gate wait for the bus. :: wait :: near the gate를 묶으면 The boys wait for the bus.가 남습니다.
-@w 다음 문장에서 꾸미는 말까지 넣은 주어 전체를 찾아 쓰세요. The bird on the roof sings beautifully. :: The bird on the roof :: 동사 sings에 대고 '무엇이?' 하고 물으세요. 꾸미는 말까지 주어입니다.
+@w 다음 문장에서 수식어를 뺀 주어를 찾아 쓰세요. The bird on the roof sings beautifully. :: The bird :: on the roof를 괄호로 묶고, 동사 sings에 대고 '무엇이?' 하고 물으세요.
 @w 틀린 부분을 고쳐 다시 쓰세요. I am play basketball. :: I play basketball. :: 엔진은 하나입니다. am을 뺍니다.
 @w 대문자와 문장 부호를 바르게 고쳐 다시 쓰세요. my friend jane lives in seoul :: My friend Jane lives in Seoul. :: 첫 글자, 사람 이름, 도시 이름을 대문자로 쓰고 마침표를 찍습니다.
 @w 수식어를 빼고 뼈대만 다시 쓰세요. My mother drinks coffee in the morning. :: My mother drinks coffee. :: in the morning은 '언제'를 덧붙인 말입니다.

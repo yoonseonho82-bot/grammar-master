@@ -120,6 +120,17 @@ def seed(n):
 SD={n:seed(n) for n in NS}
 NOTE=__import__('json').load(open(f'{OUT}/note.json')) if os.path.exists(f'{OUT}/note.json') else {}
 ul=lambda y:f(re.sub(r'\[(.+?)\]',r'@@\1##',y)).replace('@@','<u>').replace('##','</u>')
+CUT='<span class="ox">'
+def why(q,op):
+    """해설 뒤에 붙는 '다른 보기는 왜 아닌지'. 까닭이 같은 보기는 번호를 묶는다"""
+    if not q.get('x'):return ''
+    D={}
+    for j,x in enumerate(op):
+        r=q['x'][q['o'].index(x)]
+        if r:D.setdefault(r,[]).append('①②③④⑤'[j])
+    return ''.join(f'{CUT}<b>{"".join(n)}</b>{f(r)}</span>' for r,n in D.items())
+def fe(x):
+    a,*z=x.split(CUT,1);return f(a)+(CUT+z[0] if z else '')
 def qh(i,q,sd,lv):
     """문제 하나와 (정답, 해설)"""
     z=q['q'].split('\n');qq=f'<p class="qt">{ul(z[0])}</p>'+''.join(f'<p class="qe{" lg" if len(y)>170 else ""}">{ul(y)}</p>' for y in z[1:])
@@ -132,7 +143,7 @@ def qh(i,q,sd,lv):
         if q['t']=='o':
             w=q['a'][0].rstrip('.?!').split();w=q.get('w') or q.get('o') or w;w=w[:];random.Random(i).shuffle(w);qq+='<div class="wd">'+''.join(f'<b>{f(x)}</b>' for x in w)+'</div>'
         qq+='<div class="wl"></div>'*(2 if q['t']=='w' and lv==4 else 1);an=' / '.join(q['a'])
-    return f'<div class="q"><b class="qn">{i:02d}</b><div>{qq}</div></div>',(an,q['e'])
+    return f'<div class="q"><b class="qn">{i:02d}</b><div>{qq}</div></div>',(an,q['e']+(why(q,op) if q['t']=='c' else ''))
 def unit(n):
     global CN,A,RO
     RO=ROLE[n][:];UN[0]=n
@@ -178,7 +189,7 @@ for n in NS:
     k=[x for x in a if isinstance(x[0],int)];q=[x for x in a if not isinstance(x[0],int)]
     r=''.join(re.findall('[①②③④]',''.join(x[1] for x in q)))
     print(n,U['title'],'확인',len(k),'문제',len(q),'정답 자리',[r.count(c) for c in '①②③④'],'이어진 같은 자리',max(len(m[0]) for m in re.finditer(r'(.)\1*',r)))
-    li=lambda L:''.join(f'<li><b>{str(x[0]).replace("문제 ","")}</b><span><em{" class=cn" if x[1][0] in "①②③④⑤" else ""}>{f(x[1])}</em> {f(x[2])}</span></li>' for x in L)
+    li=lambda L:''.join(f'<li><b>{str(x[0]).replace("문제 ","")}</b><span><em{" class=cn" if x[1][0] in "①②③④⑤" else ""}>{f(x[1])}</em> {fe(x[2])}</span></li>' for x in L)
     AN+=f'<article style="page:u{n:02d}"><h1><small>{n:02d}</small>{U["title"]}</h1><h2>바로 확인</h2><ol>{li(k)}</ol><h2>문제</h2><ol>{li(q)}</ol></article>'
 exec(open('en/front.py',encoding='utf8').read())
 FC=''.join(f'@font-face{{font-family:Pretendard;font-weight:{w};src:url(file://{FT}/pretendard-1.3.9/package/dist/web/static/woff2/Pretendard-{k}.woff2)}}' for w,k in((400,'Regular'),(500,'Medium'),(600,'SemiBold'),(700,'Bold'),(800,'ExtraBold'),(900,'Black')))

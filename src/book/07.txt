@@ -111,7 +111,7 @@ there는 원래 '거기에'라는 뜻이지만, 여기서는 **뜻 없이 자리
 @c 빈칸에 알맞은 말은? There ___ a post office near my house. :: is | are | am | be :: 뒤에 오는 우체국이 하나이므로 is입니다.
 @c 빈칸에 알맞은 말은? There ___ two bottles in the fridge. :: are | is | am | be :: 뒤에 오는 병이 둘이므로 are입니다.
 @c 밑줄 친 It의 쓰임은? [It] is very cloudy today. :: 날씨를 말하는 뜻 없는 주어 | '그것'이라는 대명사 | 시간을 말하는 주어 | 거리를 말하는 주어 :: '그것'이라고 해석하지 않습니다.
-@c 빈칸에 알맞은 말은? A: Are these your keys? B: No, ___ aren't. :: they | these | it | those :: these는 they로 받습니다.
+@c 빈칸에 알맞은 말은? A: Are these your keys? B: No, ___ aren't. :: they | their | it | them :: these는 they로 받습니다.
 =2
 @c 밑줄 친 her의 쓰임이 나머지와 다른 것은? :: I often visit [her]. | [Her] voice is soft. | I like [her] idea. | [Her] parents are doctors. :: 뒤에 명사가 없으므로 '그녀를'입니다. 나머지는 '그녀의'입니다.
 @c 어법상 틀린 문장은? :: This present is for you and I. | This present is for you and me. | This present is for us. | You and I are friends. :: 전치사 for 뒤이므로 목적격 me입니다. you and를 가리고 읽어 보세요.
@@ -130,9 +130,9 @@ there는 원래 '거기에'라는 뜻이지만, 여기서는 **뜻 없이 자리
 @w 틀린 부분을 고쳐 다시 쓰세요. This scissors are not sharp. :: These scissors are not sharp. :: 가위(scissors)는 여럿으로 세므로 These입니다.
 @w 밑줄 친 부분을 대명사로 바꿔 다시 쓰세요. [Your sister] sometimes writes to [my cousin and me]. :: She sometimes writes to us. :: 주어는 she, 전치사 to 뒤 '내 사촌과 나'는 us입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. There is a lot of people on the bus. :: There are a lot of people on the bus. :: people은 여럿이므로 are입니다.
-@o 우리 마을에는 오래된 다리가 하나 있다. :: There is an old bridge in our town. :: 뒤에 오는 다리가 하나이므로 There is입니다.
+@o 우리 마을에는 오래된 다리가 하나 있다. :: There is an old bridge in our town. / In our town there is an old bridge. :: 뒤에 오는 다리가 하나이므로 There is입니다.
 @o 저 파란 신발은 그녀의 것이다. :: Those blue shoes are hers. :: 신발이 여럿이므로 Those, 뒤에 명사가 없으므로 hers입니다.
-@o 내 방은 조금 춥다. :: It is a little cold in my room. :: 날씨나 추위를 말할 때는 뜻 없는 it을 주어로 씁니다.
+@o 내 방은 조금 춥다. :: It is a little cold in my room. / In my room it is a little cold. :: 날씨나 추위를 말할 때는 뜻 없는 it을 주어로 씁니다.
 @o 그들의 선생님은 그들을 잘 아신다. :: Their teacher knows them well. :: 명사 앞은 Their, 동사 뒤는 them입니다.
 =4
 @w 밑줄 친 부분을 대명사로 바꿔 문장 전체를 다시 쓰세요.\n[Jimin and I] often help [our grandparents]. :: We often help them. :: 지민과 나는 '우리', 주어 칸이므로 We입니다. 조부모님은 '그들', 목적어 칸이므로 them입니다.

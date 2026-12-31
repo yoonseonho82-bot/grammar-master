@@ -132,11 +132,11 @@ want 뒤에 to가 오듯이, 뒤에 **-ing만** 오는 동사가 있습니다. �
 @w 괄호 안의 말을 알맞은 모양으로 쓰세요. We look forward to ___ you at the festival. (meet) :: meeting :: look forward to의 to는 전치사입니다.
 @o 우리 아버지는 텔레비전 보는 것을 싫어하지 않으신다. :: My father doesn't mind watching TV. :: mind 뒤에는 -ing가 옵니다.
 @o 매일 걷는 것은 너의 심장에 좋다. :: Walking every day is good for your heart. :: 동명사 주어는 하나로 세므로 is입니다.
-@o 우리는 겨울에 스키 타러 간다. :: We go skiing in winter. :: go -ing가 '~하러 가다'입니다.
+@o 우리는 겨울에 스키 타러 간다. :: We go skiing in winter. / In winter we go skiing. :: go -ing가 '~하러 가다'입니다.
 @o 그녀는 그 실수를 한 것에 대해 사과했다. :: She said sorry for making the mistake. :: 전치사 for 뒤에 동명사가 옵니다.
 =4
 @w 동명사가 주어인 문장으로 바꿔 쓰세요.\nIt is dangerous to swim in this river. :: Swimming in this river is dangerous. :: to swim in this river를 Swimming in this river로 바꿔 주어 칸에 앉힙니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nWe are looking forward to visit your country. :: We are looking forward to visiting your country. :: look forward to의 to는 전치사이므로 뒤에 -ing가 옵니다.
-@w 조건에 맞게 영어로 쓰세요. '좋은 친구를 사귀는 것은 쉽지 않다.'\n조건: Making으로 시작하고 easy를 써서 여섯 단어로 쓸 것 :: Making good friends is not easy. :: 주어는 friends가 아니라 '사귀는 것' 하나이므로 is입니다.
+@w 조건에 맞게 영어로 쓰세요. '좋은 친구를 사귀는 것은 쉽지 않다.'\n조건: Making으로 시작하고 friends와 easy를 써서 여섯 단어로 쓸 것 :: Making good friends is not easy. :: 주어는 friends가 아니라 '사귀는 것' 하나이므로 is입니다.
 @c 밑줄 친 -ing가 동명사인 것끼리 묶은 것은?\nⓐ His job is [driving] a bus.\nⓑ He is [driving] a bus now.\nⓒ They avoid [driving] at night.\nⓓ Who is [driving] the car? :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓐ는 그의 일 = 운전하는 것, ⓒ는 avoid의 목적어입니다. ⓑ와 ⓓ는 '운전하고 있다'는 진행형입니다.
 @c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nI feel like (A)[to go / going] out today. My sister wants (B)[to stay / staying] home. She is busy (C)[to draw / drawing] a comic. :: going - to stay - drawing | going - staying - drawing | to go - to stay - drawing | going - to stay - to draw :: (A) feel like -ing, (B) want to, (C) be busy -ing입니다.

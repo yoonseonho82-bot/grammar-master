@@ -1,0 +1,85 @@
+@1
+- were :: were는 여럿이거나 you일 때 씁니다.
+- is :: last month가 있으므로 현재형을 쓸 수 없습니다.
+- are :: 형 한 명이고 지난달 일입니다.
+@2
+- is :: 거리가 여럿이고 지난 일입니다.
+- was :: was는 하나일 때 씁니다. 거리는 여럿입니다.
+- be :: be는 원래 모양이라 주어와 때에 맞게 바꾸어야 합니다.
+@3
+- drop - droped :: 짧은 모음 하나 + 자음 하나이므로 dropped입니다.
+- hurry - hurryed :: 자음 + y이므로 hurried입니다.
+- dance - danceed :: -e로 끝나므로 -d만 붙여 danced입니다.
+@4
+- was stop :: was와 stop, 엔진이 두 개입니다.
+- stops :: '한 시간 전'은 지난 일이므로 현재형을 쓸 수 없습니다.
+- stoped :: p를 한 번 더 써야 합니다.
+@5
+- bring - brought :: bring의 과거형은 brought가 맞습니다.
+- write - wrote :: write의 과거형은 wrote가 맞습니다.
+- know - knew :: know의 과거형은 knew가 맞습니다.
+@6
+- say :: 과거형은 said입니다.
+- buy :: 과거형은 bought입니다.
+- run :: 과거형은 ran입니다.
+@7
+- loses :: yesterday가 있으므로 현재형을 쓸 수 없습니다.
+- losed :: losed라는 모양은 없습니다.
+- was lost :: '잃어버렸다'는 lost 하나로 충분합니다. was를 붙이지 않습니다.
+@8
+- yesterday | last week | two days ago :: 지난 때를 나타내므로 ate와 함께 쓸 수 있습니다.
+@9
+- begin :: 전쟁 하나이므로 현재형이라도 begin이 아니고, 1950년은 지난 때입니다.
+- is begin :: is와 begin, 엔진이 두 개입니다.
+- was begin :: was와 begin, 엔진이 두 개입니다.
+@10
+- He cames by bus. :: 과거형에는 -s를 붙이지 않습니다.
+- He was came by bus. :: was와 came, 엔진이 두 개입니다.
+- He comed by bus. :: come의 과거형은 comed가 아니라 came입니다.
+@11
+- My father drives to work. :: 습관을 현재형으로 말한 바른 문장입니다.
+- My father drove to work. :: 과거형 drove 하나로 된 바른 문장입니다.
+- My father was at work. :: '있었다'라는 뜻의 was를 쓴 바른 문장입니다.
+@12
+- There was many cars on the road. :: 차가 여럿이므로 was가 아니라 were입니다.
+- There are many cars on the road last night. :: last night은 지난 때라 are와 함께 쓸 수 없습니다.
+- There were a big car on the road. :: 차 한 대이므로 were가 아니라 was입니다.
+@13
+- Do they [read] the news? :: 도우미 Do 뒤이므로 원형입니다.
+- I don't [read] before bed. :: 도우미 don't 뒤이므로 원형입니다.
+- Does she [read] books every night? :: 도우미 Does 뒤이므로 원형입니다.
+@14
+- ⓑ, ⓓ :: fall은 fell, find는 found입니다.
+- ⓒ, ⓓ :: ⓓ의 find는 found입니다.
+- ⓐ, ⓑ :: ⓑ의 fall은 fell입니다.
+@15
+- She has a cold yesterday. :: yesterday가 있는데 현재형 has를 썼습니다.
+- She haded a cold yesterday. :: haded라는 모양은 없습니다.
+- She was had a cold yesterday. :: was와 had, 엔진이 두 개입니다.
+@16
+- The music ___ loud. :: 음악은 하나로 보므로 was입니다.
+- The singer in the band ___ great. :: 가수 한 명이므로 was입니다. in the band를 묶고 보세요.
+- It ___ my first concert. :: It은 하나이므로 was입니다.
+@17
+- He goes to bed at nine. :: he에 맞춰 goes를 쓴 바른 현재 문장입니다.
+- They went to bed at nine. | He went to bed at nine. :: 과거형 went는 주어가 바뀌어도 모양이 같습니다.
+@18
+- walked - taked :: usually는 습관이므로 현재형 walk이고, take의 과거형은 took입니다.
+- walked - take :: usually는 습관이므로 현재형 walk이고, yesterday는 took입니다.
+- walk - take :: yesterday가 있으므로 took입니다.
+@19
+- 고칠 필요 없음 :: last spring은 지난 때이므로 현재형을 둘 수 없습니다.
+- planed :: n을 한 번 더 써야 합니다.
+- was planned :: 우리가 계획한 것이므로 was를 붙이지 않습니다.
+@20
+- I make a sandwich last night :: last night은 지난 때인데 현재형 make를 썼습니다.
+- I maked a sandwich :: maked라는 모양은 없습니다.
+- I was made a sandwich :: 내가 만든 것이므로 was를 붙이지 않습니다.
+@34
+- ⓐ, ⓓ :: ⓓ는 Does로 물었으므로 현재의 일입니다.
+- ⓑ, ⓒ :: ⓑ는 -s가 붙은 reads이므로 현재의 일입니다.
+- ⓑ, ⓓ :: ⓑ와 ⓓ는 둘 다 현재의 일입니다.
+@35
+- went - was - slept :: 별은 여럿이므로 were입니다.
+- went - were - sleep :: (C)도 지난 토요일 일이므로 slept입니다.
+- go - were - sleep :: (A)와 (C)도 지난 토요일 일이므로 went, slept입니다.

@@ -100,7 +100,7 @@ what, which, whose는 바로 뒤에 명사를 데리고 다닐 수 있습니다.
 @c 대화의 빈칸에 알맞은 의문사는? A: ___ do you like winter? B: Because I love snow. :: Why | How | What | Which :: Because로 까닭을 답했습니다.
 @c 의문문의 순서가 바른 것은? :: Where does your uncle work? | Where your uncle works? | Where does your uncle works? | Does where your uncle work? :: 의문사 + does + 주어 + 동사원형 순서입니다.
 @c 빈칸에 알맞은 말은? What time ___ the class begin? :: does | is | do | are :: begin이라는 일반동사가 있고 수업은 하나이므로 does입니다.
-@c '누가 창문을 열었니?'를 바르게 쓴 것은? :: Who opened the window? | Who did open the window? | Who did opened the window? | Who the window opened? :: 의문사가 주어이므로 did를 부르지 않고 바로 동사를 붙입니다.
+@c '누가 창문을 열었니?'를 바르게 쓴 것은? :: Who opened the window? | Who did the window open? | Who did opened the window? | Who the window opened? :: 의문사가 주어이므로 did를 부르지 않고 바로 동사를 붙입니다.
 @c 빈칸에 알맞은 말은? ___ jacket is this, yours or Tom's? :: Whose | Who | What | How :: '누구의 재킷'인지 묻습니다.
 @c 빈칸에 알맞은 말은? How ___ people came to the concert? :: many | much | often | far :: 사람은 셀 수 있고 뒤에 여럿이 왔으므로 many입니다.
 @c 대화의 빈칸에 알맞은 말은? A: How ___ is this scarf? B: It's fifteen dollars. :: much | many | long | old :: 값을 물었으므로 how much입니다.
@@ -120,8 +120,8 @@ what, which, whose는 바로 뒤에 명사를 데리고 다닐 수 있습니다.
 =3
 @w 틀린 부분을 고쳐 다시 쓰세요. Where you bought this hat? :: Where did you buy this hat? :: 일반동사의 과거이므로 did를 부르고 원형 buy를 씁니다.
 @w 빈칸에 알맞은 한 단어를 쓰세요. A: How ___ is the airport from here? B: About ten kilometers. :: far :: 거리를 묻고 답했습니다.
-@w 밑줄 친 부분을 묻는 의문문을 쓰세요. He was late [because of the snow]. :: Why was he late? :: 까닭을 묻는 why를 맨 앞에 놓고 was를 주어 앞으로 보냅니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. Who does live in that old house? :: Who lives in that old house? :: 의문사가 주어이므로 does를 부르지 않고 lives를 씁니다.
+@w 밑줄 친 부분을 묻는 의문문을 쓰세요. He was late [because of the snow]. :: Why was he late? / How come he was late? :: 까닭을 묻는 why를 맨 앞에 놓고 was를 주어 앞으로 보냅니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Who does lives in that old house? :: Who lives in that old house? :: 의문사가 주어이므로 does를 부르지 않고 lives를 씁니다.
 @w 밑줄 친 부분을 묻는 의문문을 쓰세요. They are making [a snowman]. :: What are they making? :: '무엇을'에 해당하므로 what을 쓰고 are를 주어 앞으로 보냅니다.
 @w 빈칸에 알맞은 말을 두 단어로 쓰세요. A: ___ do you visit your grandparents? B: Once a month. :: How often :: 횟수로 답했으므로 '얼마나 자주'를 묻습니다.
 @o 너는 왜 그에게 화가 났니? :: Why are you angry with him? :: angry는 형용사이므로 의문사 + be동사 + 주어 순서입니다.
@@ -129,7 +129,7 @@ what, which, whose는 바로 뒤에 명사를 데리고 다닐 수 있습니다.
 @o 어느 팀이 경기에서 이겼니? :: Which team won the game? :: Which team이 주어이므로 바로 동사 won이 옵니다.
 @o 너의 가족은 몇 명이니? :: How many people are there in your family? :: How many people 뒤에 are there가 옵니다.
 =4
-@w 밑줄 친 부분을 묻는 의문문을 쓰세요.\nShe goes to the gym [three times a week]. :: How often does she go to the gym? :: 횟수를 물으므로 How often, goes는 does와 go로 나뉩니다.
+@w 밑줄 친 부분을 묻는 의문문을 쓰세요.\nShe goes to the gym [three times a week]. :: How often does she go to the gym? / How many times a week does she go to the gym? :: 횟수를 물으므로 How often, goes는 does와 go로 나뉩니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nWho did broke the vase yesterday? :: Who broke the vase yesterday? :: Who가 주어이므로 did를 쓰지 않고 바로 과거형을 붙입니다.
 @w 조건에 맞게 영어로 쓰세요. '너는 어젯밤에 몇 시에 잠자리에 들었니?'\n조건: What time으로 시작하고 go to bed를 쓸 것 :: What time did you go to bed last night? :: What time이 의문사 덩어리입니다. 그 뒤에 did + 주어 + 동사원형을 놓습니다.
 @c 대화의 빈칸 (A), (B)에 알맞은 말을 차례대로 고른 것은?\nA: (A)___ does it take to get to the museum?\nB: About thirty minutes.\nA: (B)___ is it from here?\nB: It's two kilometers. :: How long - How far | How far - How long | How long - How much | How often - How far :: (A)는 걸리는 시간, (B)는 거리를 물었습니다.

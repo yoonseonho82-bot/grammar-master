@@ -146,7 +146,7 @@ should와 ought to는 그럴 만한 까닭이 있을 때 '**~일 것이다**'라
 @w 과거 문장으로 바꾸세요. We have to wait outside. :: We had to wait outside. :: have to의 과거는 had to입니다.
 @o 너는 늦은 밤에 뛰면 안 된다. :: You must not run late at night. :: 금지이므로 must not + 원형 run입니다.
 @o 그 가방은 비쌀지도 모른다. :: The bag may be expensive. :: 짐작하는 may 뒤에 be + 형용사를 씁니다.
-@o 우리는 오늘 그 방을 청소할 필요가 없다. :: We don't have to clean the room today. :: don't have to는 '~할 필요가 없다'입니다.
+@o 우리는 오늘 그 방을 청소할 필요가 없다. :: We don't have to clean the room today. / Today we don't have to clean the room. :: don't have to는 '~할 필요가 없다'입니다.
 @o 제가 당신의 전화기를 써도 될까요? :: May I use your phone? :: 허락을 구할 때 May를 맨 앞에 놓습니다.
 =4
 @w 두 문장이 같은 뜻이 되도록 don't have to를 써서 바꿔 쓰세요.\nYou need not bring your lunch. :: You don't have to bring your lunch. / You do not have to bring your lunch. :: need not = don't have to, '~할 필요가 없다'입니다.

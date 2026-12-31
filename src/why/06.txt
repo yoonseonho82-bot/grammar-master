@@ -1,0 +1,86 @@
+@1
+- day - daies :: 모음 + y이므로 days입니다.
+- potato - potatos :: -o로 끝나므로 potatoes입니다.
+- baby - babys :: 자음 + y이므로 babies입니다.
+@2
+- tooths | toothes :: -s를 붙이지 않고 가운데 소리를 바꿉니다.
+- teeths :: teeth가 이미 여럿이므로 -s를 또 붙이지 않습니다.
+@3
+- mouse - mice :: ice로 모양이 바뀌는 mice가 맞습니다.
+- woman - women :: 가운데 소리가 바뀌는 women이 맞습니다.
+- knife - knives :: -fe를 -ves로 바꾼 knives가 맞습니다.
+@4
+- child :: one child, two children처럼 셉니다.
+- orange :: one orange, two oranges처럼 셉니다.
+- question :: one question, two questions처럼 셉니다.
+@5
+- piece of papers :: -s는 paper가 아니라 piece에 붙입니다.
+- paper :: 종이는 셀 수 없으므로 two를 바로 붙이지 못합니다.
+- piece of paper :: 둘이므로 pieces입니다.
+@6
+- am :: am은 I에만 씁니다.
+- be :: be는 원래 모양이라 주어에 맞게 바꾸어야 합니다.
+- are :: bread는 셀 수 없으므로 여럿으로 보지 않습니다.
+@7
+- 필요 없음 :: 셀 수 있는 명사가 하나이므로 관사가 필요합니다.
+- a :: 첫소리가 '에'이므로 a가 아니라 an입니다.
+- two :: engineer에 -s가 없고, 한 사람입니다.
+@8
+- two :: university에 -s가 없으므로 two를 쓸 수 없습니다.
+- an :: 글자는 u이지만 소리가 '유'라서 an이 아닙니다.
+- 필요 없음 :: 셀 수 있는 명사가 하나이므로 관사가 필요합니다.
+@9
+- An :: bag의 첫소리는 '아, 에, 이, 오, 우'가 아닙니다.
+- A :: 앞에서 말한 가방이므로 '어떤 하나' A가 아닙니다.
+- 필요 없음 :: 셀 수 있는 명사가 하나이므로 관사가 필요합니다.
+@10
+- Look at ___ moon. :: 달은 하나뿐이므로 the moon입니다.
+- She plays ___ violin. :: 악기이므로 the violin입니다.
+- Open ___ window, please. :: 서로 아는 그 창문이므로 the window입니다.
+@11
+- ___ old man :: old가 '오'로 시작하므로 an입니다.
+- ___ interesting book :: interesting이 '이'로 시작하므로 an입니다.
+- ___ empty box :: empty가 '에'로 시작하므로 an입니다.
+@12
+- His advice is good. :: 셀 수 없으므로 하나로 보고 is를 쓴 바른 문장입니다.
+- He gives me some advice. :: some은 셀 수 없는 명사에도 쓸 수 있습니다.
+- He gives me a piece of advice. :: piece로 세었으므로 바른 문장입니다.
+@13
+- Three sheep is on the hill. :: 세 마리이므로 is가 아니라 are입니다.
+- Three sheeps are on the hill. :: sheep에는 -s를 붙이지 않습니다.
+- A sheep are on the hill. :: 한 마리이므로 are가 아니라 is입니다.
+@14
+- a slice of pizza :: slice는 얇은 조각이라 피자와 어울립니다.
+- a cup of tea :: cup은 차와 어울립니다.
+- a pair of pants :: pair는 둘이 짝을 이룬 바지와 어울립니다.
+@15
+- They have lunch at noon. :: 식사 이름 앞에는 관사를 쓰지 않는 것이 맞습니다.
+- He plays the piano well. :: 악기 앞에 the를 쓴 바른 문장입니다.
+- We play tennis on Saturdays. :: 운동 앞에 관사를 쓰지 않은 바른 문장입니다.
+@16
+- I have a cat. [The] cat is small. :: 앞에서 말한 그 고양이라서 the입니다.
+- [The] book on my desk is yours. :: on my desk가 꾸며 어느 책인지 정해져서 the입니다.
+- She plays [the] guitar. :: 악기라서 the입니다.
+@17
+- three milks of glass :: '세 우유의 잔'이 되어 자리가 바뀌었습니다.
+- three glass of milk :: 세 잔이므로 glasses입니다.
+- three glass of milks :: -s가 glass가 아니라 milk에 붙었습니다.
+@18
+- are - are :: news는 -s로 끝나도 하나로 보므로 is입니다.
+- are - is :: 두 칸이 서로 바뀌었습니다.
+- is - is :: 부모님은 두 분이므로 are입니다.
+@19
+- leafes :: f를 v로 바꾸지 않았습니다.
+- 고칠 필요 없음 :: leafs라는 모양은 쓰지 않습니다.
+- leaf :: 동사가 are이므로 여럿이어야 합니다.
+@20
+- 지난주에 :: '지난주에'는 last week입니다.
+- 어떤 한 주에 :: 어떤 한 주가 아니라 주마다 되풀이된다는 뜻입니다.
+- 다음 주에 :: '다음 주에'는 next week입니다.
+@34
+- ⓒ, ⓓ | ⓑ, ⓒ :: ⓒ는 by bus로 써야 합니다.
+- ⓐ, ⓑ :: ⓑ는 This news is true.로 써야 합니다.
+@35
+- [A dolphin] is near our boat. :: 배 가까이에 있는 어떤 한 마리입니다.
+- [The dolphin] in this picture is cute. :: 이 사진 속의 바로 그 돌고래입니다.
+- Two [dolphins] swim around us. :: 우리 둘레에 있는 두 마리입니다.

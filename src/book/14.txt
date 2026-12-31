@@ -121,7 +121,7 @@
 @c 빈칸에 알맞은 말은? Every ___ in this town has a name. :: street | streets | the streets | many street :: every 뒤에는 하나를 나타내는 명사가 옵니다.
 @c 부사로 바르게 바꾼 것은? :: simple - simply | lucky - luckyly | sad - sadily | good - goodly :: -le로 끝나면 e를 빼고 -y를 붙입니다. 나머지는 luckily, sadly, well입니다.
 @c 빈칸에 알맞은 말은? The train arrived ten minutes ___. :: late | lately | hardly | latest :: '늦게'는 late입니다. lately는 '요즘에'입니다.
-@c 빈도부사의 자리가 바른 것은? :: I always drink water in the morning. | I drink always water in the morning. | He always is on time. | You always can call me. :: 일반동사 앞, be동사와 조동사 뒤입니다.
+@c 빈도부사의 자리가 바른 것은? :: I always drink water in the morning. | I drink always water in the morning. | Always he is on time. | You can call always me. :: 일반동사 앞, be동사와 조동사 뒤입니다.
 @c 빈칸에 알맞은 말은? My brother doesn't like onions, and I don't like them, ___. :: either | too | already | also :: 부정문 끝에서 '~도 또한'은 either입니다.
 =2
 @c 밑줄 친 hard의 쓰임이 나머지와 다른 것은? :: This bed is too [hard]. | They worked [hard] all day. | It rained [hard] last night. | She tried [hard] to win. :: 침대 = 딱딱한 상태이므로 형용사입니다. 나머지는 동사를 꾸미는 부사입니다.
@@ -141,12 +141,12 @@
 @w 틀린 부분을 고쳐 다시 쓰세요. I met famous someone at the airport. :: I met someone famous at the airport. :: -one으로 끝나는 말은 뒤에서 꾸밉니다.
 @w 밑줄 친 말을 it으로 바꿔 다시 쓰세요. Please turn on [the light]. :: Please turn it on. :: 대명사는 turn과 on 가운데에 넣습니다.
 @w 빈칸에 little과 a little 가운데 알맞은 것을 쓰세요. I can speak ___ Spanish, so I can help you. :: a little :: 도와줄 수 있으니 '조금 할 수 있다'입니다.
-@o 우리 언니는 주말에 자주 늦게 일어난다. :: My sister often gets up late on weekends. :: often은 일반동사 앞, late는 '늦게'라는 부사입니다.
+@o 우리 언니는 주말에 자주 늦게 일어난다. :: My sister often gets up late on weekends. / On weekends my sister often gets up late. :: often은 일반동사 앞, late는 '늦게'라는 부사입니다.
 @o 나는 너에게 줄 특별한 것이 있다. :: I have something special for you. :: something은 뒤에서 꾸밉니다.
-@o 그 가게에는 손님이 거의 없었다. :: There were few customers in the store. :: 손님은 셀 수 있으므로 few입니다.
+@o 그 가게에는 손님이 거의 없었다. :: There were few customers in the store. / In the store there were few customers. :: 손님은 셀 수 있으므로 few입니다.
 @o 방마다 작은 텔레비전이 있다. :: Every room has a small TV. :: every 뒤에는 room 하나, 동사는 has입니다.
 =4
-@w 주어진 말을 알맞은 자리에 넣어 문장 전체를 다시 쓰세요.\nMy father is busy on Mondays. (usually) :: My father is usually busy on Mondays. :: 빈도부사는 be동사 뒤에 옵니다.
+@w 주어진 말을 알맞은 자리에 넣어 문장 전체를 다시 쓰세요.\nMy father is busy on Mondays. (usually) :: My father is usually busy on Mondays. / Usually my father is busy on Mondays. :: 빈도부사는 be동사 뒤에 옵니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nI need warm something to drink. :: I need something warm to drink. :: -thing으로 끝나는 말은 뒤에서 꾸밉니다.
 @w 조건에 맞게 영어로 쓰세요. '냉장고에 우유가 거의 없다.'\n조건: There로 시작하고 little과 fridge를 쓸 것 :: There is little milk in the fridge. :: 우유는 셀 수 없으므로 is와 little입니다. a little이라고 쓰면 '조금 있다'가 됩니다.
 @c 밑줄 친 단어의 뜻이 바르지 않은 것은? :: He has been busy [lately]. (늦게) | I could [hardly] sleep. (거의 ~않다) | The plane flew [high]. (높이) | It is [nearly] six. (거의) :: lately는 '요즘에'입니다. '늦게'는 late입니다.

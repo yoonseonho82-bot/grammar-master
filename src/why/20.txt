@@ -1,0 +1,83 @@
+@1
+- busy - busyer :: 자음 + y이므로 busier입니다.
+- careful - carefuler :: 긴 단어이므로 more careful입니다.
+- fat - fater :: t를 한 번 더 써서 fatter입니다.
+@2
+- good - best :: good - better - best가 맞습니다.
+- little - least :: little - less - least가 맞습니다.
+- much - most :: much - more - most가 맞습니다.
+@3
+- easy :: than이 있으므로 원래 모양을 쓸 수 없습니다.
+- easiest :: 최상급은 than과 함께 쓰지 않습니다.
+- more easier :: more와 -er로 두 번 표시했습니다.
+@4
+- popularer :: 긴 단어에는 -er을 붙이지 않습니다.
+- more popularer :: more와 -er로 두 번 표시했습니다.
+- most popular :: 최상급은 than과 함께 쓰지 않습니다.
+@5
+- slowest :: 최상급은 than과 함께 쓰지 않습니다.
+- more slowly :: was 뒤 보어 칸이므로 부사는 올 수 없습니다.
+- slow :: than이 있으므로 비교급이어야 합니다.
+@6
+- far | much | a lot :: 비교급 앞에서 '훨씬'이라는 뜻으로 씁니다.
+@7
+- largest :: 최상급 앞에 the가 없습니다.
+- the most large :: large는 짧은 단어이므로 -st를 붙입니다.
+- larger :: 비교급 앞에는 견줄 것이 있어야 하고, 여기는 '호텔에서 가장'입니다.
+@8
+- than :: than은 비교급과 함께 씁니다.
+- at :: 견주는 여럿 앞에 at을 쓰지 않습니다.
+- in :: in은 반, 나라처럼 장소나 단체 앞에 씁니다.
+@9
+- river | a river | the river :: 여럿 가운데 하나이므로 하나를 나타내는 모양은 올 수 없습니다.
+@10
+- My score was badder than yours. :: bad의 비교급은 worse입니다.
+- My score was worse than you. :: 점수와 사람을 견주었습니다.
+- My score was worst than yours. :: worst는 최상급이라 than과 함께 쓰지 않습니다.
+@11
+- The sofa is much softer than the chair. :: 비교급 앞에 much를 쓴 바른 문장입니다.
+- The sofa is softer than the chair. :: softer than을 쓴 바른 문장입니다.
+- The sofa is the softest in the store. :: the softest를 쓴 바른 문장입니다.
+@12
+- One of the tallest buildings are in our city. :: 주어는 '하나'이므로 are가 아니라 is입니다.
+- One of the most tallest buildings is in our city. :: most와 -est를 함께 쓸 수 없습니다.
+- One of the tallest building is in our city. :: one of 뒤에는 여럿인 buildings가 와야 합니다.
+@13
+- The bag is the cheapest of the three. :: 가방은 30,000원으로 가장 비쌉니다.
+- The notebook is the most expensive of the three. :: 가장 비싼 것은 공책이 아니라 가방입니다.
+- The pencil is more expensive than the notebook. :: 연필은 500원으로 공책보다 쌉니다.
+@14
+- She sings [much] better than me. :: '훨씬 더 잘'이라는 뜻입니다.
+- It is [much] colder today. :: '훨씬 더 추운'이라는 뜻입니다.
+- This box is [much] heavier. :: '훨씬 더 무거운'이라는 뜻입니다.
+@15
+- This tree is older than my house. :: older than을 쓴 바른 문장입니다.
+- This tree is much older than that one. :: 비교급 앞에 much를 쓴 바른 문장입니다.
+- This is the oldest tree in the village. :: the oldest를 쓴 바른 문장입니다.
+@16
+- best - better :: 두 칸이 서로 바뀌었습니다.
+- better - better :: the와 in our class가 있으므로 둘째 칸은 최상급입니다.
+- good - best :: than이 있으므로 첫 칸은 비교급입니다.
+@17
+- My hands are bigger than yours. :: 내 손과 네 손(yours)을 견주었습니다.
+- Her room is brighter than mine. :: 그녀의 방과 내 방(mine)을 견주었습니다.
+- A rabbit runs faster than a cat. :: 토끼와 고양이를 견주었습니다.
+@18
+- Hana is younger than her cousin. | Her cousin is older than Hana. :: 14세인 하나가 나이가 더 많으므로 반대입니다.
+- Hana is the oldest than her cousin. :: 최상급은 than과 함께 쓰지 않습니다.
+@19
+- 고칠 필요 없음 :: finished를 꾸미는 것은 형용사가 아니라 부사입니다.
+- most quickly :: than이 있으므로 최상급이 아닙니다.
+- more quicklier :: more와 -er로 두 번 표시했습니다.
+@20
+- the hotest :: t를 한 번 더 써야 합니다.
+- the most hot :: hot은 짧은 단어이므로 -est를 붙입니다.
+- hotter :: '일 년 가운데 가장'이므로 최상급입니다.
+@34
+- Mina is taller than Yuna. :: 미나는 150cm로 유나보다 작습니다.
+- Sora is the shortest of the three. :: 소라는 160cm로 가장 큽니다.
+- Yuna is the tallest of the three. :: 가장 큰 사람은 소라입니다.
+@35
+- ⓐ, ⓓ :: ⓐ와 ⓓ는 둘 다 틀렸습니다.
+- ⓒ, ⓓ :: ⓓ는 비교급 앞이므로 very가 아니라 much입니다.
+- ⓐ, ⓑ :: ⓐ는 목소리끼리 견주므로 hers입니다.

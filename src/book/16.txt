@@ -94,7 +94,7 @@
 ~ 사람 먼저면 전치사 없음. 물건 먼저면 건네면 to, 수고하면 for, 물으면 of.
 =1
 @c 목적어도 보어도 없는 문장은? :: The bus arrived at noon. | The bus was late. | He drives the bus. | He became a bus driver. :: at noon은 때를 덧붙인 말이므로 주어와 동사만으로 끝난 1형식입니다.
-@c 다음 문장에서 떼어 내도 되는 말은? My aunt lives in a big city. :: in a big city | My aunt | lives | 없음 :: 장소를 나타내는 수식어입니다. 남은 것은 주어와 동사뿐입니다.
+@C 다음 문장에서 떼어 내도 되는 말은? My aunt works in a big city. :: My aunt | *in a big city | 없음 | works :: 장소를 나타내는 수식어입니다. 남은 것은 주어와 동사뿐입니다.
 @c 빈칸에 알맞은 말은? The weather turned ___. :: cold | coldly | to cold | coldness :: turn이 '~해지다'이면 뒤에 형용사 보어가 옵니다.
 @c 빈칸에 알맞은 말은? This cloth feels ___. :: smooth | smoothly | like smooth | smoothness :: feel 뒤 보어 칸에는 형용사가 옵니다.
 @c 빈칸에 알맞은 말은? That cloud ___ a rabbit. :: looks like | looks | sees | looks at like :: 뒤에 명사 a rabbit이 왔으므로 like를 붙입니다.
@@ -102,14 +102,14 @@
 @c '그는 나에게 돈을 좀 빌려주었다'를 바르게 쓴 것은? :: He lent me some money. | He lent some money me. | He lent to me some money. | He lent I some money. :: 사람 먼저, 물건 나중이고 전치사는 필요 없습니다.
 @c 빈칸에 알맞은 전치사는? Mr. Kim teaches history ___ us. :: to | for | of | with :: 가르쳐 주는 것은 건네주는 일이므로 to입니다.
 @c 빈칸에 알맞은 전치사는? My sister made a card ___ me. :: for | to | of | at :: 만드는 것은 수고하는 일이므로 for입니다.
-@c 빈칸에 알맞은 전치사는? The reporter asked a question ___ the player. :: of | to | for | with :: ask는 of를 씁니다.
+@c 빈칸에 알맞은 전치사는? The reporter asked a question ___ the player. :: of | at | for | with :: ask는 of를 씁니다.
 =2
 @c 빈칸에 들어갈 전치사가 나머지와 다른 것은? :: He got a ticket ___ me. | He sent a ticket ___ me. | He showed a ticket ___ me. | He passed a ticket ___ me. :: get은 상대를 위해 수고하는 일이므로 for이고, 나머지는 to입니다.
 @c 어법상 틀린 문장은? :: Your voice sounds strangely. | Your voice sounds strange. | You speak strangely. | You look strange. :: sound 뒤에는 형용사 보어가 옵니다.
 @c 문장의 형식이 나머지와 다른 것은? :: She found her ring. | She is a dancer. | She became famous. | She seems nice. :: 그녀 ≠ 반지이므로 her ring은 목적어입니다. 나머지는 보어가 있는 2형식입니다.
 @c 어법상 바른 문장은? :: She introduced her brother to us. | She introduced us her brother. | She introduced her brother us. | She introduced to us of her brother. :: introduce는 목적어를 둘 쓰지 못하므로 사람 앞에 to가 필요합니다.
 @c 두 문장의 뜻이 같지 않은 것은? :: I sent Ann to Ben. / I sent Ben to Ann. | I sent Ann a gift. / I sent a gift to Ann. | He cooked us lunch. / He cooked lunch for us. | She told me the news. / She told the news to me. :: 앞은 앤이 벤에게 간 것이고, 뒤는 벤이 앤에게 간 것입니다. 나머지는 사람과 물건의 자리만 바꾼 같은 뜻입니다.
-@c 밑줄 친 부분의 쓰임이 나머지와 다른 것은? :: He gave [the boy] a ball. | He met [the boy] yesterday. | He knows [the boy] well. | He helped [the boy]. :: 첫 문장에서만 '~에게'에 해당합니다. 나머지는 '~을'에 해당하는 목적어 하나입니다.
+@c 밑줄 친 부분의 쓰임이 나머지와 다른 것은? :: He gave [the boy] a ball. | He met [the boy] yesterday. | He knows [the boy] well. | He helped [the boy]. :: gave가 있는 문장에서만 '~에게'에 해당합니다. 나머지는 '~을'에 해당하는 목적어 하나입니다.
 @c 어법상 틀린 문장은? :: We discussed about the plan. | We talked about the plan. | We discussed the plan. | We made a plan. :: discuss에는 '~에 대해'가 이미 들어 있습니다.
 @c 빈칸에 차례대로 알맞은 말은?\nShe looked ___ at the test paper. She looked ___ after the test. :: carefully - tired | careful - tired | carefully - tiredly | careful - tiredly :: look at은 움직임이므로 부사가, 뒤의 look은 '~해 보이다'이므로 형용사가 옵니다.
 @c 밑줄 친 부분을 바르게 고친 것은? This is my new watch. My dad bought [me it]. :: it for me | it to me | me for it | 고칠 필요 없음 :: it은 사람보다 먼저 쓰고, buy는 for를 씁니다.
@@ -127,7 +127,7 @@
 @o 그 소녀는 선생님께 편지를 썼다. :: The girl wrote a letter to her teacher. :: write는 건네주는 동사이므로 to입니다.
 =4
 @w 같은 뜻이 되도록 a scarf를 her보다 먼저 써서 다시 쓰세요.\nI bought her a scarf. :: I bought a scarf for her. :: 사려면 가게에 가는 수고를 하므로 for입니다.
-@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe teacher explained us the answer. :: The teacher explained the answer to us. :: explain은 목적어를 둘 쓰지 못합니다. '우리에게'는 to us입니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe teacher explained us the answer. :: The teacher explained the answer to us. / The teacher explained to us the answer. :: explain은 목적어를 둘 쓰지 못합니다. '우리에게'는 to us입니다.
 @w 조건에 맞게 영어로 쓰세요. '이 담요는 부드럽게 느껴진다.'\n조건: this, feel, soft를 쓰되 필요하면 모양을 바꿀 것 :: This blanket feels soft. :: 담요 하나이므로 feels, 뒤에는 형용사 soft가 옵니다. softly가 아닙니다.
 @c 밑줄 친 부분이 목적어인 것끼리 묶은 것은?\nⓐ He became [a scientist].\nⓑ I found [the key] under the sofa.\nⓒ My brother looks like [our dad].\nⓓ Mom sent [me] a text message. :: ⓑ, ⓓ | ⓐ, ⓑ | ⓐ, ⓒ | ⓒ, ⓓ :: ⓑ는 '열쇠를', ⓓ는 '나에게'라는 목적어입니다. ⓐ는 그 = 과학자이므로 보어, ⓒ는 전치사 like 뒤에 온 말입니다.
 @c 어법상 바른 것끼리 묶은 것은?\nⓐ She entered into the classroom quietly.\nⓑ The milk went bad.\nⓒ Can you bring some water to me?\nⓓ He made a kite to his son. :: ⓑ, ⓒ | ⓐ, ⓑ | ⓐ, ⓓ | ⓒ, ⓓ :: ⓑ의 go는 '~해지다'(상했다), ⓒ의 bring은 to를 씁니다. ⓐ는 into를 빼고, ⓓ는 for his son입니다.

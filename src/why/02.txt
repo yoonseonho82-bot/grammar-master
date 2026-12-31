@@ -1,0 +1,84 @@
+@1
+- hospital :: '병원'이라는 장소의 이름입니다.
+- friendship :: '우정'이라는 생각의 이름입니다.
+- water :: '물'이라는 물질의 이름입니다.
+@2
+- nests :: '둥지'라는 이름, 명사입니다.
+- Birds :: '새'라는 이름, 명사입니다.
+- spring :: '봄'이라는 이름, 명사입니다.
+@3
+- slowly :: walks를 꾸미는 부사입니다.
+- walks :: '걷는다'라는 동사입니다.
+- man :: '남자'라는 명사입니다.
+@4
+- eats :: '먹는다'라는 동사입니다.
+- brother :: '형'이라는 명사입니다.
+- breakfast :: '아침 식사'라는 명사입니다.
+@5
+- slow - slowily :: 그냥 -ly를 붙여 slowly입니다.
+- good - goodly :: good의 부사는 well입니다.
+- easy - easyly :: y를 i로 바꾸어 easily입니다.
+@6
+- bike :: '자전거'라는 명사입니다.
+- new :: bike를 꾸미는 형용사입니다.
+- has :: '가지고 있다'라는 동사입니다.
+@7
+- ball | table :: 물건의 이름, 명사입니다.
+- is :: '있다'라는 뜻의 동사입니다.
+@8
+- in :: 명사 앞에 놓는 전치사라 문장을 잇지 못합니다.
+- it :: 대명사라 문장을 잇지 못합니다.
+- very :: '매우'라는 부사라 문장을 잇지 못합니다.
+@9
+- 형용사 :: 간호사가 어떤지가 아니라 간호사라는 이름입니다.
+- 보어 :: 앉은 칸으로는 보어가 맞지만, 물은 것은 품사입니다.
+- 주어 :: 앉은 칸의 이름이고, 이 문장의 주어는 My mother입니다.
+@10
+- sweets :: '사탕, 단것'이라는 명사입니다. 케이크가 어떤지 나타내지 못합니다.
+- sweetly :: 우리말로는 '달콤하게'이지만 부사는 보어 칸에 탈 수 없습니다.
+- sweetness :: '달콤함'이라는 명사입니다. 케이크 = 달콤함이 되지 않습니다.
+@11
+- loud - loudly | kind - kindly | quick - quickly :: 형용사에 -ly를 붙여 부사가 된 짝입니다.
+@12
+- His song is beautiful. :: 노래 = 아름다운 상태이므로 형용사가 맞습니다.
+- He is a good singer. :: 명사 singer를 형용사 good이 꾸밉니다.
+- He sings well. :: 동사 sings를 부사 well이 꾸밉니다.
+@13
+- The boy quiet. | The boy very quiet. :: 동사가 없습니다.
+- The boy is very quietly. :: 소년 = 조용한 상태이므로 부사 quietly는 올 수 없습니다.
+@14
+- They [play] the piano. :: '피아노를 친다'라는 동사입니다.
+- Children [play] in the park. :: '논다'라는 동사입니다.
+- We [play] tennis after school. :: '테니스를 친다'라는 동사입니다.
+@15
+- careful - careful :: (B)는 동사 drives를 꾸미므로 carefully입니다.
+- carefully - carefully :: (A)는 명사 driver를 꾸미므로 careful입니다.
+- carefully - careful :: (A)와 (B)가 서로 바뀌었습니다.
+@16
+- She practices [hard]. :: '열심히'라는 뜻으로 practices를 꾸미는 부사입니다.
+- She sings very [well]. :: '잘'이라는 뜻으로 sings를 꾸미는 부사입니다.
+- She sings [softly]. :: '부드럽게'라는 뜻으로 sings를 꾸미는 부사입니다.
+@17
+- 매우 많이 :: '매우 많이'는 very much나 a lot입니다.
+- 열심히 :: '열심히'는 -ly가 없는 hard입니다.
+- 힘들게 :: hard에 -ly를 붙였다고 '힘들게'가 되지 않습니다. 뜻이 완전히 바뀝니다.
+@18
+- tired :: '피곤한', 형용사라 들어갈 수 있습니다.
+- different :: '달라 보이는', 형용사라 들어갈 수 있습니다.
+- great :: '멋진', 형용사라 들어갈 수 있습니다.
+@19
+- 명사 - 주어 :: 주어 칸에는 We가 앉아 있습니다.
+- 동사 - 목적어 :: music은 움직임이 아니라 이름입니다. 동사는 love입니다.
+- 형용사 - 보어 :: music은 이름이고, 우리 = 음악이 되지 않습니다.
+@20
+- tall - very :: tall은 girl을 꾸미는 형용사입니다.
+- is - clearly :: 이 문장에 is는 없습니다.
+- speaks - very :: very는 speaks가 아니라 clearly를 꾸밉니다.
+@34
+- ⓒ, ⓓ :: ⓓ는 동사 talks를 꾸미는 부사입니다.
+- ⓐ, ⓑ :: ⓑ는 동사 runs를 꾸미는 부사입니다.
+- ⓑ, ⓓ :: ⓑ와 ⓓ는 둘 다 부사입니다.
+@35
+- happy - quiet - friendly :: (B)는 동사 smiles를 꾸미므로 quietly입니다.
+- happily - quiet - friendly :: (A)는 happy, (B)는 quietly입니다.
+- happily - quietly - friend :: (A)는 happy, (C)는 dog를 꾸미므로 friendly입니다.

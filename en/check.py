@@ -20,4 +20,20 @@ for k,h in H.items():
         t+=1;ok=q['o'][q['a'] if isinstance(q.get('a'),int) else 0];op=re.findall(r'<li><i>.</i>(.*?)</li>',x)
         g=op['①②③④⑤'.index(a)] if op else a
         if cl(g)!=raw(ok):bad+=1;print(k,i,a,g,ok)
+# 해설책의 '다른 보기' 까닭이 그 번호의 보기와 맞는지
+wx=wb=0;ku=lambda s:re.sub(r'<u class="bl"></u>|[*_\s]','',s.replace('<u>','[').replace('</u>',']') if '<u>' in s else s) # 밑줄 자리까지 견준다
+key=lambda s:re.sub(r'<[^>]+>','',html.unescape(ku(s)))
+for k,h in H.items():
+    if k=='ap':continue
+    qs=B[int(k[1:])]['qs'] if k[0]=='u' else X[int(k[1:])]['qs']
+    Q=re.split(r'<div class="q"><b class="qn">\d+</b>',h)[1:];L=re.findall(r'<li><b>\d+</b>(.*?)</li>',A[k].split('<h2>문제</h2>')[-1],re.S)
+    for i,(q,x,l) in enumerate(zip(qs,Q,L),1):
+        if not q.get('x'):continue
+        op=re.findall(r'<li><i>.</i>(.*?)</li>',x) or list('①②③④⑤'[:len(q['o'])]);G={key(o):q['x'][j] for j,o in enumerate(q['o']) if j!=q['a']};n=0
+        for z,y in re.findall(r'<span class="ox"><b>([①-⑤]+)</b>(.*?)</span>',l):
+            for c in z:
+                n+=1;wx+=1
+                if cl(y)!=raw(html.unescape(G.get(key(op['①②③④⑤'.index(c)]),'?'))):wb+=1;print('까닭',k,i,c,y[:50])
+        if n!=len(G):wb+=1;print('까닭 수',k,i,n)
+print(f'다른 보기 까닭 {wx}, 어긋남 {wb}')
 print(f'고르는 문제 {t}, 쓰는 문제 {w}, 정답 어긋남 {bad}')

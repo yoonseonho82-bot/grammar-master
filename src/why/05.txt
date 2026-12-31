@@ -1,0 +1,85 @@
+@1
+- isn't :: I에는 isn't를 쓰지 않고, 뒤에 일반동사 eat이 있습니다.
+- doesn't :: doesn't는 he, she, it에 씁니다.
+- am not :: be동사 am과 일반동사 eat, 엔진이 두 개가 됩니다.
+@2
+- isn't | aren't :: be동사는 일반동사 use를 부정하지 못합니다.
+- don't :: don't는 I, you, 여럿에 씁니다.
+@3
+- The bus doesn't stops here. :: doesn't 뒤에는 -s를 뗀 stop을 씁니다.
+- The bus don't stop here. :: 버스 하나이므로 doesn't입니다.
+- The bus isn't stop here. :: 일반동사 stop은 isn't로 부정하지 않습니다.
+@4
+- Does your parents like dogs? :: 부모님은 여럿이므로 Does가 아니라 Do입니다.
+- Your parents do like dogs? :: Do가 맨 앞에 와야 합니다.
+- Are your parents like dogs? :: 일반동사 like가 있으므로 be동사로 묻지 않습니다.
+@5
+- Do the train leave at nine? :: 기차 하나이므로 Does입니다.
+- Does the train leaves at nine? :: Does 뒤에는 -s를 뗀 leave를 씁니다.
+- Is the train leave at nine? :: 일반동사 leave가 있으므로 be동사로 묻지 않습니다.
+@6
+- you do :: '너와 남동생'을 물었으니 답하는 사람은 '우리'라고 합니다.
+- they are :: do로 물었으므로 are로 답하지 않습니다.
+- I do :: '나'만 물은 것이 아닙니다.
+@7
+- they don't :: 셔츠 하나이므로 they가 아닙니다. 주머니가 아니라 셔츠를 물었습니다.
+- it isn't :: does로 물었으므로 isn't로 답하지 않습니다.
+- this doesn't :: 답할 때는 this를 it으로 받습니다.
+@8
+- Are :: 가방 하나이므로 Are가 아닙니다.
+- Does | Do :: heavy는 형용사라서 do나 does를 부르지 않습니다.
+@9
+- Are | Is :: 일반동사 have가 있으므로 be동사로 묻지 않습니다.
+- Do :: 가방 하나이므로 Do가 아닙니다.
+@10
+- We [do] not need money. :: not과 함께 need를 부정하는 도우미입니다.
+- [Do] they live near you? :: live를 돕는 도우미입니다.
+- [Do] you know my name? :: know를 돕는 도우미입니다.
+@11
+- ___ your sister cook well? :: 일반동사 cook이 있으므로 Does입니다.
+- ___ he drive to work? :: 일반동사 drive가 있으므로 Does입니다.
+- ___ it rain a lot here? :: 일반동사 rain이 있으므로 Does입니다.
+@12
+- They don't know my address. :: 여럿이므로 don't + 원형 know가 맞습니다.
+- He doesn't know my address. :: doesn't + 원형 know가 맞습니다.
+- He knows my address. :: 부정이 아니므로 knows가 맞습니다.
+@13
+- Does your cat sleeps a lot? :: Does 뒤에는 -s를 뗀 sleep을 씁니다.
+- Is your cat sleep a lot? :: 일반동사 sleep이 있으므로 be동사로 묻지 않습니다.
+- Do your cat sleep a lot? :: 고양이 한 마리이므로 Does입니다.
+@14
+- A: Is he French? B: Yes, he does. :: Is로 물었으므로 Yes, he is.입니다.
+- A: Do they speak French? B: No, they aren't. :: Do로 물었으므로 No, they don't.입니다.
+- A: Are you from France? B: Yes, I do. :: Are로 물었으므로 Yes, I am.입니다.
+@15
+- He [does] not eat fish. :: eat을 부정하는 도우미입니다.
+- [Does] it taste good? :: taste를 돕는 도우미입니다.
+- [Does] she clean her room? :: clean을 돕는 도우미입니다.
+@16
+- I do my homework on Fridays. :: do가 '하다'라는 일반동사로 쓰인 바른 문장입니다.
+- I don't do my homework on Fridays. :: 도우미 don't 뒤에 '하다' do가 있는 바른 문장입니다.
+- I'm not at home on Fridays. :: 장소를 말하는 be동사 문장이므로 not만 붙입니다.
+@17
+- doesn't look :: 신발은 여럿이므로 doesn't가 아닙니다.
+- aren't look :: 일반동사 look은 be동사로 부정하지 않습니다.
+- don't looks :: don't 뒤에는 원형 look을 씁니다.
+@18
+- does - doesn't :: tall은 형용사이므로 첫 칸은 is입니다.
+- is - isn't :: play는 일반동사이므로 둘째 칸은 doesn't입니다.
+- does - isn't :: 두 칸이 서로 바뀌었습니다.
+@19
+- The restaurant don't open on Mondays. :: 식당 하나이므로 doesn't입니다.
+- The restaurant isn't open on Mondays not. :: not을 두 번 썼습니다.
+- The restaurant doesn't opens on Mondays. :: doesn't 뒤에는 원형 open을 씁니다.
+@20
+- the red umbrella :: 꾸미는 말 안에 있는 이름일 뿐입니다. 우산이 살지는 않습니다.
+- the girl with the red umbrella :: 꾸미는 말 with the red umbrella가 아직 붙어 있습니다.
+- Does the girl :: Does는 묻는 문장을 만드는 도우미라 주어가 아닙니다.
+@34
+- ⓑ, ⓒ :: ⓑ는 '하다', ⓒ는 도우미입니다.
+- ⓐ, ⓑ :: ⓐ는 도우미, ⓑ는 '하다'입니다.
+- ⓒ, ⓓ :: ⓒ는 도우미, ⓓ는 '하다'입니다.
+@35
+- Does - Are - Is :: (A)에는 일반동사가 없으므로 Is, (C)에는 go가 있으므로 Does입니다.
+- Is - Do - Does :: (B)에는 일반동사가 없으므로 Are입니다.
+- Does - Do - Is :: 세 칸 모두 반대로 골랐습니다.

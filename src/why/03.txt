@@ -1,0 +1,86 @@
+@1
+- is :: he, she, it처럼 하나일 때 씁니다.
+- are :: you나 여럿일 때 씁니다.
+- be :: be는 원래 모양이라 주어에 맞게 바꾸어야 합니다.
+@2
+- be :: be는 원래 모양이라 주어에 맞게 바꾸어야 합니다.
+- am :: am은 I에만 씁니다.
+- are :: are는 여럿일 때 씁니다.
+@3
+- be :: be는 원래 모양이라 주어에 맞게 바꾸어야 합니다.
+- is :: Hana만 보면 안 됩니다. Minsu까지 두 사람입니다.
+- am :: am은 I에만 씁니다.
+@4
+- I am → Im :: '가 빠졌습니다. I'm입니다.
+- she is → shes' :: '의 자리가 틀렸습니다. she's입니다.
+- we are → were :: '가 빠졌습니다. we're입니다.
+@5
+- ~하다 :: '~하다'가 되려면 뒤에 상태를 나타내는 말이 와야 합니다.
+- ~하고 싶다 :: be동사에는 '하고 싶다'라는 뜻이 없습니다.
+- ~이다 :: 조부모님 = 부산이 되지 않습니다.
+@6
+- The music loud. :: 엔진 is가 없습니다.
+- The music are loud. :: 음악은 하나로 보므로 are가 아니라 is입니다.
+- Loud is music. :: 주어 The music이 앞에 와야 합니다.
+@7
+- He not is my cousin. :: not이 is 앞에 있습니다.
+- He is my not cousin. :: not은 my 뒤가 아니라 is 바로 뒤에 옵니다.
+- Not he is my cousin. :: not이 맨 앞에 있습니다.
+@8
+- Is near here the station? :: is 바로 뒤에는 주어 the station이 와야 합니다.
+- The station near here is? :: is가 맨 앞으로 가지 않았습니다.
+- Does the station near here? :: be동사 문장에는 does를 쓰지 않습니다.
+@9
+- she is :: No 뒤인데 not이 없습니다.
+- he isn't :: 엄마는 he가 아니라 she로 받습니다.
+- you aren't :: '너'가 아니라 엄마를 물었습니다.
+@10
+- I'm :: Yes 뒤에서 문장이 끝날 때는 줄이지 않습니다.
+- you are :: '너'를 물었으므로 '나'로 답합니다.
+- I'm not :: Yes 뒤인데 not이 있습니다.
+@11
+- Dad [is] forty years old. :: '마흔 살이다'이므로 '~이다'입니다.
+- Dad [is] a pilot. :: '조종사이다'이므로 '~이다'입니다.
+- Dad [is] very funny. :: '재미있다'라는 상태이므로 '~하다'입니다.
+@12
+- This story ___ true. :: 이야기 하나이므로 is입니다.
+- Her hair ___ short. :: 머리카락은 여기서 하나로 보므로 is입니다.
+- The milk ___ cold. :: 우유는 하나로 보므로 is입니다.
+@13
+- The box is not empty. | The box on the floor is empty. :: 상자가 하나이므로 is가 맞습니다.
+- The boxes are on the floor. :: 상자가 여럿이므로 are가 맞습니다.
+@14
+- They not are my gloves. :: not은 are 뒤에 와야 합니다.
+- They isn't my gloves. :: They에는 isn't가 아니라 aren't입니다.
+- They amn't my gloves. :: amn't라는 말은 쓰지 않습니다.
+@15
+- A: Is Mr. Han at home? B: No, he isn't. :: 한 선생님은 he로 받고 is로 답했습니다.
+- A: Is this your phone? B: Yes, it is. :: 전화기 하나는 it으로 받고 is로 답했습니다.
+- A: Are the shops open? B: No, they aren't. :: 가게들은 they로 받고 are로 답했습니다.
+@16
+- ___ these books yours? :: 책이 여럿이므로 Are가 들어갑니다.
+- ___ Kate and Tom late? :: 두 사람이므로 Are가 들어갑니다.
+- ___ you from Japan? :: 주어가 you이므로 Are가 들어갑니다.
+@17
+- It's Monday today. :: It is를 바르게 줄였습니다.
+- She's not my aunt. :: She is를 줄이고 not을 붙인 바른 말입니다.
+- We aren't tired. :: are not을 바르게 줄였습니다.
+@18
+- I'm sure of it. :: sure는 '확신하는'이라는 형용사라 am과 함께 씁니다.
+- I'm not angry. :: angry는 형용사라 am과 함께 씁니다.
+- I'm in the bathroom. :: in the bathroom이 장소이므로 am은 '있다'입니다.
+@19
+- You're - You're :: (B)는 뒤에 명사 smile이 있으므로 '너의' Your입니다.
+- Your - Your :: (A)는 뒤가 '친절한 사람'이므로 '너는 ~이다' You're입니다.
+- Your - You're :: (A)와 (B)가 서로 바뀌었습니다.
+@20
+- 고칠 필요 없음 :: 부사 popularly는 보어 칸에 탈 수 없습니다.
+- is popular :: is가 이미 있어서 is를 두 번 쓰게 됩니다.
+- popularity :: '인기'라는 명사입니다. 가수 = 인기가 되지 않습니다.
+@34
+- ⓐ, ⓑ :: ⓑ는 둘을 물었는데 '나'로 답했습니다.
+- ⓑ, ⓓ :: ⓑ는 Yes, we are., ⓓ는 Yes, it is.로 답해야 합니다.
+- ⓒ, ⓓ :: ⓓ는 that을 it으로 받고 줄이지 않아야 합니다.
+@35
+- 4개 :: ⓒ는 바른 문장이므로 넷이 다 틀린 것은 아닙니다.
+- 1개 | 2개 :: 틀린 문장은 ⓐ, ⓑ, ⓓ입니다.
