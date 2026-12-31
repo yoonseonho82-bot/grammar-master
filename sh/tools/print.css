@@ -14,3 +14,5 @@
 
 .nm{display:flex;gap:14px;margin:12px 0 4px}.nm span{flex:1;border-bottom:1.5px solid #8a94a6;padding:4px 6px;font-weight:700}.mh{font-size:24pt;color:var(--k)}.mk{max-width:none;margin:8px 0}.mk th,.mk td{text-align:center;padding:4px}.mu{font-size:10.5pt}
 .print .f-mt .cmp{font-size:9pt}.print .f-mt .cmp th,.print .f-mt .cmp td{padding:4px 3px}.print .cmp.mk{table-layout:fixed}
+
+.pq ul.oth{list-style:none;margin:2px 0 0;padding:0;font-size:9.4pt;line-height:1.45;color:#444}.pq .oth li{display:flex;gap:5px;margin:1px 0;padding:0;text-indent:0;break-inside:avoid}.pq .oth i{font-style:normal;flex:none;font-weight:700}

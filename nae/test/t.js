@@ -7,6 +7,7 @@ const R=p=>p.evaluate(()=>JSON.parse(localStorage['naesin-v1'])),go=async(p,h,w)
 const solve=async(p,right)=>{for(let n=0;n<60;n++){await p.waitForSelector('.a-q,.a-sc');if(await p.$('.a-sc'))return n;const q=await p.evaluate(async()=>{const P=ply(),[a,b]=P.list[P.i];return(await load(a)).by[b]}),ok=right(n);
  if(q.t==='mc')await p.click(`[data-c="${ok?q.a:(q.a+1)%5}"]`);else if(q.t==='ox')await p.click(`[data-c="${ok?q.a:q.a==='O'?'X':'O'}"]`);else{await p.fill('#in',ok?q.t==='sa'?q.a[0]:q.a:'틀린답');await p.click('#sb');if(q.t==='es'&&ok)for(const e of await p.$$('[data-p]'))await e.check()}
  await p.waitForSelector('.a-re');await p.click('#nq');await p.waitForTimeout(15)}};
+{const p=await mk();await go(p,'home','.a-td');ck('답 3에 30이라고 쓰면 틀림',await p.evaluate(()=>zip('3.0')!==zip('30')&&zip('3.')===zip('3')&&zip('3 g/cm³')===zip('3g/cm³')))}
 await Promise.all([(async()=>{const p=await mk(),id='m2-1-sci-02';
  for(const k of[1,2,3,4,5]){await go(p,`u/${id}/quiz`,'[data-g]');await p.click(`[data-g="${k}"]`);await solve(p,n=>!(k===1&&n===0))}
  let r=await R(p);ck('다 풀면 단원 마침',r.u[id].done&&r.u[id].f===0,JSON.stringify(r.u));ck('서술형도 표시하면 맞음',Object.values(r.q).filter(x=>x.ok).length===24,Object.values(r.q).filter(x=>x.ok).length);const key=Object.keys(r.q).find(k=>r.q[k].w);

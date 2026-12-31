@@ -105,13 +105,21 @@ def quiz(u,d='q'):
         if c=='~':q['t']='es';q['a']=v
         if c=='+':q.setdefault('p',[]).append(v)
         if c=='&':q['w']=v
+        if c=='!':a,b=v.split(' ',1);q.setdefault('r',[]).append([[int(i)-1 for i in a.split(',')] if a[0].isdigit() else a,b])  # 까닭: '! 1,4 글'은 보기 번호, '! ㄱ 글'은 상자 속 말
         if c=='>':q['e']=v
     assert len({q['id'] for q in Q})==len(Q),u
     for q in Q:
         assert q.get('e') and 'a' in q,q
         assert q['t']!='es' or q.get('w'),q
-        if q['t']=='mc':assert len(q['c'])==5 and len(set(q['c']))==5,q
+        if q['t']=='mc':
+            assert len(q['c'])==5 and len(set(q['c']))==5,q
+            if r:=q.get('r'): # 틀린 보기, 또는 상자 속 말이 하나도 빠지지 않아야 한다
+                if isinstance(r[0][0],list):assert sorted(i for a,_ in r for i in a)==[i for i in range(5) if i!=q['a']],(u,q['id'])
+                else:
+                    L=[a for a,_ in r];assert L==re.findall(r'(?:<p>|　)([ㄱ-ㅎ]|[가-힣]+)[.:] ',q['x']) and set(L)=={y for x in q['c'] for y in x.split(', ')},(u,q['id'],L);q['r']=[[a,b,int(a in q['c'][q['a']].split(', '))] for a,b in r]
+            else:NOR.append((u,q['id']))
     return Q
+NOR=[]
 for u,m in U.items():
     m['q']=quiz(u);m['b']=book(u)
     if m.get('art'):m['artsvg']=re.search(r'<svg.*?</svg>',F[m['art']],re.S)[0]
@@ -140,6 +148,8 @@ page=open(H+'/page.html').read().replace('/*CSS*/',css).replace('/*DATA*/','cons
 open(R+'/out/index.html','w').write(page)
 shutil.copytree(R+'/img',R+'/out/img',dirs_exist_ok=True)
 N='①②③④⑤'
+def oth(q): # 다른 보기의 까닭
+    return '<ul class="oth">'+''.join('<li><i>'+(''.join(N[i] for i in a[0]) if isinstance(a[0],list) else a[0]+(' ○' if a[2] else ' ×'))+f'</i><span>{a[1]}</span></li>' for a in q['r'])+'</ul>' if q.get('r') else ''
 def pr(u):
     m=U[u];n=0;A='';O=['','']
     for k in range(7):
@@ -150,7 +160,7 @@ def pr(u):
             n+=1;w={'mc':'<ol>'+''.join(f'<li>{N[i]} {"" if c==N[i] else c}</li>' for i,c in enumerate(q.get('c',[])))+'</ol>','ox':'<p class="wr">( O , X )</p>','sa':'<p class="wr">답: ____________________</p>','es':'<div class="ln"></div>'*3}[q['t']]
             O[k>0]+=f'<div class="q"><p><b>{n}.</b> {q["q"]}</p>{q["x"]}{w}</div>'
             a=N[q['a']] if q['t']=='mc' else q['a'][0] if q['t']=='sa' else q['a']
-            A+=f'<div class="q"><p><b>{n}. {a}</b></p>'+('<p class="pts">점수 받는 곳: '+' / '.join(q['p'])+f'<br>꼭 들어갈 말: {q["w"]}</p>' if q.get('p') else '')+f'<p>{q["e"]}</p></div>'
+            A+=f'<div class="q"><p><b>{n}. {a}</b></p>'+('<p class="pts">점수 받는 곳: '+' / '.join(q['p'])+f'<br>꼭 들어갈 말: {q["w"]}</p>' if q.get('p') else '')+f'<p>{q["e"]}</p>{oth(q)}</div>'
     ca=[]
     def ck(x):
         ca.append((x[2],x[3]));return f'<div class="ck{x[1] or ""}"><small>확인 {len(ca)}{" · 내 말로 설명하기" if x[1] else ""}</small><p>{x[2]}</p>'+'<div class="ln"></div>'*(2 if x[1] else 1)+'</div>'
@@ -168,7 +178,7 @@ def prm(k):
         n=q['id'];w='<ol>'+''.join(f'<li>{N[i]} {"" if c==N[i] else c}</li>' for i,c in enumerate(q['c']))+'</ol>' if q['t']=='mc' else '<div class="ln"></div>'*4
         if n==23:B+='<h2>서술형</h2>'
         B+=f'<div class="q"><p><b>{n}.</b> {q["q"]} <small class="pts">[4점]</small></p>{q["x"]}{w}</div>'
-        A+=f'<div class="q"><p><b>{n}. {N[q["a"]] if q["t"]=="mc" else q["a"]}</b> <small class="pts">{m["sub"]} {U[q["u"]]["no"]}단원 {U[q["u"]]["t"]}</small></p>'+('<p class="pts">2점씩: '+' / '.join(q['p'])+f'<br>꼭 들어갈 말: {q["w"]}</p>' if q.get('p') else '')+f'<p>{q["e"]}</p></div>'
+        A+=f'<div class="q"><p><b>{n}. {N[q["a"]] if q["t"]=="mc" else q["a"]}</b> <small class="pts">{m["sub"]} {U[q["u"]]["no"]}단원 {U[q["u"]]["t"]}</small></p>'+('<p class="pts">2점씩: '+' / '.join(q['p'])+f'<br>꼭 들어갈 말: {q["w"]}</p>' if q.get('p') else '')+f'<p>{q["e"]}</p>{oth(q)}</div>'
     key='<table class="cmp mk">'+''.join('<tr>'+''.join(f'<th>{i}</th><td>{N[m["q"][i-1]["a"]] if m["q"][i-1]["t"]=="mc" else "서술형"}</td>' for i in range(r,r+5))+'</tr>' for r in range(1,26,5))+'</table>'
     un={}
     for q in m['q']:un.setdefault(q['u'],[]).append(str(q['id']))
@@ -185,3 +195,5 @@ for k in MOCK:open(f'{R}/out/print_{k}.html','w').write(prm(k))
 for u,m in [*U.items(),*MOCK.items()]:
     from collections import Counter
     print(u,len(m['q']),Counter(q['k'] for q in m['q']),'정답 자리',sorted(Counter(q['a']+1 for q in m['q'] if q['t']=='mc').items()))
+
+x=Counter(u for u,_ in NOR);print('보기 까닭이 없는 객관식',len(NOR),dict(x))
