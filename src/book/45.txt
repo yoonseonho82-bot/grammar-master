@@ -71,7 +71,7 @@ fact 사실, news 소식, idea 생각, belief 믿음, hope 희망, rumor 소문,
 같은 동사라도 '~해야 한다'가 아니라 **사실**을 전하면 때를 맞춰 씁니다.
 * His face suggested that he was angry. = 그의 얼굴은 그가 화났음을 보여 주었다. (암시하다)
 * He insisted that he saw a ghost. = 그는 유령을 보았다고 주장했다. (실제로 봤다는 말)
-? The teacher recommended that she (reads / read) more. >> read :: should가 숨어 있습니다.
+? The teacher recommended that she (reads / read) more. '읽어야 한다고'이면? >> read :: should가 숨어 있습니다.
 ? The report suggests that people (sleep / should sleep) less than before. '사실'이면? >> sleep :: 사람들이 덜 잔다는 사실을 보여 줍니다.
 ## 자주 틀리는 것
 ! **what과 that을 가려 쓰세요.** 뒤가 빠졌으면 what, 온전하면 that입니다. (41단원)
@@ -98,29 +98,29 @@ fact 사실, news 소식, idea 생각, belief 믿음, hope 희망, rumor 소문,
 =1
 @c 빈칸에 알맞은 말은? Everyone knows ___ the earth is round. :: that | whether | what | who :: 이미 아는 일이고 뒤가 온전하므로 that입니다.
 @c 빈칸에 알맞은 말은? He asked me ___ I liked spicy food. :: whether | that | what | which :: 묻는 일이므로 '~인지'의 whether입니다.
-@c 밑줄 친 that을 뺄 수 있는 것은? :: I believe [that] he will win. | [That] he will win is clear. | The fact [that] he won is amazing. | The idea [that] he can win is new. :: 동사 believe의 목적어 칸에 앉은 that은 뺄 수 있습니다.
+@C 밑줄 친 that을 뺄 수 있는 것은? :: [That] he will win is clear. | [That] he won is amazing. | *I believe [that] he will win. | The dog [that] bit me ran away. :: 동사 believe의 목적어 칸에 앉은 that은 뺄 수 있습니다.
 @c 빈칸에 알맞은 말은? That the twins like different food ___ interesting. :: is | are | were | be :: that 덩어리 하나가 주어입니다.
 @c 밑줄 친 부분이 하는 일은? The good news is [that everyone is safe]. :: 보어 | 주어 | 목적어 | 수식어 :: 소식 = 모두 안전하다는 것, 등호가 됩니다.
 @c 빈칸에 알맞은 말은? There is a rumor ___ the singer will visit our school. :: that | what | whether to | who :: rumor의 내용을 풀어 주는 동격의 that입니다.
 @c 빈칸에 알맞은 말은? ___ we will win depends on the last player. :: Whether | If | What | Who :: 문장 맨 앞의 주어 칸에는 if를 쓸 수 없습니다.
 @c 빈칸에 알맞은 말은? We are thinking about ___ we should buy a new car. :: whether | if | that | what :: 전치사 뒤에는 if와 that을 쓸 수 없습니다.
-@c 빈칸에 알맞은 말은? The doctor recommended that my dad ___ more vegetables. :: eat | eats | ate | eating :: '~해야 한다'는 뜻이므로 should가 숨어 있어 동사원형입니다.
+@C '먹어야 한다고 권했다'는 뜻이 되도록 할 때 빈칸에 알맞은 말은? The doctor recommended that my dad ___ more vegetables. :: *eat | eating | eats | ate :: '~해야 한다'는 뜻이므로 should가 숨어 있어 동사원형입니다.
 @c 빈칸에 알맞은 말은? Do you remember ___ the meeting started? :: when | what | that it | when did :: '언제 시작했는지'이고 뒤가 주어 + 동사입니다.
 =2
 @c 밑줄 친 that의 쓰임이 나머지와 다른 것은? :: The news [that] I heard was false. | The news [that] he left was false. | The idea [that] we should wait is wise. | The belief [that] cats have nine lives is old. :: heard의 목적어가 빠진 관계대명사입니다. 나머지는 뒤가 온전한 동격의 that입니다.
 @c 밑줄 친 if의 뜻이 나머지와 다른 것은? :: I don't know [if] the bank is open. | I'll go [if] the bank is open. | Call me [if] you need money. | [If] it rains, take a taxi. :: '~인지'입니다. 나머지는 '만약 ~하면'입니다.
 @c 어법상 틀린 문장은? :: I don't know if or not he agrees. | I don't know if he agrees or not. | I don't know whether or not he agrees. | I don't know whether he agrees. :: 바로 뒤에 or not이 오면 whether만 쓸 수 있습니다.
-@c 어법상 바른 문장은? :: She insisted that he pay for the broken cup. | She insisted that he pays for the broken cup. | She insisted that he paying for the broken cup. | She insisted that he to pay for the broken cup. :: '물어내야 한다'는 주장이므로 should가 숨은 동사원형입니다.
+@C '깨진 컵 값을 물어내야 한다고 주장했다'는 뜻으로 바른 문장은? :: She insisted that he paying for the broken cup. | She insisted that he to pay for the broken cup. | She insisted that he pays for the broken cup. | *She insisted that he pay for the broken cup. :: '물어내야 한다'는 주장이므로 should가 숨은 동사원형입니다.
 @c 빈칸에 들어갈 말이 나머지와 다른 것은? (that 또는 whether) :: I wonder ___ she got my letter. | I'm sure ___ she got my letter. | I heard ___ she moved. | I think ___ you are right. :: 궁금해하는 일이므로 whether이고, 나머지는 that입니다.
 @c 다음 문장의 뜻이 바른 것은? The test results suggest that he is healthy. :: 검사 결과는 그가 건강하다는 것을 보여 준다. | 검사 결과는 그가 건강해야 한다고 제안한다. | 검사 결과가 그를 건강하게 했다. | 그는 건강하려고 검사를 제안했다. :: 사실을 전하는 '보여 주다'이므로 is를 그대로 썼습니다.
 @c 어법상 틀린 문장은? :: I'm worried about that he is late. | I'm worried that he is late. | I'm worried about him. | It worries me that he is late. :: that 덩어리는 전치사 뒤에 갈 수 없습니다.
-@c 빈칸에 차례대로 알맞은 말은?\nI can't decide ___ to wear. I'm not sure ___ it will be cold. :: what - whether | whether - what | that - whether | what - that :: 앞은 '무엇을 입을지', 뒤는 '추울지 아닐지'입니다.
+@C 빈칸에 차례대로 알맞은 말은?\nI can't decide ___ to wear. I'm not sure ___ it will be cold. :: *what - whether | that - whether | whether - what | what - what :: 앞은 '무엇을 입을지', 뒤는 '추울지 아닐지'입니다.
 @c 밑줄 친 that을 which로 바꿀 수 있는 것은? :: The promise [that] he made was forgotten. | The fact [that] he lied is sad. | I know [that] he lied. | It is sad [that] he lied. :: made의 목적어가 빠졌으므로 관계대명사입니다.
-@c 밑줄 친 부분을 바르게 고친 것은? The important thing is [what] we did our best. :: that | which | whether | 고칠 필요 없음 :: 뒤가 온전하고 아는 일이므로 that입니다.
+@C 밑줄 친 부분을 바르게 고친 것은? The important thing is [what] we did our best. :: *that | who | 고칠 필요 없음 | which :: 뒤가 온전하고 아는 일이므로 that입니다.
 =3
 @w 가주어 It을 써서 다시 쓰세요. That she passed the test is wonderful. :: It is wonderful that she passed the test. :: that 덩어리를 뒤로 보내고 빈자리에 It을 앉힙니다.
-@w 빈칸에 알맞은 한 단어를 쓰세요. '문제는 우리가 제시간에 도착할 수 있는지이다.' The question is ___ we can arrive on time. :: whether :: 모르는 일이고 보어 칸이므로 whether입니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. If she will accept the job is not known. :: Whether she will accept the job is not known. :: 주어 칸에는 whether를 씁니다.
+@w 빈칸에 알맞은 한 단어를 쓰세요. '문제는 우리가 제시간에 도착할 수 있는지 없는지이다.' The question is ___ or not we can arrive on time. :: whether :: 바로 뒤에 or not이 오면 if는 쓸 수 없고 whether만 씁니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. If she will accept the job is not known. :: Whether she will accept the job is not known. / It is not known whether she will accept the job. / It is not known if she will accept the job. :: 주어 칸에는 whether를 씁니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. The coach demanded that every player arrives early. (모든 선수가 일찍 와야 한다는 뜻) :: The coach demanded that every player arrive early. / The coach demanded that every player should arrive early. :: should가 숨어 있으므로 동사원형입니다.
 @w 두 문장을 한 문장으로 쓰세요. I don't know. + Why is the sky blue? :: I don't know why the sky is blue. :: 칸 속에서는 의문사 + 주어 + 동사 순서입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. How the magician did the tricks are a secret. :: How the magician did the tricks is a secret. :: 의문사 덩어리 하나가 주어입니다.
@@ -133,4 +133,4 @@ fact 사실, news 소식, idea 생각, belief 믿음, hope 희망, rumor 소문,
 @w 조건에 맞게 영어로 쓰세요. '나는 그 제안을 받아들일지 말지 결정하지 못했다.'\n조건: decide, whether, to, accept, the offer를 쓰고 couldn't를 쓸 것 :: I couldn't decide whether to accept the offer. / I couldn't decide whether or not to accept the offer. / I couldn't decide whether to accept the offer or not. :: to부정사 앞에는 if를 쓰지 못합니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nMy friend suggested that I should joined the science club. :: My friend suggested that I should join the science club. / My friend suggested that I join the science club. :: should 뒤에는 동사원형이고, should는 뺄 수 있습니다.
 @c 밑줄 친 that의 쓰임이 같은 것끼리 묶은 것은?\nⓐ The fact [that] he is only ten is amazing.\nⓑ The story [that] she wrote won a prize.\nⓒ There is hope [that] they will be found.\nⓓ The song [that] is playing now is mine. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓒ | ⓒ, ⓓ :: ⓐ와 ⓒ는 뒤가 온전한 동격 접속사, ⓑ와 ⓓ는 뒤가 빠진 관계대명사입니다.
-@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nThe big question is (A)[if / whether] robots will take our jobs. Some experts insist that every student (B)[learn / learns] to code. But (C)[what / that] we really need is creativity. :: whether - learn - what | whether - learns - that | if - learn - what | if - learns - that :: (A) 보어 칸에는 whether, (B) should가 숨어 있으므로 원형, (C) need의 목적어가 빠졌습니다.
+@C (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\n(A)[If / Whether] robots will take our jobs is a big question. Some experts insist that every student (B)[learn / learns] to code. But (C)[what / that] we really need is creativity. :: *Whether - learn - what | If - learns - that | Whether - learns - that | If - learn - what :: (A) 문장 맨 앞의 주어 칸에는 Whether, (B) should가 숨어 있으므로 원형, (C) need의 목적어가 빠졌습니다.

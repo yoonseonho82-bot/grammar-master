@@ -123,7 +123,7 @@ to부정사, 동명사, 분사의 부정은 모두 **바로 앞에 not**입니�
 @w 틀린 부분을 고쳐 다시 쓰세요. It is dangerous for she to go out alone. :: It is dangerous for her to go out alone. :: for 뒤에는 목적격입니다.
 @w She seems로 시작하여 다시 쓰세요. It seems that she was a famous singer. :: She seems to have been a famous singer. :: 앞선 때이므로 to have been입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. The baby likes singing to by his mom. ('노래를 불러 주는 것을 듣다') :: The baby likes being sung to by his mom. / The baby likes to be sung to by his mom. :: 아기는 노래를 듣는 쪽이므로 being p.p.입니다.
-@w 빈칸에 알맞은 두 단어를 쓰세요. I am sure that she will succeed. = I am sure of ___ ___. (succeed) :: her succeeding :: 주어를 소유격으로, 동사를 -ing로 바꿉니다.
+@w 동명사를 써서 빈칸에 알맞은 두 단어를 쓰세요. I am sure that she will succeed. = I am sure of ___ ___. (succeed) :: her succeeding :: 주어를 소유격으로, 동사를 -ing로 바꿉니다.
 @w not을 넣어 '~하지 않은 척했다'로 다시 쓰세요. He pretended to hear me. :: He pretended not to hear me. :: not은 to 바로 앞입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. The house seems to have build long ago. :: The house seems to have been built long ago. :: 집은 지어진 것이고 앞선 일이므로 to have been built입니다.
 @o 그녀가 우리를 도와준 것은 친절했다. :: It was kind of her to help us. :: kind는 성격이므로 to 앞에 of + 목적격을 씁니다.

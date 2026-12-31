@@ -71,7 +71,7 @@ know, like, have(가지다)처럼 상태를 나타내는 동사는 -ing를 쓰�
 ! **시간 순서대로 이야기할 때는 과거형이면 충분합니다.** 아무 데나 had를 붙이면 오히려 어색합니다.
 ! **have had, had had도 맞는 말입니다.** I **had had** the bag for years. 앞의 had는 조동사, 뒤의 had는 '가지다'의 p.p.입니다.
 ? I (watched / had watched) a movie last night. >> watched :: 견줄 다른 과거가 없습니다.
-? He said that he (has seen / had seen) the thief. >> had seen :: 말한 것보다 본 것이 먼저입니다.
+? He said that he (has seen / had seen) the thief the day before. >> had seen :: 말한 것보다 본 것이 먼저입니다.
 ## 시험에는 이렇게 나옵니다
 |시험에서 묻는 말|푸는 방법|
 |두 문장을 **과거완료로** 이으시오.|먼저 일어난 일에 1, 나중 일에 2를 쓰고 1에 had p.p.|
@@ -105,26 +105,26 @@ know, like, have(가지다)처럼 상태를 나타내는 동사는 -ing를 쓰�
 @c 두 문장을 바르게 이은 것은? (1) He ate all the cookies. (2) I opened the box. :: When I opened the box, he had eaten all the cookies. | When I had opened the box, he ate all the cookies. | When he ate all the cookies, I had opened the box. | When I open the box, he had eaten all the cookies. :: 먼저 일어난 일에 had p.p.를 씁니다.
 @c 밑줄 친 had의 쓰임이 나머지와 다른 것은? :: We [had] a big dinner. | We [had] eaten dinner. | We [had] never met before. | We [had] been waiting. :: '먹었다'라는 뜻의 일반동사입니다. 나머지는 p.p. 앞에서 과거완료를 만듭니다.
 @c 어법상 바른 문장은? :: She had known him for a year when they got married. | She had been knowing him for a year when they got married. | She has known him for a year when they got married. | She knows him for a year when they got married. :: 그때까지 이어진 일이고, know는 -ing로 쓰지 않습니다.
-@c 빈칸에 차례대로 알맞은 말은?\nHe is tired because he ___ been studying. He was tired because he ___ been studying. :: has - had | had - has | has - has | had - had :: 지금까지면 has been, 그때까지면 had been입니다.
+@C 빈칸에 차례대로 알맞은 말은?\nHe is tired now because he ___ been studying since lunch. He was tired then because he ___ been studying since lunch. :: *has - had | had - had | had - has | has - has :: 지금까지면 has been, 그때까지면 had been입니다.
 @c 밑줄 친 과거완료의 뜻이 '~한 적이 있다'라는 경험인 것은? :: I [had met] her twice before that day. | I [had lived] there for a year when he came. | The class [had just begun] when I sat down. | He [had been] sick since Monday when I called. :: twice가 있으므로 경험입니다.
 @c 어법상 틀린 문장은? :: By next year, he has finished school. | By next year, he will have finished school. | By last year, he had finished school. | He finished school last year. :: 앞날의 한 때가 기준이므로 will have p.p.입니다.
 @c 다음 글의 빈칸에 알맞은 말은?\nI went to the kitchen. The floor was wet. Someone ___ some water. :: had spilled | has spilled | spills | will spill :: 바닥이 젖어 있던 때보다 물을 쏟은 것이 먼저입니다.
 @c 다음 문장의 뜻이 바른 것은? She had left before I said goodbye. :: 내가 인사하기 전에 그녀는 떠났다. | 내가 인사한 뒤에 그녀는 떠났다. | 그녀가 떠나기 전에 나는 인사했다. | 그녀는 내 인사를 듣고 떠났다. :: 떠난 것이 먼저이므로 인사를 하지 못했습니다.
-@c 밑줄 친 부분을 바르게 고친 것은? I didn't watch the movie because I [have seen] it before. :: had seen | saw | was seeing | 고칠 필요 없음 :: 기준이 과거 didn't watch이므로 그보다 앞선 had seen입니다.
+@C 밑줄 친 부분을 바르게 고친 것은? I didn't watch the movie because I [have seen] it before. :: 고칠 필요 없음 | *had seen | was seeing | see :: 기준이 과거 didn't watch이므로 그보다 앞선 had seen입니다.
 =3
 @w 괄호 안의 동사를 과거완료로 쓰세요. (두 단어) The ground was white because it ___ all night. (snow) :: had snowed :: 땅이 하얗던 때보다 눈이 온 것이 먼저입니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. I found the ring that my sister has lost. :: I found the ring that my sister had lost. :: 찾은 것보다 잃어버린 것이 먼저입니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. He was hungry because he hadn't ate lunch. :: He was hungry because he hadn't eaten lunch. :: had 뒤에는 p.p. eaten입니다.
+@w 과거완료를 써서 틀린 부분을 고쳐 다시 쓰세요. I found the ring that my sister has lost. :: I found the ring that my sister had lost. :: 찾은 것보다 잃어버린 것이 먼저입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. He was hungry because he hadn't ate lunch. :: He was hungry because he hadn't eaten lunch. / He was hungry because he didn't eat lunch. :: had 뒤에는 p.p. eaten입니다.
 @w 두 문장을 because로 이을 때 빈칸에 알맞은 두 단어를 쓰세요. (과거완료) I forgot my umbrella. I got wet. → I got wet because I ___ ___ my umbrella. :: had forgotten :: 먼저 일어난 일에 had p.p.를 씁니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. We have been playing for two hours when it got dark. :: We had been playing for two hours when it got dark. :: 어두워진 과거까지 이어진 일이므로 had been입니다.
 @w 괄호 안의 동사를 알맞은 모양으로 쓰세요. (세 단어) By six o'clock tomorrow, we ___ the work. (finish) :: will have finished :: 앞날의 한 때까지는 will have p.p.입니다.
-@o 그들이 도착했을 때 우리는 이미 저녁을 먹었다. :: We had already eaten dinner when they arrived. / When they arrived, we had already eaten dinner. :: 먼저 일어난 일에 had p.p.를 씁니다.
+@o 그들이 도착했을 때 우리는 이미 저녁을 먹었다. :: We had already eaten dinner when they arrived. / When they arrived, we had already eaten dinner. / We had eaten dinner already when they arrived. :: 먼저 일어난 일에 had p.p.를 씁니다.
 @o 그는 전에 그 도시를 방문한 적이 있다고 말했다. :: He said that he had visited the city before. :: 말한 것보다 방문한 것이 먼저입니다.
 @o 버스가 왔을 때 나는 삼십 분째 서 있었다. :: I had been standing for thirty minutes when the bus came. / When the bus came, I had been standing for thirty minutes. :: 그때까지 계속 하던 중입니다.
 @o 그녀는 학교에 책을 두고 왔기 때문에 공부할 수 없었다. :: She couldn't study because she had left her book at school. / Because she had left her book at school, she couldn't study. :: 책을 두고 온 것이 먼저입니다.
 =4
 @w 두 일을 when을 써서 한 문장으로 쓰세요.\n(1) The rain stopped. (2) We left the house.\n조건: The rain으로 시작하고 과거완료를 쓸 것 :: The rain had stopped when we left the house. / The rain had already stopped when we left the house. :: 먼저 일어난 (1)에 had p.p.를 씁니다.
 @w 조건에 맞게 영어로 쓰세요. '나는 그 노래를 전에 들은 적이 없었기 때문에 따라 부를 수 없었다.'\n조건: I couldn't sing along because로 시작하고 never, hear, the song, before를 쓰되 필요하면 모양을 바꿀 것 :: I couldn't sing along because I had never heard the song before. :: 부르지 못한 때보다 앞선 때까지의 경험이므로 had never heard입니다.
-@w 다음 글에서 어법상 틀린 문장을 찾아 바르게 고쳐 쓰세요.\nI went back to my old school last week. It was empty. The school has closed two years before. I felt sad. :: The school had closed two years before. :: 지난주에 간 것보다 앞선 일이므로 had closed입니다.
+@w 다음 글에서 어법상 틀린 문장을 찾아 과거완료로 바르게 고쳐 쓰세요.\nI went back to my old school last week. It was empty. The school has closed two years before. I felt sad. :: The school had closed two years before. :: 지난주에 간 것보다 앞선 일이므로 had closed입니다.
 @c 짝지은 두 일의 차례가 바르지 않은 것은? :: He sold the car that his father had bought. (팔다 → 사다) | The bread had burned when I opened the oven. (타다 → 열다) | I had met her before she became famous. (만나다 → 유명해지다) | She said she had lost her ring. (잃다 → 말하다) :: had p.p.인 '사다'가 먼저이므로 (사다 → 팔다)입니다.
 @c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nWhen I woke up, everyone (A)[has / had] gone out. I (B)[have / had] been sleeping for eleven hours! Since that day, I (C)[have / had] set two alarms every night. :: had - had - have | had - have - had | has - had - have | has - have - had :: (A)와 (B)는 깨어난 그때가 기준, (C)는 그날부터 지금까지입니다.

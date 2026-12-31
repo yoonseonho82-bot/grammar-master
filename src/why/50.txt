@@ -1,0 +1,85 @@
+@1
+- should have snowed :: '눈이 왔어야 했는데'라는 아쉬움이 됩니다.
+- can't have snowed :: 길이 하얗다는 증거가 있으므로 '왔을 리가 없다'가 맞지 않습니다.
+- must snow :: 어젯밤의 일이므로 must + 원형이 맞지 않습니다.
+@2
+- 그는 버스를 잘못 탈 것이다. :: 앞으로의 일이 아니라 지난 일의 짐작입니다.
+- 그는 버스를 잘못 탔을 리가 없다. :: '~했을 리가 없다'는 can't have p.p.입니다.
+- 그는 버스를 잘못 타면 안 된다. :: '~하면 안 된다'는 must not + 원형입니다.
+@3
+- should :: '썼어야 했는데'라는 아쉬움이 되어 까닭과 맞지 않습니다.
+- may well :: '썼을 만하다'가 되어 펜도 못 쥔다는 까닭과 맞지 않습니다.
+- must :: '썼음에 틀림없다'가 되어 뜻이 반대입니다.
+@4
+- 너는 사실을 말하고 있다. :: 지금의 일이 아니라 지난 일입니다.
+- 알 수 없다. :: should have p.p.를 보면 하지 않았음을 알 수 있습니다.
+- 너는 사실을 말했다. :: 말했다면 '말했어야 했는데'라고 하지 않습니다.
+@5
+- 일찍 잠들었다. | 늦게까지 깨어 있지 않았다. :: 하지 말았어야 했다고 하므로 실제로는 늦게까지 깨어 있었습니다.
+- 알 수 없다. :: shouldn't have p.p.를 보면 실제로 했음을 알 수 있습니다.
+@6
+- You must have cooked dinner. :: '~했음에 틀림없다'입니다.
+- You should have cooked dinner. :: '~했어야 했는데 하지 않았다'입니다.
+- You couldn't have cooked dinner. :: '~했을 리가 없다'나 '~할 수 없었을 것이다'입니다.
+@7
+- 우리는 경기에서 이겼음에 틀림없다. :: '~했음에 틀림없다'는 must have p.p.입니다.
+- 우리는 경기에서 이겼다. :: 이길 수도 있었다는 말이므로 실제로는 이기지 못했습니다.
+- 우리는 경기에서 이길 수 있다. :: 지금의 능력이 아니라 지난 일입니다.
+@8
+- to watch | watched | watching :: would rather A than B에서는 A가 원형 read이므로 B도 원형입니다.
+@9
+- 다른 사람에게 친절할 수 없다. :: too를 빠뜨린 해석입니다.
+- 다른 사람에게 친절할 필요가 없다. :: '~할 필요가 없다'는 don't have to입니다.
+- 다른 사람에게 너무 친절하면 안 된다. :: '너무 ~하면 안 된다'가 아니라 '아무리 ~해도 괜찮다'입니다.
+@10
+- cannot :: '탈 수 없다'가 되어 뜻이 맞지 않습니다.
+- may well :: '타는 것도 당연하다'가 되어 뜻이 맞지 않습니다.
+- would rather than :: than은 뒤에 견줄 말 앞에 와야 합니다.
+@11
+- They may have forgotten the meeting. :: '잊었을지도 모른다'라는 바른 문장입니다.
+- They have forgotten the meeting. :: 현재완료를 쓴 바른 문장입니다.
+- They must have forgotten the meeting. :: '잊었음에 틀림없다'라는 바른 문장입니다.
+@12
+- can't - must :: 첫 자리는 떨어진 뒤의 후회이므로 can't가 맞지 않습니다.
+- must - should :: 두 자리가 서로 뒤바뀌었습니다.
+- should - can't :: 만점을 받았으므로 '공부했을 리가 없다'가 맞지 않습니다.
+@13
+- I could have cleaned the kitchen. :: 할 수도 있었지만 하지 않은 일입니다.
+- I wish I had cleaned the kitchen. :: 했더라면 좋았겠다는 아쉬움이므로 하지 않았습니다.
+- I should have cleaned the kitchen. :: 했어야 했는데 하지 않은 일입니다.
+@14
+- She must have been angry. :: '화났음에 틀림없다'라는 반대의 뜻입니다.
+- She shouldn't have been angry. :: '화내지 말았어야 했는데'이므로 실제로는 화를 냈습니다.
+- She may have been angry. :: '화났을지도 모른다'이므로 확신이 아닙니다.
+@15
+- He had to apologize to his friend. :: had to는 실제로 사과했다는 뜻입니다.
+- He must have apologized to his friend. :: '사과했음에 틀림없다'라는 짐작입니다.
+- He may have apologized to his friend. :: '사과했을지도 모른다'라는 짐작입니다.
+@16
+- can't have been :: 자정이었으므로 '자고 있었을 리가 없다'가 맞지 않습니다.
+- shouldn't have been :: '자고 있지 말았어야 했는데'가 되어 까닭과 맞지 않습니다.
+- need not have been :: '자고 있을 필요가 없었는데'가 되어 까닭과 맞지 않습니다.
+@17
+- It [must] have been cold there. :: '추웠음에 틀림없다'입니다.
+- He [must] have been a soldier. :: '군인이었음에 틀림없다'입니다.
+- She [must] be his sister. :: '여동생임에 틀림없다'입니다.
+@18
+- 그녀는 피곤했을 리 없다. :: '~했을 리 없다'는 can't have p.p.입니다.
+- 그녀는 피곤한 편이 낫다. :: '~하는 편이 낫다'는 may as well입니다.
+- 그녀는 잘 피곤해한다. :: well이 '잘'이라는 뜻으로 쓰인 것이 아닙니다.
+@19
+- He might have leave his bag on the train. :: have 뒤에는 원형 leave가 아니라 p.p. left가 옵니다.
+- He might had left his bag on the train. :: 조동사 뒤에는 had가 아니라 원형 have가 옵니다.
+- He might left his bag on the train. :: have가 빠졌습니다.
+@20
+- 고칠 필요 없음 :: now가 있으므로 지난 일의 짐작이 맞지 않습니다.
+- can't have been :: 우는 까닭을 짐작하므로 '배고팠을 리가 없다'가 맞지 않습니다.
+- should be have :: 조동사 뒤의 순서가 틀린 말입니다.
+@34
+- He had to leave early. (일찍 떠났다.) :: had to는 정말로 한 일이므로 바릅니다.
+- You shouldn't have opened it. (열었다.) :: '열지 말았어야 했는데'이므로 열었다는 풀이가 바릅니다.
+- She should have called us. (전화하지 않았다.) :: '전화했어야 했는데'이므로 전화하지 않았다는 풀이가 바릅니다.
+@35
+- must - must - should :: (A)에서 아빠는 여행 중이므로 '먹었음에 틀림없다'가 맞지 않습니다.
+- can't - should - must :: (B)는 증거가 있는 짐작이므로 must이고, (C)는 후회이므로 should입니다.
+- must - should - must :: 세 곳이 모두 뒤바뀌었습니다.

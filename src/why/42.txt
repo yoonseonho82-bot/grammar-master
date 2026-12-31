@@ -1,0 +1,83 @@
+@1
+- where :: the day는 곳이 아니라 때입니다.
+- why :: the day는 까닭이 아니라 때입니다.
+- how :: how는 앞에 the day를 두고 쓰지 않습니다.
+@2
+- which :: 뒤가 온전하므로 which만으로는 이을 수 없습니다.
+- why :: 병원은 까닭이 아니라 곳입니다.
+- when :: 병원은 때가 아니라 곳입니다.
+@3
+- how :: how는 방법을 나타내고 앞에 the reason을 두지 않습니다.
+- when :: the reason은 때가 아닙니다.
+- where :: the reason은 곳이 아닙니다.
+@4
+- the way how he opened the door | how the way he opened the door :: the way와 how를 함께 썼습니다.
+- the how he opened the door :: how 앞에는 the를 붙이지 않습니다.
+@5
+- This is the cafe where we first met there. :: where가 '거기서'인데 there를 또 썼습니다.
+- This is the cafe when we first met. :: 카페는 때가 아니라 곳입니다.
+- This is the cafe which we first met. :: 뒤가 온전하므로 which만으로는 이을 수 없습니다.
+@6
+- at | for | on :: 방 '안에서' 자는 것이므로 sleep in the room의 in이 필요합니다.
+@7
+- 목적어가 빠진 문장 | 주어가 빠진 문장 :: 무엇이 빠진 문장은 관계대명사 뒤에 남습니다.
+- 동사가 빠진 문장 :: 관계사 뒤에도 동사는 언제나 있어야 합니다.
+@8
+- because :: 버스를 놓친 것이 까닭이고 늦은 것은 결과이므로 because가 맞지 않습니다.
+- where :: 늦은 곳을 말하는 것이 아닙니다.
+- how :: 늦은 방법이 아니라 까닭과 결과를 말합니다.
+@9
+- why :: 대구는 까닭이 아니라 곳입니다.
+- which :: 뒤가 온전하므로 which만으로는 이을 수 없습니다.
+- that :: 쉼표 뒤에는 that을 쓰지 못합니다.
+@10
+- which :: 뒤가 온전하므로 which만으로는 이을 수 없습니다.
+- who :: 상황은 사람이 아닙니다.
+- what :: 앞에 명사 situations가 있으므로 what을 쓸 수 없습니다.
+@11
+- This is the park ___ I play every day. :: play 뒤에 빠진 것이 없고 '공원에서'라는 뜻이므로 where입니다.
+- This is the park ___ the festival is held. :: '축제가 열린다'가 온전하므로 where입니다.
+- This is the park ___ we had a picnic. :: had a picnic이 온전하므로 where입니다.
+@12
+- I remember the night [when] it snowed. :: the night를 꾸미는 관계부사입니다.
+- May is the month [when] roses bloom. :: the month를 꾸미는 관계부사입니다.
+- The day [when] I met her was sunny. :: The day를 꾸미는 관계부사입니다.
+@13
+- The city in which we lived was small. :: 전치사를 which 앞에 둔 바른 문장입니다.
+- The city where we lived was small. :: where 뒤가 온전한 바른 문장입니다.
+- The city which we lived in was small. :: 전치사 in을 끝에 남긴 바른 문장입니다.
+@14
+- That's the way how she became a singer. | That's how the way she became a singer. :: the way와 how를 함께 썼습니다.
+- That's the how she became a singer. :: how 앞에는 the를 붙이지 않습니다.
+@15
+- where :: 여름은 곳이 아니고, spent의 목적어가 빠졌습니다.
+- why :: 여름은 까닭이 아닙니다.
+- how :: how는 앞에 the summer를 두고 쓰지 않습니다.
+@16
+- where - which :: 두 자리가 서로 뒤바뀌었습니다.
+- where - where :: 앞은 to 뒤가 빠졌으므로 where가 맞지 않습니다.
+- which - which :: 뒤의 she met my dad는 온전하므로 which가 맞지 않습니다.
+@17
+- the day when he left / the day which he left :: '그가 떠났다'는 온전하므로 which 앞에 on이 필요합니다.
+- the reason why I came / the reason which I came :: '내가 왔다'는 온전하므로 which 앞에 for가 필요합니다.
+- the place where I live / the place which I live :: '내가 산다'는 온전하므로 which 앞에 in이 필요합니다.
+@18
+- how :: 방법을 말하는 것이 아닙니다.
+- where :: 곳을 말하는 것이 아닙니다.
+- why :: why 뒤에는 결과가 와야 하는데 추운 방은 까닭입니다.
+@19
+- I was reading at noon, when the lights went out. :: '그런데 그때'로 이어지는 바른 문장입니다.
+- The lights went out at noon. :: 때를 at noon으로 나타낸 바른 문장입니다.
+- I was reading when the lights went out. :: '불이 나갔을 때'라는 바른 문장입니다.
+@20
+- what :: 앞에 명사 The year가 있으므로 what을 쓸 수 없습니다.
+- 고칠 필요 없음 :: The year는 곳이 아니므로 where를 고쳐야 합니다.
+- which :: 뒤가 온전하므로 which만으로는 이을 수 없습니다.
+@34
+- This is the bakery ___ my aunt works. :: '이모가 일한다'가 온전하므로 where가 들어갑니다.
+- He lives in a country ___ it never snows. :: '눈이 오지 않는다'가 온전하므로 where가 들어갑니다.
+- I found a quiet place ___ we can talk. :: '우리가 이야기할 수 있다'가 온전하므로 where가 들어갑니다.
+@35
+- which - which - which :: (A)와 (C)는 뒤가 온전하므로 which가 맞지 않습니다.
+- which - where - when :: (A)와 (B)가 서로 뒤바뀌었습니다.
+- where - where - which :: (B)는 knew의 목적어가 빠졌으므로 where가 아니고, (C)는 온전하므로 which가 아닙니다.

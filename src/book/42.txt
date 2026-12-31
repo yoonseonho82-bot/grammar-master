@@ -103,10 +103,10 @@ situation 상황, case 경우, point 점, stage 단계 같은 말도 '그 안에
 @c 빈칸에 알맞은 말은? the room where I sleep = the room ___ which I sleep :: in | on | at | for :: sleep in the room이므로 in which입니다.
 @c 관계부사 뒤에 남는 문장은? :: 빠진 것이 없는 온전한 문장 | 주어가 빠진 문장 | 목적어가 빠진 문장 | 동사가 빠진 문장 :: 관계부사는 없어도 되는 부사를 지우고 들어간 말입니다.
 @c 빈칸에 알맞은 말은? I missed the bus. That's ___ I was late. :: why | because | where | how :: 뒤가 결과이므로 That's why입니다.
-@c 빈칸에 알맞은 말은? We moved to Daegu, ___ my father found a new job. :: where | when | why | that :: '그런데 거기서'라고 이어 읽습니다.
+@C 빈칸에 알맞은 말은? We moved to Daegu, ___ my father found a new job. :: *where | why | which | that :: '그런데 거기서'라고 이어 읽습니다.
 @c 빈칸에 알맞은 말은? There are situations ___ a small lie can help. :: where | which | what | who :: 상황은 곳처럼 여기고, 뒤가 온전합니다.
 =2
-@c 빈칸에 which가 알맞은 것은? :: This is the park ___ my town is famous for. | This is the park ___ I walk every day. | This is the park ___ the festival is held. | This is the park ___ we had a picnic. :: for 뒤에 목적어가 빠졌습니다. 나머지는 뒤가 온전하므로 where입니다.
+@C 빈칸에 which가 알맞은 것은? :: This is the park ___ I play every day. | This is the park ___ the festival is held. | This is the park ___ we had a picnic. | *This is the park ___ my town is famous for. :: for 뒤에 목적어가 빠졌습니다. 나머지는 뒤가 온전하므로 where입니다.
 @c 밑줄 친 when의 쓰임이 나머지와 다른 것은? :: I was cooking [when] he called. | I remember the night [when] it snowed. | May is the month [when] roses bloom. | The day [when] I met her was sunny. :: '~할 때'라는 접속사입니다. 나머지는 때를 나타내는 명사를 꾸미는 관계부사입니다.
 @c 어법상 틀린 문장은? :: The city where we lived in was small. | The city where we lived was small. | The city in which we lived was small. | The city which we lived in was small. :: where 안에 이미 in이 들어 있습니다.
 @c 어법상 바른 문장은? :: That's how she became a singer. | That's the way how she became a singer. | That's the how she became a singer. | That's how the way she became a singer. :: the way 없이 how만 썼습니다.
@@ -117,10 +117,10 @@ situation 상황, case 경우, point 점, stage 단계 같은 말도 '그 안에
 @c 어법상 틀린 문장은? :: I was reading at noon, which the lights went out. | I was reading at noon, when the lights went out. | I was reading when the lights went out. | The lights went out at noon. :: 뒤가 온전하므로 '그런데 그때'의 when을 씁니다.
 @c 밑줄 친 부분을 바르게 고친 것은? The year [where] my brother was born was 2015. :: when | which | what | 고칠 필요 없음 :: 앞의 명사가 때이고 뒤가 온전하므로 when입니다.
 =3
-@w 관계부사를 써서 한 문장으로 쓰세요. Friday is the day. We have a music class on that day. :: Friday is the day when we have a music class. :: on that day를 지우고 when을 씁니다.
+@w 관계부사를 써서 한 문장으로 쓰세요. Friday is the day. We have a music class on that day. :: Friday is the day when we have a music class. / Friday is when we have a music class. :: on that day를 지우고 when을 씁니다.
 @w 빈칸에 알맞은 한 단어를 쓰세요. '여기가 내가 어제 넘어진 곳이다.' This is ___ I fell yesterday. :: where :: the place가 빠진 모양입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. The museum where I visited last week was free. :: The museum which I visited last week was free. / The museum that I visited last week was free. / The museum I visited last week was free. :: visited의 목적어가 빠졌으므로 which입니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. This is the beach where I learned to swim there. :: This is the beach where I learned to swim. :: where가 이미 '거기서'이므로 there를 지웁니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. This is the beach where I learned to swim there. :: This is the beach where I learned to swim. / This is the beach at which I learned to swim. / This is the beach which I learned to swim at. :: where가 이미 '거기서'이므로 there를 지웁니다.
 @w 전치사 + which를 관계부사로 바꿔 쓰세요. I know the reason for which he quit. :: I know the reason why he quit. :: for which는 why와 같습니다.
 @w 빈칸에 관계부사를 쓰세요. 2002 was the year ___ the World Cup was held in Korea. :: when :: the year가 때이고 뒤가 온전합니다.
 @o 이곳은 우리가 점심을 먹는 식당이다. :: This is the restaurant where we have lunch. :: 앞의 명사가 곳이고 뒤가 온전합니다.

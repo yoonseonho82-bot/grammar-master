@@ -1,0 +1,87 @@
+@1
+- That :: 뒤에 wants의 목적어가 빠졌으므로 접속사 That을 쓸 수 없습니다.
+- Which :: Which 앞에 꾸밀 명사가 없습니다.
+- Who :: 원하는 것은 사람이 아니라 잠입니다.
+@2
+- 그가 말하는 동안 :: '~하는 동안'은 while입니다.
+- 그가 말했다는 사실을 :: '~라는 사실'은 that이고, 그때는 said의 목적어가 있어야 합니다.
+- 그가 말했기 때문에 :: '~때문에'는 because입니다.
+@3
+- She likes [what I drew]. :: likes의 목적어입니다.
+- [What I drew] was a tiger. :: was 앞에 있으므로 주어입니다.
+- He laughed at [what I drew]. :: 전치사 at의 목적어입니다.
+@4
+- what I need / which thing I need it :: which thing은 '어느 것'이고, 목적어 it도 남아 있습니다.
+- what I need / that I need it :: that 뒤에 목적어 it이 있어 '내가 그것을 필요로 한다는 것'이 됩니다.
+- what I need / the thing what I need :: 앞에 명사 the thing이 있으므로 what을 쓸 수 없습니다.
+@5
+- which | who :: 앞에 꾸밀 명사가 없고 뒤가 온전합니다.
+- what :: 뒤에 빠진 것이 없으므로 what이 맞지 않습니다.
+@6
+- who :: 가방은 사람이 아닙니다.
+- whose :: 뒤에 '가방의'라고 이어질 명사가 없습니다.
+- what :: 앞에 명사 the bag이 있으므로 what을 쓸 수 없습니다.
+@7
+- whose :: 바로 뒤에 소유되는 명사가 없습니다.
+- who :: everything은 사람이 아닙니다.
+- what :: 앞에 everything이 있으므로 what을 쓸 수 없습니다.
+@8
+- 그는 자기가 누구인지 모른다. :: '누구인지 모른다'는 말은 없습니다.
+- 그는 더 이상 그것을 하지 않는다. :: what he was는 행동이 아니라 예전의 모습입니다.
+- 그는 예전과 똑같다. :: no longer는 '더 이상 ~ 아니다'이므로 예전과 다릅니다.
+@9
+- worst :: what is 뒤에는 최상급이 아니라 비교급 worse를 씁니다.
+- more :: what is more는 '게다가'라는 뜻입니다.
+- bad :: '설상가상으로'는 비교급을 쓴 what is worse입니다.
+@10
+- what :: 앞에 명사 My bike가 있으므로 what을 쓸 수 없습니다.
+- who :: 자전거는 사람이 아닙니다.
+- that :: 쉼표 뒤에는 that을 쓰지 못합니다.
+@11
+- It is true [that] she won. :: 뒤가 온전하고 It이 대신하는 진짜 주어를 이끕니다.
+- I know [that] he baked a cake. :: 뒤가 온전하고 know의 목적어를 이끕니다.
+- She said [that] she was tired. :: 뒤가 온전하고 said의 목적어를 이끕니다.
+@12
+- The gift that he gave me was a watch. :: 명사 The gift를 that이 꾸미는 바른 문장입니다.
+- He gave me a watch. :: 동사 뒤에 목적어 둘을 쓴 바른 문장입니다.
+- What he gave me was a watch. :: 앞에 명사가 없으므로 What이 바릅니다.
+@13
+- Let me see ___ you wrote. :: wrote의 목적어가 빠졌으므로 what이 들어갑니다.
+- Do ___ you think is right. :: is right의 주어가 빠졌으므로 what이 들어갑니다.
+- ___ made me cry was the last scene. :: made의 주어가 빠졌고 앞에 명사가 없으므로 What이 들어갑니다.
+@14
+- Which I bought was these two books. :: Which 앞에 꾸밀 명사가 없습니다.
+- What I bought them was these two books. :: what이 목적어인데 them을 또 썼습니다.
+- That I bought was these two books. :: bought의 목적어가 빠졌으므로 That이 맞지 않습니다.
+@15
+- That - what :: matters의 주어가 빠졌으므로 첫 자리에 That을 쓸 수 없습니다.
+- What - that :: have의 목적어가 빠졌으므로 둘째 자리에 that을 쓸 수 없습니다.
+- Which - that :: 첫 자리는 앞에 명사가 없어 Which가 안 되고, 둘째 자리는 뒤가 빠져 that이 안 됩니다.
+@16
+- 그녀 :: which는 사람을 받지 않습니다.
+- sorry라는 말 :: 사람들을 화나게 하는 것은 말 자체가 아니라 그 말을 하지 않는 일입니다.
+- 사람들 :: 사람들은 화가 나는 쪽입니다.
+@17
+- ___ you need is love. :: 앞에 명사가 없고 need의 목적어가 빠졌으므로 What입니다.
+- Show me ___ is in the box. :: 앞에 명사가 없고 is의 주어가 빠졌으므로 what입니다.
+- I don't know ___ I should do. :: 앞에 명사가 없고 do의 목적어가 빠졌으므로 what입니다.
+@18
+- 그의 딸 셋 가운데 한 명이 서울에 산다. :: 셋 가운데 한 명이 아니라 셋 모두를 가리킵니다.
+- 서울에 사는 딸 말고 다른 딸이 더 있다. :: 쉼표가 있으므로 딸은 셋뿐입니다.
+- 그는 서울에 사는 딸을 찾고 있다. :: '찾고 있다'는 말은 없습니다.
+@19
+- I trust what he says. :: says의 목적어가 빠진 what 덩어리가 trust의 목적어로 바릅니다.
+- What he says is always right. :: what 덩어리를 하나로 세어 is를 쓴 바른 문장입니다.
+- He is always right. :: 주어 He에 맞춰 is를 쓴 바른 문장입니다.
+@20
+- whose :: 바로 뒤에 소유되는 명사가 없습니다.
+- 고칠 필요 없음 :: 앞에 명사 thing이 있으므로 what을 쓸 수 없습니다.
+- who :: thing은 사람이 아닙니다.
+@34
+- ___ I like about her is her smile. :: like의 목적어가 빠졌으므로 What이 들어갑니다.
+- He showed us ___ he made. :: made의 목적어가 빠졌으므로 what이 들어갑니다.
+- This isn't ___ I ordered. :: ordered의 목적어가 빠졌으므로 what이 들어갑니다.
+@35
+- That - that - what :: (A)는 eat의 목적어가 빠졌으므로 That이 아니고, (C)는 앞에 명사가 있으므로 what이 아닙니다.
+- That - what - what :: (A)는 eat의 목적어가 빠졌으므로 That이 아니라 What입니다.
+- What - what - that :: (B)는 뒤가 온전하므로 what이 아니라 that입니다.

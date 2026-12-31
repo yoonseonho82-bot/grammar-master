@@ -134,15 +134,15 @@ though 무리 말고도 이런 모양이 있습니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. Once you will try it, you will like it. :: Once you try it, you will like it. :: 때와 조건의 곁가지에는 현재형입니다.
 @w 빈칸에 알맞은 두 단어를 쓰세요. '추울까 봐' Take gloves ___ ___ it gets cold. :: in case :: 미리 준비합니다.
 @w Though로 시작하여 다시 쓰세요. Rich as he is, he is not happy. :: Though he is rich, he is not happy. / Although he is rich, he is not happy. :: 앞으로 나간 형용사를 제자리로 돌립니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. In case an accident, call this number. :: In case of an accident, call this number. :: 명사 앞에는 in case of입니다.
-@w 빈칸에 알맞은 세 단어를 쓰세요. '~하기만 하면' You can use my computer ___ ___ ___ you ask first. :: as long as / so long as :: 허락의 조건입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. In case an accident, call this number. :: In case of an accident, call this number. / In case there is an accident, call this number. :: 명사 앞에는 in case of입니다.
+@w 빈칸에 알맞은 세 단어를 쓰세요. '~하기만 하면' You can use my computer ___ ___ ___ you ask first. :: as long as / so long as / on condition that :: 허락의 조건입니다.
 @o 이제 봄이 왔으니 꽃을 심자. :: Now that spring is here, let's plant flowers. / Let's plant flowers now that spring is here. :: '이제 ~하니까'는 now that이고 뒤에 주어 + 동사가 옵니다.
 @o 나는 늦지 않으려고 택시를 탔다. :: I took a taxi so that I wouldn't be late. :: '~하지 않으려고'이므로 so that을 쓰고, took에 맞춰 wouldn't입니다.
 @o 그녀는 울 때마다 나에게 전화한다. :: Every time she cries, she calls me. / She calls me every time she cries. :: every time이 접속사 노릇을 합니다.
 @o 네가 사과하지 않는 한 나는 말하지 않을 것이다. :: I won't talk unless you say sorry. / Unless you say sorry, I won't talk. :: unless에 not이 들어 있으므로 뒤는 긍정으로 씁니다.
 =4
 @w not ~ until을 써서 같은 뜻의 문장으로 바꿔 쓰세요.\nI understood the joke only after my friend explained it. :: I didn't understand the joke until my friend explained it. / I did not understand the joke until my friend explained it. :: '설명하고 나서야 이해했다'입니다.
-@w 조건에 맞게 영어로 쓰세요. '배터리가 다 될 경우에 대비해 나는 충전기를 가지고 다닌다.'\n조건: I carry a charger로 시작하고 my battery, run out을 쓰되 필요하면 모양을 바꿀 것 :: I carry a charger in case my battery runs out. :: 미리 준비하는 뜻이므로 in case, 뒤에는 현재형입니다.
-@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nShe hid the present lest her son shouldn't find it. :: She hid the present lest her son should find it. / She hid the present lest her son find it. :: lest에 이미 부정이 들어 있습니다.
+@w 조건에 맞게 영어로 쓰세요. '배터리가 다 될 경우에 대비해 나는 충전기를 가지고 다닌다.'\n조건: I carry a charger로 시작하고 my battery, run out을 쓰되 필요하면 모양을 바꿀 것 :: I carry a charger in case my battery runs out. / I carry a charger in case my battery should run out. :: 미리 준비하는 뜻이므로 in case, 뒤에는 현재형입니다.
+@w lest는 그대로 두고 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nShe hid the present lest her son shouldn't find it. :: She hid the present lest her son should find it. / She hid the present lest her son find it. :: lest에 이미 부정이 들어 있습니다.
 @c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\n(A)[Now that / Unless] you have a bike, you can ride to school. Always wear a helmet (B)[as long as / in case] you fall. You may ride after dark (C)[provided that / lest] you turn on the light. :: Now that - in case - provided that | Now that - as long as - lest | Unless - in case - provided that | Unless - as long as - lest :: (A) '이제 있으니', (B) 넘어질 때에 대비해, (C) '불을 켠다는 조건으로'입니다.
 @c 어법상 바른 것끼리 묶은 것은?\nⓐ The minute the bell rang, the kids ran out.\nⓑ Unless it will rain, the game will go on.\nⓒ Strange as it sounds, it is true.\nⓓ In case of you get lost, take this map. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓑ는 Unless it rains, ⓓ는 In case you get lost가 맞습니다.

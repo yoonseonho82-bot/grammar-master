@@ -1,0 +1,86 @@
+@1
+- that :: 쉼표 뒤에는 that을 쓰지 못합니다.
+- whom :: 뒤에 바로 동사 is가 있으므로 주격이 필요합니다.
+- which :: 선생님은 사람이므로 which를 쓰지 않습니다.
+@2
+- 나는 전화를 받지 않은 톰에게 전화했다. :: 톰을 꾸미는 말이 아니라 덧붙인 말이므로 이어서 읽습니다.
+- 톰이 받지 않아서 나는 전화하지 않았다. :: 나는 이미 전화를 했습니다.
+- 전화를 받지 않은 톰이 나에게 전화했다. :: 전화를 건 사람은 나입니다.
+@3
+- 나 :: 나는 놀란 쪽입니다.
+- 지나 :: which는 사람을 받지 않습니다.
+- 학교 :: 학교가 아니라 여섯 시에 왔다는 일이 놀랍습니다.
+@4
+- who :: 전치사 바로 뒤에는 who가 아니라 whom을 씁니다.
+- which :: 소녀는 사람이므로 which를 쓰지 않습니다.
+- that :: 전치사 뒤에는 that을 쓰지 못합니다.
+@5
+- where :: where 안에 이미 in이 들어 있어 in where로 쓰지 않습니다.
+- that :: 전치사 뒤에는 that을 쓰지 못합니다.
+- what :: 앞에 명사 the drawer가 있으므로 what을 쓸 수 없습니다.
+@6
+- the chair on which he is sitting on :: on을 앞으로 데려오고 끝에 또 남겼습니다.
+- the chair on he is sitting :: 전치사 뒤의 which는 뺄 수 없습니다.
+- the chair on that he is sitting :: 전치사 뒤에는 that을 쓰지 못합니다.
+@7
+- which :: 뒤가 온전하므로 which 앞에 전치사 in이 필요합니다.
+- in that :: 전치사 뒤에는 that을 쓰지 못합니다.
+- whom :: 가게는 사람이 아닙니다.
+@8
+- for | about | to :: 침대에서 자는 것은 sleep in the bed이므로 이 전치사는 맞지 않습니다.
+@9
+- them :: 접속사가 없어서 them으로는 두 문장을 이을 수 없습니다.
+- what :: 앞에 명사 cats가 있으므로 what을 쓸 수 없습니다.
+- that :: 전치사 of 뒤에는 that을 쓰지 못합니다.
+@10
+- the box in ___ I put it :: 전치사 in 뒤이므로 which만 됩니다.
+- The book, ___ I read, was sad. :: 쉼표 뒤이므로 which만 됩니다.
+- Mr. Kim, ___ is my uncle, came. :: 쉼표 뒤이고 사람이므로 who입니다.
+@11
+- Mount Halla, which is in Jeju, is 1,947 meters high. :: 쉼표 뒤에 which를 쓴 바른 문장입니다.
+- Mount Halla is in Jeju. :: 관계사 없이 바른 문장입니다.
+- The mountain that I climbed is in Jeju. :: 쉼표가 없으므로 that을 쓸 수 있습니다.
+@12
+- 그녀는 요리사인 형제를 찾고 있다. :: '찾고 있다'는 말은 없습니다.
+- 그녀에게는 요리사가 아닌 형제가 더 있다. :: 쉼표가 있으므로 형제는 한 명뿐입니다.
+- 그녀의 형제들은 모두 요리사이다. :: a brother이므로 여러 명이 아닙니다.
+@13
+- the house ___ he was born :: '그가 태어났다'가 온전하므로 in which가 필요합니다.
+- the topic ___ we talked :: talked 뒤에는 목적어가 아니라 about이 필요하므로 about which입니다.
+- the speed ___ it moves :: '그것이 움직인다'가 온전하므로 at which가 필요합니다.
+@14
+- The bus for which I was waiting for was late. :: for를 앞과 끝에 두 번 썼습니다.
+- The bus for I was waiting was late. :: 전치사 뒤의 which를 뺐습니다.
+- The bus for that I was waiting was late. :: 전치사 뒤에는 that을 쓰지 못합니다.
+@15
+- whom - whom :: 뒤에는 접속사 and가 있으므로 whom을 쓸 필요가 없습니다.
+- them - whom :: 두 자리가 서로 뒤바뀌었습니다.
+- them - them :: 앞에는 접속사가 없으므로 them으로 이을 수 없습니다.
+@16
+- the way in which he talks / the way how he talks :: the way와 how는 함께 쓰지 않습니다.
+- the day on which he came / the day which he came :: '그가 왔다'는 온전하므로 which 앞에 on이 필요합니다.
+- the town in which I live / the town which I live :: '내가 산다'는 온전하므로 which 앞에 in이 필요합니다.
+@17
+- His being late made his boss angry. :: His being late를 주어로 쓴 바른 문장입니다.
+- He was late again, and that made his boss angry. :: 접속사 and가 있으므로 that을 쓸 수 있습니다.
+- He was late again, which made his boss angry. :: 쉼표 뒤에 which를 쓴 바른 문장입니다.
+@18
+- the house which I live in :: in which I live로 데려올 수 있습니다.
+- the friend whom I talked to :: to whom I talked로 데려올 수 있습니다.
+- the pen which I write with :: with which I write로 데려올 수 있습니다.
+@19
+- in - about :: '~을 잘하다'는 good in이 아니라 good at입니다.
+- on - with :: '~을 잘하다'는 good on이 아니라 good at입니다.
+- for - of :: '노래에 맞춰 춤추다'는 dance of가 아니라 dance to입니다.
+@20
+- 고칠 필요 없음 :: them을 두면 접속사 없이 두 문장이 이어집니다.
+- that :: 전치사 of 뒤에는 that을 쓰지 못합니다.
+- who :: 전치사 of 뒤에는 who가 아니라 whom을 씁니다.
+@34
+- ⓐ, ⓑ :: ⓑ는 쉼표 뒤이므로 that이 아니라 which입니다.
+- ⓒ, ⓓ :: ⓒ는 전치사 뒤이므로 with that이 아니라 with which입니다.
+- ⓑ, ⓒ :: ⓑ와 ⓒ 모두 that을 which로 고쳐야 합니다.
+@35
+- which - who - them :: (A)는 뒤가 온전하므로 at which이고, (C)는 접속사가 없으므로 whom입니다.
+- at which - that - whom :: (B)는 쉼표 뒤이므로 that을 쓰지 못합니다.
+- which - that - them :: 세 곳이 모두 맞지 않습니다.

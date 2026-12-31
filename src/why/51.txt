@@ -1,0 +1,85 @@
+@1
+- will be :: 앞일을 말하는 것이 아니고, thought 뒤이므로 will도 맞지 않습니다.
+- has been :: 기준이 과거 thought이므로 has been이 맞지 않습니다.
+- is :: 과거에 한 잘못된 생각이므로 현재형이 맞지 않습니다.
+@2
+- may | can | will :: said에 맞춰 조동사도 과거형으로 내려야 합니다.
+@3
+- would go :: 변하지 않는 사실이지 상상이나 앞일이 아닙니다.
+- go :: the moon은 하나이므로 goes로 씁니다.
+- had gone :: 돌고 난 뒤가 아니라 언제나 도는 일입니다.
+@4
+- He said that he is being hungry. :: be hungry는 상태이므로 진행형으로 쓰지 않고, 때도 맞추지 않았습니다.
+- He said that I am hungry. :: I를 he로, am을 was로 바꾸지 않았습니다.
+- He told that he was hungry. :: told 뒤에는 듣는 사람이 있어야 합니다.
+@5
+- the day before :: '그 전날'은 yesterday를 옮긴 말입니다.
+- tomorrow :: 말한 날이 기준이므로 tomorrow를 그대로 두지 않습니다.
+- that day :: '그날'은 today를 옮긴 말입니다.
+@6
+- would see :: 앞일이 아니라 이미 본 일입니다.
+- sees :: 지난 일이므로 현재형이 맞지 않습니다.
+- has seen :: 기준이 과거 said이므로 has가 아니라 had입니다.
+@7
+- said :: said 뒤에는 사람이 바로 올 수 없습니다.
+- asked to :: asked to 뒤에는 동사원형이 와야 합니다.
+- spoke :: spoke 뒤에는 사람이 바로 올 수 없습니다.
+@8
+- He told me where is the station. :: 질문이므로 told가 아니라 asked이고, 순서도 의문문 그대로입니다.
+- He asked me where was the station. :: 의문사 뒤가 주어 + 동사 순서가 아닙니다.
+- He asked me that where the station was. :: 의문사 where가 있으므로 that을 쓰지 않습니다.
+@9
+- to :: to 뒤에는 주어가 아니라 동사원형이 옵니다.
+- what :: 뒤의 I was ready가 온전하므로 what이 맞지 않습니다.
+- that :: 묻는 일에는 that을 쓰지 않습니다.
+@10
+- Mom said me to wash my hands. :: said 뒤에는 사람이 바로 올 수 없습니다.
+- Mom told me that wash my hands. :: that 뒤에는 주어 + 동사가 와야 합니다.
+- Mom told me wash my hands. :: 사람 뒤에 원형이 아니라 to부정사가 와야 합니다.
+@11
+- I thought that she would win. :: thought에 맞춰 would를 쓴 바른 문장입니다.
+- I think that she won. :: 지금 생각하는 지난 일이므로 과거형이 바릅니다.
+- I think that she will win. :: 지금 생각하는 앞일이므로 will이 바릅니다.
+@12
+- We learned that World War II ends in 1945. :: 이미 끝난 역사이므로 현재형이 맞지 않습니다.
+- We learned that World War II would end in 1945. :: 앞일처럼 말하는 would가 맞지 않습니다.
+- We learned that World War II had been ending in 1945. :: 끝나고 있던 중이라는 진행형이 맞지 않습니다.
+@13
+- He said to me, "I will lose my wallet." :: had lost는 앞선 일이므로 will이 맞지 않습니다.
+- He said to me, "You lost your wallet." :: 잃어버린 사람이 듣는 사람으로 바뀌었습니다.
+- He said to me, "He loses his wallet." :: 말한 사람 자신의 일이므로 He가 아니라 I입니다.
+@14
+- today → that day :: today는 that day로 바르게 바뀌었습니다.
+- now → then :: now는 then으로 바르게 바뀌었습니다.
+- here → there :: here는 there로 바르게 바뀌었습니다.
+@15
+- He asked me if I wanted it. :: if 뒤가 주어 + 동사 순서인 바른 문장입니다.
+- He asked me to wait there. :: ask + 사람 + to부정사를 쓴 바른 문장입니다.
+- He asked me what I wanted. :: what 뒤가 주어 + 동사 순서인 바른 문장입니다.
+@16
+- don't take :: told us 뒤에는 don't가 아니라 to부정사의 부정이 옵니다.
+- not taking :: told us 뒤에는 -ing가 아니라 to부정사가 옵니다.
+- to not taking :: to 뒤에는 원형이 오고, not은 to 앞에 옵니다.
+@17
+- Yuna told Minho that he could use her pen. :: 유나가 부탁한 것인데 허락한 것으로 바뀌었습니다.
+- Yuna asked Minho if she can use your pen. :: can을 could로, your를 his로 바꾸지 않았습니다.
+- Yuna asked Minho that she could use his pen. :: 묻는 일에는 that을 쓰지 않습니다.
+@18
+- advised - told :: told 뒤에는 듣는 사람이 있어야 합니다.
+- said - told :: said 뒤에는 사람이 바로 올 수 없습니다.
+- said - advised :: 첫 자리의 said 뒤에 사람이 바로 올 수 없습니다.
+@19
+- She said that she liked the gift. :: said 뒤에 that이 바로 온 바른 문장입니다.
+- She said to me that she liked the gift. :: said to 뒤에 사람을 쓴 바른 문장입니다.
+- She told me that she liked the gift. :: told 뒤에 사람을 쓴 바른 문장입니다.
+@20
+- 고칠 필요 없음 :: 기준이 과거 heard이고 the month before가 있으므로 has moved가 맞지 않습니다.
+- will move | moves :: 이미 지난 일이므로 앞일이나 현재로 쓰지 않습니다.
+@34
+- "Do you like it?" he asked. → He asked that I liked it. :: 의문사가 없는 질문이므로 that이 아니라 if입니다.
+- "I was sick," she said. → She said that I had been sick. :: 아팠던 사람은 그녀이므로 I가 아니라 she입니다.
+- "Go home," Dad said to me. → Dad said me to go home. :: said me가 아니라 told me이고, 뒤에는 to go가 옵니다.
+@35
+- told - that - count :: (B)는 묻는 일이므로 that이 아니라 if이고, (C)는 to count입니다.
+- said - that - count :: (A)는 바로 뒤에 us가 오므로 said가 아니고, (B)와 (C)도 맞지 않습니다.
+- said - if - to count :: (A)는 바로 뒤에 사람 us가 오므로 said가 아니라 told입니다.

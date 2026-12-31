@@ -114,10 +114,10 @@ with + 명사 + 분사도 명사가 하면 -ing, 당하면 p.p.
 @w 틀린 부분을 고쳐 다시 쓰세요. He was lying on the bed with his eyes closing. (뜻: 눈을 감은 채) :: He was lying on the bed with his eyes closed. :: 눈은 감기는 것이므로 closed입니다.
 @w 빈칸에 알맞은 한 단어를 쓰세요. '솔직히 말해서 나는 그 계획이 마음에 들지 않는다.' ___ speaking, I don't like the plan. :: Frankly / Honestly :: frankly speaking이 '솔직히 말해서'입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. Shocking by the news, she couldn't speak. :: Shocked by the news, she couldn't speak. / Being shocked by the news, she couldn't speak. :: 그녀가 충격을 받은 쪽입니다.
-@o 창문이 깨진 채 그 차는 길가에 서 있었다. :: The car stood by the road with its windows broken. / With its windows broken, the car stood by the road. :: 창문은 깨진 것이므로 with + 명사 + p.p.입니다.
-@o 열심히 연습하고 나서 그 팀은 대회에서 우승했다. :: Having practiced hard, the team won the contest. :: 우승보다 앞선 일이므로 Having p.p.입니다.
+@o 창문이 깨진 채 그 차는 길가에 서 있었다. :: The car stood by the road with its windows broken. / With its windows broken, the car stood by the road. / The car with its windows broken stood by the road. :: 창문은 깨진 것이므로 with + 명사 + p.p.입니다.
+@o 열심히 연습하고 나서 그 팀은 대회에서 우승했다. :: Having practiced hard, the team won the contest. / The team won the contest, having practiced hard. / The team, having practiced hard, won the contest. :: 우승보다 앞선 일이므로 Having p.p.입니다.
 @o 그의 얼굴로 판단하건대 그는 화가 났다. :: Judging from his face, he is angry. / He is angry, judging from his face. :: Judging from이 '~으로 판단하건대'입니다.
-@o 돌로 지어져서 그 집은 여름에 시원하다. :: Built of stone, the house is cool in summer. :: 집은 지어진 것이므로 Built로 시작합니다.
+@o 돌로 지어져서 그 집은 여름에 시원하다. :: Built of stone, the house is cool in summer. / The house, built of stone, is cool in summer. :: 집은 지어진 것이므로 Built로 시작합니다.
 =4
 @w 분사구문으로 바꿔 쓰세요.\nBecause it was made of glass, the vase broke easily. :: Made of glass, the vase broke easily. / Being made of glass, the vase broke easily. :: 꽃병은 만들어진 쪽이고, Being은 보통 뺍니다.
 @w 조건에 맞게 영어로 쓰세요. '그는 문을 열어 둔 채 나갔다.'\n조건: He went out으로 시작하고 with, door, open을 쓸 것 :: He went out with the door open. / He went out with his door open. :: open은 '열린'이라는 형용사이므로 그대로 씁니다. closed처럼 -ed를 붙이지 않습니다.

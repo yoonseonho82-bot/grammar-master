@@ -114,12 +114,12 @@ what, that, which가 헷갈리면 **앞과 뒤**를 한 번씩만 보세요.
 =3
 @w 빈칸에 알맞은 한 단어를 쓰세요. '내가 본 것을 믿을 수 없었다.' I couldn't believe ___ I saw. :: what :: 앞에 명사가 없고 saw의 목적어가 빠졌습니다.
 @w what을 써서 같은 뜻의 문장으로 바꿔 쓰세요. The thing that he told us was not true. :: What he told us was not true. :: The thing that을 what 하나로 바꿉니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. This is that I was looking for. :: This is what I was looking for. :: 앞에 명사가 없고 for 뒤가 빠졌으므로 what입니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. I heard what he moved to Busan. :: I heard that he moved to Busan. :: 뒤가 온전하므로 접속사 that입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. This is that I was looking for. :: This is what I was looking for. / This is the one that I was looking for. / This is the thing that I was looking for. :: 앞에 명사가 없고 for 뒤가 빠졌으므로 what입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. I heard what he moved to Busan. :: I heard that he moved to Busan. / I heard he moved to Busan. :: 뒤가 온전하므로 접속사 that입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. What I need are your advice. :: What I need is your advice. :: '내가 필요한 것' 하나가 주어입니다.
 @w 빈칸에 알맞은 한 단어를 쓰세요. '그는 이른바 천재이다.' He is what is ___ a genius. :: called :: what is called가 '이른바'입니다.
 @o 네가 만든 것을 나에게 보여 줘. :: Show me what you made. :: what you made가 목적어 칸에 앉습니다.
-@o 나를 행복하게 하는 것은 음악이다. :: What makes me happy is music. :: What 덩어리가 주어이고 엔진은 is입니다.
+@o 나를 행복하게 하는 것은 음악이다. :: What makes me happy is music. / Music is what makes me happy. :: What 덩어리가 주어이고 엔진은 is입니다.
 @o 이것은 그가 어제 산 바로 그 책이다. :: This is the very book that he bought yesterday. :: the very가 붙은 명사 뒤에는 that을 씁니다.
 @o 그는 자기가 약속한 것을 하지 않았다. :: He didn't do what he promised. :: what he promised가 do의 목적어입니다.
 =4

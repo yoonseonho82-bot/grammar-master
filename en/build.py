@@ -198,5 +198,6 @@ for fam,d,ws in(('Poppins','fontsource-poppins-6.0.0',(500,600,700,800)),('Jua',
         c=open(f'{FT}/{d}/package/{w}.css').read();FC+=re.sub(r'url\(\./',f'url(file://{FT}/{d}/package/',c)
 css=open('en/base.css').read()+open('en/B.css').read()
 css+=PCSS+''.join(f'@page u{n:02d}{{@top-right{{content:"{n:02d}  {ALL[n]["title"].replace(chr(34),"")}"}}}}' for n in NS)
+if NS and NS[0]>38:css+='.an li{line-height:1.45;margin-bottom:4.5px}.an .ox{line-height:1.36;margin-top:0}'   # 3권부터 해설이 길어 두세 문제만 넘어가는 쪽을 줄인다
 os.makedirs(OUT,exist_ok=True)
 for nm,x,c in(('본책',BO,'B'),('정답과해설',AN,'B an')):open(f'{OUT}/{nm}.html','w').write(f'<!doctype html><html lang="ko"><meta charset="utf-8"><title>영어 문법 마스터 {nm} {BK[V-1][0] if V else r0}</title><style>{FC}{css}</style><body class="{c}">{x}</body></html>')

@@ -89,7 +89,7 @@ be동사는 주어가 무엇이든 **were**를 씁니다. 말할 때는 was도 �
 ~ 지금의 상상은 과거형 + would. 진짜 사실은 정반대, 현재형으로.
 =1
 @c 상상(가정법)인 문장은? :: If I had a boat, I would sail to the island. | If you have a boat, take me there. | If it is windy, we won't sail. | If I get a boat, I will call you. :: 과거형 had와 would가 짝을 이룹니다.
-@c 빈칸에 알맞은 말은? If he ___ taller, he could be a basketball player. :: were | is | be | will be :: 지금 사실과 반대되는 상상이므로 were입니다.
+@C 빈칸에 알맞은 말은? If he ___ taller, he would be a basketball player. :: be | *were | is | will be :: 지금 사실과 반대되는 상상이므로 were입니다.
 @c 빈칸에 알맞은 말은? If I lived near the sea, I ___ swimming every day. :: would go | will go | go | went to :: 과거형 lived와 짝이 되는 것은 would + 원형입니다.
 @c 빈칸에 알맞은 말은? If it ___ sunny tomorrow, we will have a picnic. :: is | were | will be | had been :: 큰 줄기에 will이 있으므로 있을 수 있는 일, 현재형입니다.
 @c 다음 문장의 진짜 사실은? If I had a brother, I would play with him. :: 나는 남자 형제가 없다. | 나는 남자 형제가 있다. | 나는 형과 자주 논다. | 나는 남자 형제가 있었다. :: 상상의 반대가 사실입니다.
@@ -113,8 +113,8 @@ be동사는 주어가 무엇이든 **were**를 씁니다. 말할 때는 was도 �
 @w 괄호 안의 동사를 알맞은 모양으로 쓰세요. If I ___ a million dollars, I would help poor children. (have) :: had :: 상상이므로 과거형입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. If I were a teacher, I will give no homework. :: If I were a teacher, I would give no homework. :: were와 짝이 되는 would로 고칩니다.
 @w If로 시작하는 가정법 문장으로 바꿔 쓰세요. As it is cold, we can't play outside. :: If it weren't cold, we could play outside. / If it were not cold, we could play outside. :: 긍정과 부정을 뒤집고 때를 과거형으로 보냅니다.
-@w As로 시작하는 같은 뜻의 문장으로 바꿔 쓰세요. If I weren't sleepy, I would read more. :: As I am sleepy, I don't read more. / As I'm sleepy, I don't read more. / As I am sleepy, I won't read more. :: 졸리지 않다는 것이 상상이므로 사실은 졸립니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. If he studied, he could passed the test. :: If he studied, he could pass the test. :: 조동사 뒤에는 동사원형입니다.
+@w As로 시작하는 같은 뜻의 문장으로 바꿔 쓰세요. If I weren't sleepy, I would read more. :: As I am sleepy, I don't read more. / As I'm sleepy, I don't read more. / As I am sleepy, I won't read more. / As I am sleepy, I can't read more. :: 졸리지 않다는 것이 상상이므로 사실은 졸립니다.
+@w studied는 그대로 두고 틀린 부분을 고쳐 다시 쓰세요. If he studied, he could passed the test. :: If he studied, he could pass the test. :: 조동사 뒤에는 동사원형입니다.
 @w 빈칸에 알맞은 한 단어를 쓰세요. '내가 너라면 그 말을 믿지 않을 텐데.' If I were you, I ___ believe it. :: wouldn't :: were와 짝을 이루는 would의 부정입니다.
 @o 내가 투명 인간이라면 공짜로 여행할 텐데. :: If I were invisible, I would travel for free. / I would travel for free if I were invisible. :: 상상이므로 were와 would를 씁니다.
 @o 그가 바쁘지 않다면 우리와 함께할 수 있을 텐데. :: If he weren't busy, he could join us. / He could join us if he weren't busy. :: if 쪽은 weren't, 큰 줄기는 could + 원형입니다.

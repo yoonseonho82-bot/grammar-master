@@ -74,7 +74,7 @@ one of, each of는 여기에 들지 않습니다. 언제나 **하나**입니다.
 ## 관계대명사 뒤의 동사
 who, which, that 바로 뒤의 동사는 **앞의 명사**에 맞춥니다. **one of the 여럿 who**에서는 보통 **여럿**에 맞춥니다.
 * He is one of the boys who play soccer. = 그는 축구를 하는 소년들 가운데 하나이다.
-? one of the songs that (make / makes) me cry >> make :: '나를 울리는 노래들' 가운데 하나입니다.
+? one of the songs that (make / makes) me cry. '나를 울리는 여러 노래'이면? >> make :: '나를 울리는 노래들' 가운데 하나입니다.
 ? the only one of them who (know / knows) the answer >> knows :: 앞에 the only one이 있으면 하나입니다.
 ## 자주 틀리는 것
 ! **동사 바로 앞의 명사에 속지 마세요.** 시험의 함정은 거의 그 자리에 있습니다.
@@ -117,24 +117,24 @@ who, which, that 바로 뒤의 동사는 **앞의 명사**에 맞춥니다. **on
 @c 어법상 바른 문장은? :: The rich are not always kind. | The rich is not always kind. | Economics are hard to learn. | The news are surprising. :: the + 형용사는 여럿으로 세고, 과목 이름과 news는 하나로 셉니다.
 @c 어법상 틀린 문장은? :: The girls dancing on the stage is my sisters. | The girls dancing on the stage are my sisters. | Dancing on the stage is fun. | The girl dancing on the stage is my sister. :: dancing on the stage를 묶으면 The girls가 여럿입니다.
 @c 빈칸에 차례대로 알맞은 말은?\nBoth the soup and the salad ___ delicious. The soup, as well as the salads, ___ free. :: are - is | is - are | are - are | is - is :: both는 여럿이고, as well as는 앞의 The soup에 맞춥니다.
-@c 빈칸에 알맞은 말은? She is one of the students who ___ to school by bike. :: come | comes | coming | is coming :: one of the 여럿 who 뒤의 동사는 보통 여럿에 맞춥니다.
+@C 빈칸에 알맞은 말은? Jia has three friends who ___ to school by bike. :: is coming | comes | coming | *come :: who 앞의 three friends가 여럿이므로 동사에 -s를 붙이지 않습니다.
 @c 어법상 틀린 문장은? :: Every boy and girl need a dream. | Every boy and girl needs a dream. | All boys and girls need a dream. | Each boy needs a dream. :: every A and B도 하나로 셉니다.
 @c 밑줄 친 동사가 바르게 쓰인 것은? :: The cost of the tickets [was] high. | The leaves of this plant [is] thin. | What they said [were] true. | Three fourths of the students [was] girls. :: 핵심은 The cost입니다. 나머지는 are, was, were가 맞습니다.
 @c 빈칸에 차례대로 알맞은 말은?\nThe police ___ looking for the car. Everyone ___ worried. :: are - is | is - are | are - are | is - is :: the police는 여럿, everyone은 하나로 셉니다.
 @c 밑줄 친 부분을 바르게 고친 것은? The desire to help others [make] our world better. :: makes | are making | have made | 고칠 필요 없음 :: to help others를 묶으면 The desire 하나입니다.
 =3
 @w 괄호 안에서 알맞은 말을 골라 쓰세요. The books on the top shelf (is / are) mine. :: are :: on the top shelf를 묶으면 The books가 여럿입니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. Each of the rooms have a balcony. :: Each of the rooms has a balcony. :: each of는 하나하나를 셉니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Each of the rooms have a balcony. :: Each of the rooms has a balcony. / Each of the rooms had a balcony. :: each of는 하나하나를 셉니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. Two weeks are enough to finish the work. :: Two weeks is enough to finish the work. :: 시간 한 덩어리는 하나로 셉니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. The people standing in line looks tired. :: The people standing in line look tired. :: 핵심은 The people이고 여럿입니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. There is many reasons for the change. :: There are many reasons for the change. :: 주어는 뒤에 있는 many reasons입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The people standing in line looks tired. :: The people standing in line look tired. / The people standing in line looked tired. :: 핵심은 The people이고 여럿입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. There is many reasons for the change. :: There are many reasons for the change. / There were many reasons for the change. :: 주어는 뒤에 있는 many reasons입니다.
 @w 괄호 안의 동사를 현재형으로 쓰세요. Not only my parents but also my brother ___ up early. (wake) :: wakes :: not only A but also B는 B에 맞춥니다.
 @o 이 신발들의 가격은 너무 비싸다. :: The price of these shoes is too high. :: 핵심은 The price 하나입니다.
 @o 학생들의 절반은 안경을 쓴다. :: Half of the students wear glasses. :: of 뒤의 students가 여럿입니다.
 @o 내가 어제 산 신발은 편하다. :: The shoes that I bought yesterday are comfortable. :: 관계사 덩어리를 묶으면 The shoes가 여럿입니다.
-@o 강 옆에 오래된 집 한 채가 서 있다. :: Beside the river stands an old house. / An old house stands beside the river. :: 주어 an old house가 동사 뒤에 있으므로 stands입니다.
+@o 강 옆에 오래된 집 한 채가 서 있다. :: Beside the river stands an old house. / An old house stands beside the river. / Beside the river an old house stands. :: 주어 an old house가 동사 뒤에 있으므로 stands입니다.
 =4
-@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe houses built by the old carpenter is still strong. :: The houses built by the old carpenter are still strong. :: built by the old carpenter를 묶으면 The houses가 남습니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe houses built by the old carpenter is still strong. :: The houses built by the old carpenter are still strong. / The houses built by the old carpenter were still strong. :: built by the old carpenter를 묶으면 The houses가 남습니다.
 @w 다음 글에서 어법상 틀린 문장을 찾아 바르게 고쳐 쓰세요.\nA number of birds visit this lake in winter. The number of visitors also increase then. Both the birds and the lake are beautiful. :: The number of visitors also increases then. :: 늘어나는 것은 '수' 하나입니다.
 @w 조건에 맞게 영어로 쓰세요. '내가 가진 책들 가운데 하나는 영어로 쓰여 있다.'\n조건: One으로 시작하고 I have, write, in English를 쓰되 필요하면 모양을 바꿀 것 :: One of the books I have is written in English. / One of the books that I have is written in English. / One of the books which I have is written in English. :: 핵심이 One이므로 is입니다.
 @c 어법상 틀린 문장은 모두 몇 개인가요?\nⓐ Not only the coach but also the players was angry.\nⓑ Three years is a long time to wait.\nⓒ The rest of the students has gone home.\nⓓ What we see is not always true. :: 2개 | 1개 | 3개 | 4개 :: ⓐ는 가까운 the players에 맞춰 were, ⓒ는 of 뒤의 students에 맞춰 have입니다.

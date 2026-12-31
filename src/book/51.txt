@@ -25,8 +25,8 @@
 * I thought that he was honest. = 나는 그가 정직하다고 생각했다.
 * I thought that he had been sick. = 나는 그가 아팠다고 생각했다. (생각한 것보다 앞선 일)
 큰 줄기가 **현재형이면** 딸린 문장에는 어떤 때도 올 수 있습니다.
-? I knew that she (likes / liked) me. >> liked :: knew에 맞춰 한 칸 내려갑니다.
-? He said he (will / would) come. >> would :: will의 과거형입니다.
+? I thought that she (likes / liked) me, but I was wrong. >> liked :: thought에 맞춰 한 칸 내려갑니다.
+? He said he (will / would) come, but he didn't. >> would :: will의 과거형입니다.
 ? I think she (left / had left) yesterday. >> left :: 큰 줄기가 현재이므로 그냥 과거형입니다.
 ## 따라 내려가지 않는 것
 |경우|때|예|
@@ -34,7 +34,7 @@
 |지금도 그대로인 습관이나 사실|현재형도 됨|He said that he **gets** up at six.|
 |역사에 있었던 일|언제나 **과거형**|I learned that the war **ended** in 1953.|
 * We learned that the earth is round. = 우리는 지구가 둥글다고 배웠다.
-? He told us that water (boils / boiled) at 100℃. >> boils :: 변하지 않는 사실입니다.
+? He told us that water (boils / boiled) at 100℃. '변하지 않는 사실'이면? >> boils :: 변하지 않는 사실입니다.
 ? She said that King Sejong (made / had made) Hangeul in 1443. >> made :: 역사에 있었던 일은 과거형으로 씁니다.
 ## 말 옮기기 1: 보통 문장
 |바꿀 것|방법|
@@ -77,7 +77,7 @@
 ! **that과 if를 겹쳐 쓰지 마세요.** She asked **that if**(X)
 ! **아직 지나지 않은 때는 그대로 둘 수도 있습니다.** 오늘 들은 말을 오늘 옮기면 tomorrow를 그대로 써도 됩니다. 시험에서는 바꿉니다.
 ? 바른 문장은? (He said me the truth. / He told me the truth.) >> He told me the truth. :: tell + 사람입니다.
-? She asked if he (can / could) drive. >> could :: asked에 맞춰 한 칸 내려갑니다.
+? She asked if he (can / could) drive. 시제를 맞추면? >> could :: asked에 맞춰 한 칸 내려갑니다.
 ## 시험에는 이렇게 나옵니다
 |시험에서 묻는 말|푸는 방법|
 |**간접화법으로** 바꿔 쓰시오.|보통 문장, 질문, 명령 가운데 무엇인지 먼저 정하고 사·때·곳|
@@ -97,9 +97,9 @@
 |명령, 부탁|tell, ask + 사람 + (not) to부정사|
 ~ 사람, 때, 때와 곳을 바꾼다. 큰 줄기가 과거면 한 칸 아래로, 변하지 않는 사실은 그대로.
 =1
-@c 빈칸에 알맞은 말은? I knew that he ___ a good singer. :: was | is | will be | has been :: 큰 줄기가 과거 knew이므로 한 칸 내려갑니다.
-@c 빈칸에 알맞은 말은? She said she ___ help us with the project. :: would | will | can | may :: will이 한 칸 내려가면 would입니다.
-@c 빈칸에 알맞은 말은? The teacher told us that the moon ___ around the earth. :: goes | went | had gone | would go :: 변하지 않는 사실은 언제나 현재형입니다.
+@C 빈칸에 알맞은 말은? I thought that he ___ a good singer, but I was wrong. :: will be | has been | *was | is :: 큰 줄기가 과거 thought이므로 한 칸 내려갑니다.
+@C 빈칸에 알맞은 말은? She said she ___ help us with the project, but she didn't. :: may | can | *would | will :: will이 한 칸 내려가면 would입니다.
+@C 빈칸에 알맞은 말은? The teacher told us that the moon ___ around the earth. :: would go | *goes | go | had gone :: 변하지 않는 사실은 언제나 현재형입니다.
 @c 간접화법으로 바르게 바꾼 것은? He said, "I am hungry." :: He said that he was hungry. | He said that I am hungry. | He said that he is being hungry. | He told that he was hungry. :: I는 he로, am은 was로 바꿉니다.
 @c 간접화법의 빈칸에 알맞은 말은? She said, "I will leave tomorrow." → She said that she would leave ___. :: the next day | tomorrow | the day before | that day :: tomorrow는 the next day로 바뀝니다.
 @c 간접화법의 빈칸에 알맞은 말은? He said, "I saw the movie." → He said that he ___ the movie. :: had seen | has seen | sees | would see :: 과거형이 한 칸 내려가면 had p.p.입니다.
@@ -112,7 +112,7 @@
 @c 어법상 바른 문장은? :: We learned that World War II ended in 1945. | We learned that World War II had been ending in 1945. | We learned that World War II ends in 1945. | We learned that World War II would end in 1945. :: 역사에 있었던 일은 언제나 과거형입니다.
 @c 직접화법으로 바르게 되돌린 것은? He told me that he had lost his wallet. :: He said to me, "I lost my wallet." | He said to me, "I will lose my wallet." | He said to me, "You lost your wallet." | He said to me, "He loses his wallet." :: had p.p.는 과거형이나 have p.p.였고, 말한 사람은 자기를 I라고 합니다.
 @c 간접화법으로 바꿀 때 바뀐 말이 잘못된 것은? :: yesterday → the next day | now → then | here → there | today → that day :: yesterday는 the day before로 바뀝니다.
-@c 어법상 틀린 문장은? :: He asked me what did I want. | He asked me what I wanted. | He asked me if I wanted it. | He asked me to want nothing. :: 옮긴 질문은 주어 + 동사 순서입니다.
+@C 어법상 틀린 문장은? :: He asked me if I wanted it. | He asked me to wait there. | He asked me what I wanted. | *He asked me what did I want. :: 옮긴 질문은 주어 + 동사 순서입니다.
 @c 간접화법의 빈칸에 알맞은 말은? The guard said to us, "Don't take pictures." → The guard told us ___ pictures. :: not to take | to not taking | don't take | not taking :: 하지 말라는 말은 not to로 옮깁니다.
 @c 다음 대화를 한 문장으로 바르게 쓴 것은?\nYuna: Can I use your pen?\nMinho: Sure. :: Yuna asked Minho if she could use his pen. | Yuna asked Minho if she can use your pen. | Yuna told Minho that he could use her pen. | Yuna asked Minho that she could use his pen. :: 의문사가 없으므로 if, can은 could, your는 his로 바뀝니다.
 @c 빈칸에 차례대로 알맞은 말은?\nThe doctor ___ me to drink more water. He ___ that it was good for my skin. :: advised - said | said - told | advised - told | said - advised :: 사람 + to부정사가 오면 advised, that이 바로 오면 said입니다.
@@ -122,7 +122,7 @@
 @w 괄호 안의 말을 알맞은 모양으로 쓰세요. I thought it ___ rain, so I took an umbrella. (will) :: would :: thought에 맞춰 한 칸 내려갑니다.
 @w 간접화법으로 바꿔 쓰세요. She said, "I can swim." :: She said that she could swim. / She said she could swim. :: I는 she로, can은 could로 바꿉니다.
 @w 간접화법으로 바꿔 쓰세요. He said to me, "What are you doing?" :: He asked me what I was doing. :: 의문사 뒤를 주어 + 동사 순서로 되돌립니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. My brother asked that I was okay. :: My brother asked if I was okay. / My brother asked whether I was okay. :: 의문사가 없는 질문이므로 if나 whether입니다.
+@w asked는 그대로 두고 틀린 부분을 고쳐 다시 쓰세요. My brother asked that I was okay. :: My brother asked if I was okay. / My brother asked whether I was okay. / My brother asked me if I was okay. / My brother asked me whether I was okay. :: 의문사가 없는 질문이므로 if나 whether입니다.
 @w 간접화법으로 바꿔 쓰세요. Dad said to us, "Be quiet." :: Dad told us to be quiet. :: 명령은 told + 사람 + to부정사로 옮깁니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. We learned that ice was lighter than water. (변하지 않는 사실) :: We learned that ice is lighter than water. :: 변하지 않는 사실은 현재형으로 둡니다.
 @o 그녀는 나에게 내 이름이 무엇인지 물었다. :: She asked me what my name was. :: 의문사 + 주어 + 동사 순서이고, asked에 맞춰 was입니다.
@@ -133,5 +133,5 @@
 @w 간접화법으로 바꿔 쓰세요.\nMy friend said to me, "I have lost my key." :: My friend told me that he had lost his key. / My friend told me that she had lost her key. / My friend told me that they had lost their key. / My friend told me he had lost his key. / My friend told me she had lost her key. :: said to는 told로, I는 친구로, have lost는 had lost로 바꿉니다.
 @w 간접화법으로 바꿔 쓰세요.\nThe man said to her, "Can you speak Korean?" :: The man asked her if she could speak Korean. / The man asked her whether she could speak Korean. :: 의문사가 없으므로 if, can은 could로 내려갑니다.
 @w 직접화법으로 바꿔 쓰세요.\nThe teacher told us not to be late the next day. :: The teacher said to us, "Don't be late tomorrow." / The teacher said to us, "Do not be late tomorrow." :: not to be는 Don't be로, the next day는 tomorrow로 되돌립니다.
-@c 간접화법으로 바르게 바꾼 것은? :: "What time is it?" he asked me. → He asked me what time it was. | "I was sick," she said. → She said that I had been sick. | "Go home," Dad said to me. → Dad said me to go home. | "Do you like it?" he asked. → He asked that I liked it. :: 차례로 she had been sick, told me to go home, asked if I liked it이 맞습니다.
-@c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nOur science teacher told us that light (A)[travels / traveled] faster than sound. Then he asked us (B)[if / that] we had ever seen lightning. He (C)[said / told] us to count the seconds before the thunder. :: travels - if - told | travels - that - said | traveled - if - told | traveled - that - said :: (A) 변하지 않는 사실, (B) '본 적이 있는지', (C) tell + 사람 + to부정사입니다.
+@c 간접화법으로 바르게 바꾼 것은? :: "What time is it?" he asked me. → He asked me what time it was. | "I was sick," she said. → She said that I had been sick. | "Go home," Dad said to me. → Dad said me to go home. | "Do you like it?" he asked. → He asked that I liked it. :: 의문사가 있는 질문은 ask + 사람 + 의문사 + 주어 + 동사로 옮깁니다. 나머지는 asked if I liked it, said that she had been sick, told me to go home이 맞습니다.
+@C (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nOur science teacher (A)[said / told] us that light travels faster than sound. Then he asked us (B)[if / that] we had ever seen lightning. He told us (C)[count / to count] the seconds before the thunder. :: told - that - count | said - that - count | said - if - to count | *told - if - to count :: (A) 바로 뒤에 사람 us가 옴, (B) '본 적이 있는지', (C) tell + 사람 뒤에는 to부정사입니다.

@@ -30,6 +30,10 @@ for k,h in H.items():
     for i,(q,x,l) in enumerate(zip(qs,Q,L),1):
         if not q.get('x'):continue
         op=re.findall(r'<li><i>.</i>(.*?)</li>',x) or list('①②③④⑤'[:len(q['o'])]);G={key(o):q['x'][j] for j,o in enumerate(q['o']) if j!=q['a']};n=0
+        while '<span class="nw">' in l:   # 줄 끝에서 갈라지지 않게 묶은 표시는 벗기고 읽는다
+            m=re.sub(r'<span class="nw">([^<]*)</span>',r'\1',l)
+            if m==l:break
+            l=m
         for z,y in re.findall(r'<span class="ox"><b>([①-⑤]+)</b>(.*?)</span>',l):
             for c in z:
                 n+=1;wx+=1

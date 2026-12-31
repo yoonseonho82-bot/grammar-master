@@ -91,7 +91,7 @@ some of **them**이라고 쓰면 고리가 없어 틀립니다. them을 쓰려�
 =1
 @c 빈칸에 알맞은 말은? My English teacher, ___ is from Australia, loves kimchi. :: who | that | which | whom :: 사람이고 쉼표 뒤이므로 who입니다.
 @c 다음 문장을 바르게 이어 읽은 것은? I called Tom, who didn't answer. :: 나는 톰에게 전화했는데, 그는 받지 않았다. | 나는 전화를 받지 않은 톰에게 전화했다. | 전화를 받지 않은 톰이 나에게 전화했다. | 톰이 받지 않아서 나는 전화하지 않았다. :: 쉼표 뒤의 who는 '그런데 그는'으로 이어 읽습니다.
-@c 다음 문장에서 which가 가리키는 것은? He broke the rule, which surprised me. :: 그가 규칙을 어긴 것 | 규칙 | 그 | 나 :: 나를 놀라게 한 것은 앞 문장 전체입니다.
+@C 다음 문장에서 which가 가리키는 것은? Jina came to school at six, which surprised me. :: *지나가 여섯 시에 학교에 온 것 | 나 | 지나 | 학교 :: 나를 놀라게 한 것은 앞 문장 전체입니다.
 @c 빈칸에 알맞은 말은? The girl with ___ I talked is my neighbor. :: whom | who | that | which :: 전치사 바로 뒤에는 whom입니다.
 @c 빈칸에 알맞은 말은? This is the drawer in ___ I keep my letters. :: which | that | where | what :: 전치사 뒤에는 that을 쓸 수 없고, 서랍은 사람이 아닙니다.
 @c 전치사를 앞으로 바르게 데려온 것은? the chair which he is sitting on :: the chair on which he is sitting | the chair on that he is sitting | the chair on he is sitting | the chair on which he is sitting on :: 전치사 + which로 쓰고, 끝에 또 남기지 않습니다.
@@ -114,16 +114,16 @@ some of **them**이라고 쓰면 고리가 없어 틀립니다. them을 쓰려�
 @w 쉼표와 관계대명사를 써서 한 문장으로 쓰세요. I met Ms. Oh, and she gave me a book. → I met Ms. Oh, ___ gave me a book. (한 단어) :: who :: and she를 who 하나로 바꿉니다.
 @w 전치사를 관계대명사 앞에 두어 바꿔 쓰세요. The man whom I work for is kind. :: The man for whom I work is kind. :: for를 whom 앞으로 데려옵니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. My car, that I bought in 2015, still runs well. :: My car, which I bought in 2015, still runs well. :: 쉼표 뒤에는 that을 쓰지 못합니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. The person to who I sent the email is Mr. Seo. :: The person to whom I sent the email is Mr. Seo. :: 전치사 바로 뒤에는 whom입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. The person to who I sent the email is Mr. Seo. :: The person to whom I sent the email is Mr. Seo. / The person whom I sent the email to is Mr. Seo. / The person who I sent the email to is Mr. Seo. :: 전치사 바로 뒤에는 whom입니다.
 @w 빈칸에 알맞은 한 단어를 쓰세요. She has a lot of books, most of ___ are novels. :: which :: 접속사가 없고 앞의 명사가 책입니다.
 @w 빈칸에 알맞은 말을 두 단어로 쓰세요. The year ___ my parents married was 2008. (전치사 + 관계대명사) :: in which :: in the year이므로 in which이고, when과 같습니다.
 @o 우리는 부산에 갔는데, 그곳은 바람이 많이 불었다. :: We went to Busan, which was very windy. :: which가 부산을 받아 was의 주어가 됩니다.
-@o 이것은 우리 할아버지가 사시던 집이다. :: This is the house in which my grandfather lived. :: 뒤가 온전하므로 in which입니다.
+@o 이것은 우리 할아버지가 사시던 집이다. :: This is the house in which my grandfather lived. / This is the house which my grandfather lived in. :: 뒤가 온전하므로 in which입니다.
 @o 그녀는 네 과목을 공부하는데, 그중 하나는 미술이다. :: She studies four subjects, one of which is art. :: one of which가 '그중 하나는'입니다.
 @o 우리 누나는 상을 받았는데, 그것은 우리 모두를 기쁘게 했다. :: My sister won the prize, which made us all happy. :: which가 앞 문장 전체를 받습니다.
 =4
 @w 전치사를 관계대명사 앞에 두어 한 문장으로 쓰세요.\nThe hotel was near the beach. We stayed at the hotel. :: The hotel at which we stayed was near the beach. :: stay at the hotel의 at을 which 앞으로 데려옵니다.
-@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nI have two brothers, both of them play the drums. :: I have two brothers, both of whom play the drums. / I have two brothers, and both of them play the drums. :: 두 문장을 잇는 고리가 필요하므로 whom으로 바꾸거나 and를 넣습니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nI have two brothers, both of them play the drums. :: I have two brothers, both of whom play the drums. / I have two brothers, and both of them play the drums. / I have two brothers. Both of them play the drums. / I have two brothers who both play the drums. :: 두 문장을 잇는 고리가 필요하므로 whom으로 바꾸거나 and를 넣습니다.
 @w 조건에 맞게 영어로 쓰세요. '그는 약속을 어겼는데, 그것이 나를 슬프게 했다.'\n조건: broke his promise와 쉼표 + 관계대명사, make, sad를 쓰되 필요하면 모양을 바꿀 것 :: He broke his promise, which made me sad. :: which가 앞 문장 전체를 받습니다.
 @c 어법상 바른 것끼리 묶은 것은?\nⓐ The bus for which we waited never came.\nⓑ Seoul, that is the capital of Korea, is crowded.\nⓒ The knife with that he cut the rope was old.\nⓓ She teaches children, many of whom come from abroad. :: ⓐ, ⓓ | ⓐ, ⓑ | ⓑ, ⓒ | ⓒ, ⓓ :: ⓑ는 쉼표 뒤이므로 which, ⓒ는 전치사 뒤이므로 with which입니다.
 @c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nThe age (A)[which / at which] children start school is different in each country. My cousin, (B)[who / that] lives in Finland, started at seven. He has ten classmates, three of (C)[them / whom] speak Korean. :: at which - who - whom | which - who - them | at which - that - whom | which - that - them :: (A) 뒤가 온전함, (B) 쉼표 뒤, (C) 접속사가 없으므로 whom입니다.

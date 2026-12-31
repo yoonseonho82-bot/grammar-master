@@ -1,0 +1,80 @@
+@1
+- If you have a boat, take me there. | If I get a boat, I will call you. | If it is windy, we won't sail. :: 현재형을 쓴, 있을 수 있는 일의 조건입니다.
+@2
+- be :: 가정법의 if 쪽에는 원형 be가 아니라 were를 씁니다.
+- is :: 큰 줄기가 would이므로 현재형이 짝이 되지 않습니다.
+- will be :: if 쪽에는 will을 쓰지 않습니다.
+@3
+- went to :: 지난 일이 아니라 지금의 상상이므로 would가 필요합니다.
+- will go | go :: 과거형 lived와 짝이 되는 것은 would + 원형입니다.
+@4
+- were :: 큰 줄기에 will이 있으므로 상상의 were가 짝이 되지 않습니다.
+- will be :: 조건의 곁가지에는 앞일이라도 현재형을 씁니다.
+- had been :: 내일의 일이므로 had p.p.가 맞지 않습니다.
+@5
+- 나는 남자 형제가 있었다. :: 과거의 일이 아니라 지금의 일입니다.
+- 나는 형과 자주 논다. :: 형이 없으므로 놀 수 없습니다.
+- 나는 남자 형제가 있다. :: 상상과 사실은 반대이므로 형제가 없습니다.
+@6
+- am :: 내가 너일 수는 없으므로 현재형이 맞지 않습니다.
+- be :: 원형 be는 if 쪽의 엔진으로 쓰지 않습니다.
+- had :: '너를 가졌다면'이 되어 뜻이 맞지 않습니다.
+@7
+- learns | to learn | learned :: 조동사 could 바로 뒤에는 동사원형만 옵니다.
+@8
+- must :: '틀림없이 ~할 것이다'나 '~해야 한다'라는 뜻입니다.
+- should :: '~해야 한다'라는 뜻입니다.
+- has to :: 주어와 함께 '~해야 한다'라는 뜻이 됩니다.
+@9
+- If I weren't rich, I could buy the house. :: 지금 부자가 아니라는 사실을 뒤집지 않았습니다.
+- If I were rich, I couldn't buy the house. :: 뒤쪽을 뒤집지 않아 살 수 없다고 했습니다.
+- If I am rich, I can buy the house. :: 있을 수 있는 일의 조건이 되어 지금 사실의 반대가 아닙니다.
+@10
+- will :: if 쪽에는 will을 쓰지 않습니다.
+- is to :: 큰 줄기가 would이므로 is가 아니라 were입니다.
+- had to be :: had to be 뒤에는 원형 rise가 올 수 없습니다.
+@11
+- If the weather is good, I will walk to school. :: 있을 수 있는 일에 현재형과 will을 쓴 바른 문장입니다.
+- If I were a bird, I would fly to school. :: were와 would가 짝을 이룬 바른 문장입니다.
+- If I had wings, I would fly to school. :: had와 would가 짝을 이룬 바른 문장입니다.
+@12
+- 방이 작았지만 침대와 책상이 있었다. :: 지난 일이 아니라 지금의 처지입니다.
+- 방이 커서 침대와 책상이 있다. :: 방이 작지 않다는 것은 상상이므로 실제로는 작습니다.
+- 방이 작지만 침대와 책상이 있다. :: 둘 수 있다는 것은 상상이므로 실제로는 둘 수 없습니다.
+@13
+- As Tom speaks Korean, I can talk with him. :: 앞쪽과 뒤쪽을 모두 뒤집지 않았습니다.
+- As Tom doesn't speak Korean, I can talk with him. :: 뒤쪽을 뒤집지 않았습니다.
+- As Tom didn't speak Korean, I couldn't talk with him. :: 지금의 일이므로 과거형이 아니라 현재형으로 옮깁니다.
+@14
+- What would you did if you lost your passport? :: would 뒤에는 원형 do가 와야 합니다.
+- What will you do if you lost your passport? :: 과거형 lost와 will을 섞었습니다.
+- What would you do if you would lose your passport? :: if 쪽에는 would를 쓰지 않습니다.
+@15
+- I would be glad [if] he called. :: '그가 전화하면'이라는 뜻입니다.
+- [If] he calls, tell me. :: '그가 전화하거든'이라는 뜻입니다.
+- [If] he liked me, he would call me. :: '그가 나를 좋아한다면'이라는 뜻입니다.
+@16
+- knew - will :: 과거형 knew와 will은 짝이 되지 않습니다.
+- know - would :: 현재형 know와 would는 짝이 되지 않습니다.
+- know - will :: 주소를 모른다고 했으므로 있을 수 있는 일의 조건이 아닙니다.
+@17
+- 이미 끝난 일 | 지난해 | 어제 :: 지난 일의 상상이면 had p.p.와 would have p.p.를 씁니다.
+@18
+- If I were a doctor, I could help sick people. :: were와 could가 짝을 이룬 바른 문장입니다.
+- If I become a doctor, I will help sick people. :: 있을 수 있는 일에 현재형과 will을 쓴 바른 문장입니다.
+- As I'm not a doctor, I can't help sick people. :: 사실을 As로 나타낸 바른 문장입니다.
+@19
+- I see a dentist | I will see a dentist :: were와 짝이 되려면 현재형이나 will이 아니라 would를 씁니다.
+- I saw a dentist :: 뒤쪽에는 과거형이 아니라 would + 원형을 씁니다.
+@20
+- 고칠 필요 없음 :: should 뒤에 동사가 없습니다.
+- would have :: if 쪽에는 would를 쓰지 않습니다.
+- should had :: should 뒤에는 과거형 had가 아니라 원형 have가 옵니다.
+@34
+- 지수는 앞으로 자주 올 것이다. :: 앞으로의 일이 아니라 지금의 처지를 말합니다.
+- 지수는 개를 무서워하지 않아서 자주 온다. :: 무서워하지 않는다는 것은 상상이므로 실제로는 무서워합니다.
+- 지수는 개를 무서워했지만 자주 왔다. :: 지난 일이 아니고, 자주 오지도 않습니다.
+@35
+- ⓒ, ⓓ :: ⓓ는 if 쪽에 would를 썼으므로 틀립니다.
+- ⓑ, ⓓ :: ⓑ는 can을 could로, ⓓ는 would try를 tried로 고쳐야 합니다.
+- ⓐ, ⓑ :: ⓑ는 과거형 spoke와 can을 섞었으므로 틀립니다.

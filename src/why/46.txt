@@ -1,0 +1,80 @@
+@1
+- closes :: 도착한 과거보다 앞선 일에 현재형을 쓸 수 없습니다.
+- will close :: 이미 지난 일이므로 will이 맞지 않습니다.
+- has closed :: 기준이 지금이 아니라 도착한 과거이므로 has가 아니라 had입니다.
+@2
+- 전화하지 못한 일 :: 전화하지 못한 일은 과거형 couldn't이므로 나중입니다.
+- 두 일이 동시에 일어남 :: had p.p.는 두 일의 때가 다르다는 표시입니다.
+- 알 수 없음 :: had p.p.를 보면 먼저 일어난 일을 알 수 있습니다.
+@3
+- He had seen not the sign. :: not은 p.p. 뒤가 아니라 had 바로 뒤에 옵니다.
+- He didn't had seen the sign. :: 과거완료의 부정에는 didn't를 쓰지 않습니다.
+- He hadn't saw the sign. :: had 뒤에는 과거형 saw가 아니라 p.p. seen이 옵니다.
+@4
+- had ran :: had 뒤에는 과거형 ran이 아니라 p.p. run이 옵니다.
+- runs :: 과거보다 앞선 일에 현재형을 쓸 수 없습니다.
+- has run :: 기준이 경찰이 온 과거이므로 has가 아니라 had입니다.
+@5
+- did :: did 뒤에는 p.p. flown이 올 수 없습니다.
+- was :: 그녀가 비행기를 탄 것이므로 수동태 was flown이 맞지 않습니다.
+- has :: 기준이 지난해이므로 has가 아니라 had입니다.
+@6
+- 파티가 끝나기 전에 우리가 도착했다. | 우리가 도착한 뒤에 파티가 끝났다. :: 파티가 끝난 것이 도착보다 먼저입니다.
+- 우리가 도착하자 파티가 끝났다. :: 도착과 함께 끝난 것이 아니라 그 전에 이미 끝나 있었습니다.
+@7
+- walked | walks | walk :: had been 뒤에서 '하고 있던 중'을 나타내려면 -ing가 필요합니다.
+@8
+- reading | reads | to read :: will have 뒤에는 p.p.만 올 수 있습니다.
+@9
+- He was sad because he ___ the game. (lose) :: 슬펐던 것보다 진 것이 먼저이므로 had lost가 됩니다.
+- When I got home, everyone ___ to bed. (go) :: 집에 온 것보다 잠자리에 든 것이 먼저이므로 had gone이 됩니다.
+- I knew the story because I ___ the book. (read) :: 알았던 것보다 읽은 것이 먼저이므로 had read가 됩니다.
+@10
+- has broken :: 기준이 과거 told이므로 has가 아니라 had입니다.
+- had broke :: had 뒤에는 과거형 broke가 아니라 p.p. broken이 옵니다.
+- breaks :: 말하기 전에 깨뜨렸으므로 현재형이 맞지 않습니다.
+@11
+- The bus left before I arrived. :: before가 차례를 알려 주므로 과거형으로도 바릅니다.
+- When I arrived, the bus had already left. | The bus had left before I arrived. :: 먼저 떠난 일에 had left를 쓴 바른 문장입니다.
+@12
+- When he ate all the cookies, I had opened the box. | When I had opened the box, he ate all the cookies. :: 나중에 일어난 '상자를 연 일'에 had를 붙였습니다.
+- When I open the box, he had eaten all the cookies. :: 지난 일이므로 open이 아니라 opened입니다.
+@13
+- We [had] eaten dinner. :: p.p. eaten 앞에서 과거완료를 만듭니다.
+- We [had] never met before. :: p.p. met 앞에서 과거완료를 만듭니다.
+- We [had] been waiting. :: been waiting 앞에서 과거완료 진행형을 만듭니다.
+@14
+- She knows him for a year when they got married. :: 결혼한 과거까지 이어진 일이므로 현재형이 맞지 않습니다.
+- She had been knowing him for a year when they got married. :: know는 -ing로 쓰지 않는 동사입니다.
+- She has known him for a year when they got married. :: 기준이 결혼한 과거이므로 has가 아니라 had입니다.
+@15
+- had - had :: 첫 자리는 now가 기준이므로 has입니다.
+- had - has :: 두 자리가 서로 뒤바뀌었습니다.
+- has - has :: 둘째 자리는 then이 기준이므로 had입니다.
+@16
+- He [had been] sick since Monday when I called. :: since Monday가 있으므로 그때까지 이어진 일입니다.
+- I [had lived] there for a year when he came. :: for a year가 있으므로 그때까지 이어진 일입니다.
+- The class [had just begun] when I sat down. :: just가 있으므로 '막 ~했다'입니다.
+@17
+- By next year, he will have finished school. :: 앞날이 기준이므로 will have p.p.가 바릅니다.
+- By last year, he had finished school. :: 과거가 기준이므로 had p.p.가 바릅니다.
+- He finished school last year. :: last year에 과거형을 쓴 바른 문장입니다.
+@18
+- spills :: 바닥이 젖어 있던 때보다 앞선 일이므로 현재형이 맞지 않습니다.
+- has spilled :: 기준이 과거 was이므로 has가 아니라 had입니다.
+- will spill :: 이미 일어난 일이므로 will이 맞지 않습니다.
+@19
+- 그녀는 내 인사를 듣고 떠났다. :: 인사를 듣기 전에 떠났습니다.
+- 그녀가 떠나기 전에 나는 인사했다. | 내가 인사한 뒤에 그녀는 떠났다. :: 떠난 것이 인사보다 먼저입니다.
+@20
+- 고칠 필요 없음 :: 기준이 과거 didn't watch이므로 have seen이 맞지 않습니다.
+- was seeing :: 이미 본 경험이므로 진행형이 맞지 않습니다.
+- see :: 지난 일이므로 현재형 see가 맞지 않습니다.
+@34
+- The bread had burned when I opened the oven. (타다 → 열다) :: had burned이므로 탄 것이 먼저라는 차례가 바릅니다.
+- She said she had lost her ring. (잃다 → 말하다) :: had lost이므로 잃은 것이 먼저라는 차례가 바릅니다.
+- I had met her before she became famous. (만나다 → 유명해지다) :: had met이므로 만난 것이 먼저라는 차례가 바릅니다.
+@35
+- had - have - had :: (B)는 깨어난 과거가 기준이므로 had이고, (C)는 지금까지이므로 have입니다.
+- has - had - have :: (A)는 깨어난 과거가 기준이므로 has가 아니라 had입니다.
+- has - have - had :: 세 곳의 기준이 모두 뒤바뀌었습니다.

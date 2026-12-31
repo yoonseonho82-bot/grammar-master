@@ -1,0 +1,84 @@
+@1
+- It was that Minsu broke my window. :: 힘줄 말 Minsu가 It was와 that 사이에 있지 않습니다.
+- Minsu was it that broke my window. :: It was가 맨 앞에 오지 않았습니다.
+- It was broke my window that Minsu. :: was 뒤에 동사 broke가 바로 와서 문장이 되지 않습니다.
+@2
+- At the station it was that we. :: It was가 맨 앞에 오지 않았고 met도 빠졌습니다.
+- It was met that we at the station. :: It was와 that 사이에 met이 들어갔습니다.
+- It was we that met at the station. :: at the station이 아니라 we를 힘준 문장입니다.
+@3
+- I finished did my homework. :: did는 동사 뒤가 아니라 앞에 옵니다.
+- I did finished my homework. | I do finished my homework. :: 힘주는 do 뒤에는 과거형이 아니라 원형이 옵니다.
+@4
+- so | much :: 명사 place 앞에서 '바로 그'라는 뜻이 되지 않습니다.
+- such :: the such로 쓰지 않습니다.
+@5
+- did I seen :: p.p. seen과 함께 쓰는 것은 did가 아니라 have입니다.
+- I seen have :: I가 맨 앞에 와서 의문문 순서가 아닙니다.
+- I have seen :: 부정어가 앞에 왔는데 순서를 뒤집지 않았습니다.
+@6
+- did I knew :: did 뒤에는 과거형 knew가 아니라 원형 know가 옵니다.
+- I knew :: 부정어가 앞에 왔는데 순서를 뒤집지 않았습니다.
+- knew I :: 일반동사는 직접 앞으로 나오지 않고 did를 빌립니다.
+@7
+- is come the teacher :: is와 come을 겹쳐 쓸 수 없습니다.
+- does the teacher come :: 장소나 방향이 앞에 오면 does를 빌리지 않습니다.
+- the teacher come :: 순서를 뒤집지 않았고, 하나이므로 comes여야 합니다.
+@8
+- she lived :: 큰 줄기의 주어와 동사이므로 뺄 수 없습니다.
+- in Mokpo :: 어디에 살았는지 알 수 없게 됩니다.
+- When :: When을 빼면 '젊었을 때'라는 뜻이 사라집니다.
+@9
+- if you possible :: you 뒤에 be동사가 없고, 사람은 possible하지 않습니다.
+- if it possible :: it 뒤에 be동사 is가 없습니다.
+- if possible is :: 주어 it이 빠졌고 순서도 틀렸습니다.
+@10
+- from | is from Gwangju :: Mr. Shin이 어디 출신인지 말하는 큰 줄기의 말입니다.
+- Gwangju :: Mr. Shin이 온 곳의 이름입니다.
+@11
+- [It] was last week that we moved. :: We moved last week이 맞춰지는 강조입니다.
+- [It] was Jane that called me. :: Jane called me가 맞춰지는 강조입니다.
+- [It] is this song that I love. :: I love this song이 맞춰지는 강조입니다.
+@12
+- They [do] their best. :: do their best의 do로 '하다'입니다.
+- I [do] the dishes every night. :: do the dishes의 do로 '하다'입니다.
+- We [do] yoga on Mondays. :: do yoga의 do로 '하다'입니다.
+@13
+- He hardly said a word. :: hardly가 동사 앞의 제자리에 있는 바른 문장입니다.
+- He said hardly anything. :: hardly가 anything을 꾸미는 바른 문장입니다.
+- Hardly did he say a word. :: Hardly 뒤에 의문문 순서를 쓴 바른 문장입니다.
+@14
+- Down the hill did run the children. | Down the hill did the children run. :: 방향을 나타내는 말이 앞에 오면 did를 쓰지 않습니다.
+- Down the hill the children ran did. :: did가 끝에 남아 쓰일 곳이 없습니다.
+@15
+- Did she only then understand the joke? :: 의문문이 되었습니다.
+- She only understands the joke then. :: did가 있으므로 현재형이 아니라 과거형입니다.
+- She didn't understand the joke then. :: only then은 '그때서야 이해했다'이지 '이해하지 못했다'가 아닙니다.
+@16
+- stand did - were :: did는 동사 뒤에 쓰지 않습니다.
+- stood - they were :: not only 뒤는 they were가 아니라 were they입니다.
+- did stand - they were :: 장소 뒤에는 did를 빌리지 않고, not only 뒤는 were they입니다.
+@17
+- my sister can be played, too :: 언니가 연주되는 것이 됩니다.
+- my sister does play the piano, too :: 앞에 can이 나왔으므로 does가 아니라 can입니다.
+- my sister can plays the piano, too :: can 뒤에는 plays가 아니라 원형 play가 옵니다.
+@18
+- 아기는 자정이 되기 전에 잠들었다. :: 자정 전이 아니라 자정이 되어서야 잠들었습니다.
+- 아기는 자정까지 잠을 잤다. :: 자정까지 잔 것이 아니라 그때부터 잤습니다.
+- 아기는 자정에도 잠들지 않았다. :: 자정이 되었을 때는 잠들었습니다.
+@19
+- A small cat was among the flowers. :: A small cat에 was를 쓴 바른 문장입니다.
+- Among the flowers was a small cat. :: 뒤에 있는 a small cat에 맞춘 바른 문장입니다.
+- Among the flowers were two small cats. :: 뒤에 있는 two small cats에 맞춘 바른 문장입니다.
+@20
+- did I heard :: did 뒤에는 heard가 아니라 원형 hear가 옵니다.
+- heard I :: 일반동사는 직접 앞으로 나오지 않고 did를 빌립니다.
+- 고칠 필요 없음 :: Not until 덩어리가 앞에 왔으므로 순서를 뒤집어야 합니다.
+@34
+- ⓑ, ⓓ :: ⓑ와 ⓓ는 모두 가주어 It입니다.
+- ⓐ, ⓑ :: ⓑ는 lucky no one was hurt가 맞춰지지 않으므로 가주어입니다.
+- ⓒ, ⓓ :: ⓓ는 clear he made a mistake가 맞춰지지 않으므로 가주어입니다.
+@35
+- he eats - hungry - are :: (A)는 부정어 Rarely가 앞에 왔으므로 does he eat입니다.
+- he eats - hungrily - is :: 세 곳이 모두 맞지 않습니다.
+- does he eat - hungrily - is :: (B)는 he is hungry에서 온 말이므로 hungrily가 아니고, (C)는 두 병이므로 are입니다.

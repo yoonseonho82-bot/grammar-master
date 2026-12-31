@@ -139,7 +139,7 @@
 @o 그는 거의 화를 내지 않는다. (Rarely로 시작) :: Rarely does he get angry. :: 부정어 Rarely가 앞에 왔으므로 의문문 순서입니다.
 =4
 @w Never로 시작하여 다시 쓰세요.\nI have never heard such a beautiful voice. :: Never have I heard such a beautiful voice. :: 부정어가 앞에 오면 의문문 순서입니다.
-@w It was ~ that을 써서 밑줄 친 말을 힘주어 다시 쓰세요.\nMy uncle gave me [this watch]. :: It was this watch that my uncle gave me. :: 힘줄 말을 It was와 that 사이에 끼웁니다.
+@w It was ~ that을 써서 밑줄 친 말을 힘주어 다시 쓰세요.\nMy uncle gave me [this watch]. :: It was this watch that my uncle gave me. / It was this watch which my uncle gave me. :: 힘줄 말을 It was와 that 사이에 끼웁니다.
 @w 조건에 맞게 영어로 쓰세요. '그녀가 떠난 뒤에야 나는 그녀가 그리웠다.'\n조건: Only after she left로 시작하고 miss를 쓸 것 :: Only after she left did I miss her. :: Only ~가 앞에 왔으므로 did + 주어 + 원형으로 뒤집습니다. left가 아니라 큰 줄기를 뒤집는 데 조심하세요.
 @c 밑줄 친 It이 힘주는 문장(강조)에 쓰인 것끼리 묶은 것은?\nⓐ [It] was Yuna that I wanted to see.\nⓑ [It] is lucky that no one was hurt.\nⓒ [It] was at noon that the alarm rang.\nⓓ [It] is clear that he made a mistake. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓐ와 ⓒ는 It was와 that을 지우면 문장이 맞춰집니다. ⓑ와 ⓓ는 가주어입니다.
 @c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nRarely (A)[he eats / does he eat] breakfast. When (B)[hungry / hungrily], he just drinks milk. Next to his bed (C)[is / are] always two bottles of milk. :: does he eat - hungry - are | does he eat - hungrily - is | he eats - hungry - are | he eats - hungrily - is :: (A) rarely는 부정어, (B) he is가 빠진 보어 자리, (C) 주어는 뒤에 있는 two bottles입니다.

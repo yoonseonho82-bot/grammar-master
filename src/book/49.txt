@@ -51,7 +51,7 @@
 * He talks as if he had seen a ghost. = 그는 마치 유령을 봤던 것처럼 말한다. (보지 않았다)
 as though도 같은 뜻입니다.
 ? She acts as if she (knows / knew) everything. 사실은 모른다면? >> knew :: 사실과 반대입니다.
-? He looks as if he (didn't sleep / hadn't slept) last night. >> hadn't slept :: 보이는 때보다 앞선 어젯밤의 일입니다.
+? He looked as if he (doesn't sleep / hadn't slept) for days. >> hadn't slept :: 보이던 때보다 앞선 일입니다.
 ## Without, But for: ~이 없다면
 if가 없어도 상상입니다. **때는 큰 줄기**를 보고 압니다.
 |때|풀어 쓰면|큰 줄기|
@@ -60,7 +60,7 @@ if가 없어도 상상입니다. **때는 큰 줄기**를 보고 압니다.
 * Without water, we could not live. = 물이 없다면 우리는 살 수 없을 것이다. (= If it were not for water)
 * Without your help, I would have failed. = 네 도움이 없었다면 나는 실패했을 것이다. (= If it had not been for your help)
 ? But for the map, we would have gotten lost.의 때는? (지금 / 그때) >> 그때 :: would have p.p.입니다.
-? Without music, life (would be / will be) boring. >> would be :: 상상입니다.
+? Without music, life (would be / will be) boring. '없다면'이라는 상상이면? >> would be :: 상상입니다.
 ## if가 사라지면 순서가 바뀐다
 if를 빼면 그 표시로 **were, had, should가 주어 앞으로** 나옵니다.
 %ifdrop|If I had known it이 Had I known it으로|rows
@@ -76,7 +76,7 @@ if를 빼면 그 표시로 **were, had, should가 주어 앞으로** 나옵니�
 * It's time you went to bed. = 네가 잠자리에 들 시간이다.
 **would rather + 주어 + 과거형**도 바람을 말합니다. '~하면 좋겠는데'라는 뜻입니다.
 * I'd rather you came tomorrow. = 네가 내일 오면 좋겠는데.
-? It's time we (leave / left). >> left :: 과거형을 씁니다. for us to leave로도 쓸 수 있습니다.
+? It's time we (will leave / left). >> left :: 과거형을 씁니다. for us to leave로도 쓸 수 있습니다.
 ## 자주 틀리는 것
 ! **if 쪽에 would have p.p.를 쓰지 마세요.** If I **would have known**(X) → If I **had known**(O)
 ! **had had에 놀라지 마세요.** 앞은 조동사, 뒤는 '가지다'의 p.p.입니다.
@@ -111,13 +111,13 @@ if를 빼면 그 표시로 **were, had, should가 주어 앞으로** 나옵니�
 @c 다음 문장의 뜻은? He spends money as if he were rich. :: 그는 마치 부자인 것처럼 돈을 쓴다. | 그는 부자라서 돈을 쓴다. | 그는 부자였던 것처럼 돈을 썼다. | 그는 부자가 되려고 돈을 아낀다. :: as if + 과거형은 '마치 ~인 것처럼'이고, 사실은 부자가 아닙니다.
 @c 빈칸에 알맞은 말은? ___ the sun, nothing could live on earth. :: Without | If | As if | Unless :: 뒤에 명사만 있고 큰 줄기가 could + 원형입니다.
 @c if를 바르게 뺀 것은? If I were a dolphin, I would swim all day. :: Were I a dolphin, I would swim all day. | I were a dolphin, I would swim all day. | Was a dolphin I, I would swim all day. | Would I were a dolphin, I swim all day. :: if를 빼면 were가 주어 앞으로 나옵니다.
-@c 빈칸에 알맞은 말은? It's time you ___ your room. :: cleaned | clean | will clean | have cleaned :: It's time + 주어 + 과거형입니다.
+@C 빈칸에 알맞은 말은? It's time you ___ your room. :: have cleaned | will clean | *cleaned | to clean :: It's time + 주어 + 과거형입니다.
 =2
 @c 어법상 틀린 문장은? :: If I would have known the answer, I would have told you. | If I had known the answer, I would have told you. | If I knew the answer, I would tell you. | Had I known the answer, I would have told you. :: if 쪽에는 would have p.p.를 쓰지 않습니다.
 @c 사실로 바르게 바꾼 것은? If he had been careful, he wouldn't have broken the cup. :: As he wasn't careful, he broke the cup. | As he was careful, he didn't break the cup. | As he isn't careful, he breaks the cup. | As he wasn't careful, he didn't break the cup. :: 양쪽을 뒤집고 때를 과거형으로 옮깁니다.
 @c 두 문장의 뜻이 같은 것은? :: I'm sorry I can't stay longer. / I wish I could stay longer. | I'm sorry I can't stay longer. / I wish I can't stay longer. | I'm sorry I was rude. / I wish I weren't rude. | I'm sorry I was rude. / I wish I had been rude. :: 부정을 긍정으로 뒤집고 can을 could로 보냅니다.
 @c 빈칸에 차례대로 알맞은 말은?\nI ___ you will get well soon. I ___ I were with you now. :: hope - wish | wish - hope | hope - hope | wish - wish :: 이루어질 수 있는 일에는 hope, 사실과 반대되는 일에는 wish입니다.
-@c 다음 문장과 뜻이 같은 것은? Without your map, we would have been lost. :: If it had not been for your map, we would have been lost. | If it were not for your map, we would have been lost. | If we had had your map, we would have been lost. | If it is not for your map, we will be lost. :: 큰 줄기가 would have p.p.이므로 그때의 상상입니다.
+@C 다음 문장과 뜻이 같은 것은? Without your map, we would have been lost. :: *If it had not been for your map, we would have been lost. | If it is not for your map, we will be lost. | If it were not for your map, we would be lost. | If we had had your map, we would have been lost. :: 큰 줄기가 would have p.p.이므로 그때의 상상입니다.
 @c 어법상 바른 문장은? :: She talked as if she had met the king herself. | She talked as if she has met the king herself. | She talks as if she meet the king herself. | She talked as if had she met the king herself. :: 말하던 때보다 앞선 일을 상상하므로 had p.p.입니다.
 @c 밑줄 친 had의 쓰임이 나머지와 다른 것은? :: [Had] he left earlier, he would have met us. | He [had] left when I came. | He said he [had] left early. | I knew that he [had] left. :: if가 빠져 주어 앞으로 나온 가정법의 had입니다. 나머지는 과거완료입니다.
 @c 빈칸에 차례대로 알맞은 말은?\nIf I ___ more carefully then, I ___ in the hospital now. :: had driven - wouldn't be | drove - wouldn't be | had driven - wouldn't have been | drove - won't be :: 앞은 그때, 뒤는 now가 있는 지금의 상상입니다.
@@ -137,6 +137,6 @@ if를 빼면 그 표시로 **were, had, should가 주어 앞으로** 나옵니�
 =4
 @w I wish를 써서 같은 뜻의 문장으로 바꿔 쓰세요.\nI'm sorry that I didn't bring my camera. :: I wish I had brought my camera. / I wish that I had brought my camera. :: 부정을 긍정으로, 과거형을 had p.p.로 바꿉니다.
 @w if를 생략한 문장으로 바꿔 쓰세요.\nIf I had seen the sign, I would have stopped. :: Had I seen the sign, I would have stopped. :: if를 빼고 had를 주어 앞으로 보냅니다.
-@w 조건에 맞게 영어로 쓰세요. '그때 내가 길을 물었더라면 우리는 지금 집에 있을 텐데.'\n조건: If로 시작하고 ask for directions, then, be at home, now를 쓰되 필요하면 모양을 바꿀 것 :: If I had asked for directions then, we would be at home now. :: 앞은 그때의 반대, 뒤는 now가 있으므로 지금의 반대입니다.
-@c 밑줄 친 부분을 바르게 바꾼 것은?\n[Without your advice], I would have given up. :: If it had not been for your advice | If it were not for your advice | If it is not for your advice | If I had your advice :: 큰 줄기가 would have p.p.이므로 그때의 반대입니다.
+@w 조건에 맞게 영어로 쓰세요. '그때 내가 길을 물었더라면 우리는 지금 집에 있을 텐데.'\n조건: If로 시작하고 ask for directions, then, be at home, now를 쓰되 필요하면 모양을 바꿀 것 :: If I had asked for directions then, we would be at home now. / If I had asked for directions then, we would now be at home. :: 앞은 그때의 반대, 뒤는 now가 있으므로 지금의 반대입니다.
+@C 밑줄 친 부분을 바르게 바꾼 것은?\n[Without your advice], I would have given up. :: If I had your advice | If it is not for your advice | *If it had not been for your advice | If it has not been for your advice :: 큰 줄기가 would have p.p.이므로 그때의 반대입니다.
 @c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nI wish I (A)[have / had] a time machine. If I had practiced more last year, I (B)[would have won / would win] the contest. Minho talks as if he (C)[is / were] the winner, but he came in third. :: had - would have won - were | had - would win - is | have - would have won - were | have - would win - is :: (A) 지금의 아쉬움, (B) 지난해의 반대, (C) 사실은 3등입니다.

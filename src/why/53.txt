@@ -1,0 +1,84 @@
+@1
+- Because :: 서두르는 것은 버스를 놓치는 까닭이 아닙니다.
+- If :: '서두르면 놓친다'가 되어 뜻이 반대입니다.
+- Once :: '일단 서두르면 놓친다'가 되어 뜻이 맞지 않습니다.
+@2
+- though :: 추운 것은 코트를 가져오는 것과 반대되지 않습니다.
+- unless :: '추워지지 않으면'이 되어 뜻이 맞지 않습니다.
+- until :: '추워질 때까지 가져와라'가 되어 뜻이 맞지 않습니다.
+@3
+- lest :: '조용하지 않도록 머물러도 된다'가 되어 뜻이 맞지 않습니다.
+- unless :: '조용하지 않으면'이 되어 뜻이 반대입니다.
+- in case of :: in case of 뒤에는 주어 + 동사가 올 수 없습니다.
+@4
+- 비록 ~지만 :: '비록 ~지만'은 though입니다.
+- ~하지 않으면 :: '~하지 않으면'은 unless입니다.
+- ~할 때마다 :: '~할 때마다'는 whenever입니다.
+@5
+- heard :: 큰 줄기가 will이므로 지난 일이 아닙니다.
+- will hear :: 때의 곁가지에는 will을 쓰지 않습니다.
+- hearing :: 주어 he 뒤에 엔진이 필요합니다.
+@6
+- In case | Unless | As long as :: 뒤에 주어 + 동사가 와야 하는 접속사입니다.
+@7
+- 지금까지 :: '지금까지'는 until now입니다.
+- ~할 때까지 :: '~할 때까지'는 until입니다.
+- ~하자마자 :: '~하자마자'는 as soon as입니다.
+@8
+- unless :: '다 읽지 않으면'이 되어 뜻이 맞지 않습니다.
+- once :: '일단 다 읽자 자지 않았다'가 되어 뜻이 맞지 않습니다.
+- in case :: '다 읽을 때에 대비해'가 되어 뜻이 맞지 않습니다.
+@9
+- until :: '~할 때까지'입니다.
+- though :: '비록 ~지만'입니다.
+- because :: '~때문에'입니다.
+@10
+- Lest :: '~하지 않도록'이라 뜻이 맞지 않습니다.
+- Once :: '일단 ~하면'이라 이기거나 지거나와 맞지 않습니다.
+- Unless :: '이기거나 지지 않으면'이 되어 뜻이 맞지 않습니다.
+@11
+- If you don't practice, you can't improve. :: If와 don't를 쓴 바른 문장입니다.
+- Unless you practice, you can't improve. | You can't improve unless you practice. :: unless 뒤에 not 없이 쓴 바른 문장입니다.
+@12
+- Once you taste it, you'll love it. (일단 맛보면 좋아할 것이다.) :: once는 '일단 ~하면'이므로 바릅니다.
+- Take this in case you're hungry. (배고플지 모르니 가져가라.) :: in case는 '~할 때에 대비해'이므로 바릅니다.
+- Poor as she is, she is happy. (가난하지만 행복하다.) :: 형용사가 앞으로 나온 '~지만'이므로 바릅니다.
+@13
+- as long as - once :: 첫 자리는 '~하기만 하면'이 아니고, 둘째 자리는 '일단 가지고 있으면 받지 않는다'가 됩니다.
+- once - as long as :: 둘째 자리가 '가지고 있기만 하면 받지 않는다'가 되어 반대입니다.
+- unless - in case :: 두 자리가 서로 뒤바뀌었습니다.
+@14
+- Unless it rains, we'll go. = If it doesn't rain, we'll go. :: unless는 if ~ not과 같으므로 뜻이 같습니다.
+- As soon as I saw it, I ran. = The moment I saw it, I ran. :: 둘 다 '보자마자'이므로 뜻이 같습니다.
+- Though she is small, she is strong. = Small as she is, she is strong. :: 둘 다 '작지만'이므로 뜻이 같습니다.
+@15
+- I'll wait until you came back. :: 앞으로 기다릴 일이므로 과거형 came이 맞지 않습니다.
+- I'll wait until you will come back. :: 때의 곁가지에는 will을 쓰지 않습니다.
+- I'll wait until your come back. :: until 뒤에 소유격이 아니라 주어 + 동사가 와야 합니다.
+@16
+- I wonder [whether] he is right. :: wonder의 목적어로 '~인지'입니다.
+- She asked [whether] I was free. :: asked의 목적어로 '~인지'입니다.
+- [Whether] he can come is not clear. :: is의 주어로 '~인지'입니다.
+@17
+- will run away :: 이미 지난 일이므로 will이 맞지 않습니다.
+- has already run away :: 기준이 과거 came이므로 has가 아니라 had입니다.
+- already runs away :: 과거보다 앞선 일에 현재형을 쓸 수 없습니다.
+@18
+- 고칠 필요 없음 :: '먼저 끝내지 않으면 놀아도 된다'가 되어 뜻이 맞지 않습니다.
+- lest :: '끝내지 않도록'이 되어 뜻이 맞지 않습니다.
+- even if :: '먼저 끝내더라도 놀아도 된다'가 되어 뜻이 맞지 않습니다.
+@19
+- 그는 집에 가서도 실수를 몰랐다. :: 집에 가고 나서는 실수를 깨달았습니다.
+- 그는 실수를 깨닫고 집에 갔다. :: 깨달은 것보다 집에 간 것이 먼저입니다.
+- 그는 집에 갈 때까지 실수하지 않았다. :: 실수하지 않은 것이 아니라 실수를 몰랐던 것입니다.
+@20
+- so that | in order that :: '~하도록'이라는 목적이므로 들어갈 수 있습니다.
+- so :: that을 뺀 so도 '~하도록'으로 쓸 수 있습니다.
+@34
+- Unless - as long as - lest :: (A)는 '자전거가 없으면 타고 갈 수 있다'가 되고, (B)와 (C)도 맞지 않습니다.
+- Unless - in case - provided that :: (A)가 '자전거가 없으면 타고 갈 수 있다'가 되어 뜻이 맞지 않습니다.
+- Now that - as long as - lest :: (B)는 넘어질 때에 대비하는 말이고, (C)는 허락의 조건이므로 맞지 않습니다.
+@35
+- ⓑ, ⓓ :: ⓑ는 Unless it rains, ⓓ는 In case you get lost로 고쳐야 합니다.
+- ⓐ, ⓑ :: ⓑ는 조건의 곁가지이므로 will을 쓰지 않습니다.
+- ⓒ, ⓓ :: ⓓ는 뒤에 주어 + 동사가 있으므로 of를 빼야 합니다.

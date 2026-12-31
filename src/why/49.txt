@@ -1,0 +1,81 @@
+@1
+- have seen :: if 쪽의 have seen은 would have p.p.와 짝이 되지 않습니다.
+- saw :: 과거형 saw는 지금의 상상이므로 would + 원형과 짝이 됩니다.
+- would have seen :: if 쪽에는 would have p.p.를 쓰지 않습니다.
+@2
+- would win :: 지난 경기의 상상이므로 would win이 아니라 would have won입니다.
+- had won :: 큰 줄기에는 조동사 would가 필요합니다.
+- will win :: 상상이므로 will이 맞지 않습니다.
+@3
+- 버스를 탔지만 늦었다. :: 버스를 탔다는 것은 상상이므로 실제로는 타지 않았습니다.
+- 버스를 타지 않아서 늦지 않았다. :: 늦지 않았다는 것은 상상이므로 실제로는 늦었습니다.
+- 버스를 타서 늦지 않았다. :: 상상한 내용을 그대로 옮긴 것입니다.
+@4
+- won't be :: 상상이므로 will이 맞지 않습니다.
+- wouldn't have been :: now가 있으므로 지난 일을 나타내는 have p.p.가 맞지 않습니다.
+- weren't :: 큰 줄기에는 would가 필요합니다.
+@5
+- have to | can | will :: I wish 뒤에서는 지금의 아쉬움을 과거형으로 나타냅니다.
+@6
+- 네 충고를 듣고 있다. | 네 충고를 들을 것이다. :: had taken이므로 지금이나 앞날이 아니라 그때의 일입니다.
+- 네 충고를 들었다. :: 들었다는 것은 바람이므로 실제로는 듣지 않았습니다.
+@7
+- 그는 부자였던 것처럼 돈을 썼다. :: spends가 현재이므로 지금 쓰고 있습니다.
+- 그는 부자라서 돈을 쓴다. :: as if는 까닭이 아니고, 실제로는 부자가 아닙니다.
+- 그는 부자가 되려고 돈을 아낀다. :: 돈을 아낀다는 말이 아니라 쓴다는 말입니다.
+@8
+- As if | If | Unless :: 뒤에 주어 + 동사가 와야 하는 접속사입니다.
+@9
+- Was a dolphin I, I would swim all day. :: 가정법에서는 Was가 아니라 Were를 앞에 씁니다.
+- I were a dolphin, I would swim all day. :: if만 빼고 순서를 바꾸지 않았습니다.
+- Would I were a dolphin, I swim all day. :: 앞으로 나와야 하는 말은 would가 아니라 were입니다.
+@10
+- have cleaned | will clean :: It's time 뒤의 주어 + 동사에는 과거형을 씁니다.
+- to clean :: 주어 you 뒤에 to부정사가 바로 와서 엔진이 없습니다.
+@11
+- If I knew the answer, I would tell you. :: knew와 would tell이 짝을 이룬 바른 문장입니다.
+- If I had known the answer, I would have told you. :: had known과 would have told가 짝을 이룬 바른 문장입니다.
+- Had I known the answer, I would have told you. :: if를 빼고 Had를 앞에 둔 바른 문장입니다.
+@12
+- As he wasn't careful, he didn't break the cup. :: 뒤쪽을 뒤집지 않아 컵을 깨지 않은 것이 됩니다.
+- As he isn't careful, he breaks the cup. :: 지난 일이므로 현재형이 맞지 않습니다.
+- As he was careful, he didn't break the cup. :: 앞쪽과 뒤쪽을 모두 뒤집지 않았습니다.
+@13
+- I'm sorry I was rude. / I wish I had been rude. :: 무례했던 것이 아쉬우므로 I wish I hadn't been rude입니다.
+- I'm sorry I can't stay longer. / I wish I can't stay longer. :: I wish 뒤에서 can't를 뒤집어 could로 써야 합니다.
+- I'm sorry I was rude. / I wish I weren't rude. :: 지난 일이므로 weren't가 아니라 hadn't been입니다.
+@14
+- wish - wish :: 첫 자리는 이루어질 수 있는 일이고 뒤가 will이므로 wish가 맞지 않습니다.
+- hope - hope :: 둘째 자리는 were가 있으므로 hope가 맞지 않습니다.
+- wish - hope :: 두 자리가 서로 뒤바뀌었습니다.
+@15
+- If it is not for your map, we will be lost. :: 있을 수 있는 앞일의 조건이 되어 그때의 상상이 아닙니다.
+- If it were not for your map, we would be lost. :: would be는 지금의 상상이라 때가 다릅니다.
+- If we had had your map, we would have been lost. :: 지도가 있었더라면 길을 잃었을 것이라는 반대의 뜻이 됩니다.
+@16
+- She talks as if she meet the king herself. :: 주어가 she인데 meet을 원형으로 썼습니다.
+- She talked as if she has met the king herself. :: talked보다 앞선 일의 상상이므로 has가 아니라 had입니다.
+- She talked as if had she met the king herself. :: as if 뒤는 주어 + 동사 순서입니다.
+@17
+- He said he [had] left early. :: said보다 앞선 일을 나타내는 과거완료입니다.
+- I knew that he [had] left. :: knew보다 앞선 일을 나타내는 과거완료입니다.
+- He [had] left when I came. :: came보다 앞선 일을 나타내는 과거완료입니다.
+@18
+- had driven - wouldn't have been :: 둘째 자리는 now가 있으므로 would have p.p.가 맞지 않습니다.
+- drove - won't be :: 상상이므로 won't가 맞지 않습니다.
+- drove - wouldn't be :: 첫 자리는 then이 있으므로 drove가 아니라 had driven입니다.
+@19
+- I want a bigger room. :: want 뒤에 목적어를 쓴 바른 문장입니다.
+- I wish I had a bigger room. :: I wish 뒤에 과거형을 쓴 바른 문장입니다.
+- I hope I get a bigger room. :: hope 뒤에는 현재형을 쓸 수 있으므로 바릅니다.
+@20
+- 고칠 필요 없음 | isn't eating :: '굶었던 것처럼'이라는 앞선 일이므로 현재형이 맞지 않습니다.
+- wouldn't eat :: 앞날의 상상이 되어 '굶었던'이라는 뜻이 되지 않습니다.
+@34
+- If I had your advice :: '네 충고가 있다면'이 되어 뜻이 반대입니다.
+- If it is not for your advice :: 있을 수 있는 일의 조건이 되어 would have given과 맞지 않습니다.
+- If it has not been for your advice :: 그때의 상상이므로 has가 아니라 had입니다.
+@35
+- have - would win - is :: (A)는 I wish 뒤이므로 had이고, (B)는 last year의 상상이므로 would have won입니다.
+- had - would win - is :: (B)는 last year의 상상이므로 would have won입니다.
+- have - would have won - were :: (A)는 I wish 뒤이므로 have가 아니라 had입니다.

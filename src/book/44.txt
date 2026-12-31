@@ -64,7 +64,7 @@ no matter how로 바꿔 쓸 수 있습니다. **No matter how** hard it is, ...
 |말|뒤 문장|
 |whoever, whatever, whichever (대명사 식구)|**빠짐**|
 |whenever, wherever, however (부사 식구)|**온전함**|
-? (Whatever / However) you choose, I'll support you. >> Whatever :: choose의 목적어가 빠졌습니다.
+? (Whatever / However) you need, I'll get it for you. >> Whatever :: need의 목적어가 빠졌습니다.
 ? (Whatever / Wherever) you live, you need friends. >> Wherever :: '너는 산다'는 온전합니다.
 ## 자주 틀리는 것
 ! **whoever가 주어이면 단수입니다.** Whoever **want** it(X) → Whoever **wants** it(O)
@@ -113,19 +113,19 @@ no matter how로 바꿔 쓸 수 있습니다. **No matter how** hard it is, ...
 @c 다음 문장의 뜻이 바른 것은? However hard I try, I can't remember her name. :: 아무리 애써도 그녀의 이름이 기억나지 않는다. | 애쓰면 그녀의 이름이 기억날 것이다. | 그러나 나는 그녀의 이름을 기억하려고 애쓴다. | 내가 얼마나 애쓰는지 그녀는 모른다. :: however + 부사는 '아무리 ~하더라도'입니다.
 @c 밑줄 친 부분을 바르게 고친 것은? You can call me [whatever] you need help. :: whenever | whoever | whichever | 고칠 필요 없음 :: 뒤가 온전하고 '필요할 때마다'이므로 whenever입니다.
 =3
-@w 빈칸에 알맞은 한 단어를 쓰세요. '네가 무엇을 고르든지 나는 그것을 살게.' I will buy ___ you choose. :: whatever / whichever :: choose의 목적어가 빠졌고 buy의 목적어 칸에 앉습니다.
+@w 빈칸에 알맞은 복합관계사를 한 단어로 쓰세요. '네가 무엇을 고르든지 나는 그것을 살게.' I will buy ___ you choose. :: whatever / whichever :: choose의 목적어가 빠졌고 buy의 목적어 칸에 앉습니다.
 @w 한 단어로 바꿔 쓰세요. No matter when you come, I'll be here. → ___ you come, I'll be here. :: Whenever :: no matter when은 whenever와 같습니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. However it is difficult, don't give up. (뜻: 아무리 어려워도) :: However difficult it is, don't give up. :: 형용사를 however 바로 뒤로 데려옵니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. However it is difficult, don't give up. (뜻: 아무리 어려워도) :: However difficult it is, don't give up. / No matter how difficult it is, don't give up. :: 형용사를 however 바로 뒤로 데려옵니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. Whoever need help can come to my office. :: Whoever needs help can come to my office. :: whoever가 주어이면 단수로 봅니다.
 @w 복합관계사를 써서 바꿔 쓰세요. Every time I visit her, she is busy. → ___ I visit her, she is busy. (한 단어) :: Whenever :: '~할 때마다'는 whenever입니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. However strongly the wind is, the tree will not fall. :: However strong the wind is, the tree will not fall. :: is의 보어이므로 형용사 strong입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. However strongly the wind is, the tree will not fall. :: However strong the wind is, the tree will not fall. / However strongly the wind blows, the tree will not fall. :: is의 보어이므로 형용사 strong입니다.
 @o 네가 어디에 있든지 나는 너를 찾을 것이다. :: Wherever you are, I will find you. / I will find you wherever you are. :: 뒤가 온전하므로 wherever입니다.
 @o 누가 이기더라도 우리는 기쁠 것이다. :: Whoever wins, we will be happy. / We will be happy whoever wins. :: 쉼표로 떨어진 '~더라도'입니다.
-@o 이 방을 마지막에 나가는 사람은 누구든지 불을 꺼야 한다. :: Whoever leaves this room last must turn off the light. :: Whoever 덩어리가 주어이고 엔진은 must turn입니다.
+@o 이 방을 마지막에 나가는 사람은 누구든지 불을 꺼야 한다. :: Whoever leaves this room last must turn off the light. / Whoever leaves this room last must turn the light off. :: Whoever 덩어리가 주어이고 엔진은 must turn입니다.
 @o 아무리 천천히 걸어도 너는 도착할 것이다. :: However slowly you walk, you will arrive. / You will arrive however slowly you walk. :: however 바로 뒤에 부사 slowly가 옵니다.
 =4
 @w 복합관계사를 써서 같은 뜻의 문장으로 바꿔 쓰세요.\nAnyone who breaks a window has to pay for it. :: Whoever breaks a window has to pay for it. :: anyone who = whoever입니다.
 @w 조건에 맞게 영어로 쓰세요. '아무리 비싸도 나는 그 카메라를 살 것이다.'\n조건: However로 시작하고 expensive, will, the camera를 쓸 것 :: However expensive it is, I will buy the camera. / However expensive it may be, I will buy the camera. / However expensive the camera is, I will buy it. :: however 바로 뒤에 형용사 expensive를 놓습니다.
-@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nYou may invite whomever wants to come. :: You may invite whoever wants to come. :: 바로 뒤에 동사 wants가 있으므로 주어 노릇을 하는 whoever입니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nYou may invite whomever wants to come. :: You may invite whoever wants to come. / You may invite anyone who wants to come. :: 바로 뒤에 동사 wants가 있으므로 주어 노릇을 하는 whoever입니다.
 @c 밑줄 친 부분의 뜻이 '~하더라도'인 것끼리 묶은 것은?\nⓐ [Whatever she wears], she looks great.\nⓑ I'll cook [whatever you want].\nⓒ [Whoever calls], tell them I'm out.\nⓓ [Whoever made this soup] is a good cook. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓐ와 ⓒ는 쉼표로 떨어져 덧붙은 말입니다. ⓑ는 목적어, ⓓ는 주어 칸에 앉았습니다.
 @c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\n(A)[Whenever / Whatever] I visit my grandma, she gives me food. (B)[However / Whatever] full I am, I can't say no. She smiles at (C)[whoever / whomever] eats a lot. :: Whenever - However - whoever | Whatever - However - whomever | Whenever - Whatever - whoever | Whatever - Whatever - whomever :: (A) 뒤가 온전함, (B) 바로 뒤에 형용사 full, (C) 바로 뒤에 동사 eats가 있습니다.

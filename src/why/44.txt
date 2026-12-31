@@ -1,0 +1,83 @@
+@1
+- Whatever :: 개를 찾는 것은 물건이 아니라 사람입니다.
+- Wherever | However :: finds의 주어가 될 수 없는 말입니다.
+@2
+- 네가 원할 때마다 :: '~할 때마다'는 whenever입니다.
+- 네가 무엇을 원하더라도 :: wear의 목적어이므로 덧붙인 말 '~더라도'가 아닙니다.
+- 네가 아무리 원해도 :: '아무리 ~해도'는 however입니다.
+@3
+- 네가 할 때마다 :: '~할 때마다'는 whenever입니다.
+- 네가 하는 것은 무엇이든지 :: 문장의 주어나 목적어가 아니라 쉼표로 떨어진 말입니다.
+- 네가 어떻게 하는지 :: '어떻게'는 how입니다.
+@4
+- whenever :: like의 목적어가 빠졌으므로 whenever가 맞지 않습니다.
+- however :: like의 목적어가 빠졌으므로 however가 맞지 않습니다.
+- whoever :: 케이크는 사람이 아닙니다.
+@5
+- Whoever | Whatever :: 뒤가 온전하므로 주어나 목적어 노릇을 하는 말이 들어갈 수 없습니다.
+- However :: However는 '아무리'라는 뜻일 때 바로 뒤에 형용사나 부사가 옵니다.
+@6
+- however :: 따라다니는 방법이 아니라 곳을 말합니다.
+- whatever | whoever :: 뒤의 I go가 온전하므로 주어나 목적어 노릇을 하는 말이 들어갈 수 없습니다.
+@7
+- However is it cold :: however 뒤는 의문문 순서가 아닙니다.
+- However it cold is :: 형용사 cold가 however 바로 뒤에 와야 합니다.
+- However it is cold :: cold가 however와 떨어져 있습니다.
+@8
+- However asks you :: however는 asks의 주어가 될 수 없습니다.
+- Whatever asks you :: 묻는 것은 물건이 아니라 사람입니다.
+- Whichever you ask :: '네가 어느 것을 물어도'가 되어 묻는 사람이 바뀝니다.
+@9
+- who ever is :: whoever를 잘못 나누어 쓴 말입니다.
+- whatever :: 먼저 오는 것은 물건이 아니라 사람입니다.
+- whomever :: 바로 뒤에 동사 comes가 있으므로 목적격이 맞지 않습니다.
+@10
+- 어떻게든 | 언제든지 :: However에는 이런 뜻이 없습니다.
+- 아무리 :: '아무리'일 때는 쉼표 없이 형용사나 부사가 바로 뒤에 옵니다.
+@11
+- [Whoever broke this] should say sorry. :: should say의 주어입니다.
+- [Whoever wants a cookie] can have one. :: can have의 주어입니다.
+- I will thank [whoever helped me]. :: will thank의 목적어입니다.
+@12
+- However busy she is, she reads every day. :: However 바로 뒤에 busy가 온 바른 문장입니다.
+- No matter how busy she is, she reads every day. :: No matter how 바로 뒤에 busy가 온 바른 문장입니다.
+- Though she is busy, she reads every day. :: Though 뒤에 주어 + 동사가 온 바른 문장입니다.
+@13
+- However - Whoever :: buy의 목적어가 빠졌으므로 However가 맞지 않습니다.
+- Wherever - Whatever :: 두 자리가 서로 뒤바뀌었습니다.
+- Whoever - However :: '네가 가다'는 온전하고, 사는 것은 사람이 아닙니다.
+@14
+- Anyone whoever arrives late has to wait outside. :: whoever 안에 anyone이 들어 있는데 Anyone을 또 썼습니다.
+- Whomever arrives late has to wait outside. :: 바로 뒤에 동사 arrives가 있으므로 목적격이 맞지 않습니다.
+- Whoever arrive late has to wait outside. :: whoever는 단수로 보므로 arrives입니다.
+@15
+- However late it is, call me. :: No matter how late로 바꿀 수 있습니다.
+- Whatever they say, I'll go. :: No matter what they say로 바꿀 수 있습니다.
+- Whoever knocks, don't answer. :: No matter who knocks로 바꿀 수 있습니다.
+@16
+- more careful than :: however 뒤에는 비교급을 쓰지 않습니다.
+- careful :: 형용사는 동사 explained를 꾸미지 못합니다.
+- care :: 명사나 동사원형은 이 자리에 올 수 없습니다.
+@17
+- Whomever loves music can join our club. :: 바로 뒤에 동사 loves가 있으므로 목적격이 맞지 않습니다.
+- Whatever loves music can join our club. :: 음악을 사랑하는 것은 물건이 아니라 사람입니다.
+- Whoever loves music, you can join our club. :: you를 또 써서 가입하는 사람이 바뀝니다.
+@18
+- ___ said that was wrong. :: 바로 뒤에 동사 said가 있으므로 Whoever입니다.
+- ___ wins gets the prize. :: 바로 뒤에 동사 wins가 있으므로 Whoever입니다.
+- I'll give it to ___ wants it. :: 바로 뒤에 동사 wants가 있으므로 whoever입니다.
+@19
+- 그러나 나는 그녀의 이름을 기억하려고 애쓴다. :: However 뒤에 쉼표가 없고 hard가 바로 왔으므로 '그러나'가 아닙니다.
+- 내가 얼마나 애쓰는지 그녀는 모른다. :: 그녀가 안다거나 모른다는 말은 없습니다.
+- 애쓰면 그녀의 이름이 기억날 것이다. :: 애써도 기억나지 않는다고 했습니다.
+@20
+- 고칠 필요 없음 | whichever :: 뒤의 you need help가 온전하므로 목적어 노릇을 하는 말이 들어갈 수 없습니다.
+- whoever :: 뒤에 주어와 목적어가 모두 있어 whoever가 들어갈 자리가 없습니다.
+@34
+- ⓒ, ⓓ :: ⓓ는 is의 주어이므로 '~든지'입니다.
+- ⓐ, ⓑ :: ⓑ는 cook의 목적어이므로 '~든지'입니다.
+- ⓑ, ⓓ :: ⓑ는 목적어, ⓓ는 주어이므로 둘 다 '~든지'입니다.
+@35
+- Whatever - Whatever - whomever :: (B)는 형용사 full이 바로 오므로 However이고, (A)와 (C)도 맞지 않습니다.
+- Whatever - However - whomever :: (A)는 뒤가 온전하므로 Whenever이고, (C)는 동사 eats 앞이므로 whoever입니다.
+- Whenever - Whatever - whoever :: (B)는 바로 뒤에 형용사 full이 있으므로 However입니다.

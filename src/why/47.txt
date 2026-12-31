@@ -1,0 +1,77 @@
+@1
+- I was given to a watch by my uncle. :: 사람이 주인공이면 물건 앞에 to를 쓰지 않습니다.
+- A watch was given me to my uncle. :: 시계가 나에게 주어진 것이므로 to me by my uncle이 되어야 합니다.
+- I gave a watch by my uncle. :: be + p.p.가 없어 내가 준 것이 됩니다.
+@2
+- with | for | of :: send는 받는 사람 앞에 to를 씁니다.
+@3
+- to :: to는 건네주는 동사에 쓰고, make에는 for를 씁니다.
+- of | at :: make는 받는 사람 앞에 for를 씁니다.
+@4
+- as is Sea Star :: name 뒤에는 as is 없이 이름이 바로 옵니다.
+- to Sea Star :: 이름 앞에 to를 쓰지 않습니다.
+- by Sea Star :: by를 쓰면 이름을 지은 사람이 됩니다.
+@5
+- stood | stand :: told 뒤에 남는 말은 과거형이나 원형이 아니라 to부정사입니다.
+- standing to :: -ing와 to를 붙여 쓴 잘못된 모양입니다.
+@6
+- cleaned | cleaning :: make의 수동태 뒤에는 to부정사만 옵니다.
+- clean :: 능동태에서는 원형이지만 수동태에서는 to가 나옵니다.
+@7
+- cried to :: cried는 과거형이므로 여기에 올 수 없습니다.
+- cry :: 수동태에서는 원형이 아니라 to cry나 crying입니다.
+- cries :: was heard가 엔진이므로 cries를 또 쓸 수 없습니다.
+@8
+- with | for :: '~을 돌보다'는 take care of입니다.
+- by :: of를 빠뜨렸고, 하는 사람 앞의 by는 뒤에 이미 있습니다.
+@9
+- in | at | of :: filled 뒤에는 with를 써서 가득 채운 것을 나타냅니다.
+@10
+- It says to :: '~라고 한다'는 뜻이 아니고 to 뒤에 that이 올 수 없습니다.
+- This tree is said :: This tree로 시작하면 뒤에 to부정사가 옵니다.
+- People is said :: People은 말하는 쪽이므로 People say입니다.
+@11
+- I saw her enter the shop. :: 능동태에서 see 뒤에는 원형 enter가 바릅니다.
+- She was seen to enter the shop. :: 수동태에서 to가 나온 바른 문장입니다.
+- She was seen entering the shop. :: 수동태에서도 -ing는 그대로 남으므로 바릅니다.
+@12
+- The game put off by until Friday. :: be동사가 없고 by 뒤도 맞지 않습니다.
+- The game was put until Friday. :: off를 빠뜨려 '미루다'라는 뜻이 사라졌습니다.
+- The game was putting off until Friday. :: 경기가 스스로 미루는 것이 됩니다.
+@13
+- The basket is filled ___ flowers. :: '~으로 가득 찬'은 filled with입니다.
+- We were satisfied ___ the food. :: '~에 만족한'은 satisfied with입니다.
+- She was pleased ___ the gift. :: '~에 기뻐하는'은 pleased with입니다.
+@14
+- He believes to be honest. :: 그가 믿는 것이 아니라 사람들이 그를 믿습니다.
+- It is believed him to be honest. :: It is believed 뒤에는 목적격이 아니라 that절이 옵니다.
+- He is believed that he is honest. :: He로 시작하면 that절이 아니라 to부정사가 옵니다.
+@15
+- We were allowed use the computer. :: allowed 뒤에는 원형이 아니라 to부정사가 옵니다.
+- We were let use the computer. | We were let to use the computer. :: let은 수동태로 쓰지 않습니다.
+@16
+- of - by :: 나무가 종이로 변했으므로 by가 아니라 from입니다.
+- by - from :: 가죽은 만든 사람이 아니라 재료이므로 by가 맞지 않습니다.
+- from - of :: 두 자리가 서로 뒤바뀌었습니다.
+@17
+- A jacket was bought for me by my mom. :: 물건을 주인공으로 세우고 for me를 쓴 바른 문장입니다.
+- My mom bought me a jacket. :: 동사 뒤에 목적어 둘을 쓴 바른 문장입니다.
+- My mom bought a jacket for me. :: 물건을 앞에 두고 for me를 쓴 바른 문장입니다.
+@18
+- 그는 유명한 배우가 되겠다고 했다. :: 앞으로 되겠다는 말이 아니라 예전에 그랬다는 말입니다.
+- 그는 유명한 배우라고 한다. :: 지금 배우라면 to be를 씁니다.
+- 그는 유명한 배우에게 말했다. :: 그가 말한 것이 아니라 사람들이 그에 대해 말합니다.
+@19
+- for - as :: 둘째 자리의 everyone은 자격이 아니라 아는 사람이므로 to입니다.
+- as - for :: 해변은 마을의 자격이 아니고, everyone은 유명한 까닭이 아닙니다.
+- to - for :: 두 자리가 서로 뒤바뀌었습니다.
+@20
+- to by the children :: '~을 비웃다'는 laugh to가 아니라 laugh at입니다.
+- 고칠 필요 없음 :: at이 빠져 '~을 비웃다'라는 뜻이 되지 않습니다.
+- at the children :: by가 없어 누가 비웃었는지 나타내지 못합니다.
+@34
+- 1개 | 4개 | 3개 :: 틀린 문장은 ⓐ와 ⓒ 두 개이고, ⓑ와 ⓓ는 바릅니다.
+@35
+- told - showing - of :: (B)는 아이들이 보여 준 쪽이 아니고, (C)는 surprised at입니다.
+- spoken - showing - of :: (A)의 speak는 사람을 바로 뒤에 두지 않아 이렇게 수동태로 쓰지 않습니다.
+- spoken - shown - at :: (A)의 '~하라는 말을 듣다'는 spoken이 아니라 told입니다.

@@ -1,7 +1,7 @@
 #E m4|모의고사 4회: 3권 고등 준비|39~55단원에서 나오는 내신형 시험입니다.|35
 
 @c 분사구문으로 바르게 바꾼 것은? As she didn't want to wake him, she walked quietly. :: Not wanting to wake him, she walked quietly. | Not to wanting wake him, she walked quietly. | Didn't wanting to wake him, she walked quietly. | Not wanted to wake him, she walked quietly. :: 접속사와 같은 주어를 지우고 -ing로 바꿉니다. not은 분사 바로 앞에 둡니다. #39
-@c 어법상 틀린 문장은? :: Leaving alone, the puppy barked. (혼자 남겨져서) | Left alone, the puppy barked. | Feeling lonely, the puppy barked. | Seeing me, the puppy barked. :: 강아지가 남겨진 것이므로 Left입니다. #40
+@C 어법상 틀린 문장은? :: Seeing me, the puppy barked. | Feeling lonely, the puppy barked. | *Surprising by the noise, the puppy barked. | Surprised by the noise, the puppy barked. :: 강아지는 소리에 놀란 쪽이므로 Surprised입니다. #40
 @c 빈칸에 알맞은 말은? With night ___ on, they hurried home. '밤이 다가오면서' :: coming | came | come | to come :: 밤이 스스로 다가오는 능동 관계입니다. #40
 @c 빈칸에 what이 들어갈 수 있는 것은? :: Show me ___ you have in your hand. | Show me the thing ___ you have. | Everything ___ he said was right. | I know ___ he is honest. :: 선행사가 없고 have의 목적어가 없습니다. #41
 @c 빈칸에 차례로 알맞은 말은? This is the beach ___ we visited, and that is the hotel ___ we stayed. :: which - where | where - which | where - where | which - which :: visited의 목적어가 없으면 which, 뒤가 온전하면 where입니다. #42
