@@ -68,3 +68,8 @@
 65|osv/vmsv mmosv/sv svo/msvo
 66|smm/vmcoo svcmm svmmsv
 67|svom/vcsv mssvm/vom smm/vvm
+68|svc/msvom vom/msvov ssvo/vo
+69|ssv/vo svc/msvv vsv/msvo
+70|mvc/sss svc/svom svm/mm
+71|vsmm svcmm mm/svv
+72|sv/msvom msm/vmm mm/voo

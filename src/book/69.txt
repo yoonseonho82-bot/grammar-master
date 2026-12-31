@@ -10,7 +10,7 @@
 ## 먼저 보기: 블록 맞추기
 %blocks|낱말을 덩어리로 묶고 엔진을 가운데 놓는다|rows
 %+ 흩어짐 | the_boy:m is:m singing:m my_brother:m
-%+ 묶음 | the_boy_singing:s is:v my_brother:o
+%+ 묶음 | the_boy_singing:s is:v my_brother:c
 단어 배열은 **블록 맞추기**입니다. 낱말을 하나씩 놓으면 길을 잃습니다. **붙어 다니는 말끼리 먼저 묶어** 큰 블록을 만들고, 블록을 **문장의 틀**에 끼우세요.
 ## 다섯 걸음
 - **우리말**을 칸으로 나눈다. (누가 / 한다 / 무엇을 / 어디서)

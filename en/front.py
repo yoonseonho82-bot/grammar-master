@@ -27,11 +27,12 @@ def toc(v,ans=0):
 def exam(e):
     d=X[e];o='';L=[];N=len(d['qs'])
     C=[q for q in d['qs'] if q['t']=='c'];best=None
+    K=max(len(q['o']) for q in C)
     for sd in range(300):
         z=[]
         for i,q in enumerate(d['qs'],1):
             if q['t']=='c':m=mix(q['o'],(e+100)*100000+sd*1000+i);z.append(m.index(q['o'][q['a'] if isinstance(q.get('a'),int) else 0]))
-        w=(sum(z[j]==z[j-1]==z[j-2] for j in range(2,len(z))),max(map(z.count,range(4)))-min(map(z.count,range(4))))
+        w=(sum(z[j]==z[j-1]==z[j-2] for j in range(2,len(z))),max(map(z.count,range(K)))-min(map(z.count,range(K))))
         if best is None or w<best[0]:best=(w,sd)
     for i,q in enumerate(d['qs'],1):h,a=qh(i,q,(e+100)*100000+best[1]*1000+i,3);o+=h;L.append((i,a[0],a[1]+f' <span class="un">{q["u"]}단원</span>'))
     print(d['title'],N,'문항 정답 고르기',best[0])
