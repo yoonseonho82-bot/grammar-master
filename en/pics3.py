@@ -45,7 +45,7 @@ SPOT.update({22:{'두 문장을':'gwho','사람은 who':'whwh','바로 뒤에':'
 25:{'목적어를':'oeqc','명사나':'maxdog','목적어 + to':'manto','다음 단원':'lens'},
 26:{'make,':'mhl','help와':'carry','see,':'eyeear','목적어가':'haircut'}})
 # 27~32단원
-from pics2 import cal,dots,no,sign as way
+from pics2 import cal,cals,dots,no,sign as way
 def cup(x,y,k,top='',c='#fff'):return g(x,y,k,pa('M76 42Q104 40 102 62Q100 84 72 80','none','stroke-width="9"')+pa('M10 34H82L76 88Q74 100 62 100H30Q18 100 16 88Z',c)+f'<ellipse cx="46" cy="34" rx="36" ry="9" fill="#8a5a34" {O}/>'+top)
 steam=pa('M30 18Q22 10 30 2M46 18Q38 10 46 2M62 18Q54 10 62 2','none','stroke-width="5"').replace(D,'#e5352b')
 leafy=lambda x,y,r=0,k=1,c='#f2994a':g(x,y,k,pa('M0 30Q2 4 30 -4Q38 26 12 34Q4 36 0 30ZM-8 40L20 8',c),r)
@@ -104,3 +104,71 @@ SPOT.update({27:{'가주어 It ~ to':'itfor','누가 하는지':'forof','가주�
 30:{'만드는':'bepp','by ~':'nobody','때는':'be5','부정문과':'quest','수동태로':'noobj','능동인지':'winbr'},
 31:{'두 가지':'didyou','짧으면':'frontback','감정을':'giveget','설명하는':'chair'},
 32:{'so ~ that':'sothat','too ~ to':'tooover','enough to':'enoughcup','서로':'swap','의미상':'whodoes','더 앞선':'before2','문장 앞':'front'}})
+# 33~38단원
+lock=lambda x,y,k=1:g(x,y,k,pa('M14 34V22Q14 4 32 4Q50 4 50 22V34','none','stroke-width="8"')+rr(4,34,56,46,'#ffc53d',8)+ci(32,53,6,D)+pa('M32 56V66','none','stroke-width="6"'))
+pin=lambda x,y,k,b,on=1:g(x,y,k,(f'<circle cx="34" cy="34" r="38" fill="#ffe08a" stroke="#ff7a3d" stroke-width="5"/>' if on else '')+f'<g opacity="{1 if on else .35}">{b}</g>')
+candy=pa('M12 34L-2 22V46ZM56 34L70 22V46Z','#ff8f8f')+ci(34,34,22,'#ff6b6b')+pa('M22 24Q34 34 22 46M36 13Q48 34 36 55','none','stroke-width="4"').replace(D,'#fff')
+lolly=pa('M34 48V76','none','stroke-width="8"')+ci(34,28,24,'#9bd4f5')+pa('M34 28Q34 20 42 22Q50 28 42 38Q30 46 20 34Q14 18 30 10','none','stroke-width="4"').replace(D,'#fff')
+choc=rr(10,6,48,56,'#8a5a34',6)+pa('M34 6V62M10 25H58M10 44H58','none','stroke-width="4"')
+wag=lambda x,y,c,k=1:g(x,y,k,rr(0,0,66,40,c,8)+ci(16,44,9,'#fff')+ci(50,44,9,'#fff'))
+bldg=lambda x,y,h:g(x,y,1,rr(0,0,58,h,'#9bb8e8',4)+''.join(rr(a,b,12,12,'#ffe08a',2) for a in(11,35) for b in range(12,h-24,23)))
+house1=lambda x,y:g(x,y,1,pa('M2 28L36 2L70 28Z','#ff7a5c')+rr(10,28,52,30,'#ffedb5',2)+rr(29,38,15,20,'#c98a4e',2))
+giraffe=lambda x,y,k=1:g(x,y,k,limb('M20 84V112M62 84V112','#f5c65a',8)+pa('M12 62Q12 54 22 54H52L58 14Q60 2 74 4L92 12Q96 20 88 22L74 24L72 80Q72 88 64 88H20Q12 88 12 78Z','#ffd966')+pa('M66 4V-6M76 5V-5','none','stroke-width="5"')+''.join(f'<circle cx="{a}" cy="{b}" r="{c}" fill="#c98a4e"/>' for a,b,c in((26,66,6),(44,74,7),(63,42,5),(60,62,6)))+f'<circle cx="76" cy="13" r="3.500" fill="{D}"/>')
+road=lambda c,b,x=0,y=0,k=1:g(x,y,k,rr(49,62,10,48,'#c9d3df',2)+rr(8,2,92,70,c,14)+b)
+W_=lambda d,c='#fff',w=9:f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
+uturn=W_('M72 58V34Q72 16 54 16Q36 16 36 34V48')+'<path d="M20 42L36 62L52 42Z" fill="#fff"/>'
+goon=W_('M24 38H70')+'<path d="M64 20L90 38L64 56Z" fill="#fff"/>'
+plusr=W_('M54 16V58M33 37H75')
+magr='<circle cx="48" cy="32" r="16" fill="none" stroke="#fff" stroke-width="8"/>'+W_('M62 46L76 60')
+xx=lambda x,y,k=1:g(x,y,k,W_('M0 0L40 40M40 0L0 40','#e5352b',8))
+aim=ci(56,56,50,'#fff')+ci(56,56,34,'#ff8f8f')+ci(56,56,17,'#fff')+f'<circle cx="56" cy="56" r="7" fill="#e5352b"/>'+pa('M60 52L120 14','none','stroke-width="6"')+pa('M112 6L134 4L126 24Z','#ffc53d')
+P.update({
+'whto':tile([('what','w'),('to do','o')],27),'whsv':tile([('의문사','w'),('주어','s'),('동사','v')],23),
+'whodid':tile([('who','s'),('동사','v')],27),'ifwh':tile([('if','w'),('whether','w')],25),
+'thinkwho':s(face('think',x=0,y=6,k=.94)+bub(108,10,112,52,'#ffedb5','Who ...?',24),226,112),
+'ingto':tile([('-ing','o'),('to ~','o')],28),
+'backfwd':s(rr(4,30,84,46,'#dbe8ff',10)+tx(46,62,'한 일',25,D,'Jua')+rr(150,30,84,46,'#ffedb5',10)+tx(192,62,'할 일',25,D,'Jua')+pa('M112 53H98M126 53H140','none','stroke-width="6"')+pa('M104 40L88 53L104 66ZM134 40L150 53L134 66Z','#ff7a3d')+ci(119,53,6,D),238,104),
+'preping':tile([('전치사','w'),('-ing','o')],25),
+'carwash':s(g(4,40,1,pa('M4 34Q4 24 16 24H26L42 4H84L102 24Q124 24 126 40V54H4Z','#5b9bf0')+pa('M36 24L46 11H62V24ZM69 11H81L92 24H69Z','#dff1fb')+ci(32,56,12,'#fff')+ci(98,56,12,'#fff'))+''.join(ci(a,b,c,'#dff1fb') for a,b,c in((18,38,10),(38,18,7),(100,20,12),(128,44,8))),144,112),
+'eqkids':s(kid(0,10,.86,'#5b9bf0')+pa('M94 50H122M94 66H122','none','stroke-width="7"')+kid(126,10,.86,'#ff9d5c','long'),216,114),
+'times':tile([('× 2','c'),('× 3','c')],27),
+'stairs':s(''.join(rr(6+i*36,82-i*22,32,26+i*22,c,4) for i,c in enumerate(('#dbe8ff','#b9d2fb','#8fb6f7','#5b9bf0')))+pa('M12 58L100 10','none','stroke-width="6"')+pa('M92 -2L118 -2L106 20Z','#ff7a3d',),154,114),
+'peak':s(pa('M4 106L62 26L88 62L104 44L146 106Z','#8fb39a')+pa('M44 51L62 26L80 51L70 46L62 55L54 46Z','#fff')+pa('M62 26V2','none','stroke-width="5"')+pa('M62 2H88L80 11L88 20H62Z','#ff6b6b'),150,112),
+'asap':s(run(0,16,.92)+arrow(86,62,20)+g(126,4,.9,inn('clock')),232,114),
+'thatth':tile([('that','w'),('those','w')],26),
+'as1':s(kid(0,8,.88,'#5b9bf0')+kid(100,8,.88,'#7fd0b8')+pa('M6 6H182','none','stroke-dasharray="3 9" stroke-width="4"'),190,116),
+'as2':s(kid(0,40,.62,'#5b9bf0')+giraffe(74,8,.94),170,118),
+'as3':s(house1(0,54)+bldg(92,2,110),156,116),
+'oneit':tile([('one','o'),('it','o')],28),
+'pick3':s(pin(4,20,.86,candy,0)+pin(76,20,.86,choc,0)+pin(150,20,.86,lolly,1),218,104),
+'otherbk':s(tag(2,34,92,'other','#ffedb5',26,48)+g(108,4,.62,inn('book'))+g(134,44,.62,inn('book')),216,112),
+'eachoth':s(kid(0,14,.84,'#5b9bf0')+pa('M94 46H130M130 72H94','none','stroke-width="6"')+pa('M124 34L142 46L124 58ZM100 60L82 72L100 84Z','#ff7a3d')+kid(138,14,.84,'#ff9d5c','long'),226,116),
+'selfr':s(kid(0,10,.86,'#5b9bf0')+pa('M84 26Q130 14 130 54Q130 84 102 80','none','stroke-width="6"')+pa('M102 68L84 80L104 94Z','#ff7a3d')+tag(146,34,76,'self','#d3f2dd',26,48),226,114),
+'pk1':s(pin(8,18,.96,candy,1)+pin(96,18,.96,lolly,0),172,104),'pk2':s(pin(8,18,.96,candy,0)+pin(96,18,.96,lolly,1),172,104),
+'t31':s(pin(6,24,.76,candy,1)+pin(74,24,.76,choc,0)+pin(140,24,.76,lolly,0),200,100),'t32':s(pin(6,24,.76,candy,0)+pin(74,24,.76,choc,1)+pin(140,24,.76,lolly,0),200,100),'t33':s(pin(6,24,.76,candy,0)+pin(74,24,.76,choc,0)+pin(140,24,.76,lolly,1),200,100),
+'sf1':s(kid(0,10,.88,'#5b9bf0')+arrow(94,58,24)+kid(136,10,.88,'#7fd0b8',hair='#c98a4e'),228,116),
+'sf2':s(kid(0,10,.88,'#5b9bf0')+arrow(94,58,20)+g(138,2,1,f'<ellipse cx="42" cy="48" rx="40" ry="46" fill="#dff1fb" stroke="#c98a4e" stroke-width="8"/><ellipse cx="42" cy="48" rx="44" ry="50" fill="none" {O}/><clipPath id="mir"><ellipse cx="42" cy="48" rx="36" ry="42"/></clipPath><g clip-path="url(#mir)">{kid(2,10,.8,"#5b9bf0")}</g>'+pa('M42 98V112M22 112H62','none','stroke-width="7"')),228,118),
+'yetgo':s(g(0,0,.92,pa('M34 62Q8 62 10 40Q14 22 34 26Q42 2 68 8Q90 12 90 34Q114 34 114 50Q112 62 98 62Z','#c9d3df')+limb('M34 78L28 96M60 78L54 96M86 78L80 96','#56b7f0',4))+face('happy',x=112,y=2,k=.94),222,112),
+'while2':s(rr(4,30,86,46,'#dbe8ff',10)+tx(47,62,'동안',26,D,'Jua')+rr(132,30,100,46,'#ffedb5',10)+tx(182,62,'반면에',26,D,'Jua')+tx(111,64,'?',34,'#ff7a3d'),238,104),
+'sinceas':tile([('since','w'),('as','w')],27),'sorn':tile([('주어+동사','s'),('명사','o')],24),
+'aim':s(aim,140,112),
+'bothand':tile([('both','w'),('and','w')],27),'andor3':tile([('and','w'),('or','w')],28),
+'st1':s(kid(0,14,.86,'#5b9bf0')+bub(84,6,104,50,'#eef1f6','bla bla',22)+xx(116,12,1.05),196,116),
+'st2':s(run(0,16,.92)+pa('M96 30H124L142 48V72L124 90H96L78 72V48Z','#e5352b')+tx(110,68,'STOP',20,'#fff')+kid(150,14,.86,'#ff9d5c','long')+bub(218,4,62,42,'#ffedb5','Hi!',22),286,116),
+'rm1':s(cal(2,8,.94,cals)+pa('M146 56H122','none','stroke-width="7"')+pa('M128 40L106 56L128 72Z','#ff7a3d')+lock(154,16,1.02),222,114),
+'rm2':s(kid(0,12,.86,'#ff9d5c','long')+arrow(92,60,28)+lock(148,16,1.02),216,114),
+'so1':s(g(0,14,.86,inn('book'))+arrow(98,60,18)+g(134,2,.94,aim),266,112),
+'so2':s(face('relax','#ffd27a')+zzz(112,64),172,112),
+'cj1':s(wag(4,36,'#dbe8ff')+wag(112,36,'#ffd0c4')+limb('M72 60H110','#ffc53d',7)+ci(91,60,9,'#ffc53d'),182,104),
+'cj2':s(wag(4,36,'#dbe8ff',.92)+road('#5b9bf0',goon,68,6,.84)+wag(162,36,'#ffd0c4',.92),228,104),
+'way4':s(rr(56,0,9,112,'#c98a4e',2)+pa('M16 6H98L112 21L98 36H16Z','#7fd0b8')+pa('M106 42H24L10 57L24 72H106Z','#ffc53d')+pa('M16 78H92L104 90L92 102H16Z','#9bd4f5'),122,114),
+'sgv':s(road('#e5684a',uturn),108,114),'sgs':s(road('#2a7ad1',goon),108,114),'sgo':s(road('#3f9e58',plusr),108,114),'sgc':s(road('#d9942a',magr),108,114),
+'cover3':s(rr(4,36,66,44,'#dbe8ff',9)+tx(37,67,'앞',27,D,'Jua')+rr(84,30,72,56,'#fff',9,'stroke-dasharray="8 7"')+tx(120,70,'?',36,'#ff7a3d')+rr(170,36,66,44,'#ffd0c4',9)+tx(203,67,'뒤',27,D,'Jua'),240,110),
+})
+CARD.update({'stop2':['st1','st2'],'remember':['rm1','rm2'],'asas':['as1','as2','as3'],'two2':['pk1','pk2'],'three3':['t31','t32','t33'],'selfie':['sf1','sf2'],'sothat':['so1','so2'],'sign':['cj1','cj2'],'signs5':['sgv','sgs','sgo','sgc']})
+SPOT.update({33:{'의문사 + to':'whto','간접의문문: 의문사가 있을':'whsv','의문사가 주어':'whodid','간접의문문: 의문사가 없을':'ifwh','do you':'thinkwho'},
+34:{'동사가':'ingto','둘 다':'backfwd','자리로':'preping','need':'carwash'},
+35:{'as ~ as':'eqkids','몇 배':'times','the 비교급':'stairs','최상급':'peak','그 밖의':'asap','짝 맞추기':'thatth'},
+36:{'one과':'oneit','another':'pick3','명사와':'otherbk','각각':'eachoth','재귀':'selfr'},
+37:{'비록':'yetgo','while':'while2','since와':'sinceas','접속사와':'sorn','so that':'aim','짝으로':'bothand','명령문과':'andor3'},
+38:{'접속사와':'cj2','방향':'way4','반대로':'sgv','결과로':'sgs','하나 더':'sgo','빈칸에':'cover3'}})

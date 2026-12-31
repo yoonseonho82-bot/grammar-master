@@ -32,3 +32,9 @@
 30|svm smvm svmm
 31|smvc smvc svom
 32|svcmsv svcmm svcmm
+33|vvoom svmsv svomsv
+34|vvoo voom msvoo
+35|svcm msvmsv smvcm
+36|svsvo svooo svcvoo
+37|msvsvc ssvc svmsv
+38|svcmsvo svmsvo svmmsvm

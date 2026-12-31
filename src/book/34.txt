@@ -14,13 +14,13 @@
 단어 하나 차이인데 뜻이 정반대입니다. 비밀은 앞에서 배운 그림 하나에 있습니다. **to는 화살표(→)라서 앞으로 할 일**, **-ing는 이미 하고 있는 일**입니다. 이 단원은 이 그림 하나로 모두 풀립니다.
 ## 동사가 짝을 정합니다
 |뒤에 오는 말|동사|느낌|
-|**-ing만**|enjoy 즐기다, finish 끝내다, mind 꺼리다, avoid 피하다, give up 포기하다, keep 계속하다, quit 그만두다, practice 연습하다, deny 부인하다, consider 고려하다, suggest 제안하다, postpone 미루다|하던 일, 해 본 일, 멈추거나 피하는 일|
+|**-ing만**|enjoy 즐기다, finish 끝내다, mind 꺼리다, avoid 피하다, give up 포기하다, keep 계속하다, quit 그만두다, practice 연습하다, deny 부인하다, admit 인정하다, consider 고려하다, suggest 제안하다, postpone 미루다|하던 일, 해 본 일, 멈추거나 피하는 일|
 |**to만**|want, hope, wish 바라다, plan 계획하다, decide 결정하다, promise 약속하다, agree 동의하다, expect 기대하다, refuse 거절하다, learn 배우다, manage 해내다, fail 실패하다|앞으로 할 일|
 |**둘 다** (뜻 같음)|like, love, hate 싫어하다, start, begin 시작하다, continue 계속하다||
 * I finished doing my homework. = 나는 숙제를 끝냈다.
 * She refused to answer. = 그녀는 대답하기를 거절했다.
 * It started to rain. / It started raining. = 비가 오기 시작했다.
-& -ing만 좋아하는 동사는 머리글자로 **메가패스 딕(MEGAPASS DCK)**: **m**ind, **e**njoy, **g**ive up, **a**void, **p**ractice, **p**ostpone, **s**uggest, **s**top, **d**eny, **c**onsider, **k**eep. 여기에 끝내는 동사 finish와 quit을 더하면 됩니다.
+& -ing만 좋아하는 동사는 머리글자로 **메가패스(MEGAPASS)**: **m**ind, **e**njoy, **g**ive up, **a**void, **p**ractice, **a**dmit, **s**uggest, **s**top. 여기에 finish, quit, keep, deny, consider, postpone을 더하면 됩니다.
 ? Keep (to walk / walking). >> walking :: keep은 -ing를 좋아합니다.
 ? He agreed (to help / helping) us. >> to help :: 동의한 뒤에 할 일입니다.
 ? They suggested (to go / going) out. >> going :: suggest는 to부정사를 쓰지 않습니다.
@@ -76,7 +76,7 @@ stop to의 to부정사는 목적어가 아니라 '~하기 위해'라는 **덧붙
 ## 끊어 읽기
 / Would you / mind / turning down / the music? = ~하시겠어요 / 꺼리다 / 줄이는 것을 / 음악을 = 음악 소리를 줄여 주시겠어요?
 / Remember / to take / your medicine / after each meal. = 기억해라 / 먹을 것을 / 네 약을 / 식사할 때마다 그 뒤에 = 식사 뒤에 꼭 약을 먹도록 해.
-/ After hours of trying, / he / finally / managed / to solve / the puzzle. = 몇 시간 애쓴 뒤에 / 그는 / 마침내 / 해냈다 / 푸는 것을 / 퍼즐을 = 몇 시간 애쓴 끝에 그는 마침내 퍼즐을 풀어냈다.
+/ After hours of trying, / he / managed / to solve / the puzzle. = 몇 시간 애쓴 뒤에 / 그는 / 해냈다 / 푸는 것을 / 퍼즐을 = 몇 시간 애쓴 끝에 그는 퍼즐을 풀어냈다.
 ## 한눈에 정리
 |구분|동사|기억할 그림|
 |-ing만|enjoy, finish, avoid, suggest|이미 한 일|
@@ -93,7 +93,7 @@ stop to의 to부정사는 목적어가 아니라 '~하기 위해'라는 **덧붙
 @c 빈칸에 알맞은 말은? '우리는 사진을 찍으려고 멈췄다.' We stopped ___ a picture. :: to take | taking | take | took :: '찍기 위해' 멈춘 것이므로 to부정사입니다.
 @c 빈칸에 알맞은 말은? She is proud of ___ on the team. :: being | be | to be | is :: 전치사 of 뒤에는 무조건 -ing입니다.
 @c 다음 문장의 뜻은? My shoes need cleaning. :: 내 신발은 닦을 필요가 있다. | 내 신발은 닦이고 있다. | 나는 신발을 닦고 있다. | 내 신발은 닦을 필요가 없다. :: need -ing는 '~될 필요가 있다'입니다.
-@c 빈칸에 알맞은 말은? '기름을 좀 넣어 한번 열어 보아라.' Try ___ some oil on it. :: putting | to putting | put to | to be put :: 시험 삼아 한번 해 보는 것은 try -ing입니다.
+@c 빈칸에 알맞은 말은? '기름을 한번 발라 보아라.' Try ___ some oil on it. :: putting | to putting | put to | to be put :: 시험 삼아 한번 해 보는 것은 try -ing입니다.
 =2
 @c 짝지은 두 문장의 뜻이 서로 같은 것은? :: I hate to wait. / I hate waiting. | I stopped to eat. / I stopped eating. | I forgot to lock it. / I forgot locking it. | I regret to say so. / I regret saying so. :: hate는 어느 쪽이 와도 뜻이 같습니다.
 @c 어법상 틀린 문장은? :: My mom suggested to take a taxi. | My mom suggested taking a taxi. | My mom decided to take a taxi. | My mom wanted to take a taxi. :: suggest는 뒤에 to부정사를 쓰지 않습니다.

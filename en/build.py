@@ -69,7 +69,9 @@ def tb(R,c=''):
 ROLE={int(l.split('|')[0]):l.split('|')[1].split() for l in open('en/role.txt') if l[0].isdigit()}
 def train(b,C):
     E,K,S=b[1:4];assert len(C)==len(E),(C,E)
-    return '<div class="train"><div class="cars">'+''.join(f'<div class="car c-{c}"><b>{f(e)}</b><span>{f(k)}</span></div>' for e,k,c in zip(E,K,C))+f'</div><p>{f(S)}</p></div>'
+    # 두 문장이면 기차도 두 대 (22단원부터)
+    o=''.join(f'<div class="car c-{c}"><b>{f(e)}</b><span>{f(k)}</span></div>'+('</div><div class="cars">' if UN[0]>21 and e.endswith('.') and i<len(E)-1 else '') for i,(e,k,c) in enumerate(zip(E,K,C)))
+    return f'<div class="train"><div class="cars">{o}</div><p>{f(S)}</p></div>'
 def body(L):
     o='';i=0
     while i<len(L):
@@ -162,6 +164,7 @@ def unit(n):
     o+='</section>'
 
     assert not RO,n
+    if n>21:o=o.replace('class="bu"','class="bu kp"')
     return f'<article style="page:u{n:02d}">{op.replace("<div class=\"hero\">",f"<div class=hero><i class=mk>@@u{n:02d}@@</i>",1)}{o}</article>',A,U
 AN='';BO=''
 for n in NS:

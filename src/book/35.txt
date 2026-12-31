@@ -34,8 +34,8 @@ twice는 보통 as ~ as하고만 씁니다. 절반은 **half as ~ as**입니다.
 ? '두 배'를 말할 때 더 자주 쓰는 말은? (two times / twice) >> twice :: 두 배는 twice입니다.
 ## the 비교급, the 비교급: ~할수록 더
 %morethe|The more you practice, the better you play|rows
-%+ 할수록 | The_more:c you:s practice,:v
-%+ 더 …하다 | the_better:c you:s play.:v
+%+ 할수록 | The_more:m you:s practice,:v
+%+ 더 …하다 | the_better:m you:s play.:v
 **The + 비교급 + 주어 + 동사, the + 비교급 + 주어 + 동사.** 앞은 '~하면 할수록', 뒤는 '더 …하다'입니다.
 * The more you practice, the better you play. = 연습하면 할수록 더 잘 연주한다.
 * The older we get, the wiser we become. = 나이가 들수록 더 지혜로워진다.
@@ -101,7 +101,7 @@ twice는 보통 as ~ as하고만 씁니다. 절반은 **half as ~ as**입니다.
 =1
 @c 빈칸에 알맞은 말은? My cat is as ___ as your dog. :: heavy | heavier | heaviest | more heavy :: as와 as 사이에는 원래 모양이 옵니다.
 @c 빈칸에 알맞은 말은? She can swim as ___ as her brother. :: well | good | better | best :: 동사 swim을 꾸미므로 부사 well입니다.
-@c 키가 더 큰 사람은? Jisu is not as tall as Hana. :: Hana | Jisu | 둘이 같다 | 알 수 없다 :: 지수는 하나만큼 크지 않습니다.
+@c 키가 더 큰 사람은? Jisu is not as tall as Minho. :: Minho | Jisu | 둘이 같다 | 알 수 없다 :: 지수는 민호만큼 크지 않습니다.
 @c '이 나무는 저 나무보다 네 배 높다'를 바르게 쓴 것은? :: This tree is four times as high as that one. | This tree is as four times high as that one. | This tree is four times high as that one. | This tree is as high four times as that one. :: 배수를 as ~ as 앞에 놓습니다.
 @c 빈칸에 알맞은 말은? The sooner you start, ___ you will finish. :: the sooner | sooner | the soonest | soon :: the 비교급, the 비교급이 짝을 이룹니다.
 @c '그 소리는 점점 더 커졌다'를 바르게 쓴 것은? :: The sound got louder and louder. | The sound got loud and loud. | The sound got loudest and loudest. | The sound got more loud and loud. :: 비교급 + and + 비교급이 '점점 더 ~한'입니다.

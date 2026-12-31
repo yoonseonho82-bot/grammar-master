@@ -9,8 +9,8 @@
 ? tell의 목적어는 몇 개까지? >> 두 개 :: tell me a story처럼 씁니다.
 ## 먼저 보기: 질문이 얌전해집니다
 %indir|Where does he live?가 I know 속에 들어가면 where he lives|rows
-%+ 혼자 물을 때 | Where:o does:c he:s live?:v
-%+ 문장 속에서 | I_know:m where:o he:s lives.:v
+%+ 혼자 물을 때 | Where:m does:v he:s live?:v
+%+ 문장 속에서 | I_know:m where:m he:s lives.:v
 질문은 혼자 있을 때 엔진을 앞으로 내세우며 큰소리를 냅니다. 그런데 다른 문장 **속으로 들어가면** 얌전해져서 **주어 + 동사**라는 본래 순서로 돌아갑니다. does도 필요 없어지고, 가져갔던 s를 돌려줍니다. 이것이 **간접의문문**입니다.
 ## 의문사 + to부정사
 가장 짧게 넣는 방법입니다. '**~해야 할지**'라는 덩어리입니다.
@@ -63,8 +63,8 @@ if가 '만약 ~하면'일 때와 '~인지'일 때를 가려야 합니다.
 ## do you think가 들어가면
 **do you think, believe, guess**로 묻는 말은 Yes, No를 묻는 것이 아니라 **의문사의 답**을 묻습니다. 그래서 의문사가 **맨 앞**으로 나갑니다.
 %thinkq|Do you know who he is와 Who do you think he is|rows
-%+ know: 안다, 모른다로 답함 | Do_you_know:c who:o he:s is?:v
-%+ think: 누구인지로 답함 | Who:o do_you_think:c he:s is?:v
+%+ know: 안다, 모른다로 답함 | Do_you_know:m who:c he:s is?:v
+%+ think: 누구인지로 답함 | Who:c do_you_think:m he:s is?:v
 * Do you know who he is? - Yes, I do. = 그가 누구인지 아니? - 응.
 * Who do you think he is? - I think he is a singer. = 그가 누구라고 생각하니? - 가수인 것 같아.
 ? (Do you think what / What do you think) she wants? >> What do you think :: 의문사가 맨 앞으로 나갑니다.

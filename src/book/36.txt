@@ -1,5 +1,5 @@
 #U 36|one, another, the other, 재귀대명사
-#G 여러 개를 하나씩 가리키고, myself 같은 말을 알맞게 쓸 수 있다.
+#G 하나씩 가리키는 말과 myself 같은 말을 쓸 수 있다.
 ## 되짚기
 앞에서 배운 것입니다. 답을 보지 말고 먼저 떠올려 보세요.
 ? taller than any other (student / students) >> student :: any other 뒤에는 하나입니다.
@@ -64,7 +64,7 @@ all, every, both에 not을 붙이면 '**모두가 ~한 것은 아니다**'입니
 |I - my**self**|we - our**selves**|
 |you - your**self**|you - your**selves**|
 |he - him**self**, she - her**self**, it - it**self**|they - them**selves**|
-%selfie|I cut him은 그를 베었고 I cut myself는 내가 베였다|pan
+%selfie|looked at him은 다른 남자를, looked at himself는 자기 자신을 보았다|pan
 %+ s | 👨➡️👦 | He looked at *him*. | 다른 남자를 보았다
 %+ v | 👨🪞 | He looked at *himself*. | 자기 자신을 보았다
 * She introduced herself. = 그녀는 자기소개를 했다.
@@ -85,7 +85,7 @@ all, every, both에 not을 붙이면 '**모두가 ~한 것은 아니다**'입니
 ## 자주 틀리는 것
 ! **hisself, theirselves라는 말은 없습니다.** **him**self, **them**selves입니다.
 ! **주어 자리에 재귀대명사를 쓰지 마세요.** **Myself** did it.(X) → I did it **myself**.(O)
-! **the another**(X), **others people**(X), **another people**(X → **other** people)
+! **the another**(X), **others people**(X), **another people**(X) → **other people**(O)
 ? 바른 말은? (himself / hisself) >> himself :: 목적격 him에 self를 붙입니다.
 ? 둘이 아니라 셋 가운데 두 번째를 말할 때는? (another / the other) >> another :: 아직 하나가 더 남아 있습니다.
 ## 시험에는 이렇게 나옵니다
@@ -96,9 +96,9 @@ all, every, both에 not을 붙이면 '**모두가 ~한 것은 아니다**'입니
 ? I have three balls. One is red, ___ is blue, and the other is green. >> another :: 두 번째이고 하나가 더 남아 있습니다.
 ? 생략할 수 있는 것은? (I love myself. / I myself cleaned it.) >> I myself cleaned it. :: 빼도 I cleaned it.이 남습니다.
 ## 끊어 읽기
-/ Some students / walk / to school, / and others / take / the bus. = 어떤 학생들은 / 걷는다 / 학교까지 / 그리고 다른 학생들은 / 탄다 / 버스를 = 어떤 학생들은 걸어서, 다른 학생들은 버스로 학교에 간다.
+/ Some students / walk to school, / and others / take / the bus. = 어떤 학생들은 / 학교까지 걷는다 / 그리고 다른 학생들은 / 탄다 / 버스를 = 어떤 학생들은 걸어서, 다른 학생들은 버스로 학교에 간다.
 / My grandfather / taught / himself / to play / the guitar. = 우리 할아버지는 / 가르치셨다 / 자기 자신에게 / 치는 것을 / 기타를 = 우리 할아버지는 기타를 독학하셨다.
-/ If / this size / is / too big, / I'll bring / you / a smaller one. = 만약 / 이 크기가 / ~하면 / 너무 큰 / 내가 가져다줄게요 / 당신에게 / 더 작은 것을 = 이 크기가 너무 크면 더 작은 것을 가져다드릴게요.
+/ If it / is / too big, / I'll bring / you / a smaller one. = 만약 그것이 / ~하면 / 너무 큰 / 내가 가져다줄게요 / 당신에게 / 더 작은 것을 = 그것이 너무 크면 더 작은 것을 가져다드릴게요.
 ## 한눈에 정리
 |모두 몇 개|차례|
 |둘|one - the other|
