@@ -1,0 +1,81 @@
+@1
+- work :: 원형은 fishing과 모양이 다릅니다.
+- to work :: to부정사는 fishing과 모양이 다릅니다.
+- works :: -s가 붙은 동사는 fishing과 모양이 다릅니다.
+@2
+- interest :: 명사 '흥미'이므로 long과 짝이 되지 않습니다.
+- interestingly :: 부사이므로 long과 짝이 되지 않습니다.
+- interests :: '흥미들' 또는 '흥미를 끌다'이므로 long과 짝이 되지 않습니다.
+@3
+- correcting :: -ing이므로 부사 quickly와 짝이 되지 않습니다.
+- corrected :: 과거형이므로 부사 quickly와 짝이 되지 않습니다.
+- correct :: 형용사나 동사이므로 부사 quickly와 짝이 되지 않습니다.
+@4
+- going :: -ing는 turned와 짝이 되지 않습니다.
+- go | goes :: 앞이 지난 일이므로 현재형이 맞지 않습니다.
+@5
+- lives :: to 뒤에는 -s를 붙이지 않습니다.
+- lived :: '살고 싶다'이므로 과거형이 맞지 않습니다.
+- living :: to learn과 -ing는 모양이 다릅니다.
+@6
+- to writing | writing :: must 뒤에는 원형이 와야 합니다.
+- wrote :: must 뒤에는 과거형을 쓰지 않습니다.
+@7
+- cook :: 앞의 둘이 과거형이므로 현재형이 맞지 않습니다.
+- to cook | cooking :: 엔진 셋이 나란한 자리이므로 준동사가 맞지 않습니다.
+@8
+- the bus | bus :: on foot이 전치사 덩어리이므로 명사만으로는 짝이 되지 않습니다.
+- take a bus :: 동사 덩어리이므로 on foot과 짝이 되지 않습니다.
+@9
+- to drawing :: than 뒤에 to -ing를 쓰지 않습니다.
+- drew | draw :: Reading과 모양이 다릅니다.
+@10
+- who :: who는 고리입니다.
+- is :: is는 큰 줄기의 엔진입니다.
+- friend :: friend는 보어인 명사입니다.
+@11
+- She likes to hike, to swim, and to ride a bike. :: to부정사 셋이 나란합니다.
+- She likes to hike, swim, and ride a bike. :: to 하나가 hike, swim, ride를 거느립니다.
+- She likes hiking, swimming, and riding a bike. :: -ing 셋이 나란합니다.
+@12
+- He is not only singing but also an actor. :: singing과 an actor의 모양이 다릅니다.
+- He is not only a singer but also acts well. :: a singer와 acts의 모양이 다릅니다.
+- He not only sings but also an actor. :: sings와 an actor의 모양이 다릅니다.
+@13
+- dog :: dog는 lost의 목적어인 명사입니다.
+- lost :: lost는 who가 이끄는 꾸미는 말 속의 엔진입니다.
+- park :: park는 전치사 in 뒤의 명사입니다.
+@14
+- talk | to talk :: sitting과 모양이 다릅니다.
+- talked :: 과거형이면 saw와 짝이 되어 전화한 사람이 나가 됩니다.
+@15
+- sit | to sit :: saw와 모양이 다릅니다.
+- sitting :: sitting이면 앞의 sitting과 짝이 되어 앉은 사람이 언니가 됩니다.
+@16
+- This town is bigger than that town. :: 마을과 마을을 견주었습니다.
+- The air of this town is cleaner than that of that town. :: that이 The air를 받아 공기와 공기를 견주었습니다.
+- The people of this town are kinder than those of that town. :: those가 The people을 받아 사람들과 사람들을 견주었습니다.
+@17
+- to finish - sleep :: By가 거느리는 말이므로 sleep이 아니라 sleeping입니다.
+- finish - sleeping :: not to be와 짝이므로 to finish입니다.
+- finishing - sleep :: not to be와 짝이므로 to finish이고, By 뒤이므로 sleeping입니다.
+@18
+- good과 now :: good은 첫 that절의 보어이고 now는 때를 나타내는 말입니다.
+- thinks와 should start :: thinks는 큰 줄기의 엔진이고 should start는 둘째 that절의 엔진입니다.
+- the plan과 we :: 각각 that절의 주어일 뿐입니다.
+@19
+- He came home, taking a shower, and went to bed. :: taking이 came, went와 모양이 다릅니다.
+- He came home, took a shower, and go to bed. :: go가 과거형이 아닙니다.
+- He came home, takes a shower, and went to bed. :: takes가 과거형이 아닙니다.
+@20
+- more honestly :: more honestly도 부사입니다.
+- 고칠 필요 없음 :: 부사이므로 형용사 friendly와 짝이 되지 않습니다.
+- honesty :: 명사이므로 형용사 friendly와 짝이 되지 않습니다.
+@34
+- I hope to pass the test and making my parents happy. :: to pass와 짝이므로 making이 아니라 make입니다.
+- He not only plays the guitar but also singing. :: plays와 짝이므로 singing이 아니라 sings입니다.
+- She is good at drawing and tell stories. :: at drawing과 짝이므로 tell이 아니라 telling입니다.
+@35
+- walk - exercising - being :: (B) sleep과 짝이므로 exercising이 틀립니다.
+- walking - exercising - be :: (A), (B) 모두 원형이 와야 하고, (C) Being과 견주므로 being입니다.
+- walking - exercise - be :: (A) eat, drink와 나란하므로 walking이 틀리고, (C) Being과 견주므로 be가 틀립니다.

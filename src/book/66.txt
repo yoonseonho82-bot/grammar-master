@@ -71,7 +71,7 @@
 * I want you to believe in yourself. = 나는 네가 너 자신을 믿기를 바란다.
 -self를 고를 때의 주어는 **그 준동사의 의미상 주어**입니다. believe하는 사람이 you이므로 yourself입니다.
 every, each는 하나로 세지만 their로 받는 것도 요즘은 바른 말입니다. Every student has **their** own locker.
-? She told her son to take care of (him / himself). >> himself :: 돌보는 사람이 아들입니다.
+? She told her son to take care of (him / himself). 돌봄을 받는 사람도 아들이면? >> himself :: 돌보는 사람이 아들입니다.
 ? Trees lose (its / their) leaves in fall. >> their :: 주인이 Trees입니다.
 ? I need a pen. Do you have (it / one)? >> one :: 아무 펜이나 하나입니다.
 ? The ears of a dog are bigger than (that / those) of a mouse. >> those :: ears가 여럿입니다.
@@ -145,7 +145,7 @@ every, each는 하나로 세지만 their로 받는 것도 요즘은 바른 말�
 =2
 @c 어법상 틀린 문장은? :: The flowers in the garden look beautifully. | The flowers in the garden look beautiful. | The garden is beautifully designed. | She looked at the flowers happily. :: look 뒤 보어 자리에는 형용사가 옵니다.
 @c 네모 안에서 알맞은 것끼리 고른 것은?\nI found the key [easy / easily]. I found the game [easy / easily]. '열쇠를 쉽게 찾았고, 게임이 쉽다고 느꼈다' :: easily - easy | easy - easily | easily - easily | easy - easy :: 앞은 동사를 꾸미고, 뒤는 목적어를 설명합니다.
-@c 밑줄 친 말이 어법상 바른 것은? :: She worked [hard] all week. | He came home [lately] last night. | The kite flew [highly]. | It is [near] ten o'clock. :: '열심히'는 hard입니다. 나머지는 late, high, nearly가 맞습니다.
+@C 밑줄 친 말이 어법상 바른 것은? :: The kite flew [highly]. | *She worked [hard] all week. | He [near] missed the bus. | He came home [lately] last night. :: '열심히'는 hard입니다. highly는 high, near는 nearly, lately는 late가 맞습니다.
 @c 어법상 틀린 문장은? :: Almost people like chocolate. | Almost all people like chocolate. | Most people like chocolate. | Most of the people here like chocolate. :: almost는 부사라서 people을 바로 꾸미지 못합니다.
 @c 네모 안에서 알맞은 것끼리 고른 것은?\nHe asked me to help [him / himself]. He looked at [him / himself] in the mirror. (거울을 본 사람과 비친 사람이 같음) :: him - himself | himself - him | him - him | himself - himself :: 돕는 사람은 나이므로 him, 거울에 비친 사람은 자신이므로 himself입니다.
 @c 네모 안에서 알맞은 것끼리 고른 것은?\nShe is taller than I [am / do]. She runs faster than I [am / do]. :: am - do | do - am | am - am | do - do :: 앞의 동사가 is이면 be동사, runs이면 do로 받습니다.

@@ -1,0 +1,81 @@
+@1
+- My friend :: My friend는 주어입니다.
+- dinner :: dinner는 made의 목적어입니다.
+- made :: made는 엔진입니다.
+@2
+- Full of people left. | People left on time. :: 떠난 것은 사람들이 아니라 기차입니다.
+- The train full. :: 엔진 left가 빠졌습니다.
+@3
+- 제주도보다 큰 섬 :: 제주도와 다른 섬을 견준 말이 아닙니다.
+- 제주도 또는 큰 섬 :: 여기의 쉼표는 '또는'이 아니라 '곧'입니다.
+- 제주도와 가장 큰 섬 :: 둘은 서로 다른 섬이 아니라 같은 섬입니다.
+@4
+- a cup of tea :: '차 한 잔'으로 분량을 나타냅니다.
+- one of them :: '그들 가운데 하나'입니다.
+- the leg of the table :: '탁자의 다리'로 딸린 것을 나타냅니다.
+@5
+- walk :: 주어는 Mina 한 명이므로 -s가 필요합니다.
+- walking :: walking은 혼자 엔진이 될 수 없습니다.
+- are walking :: together with로 붙은 말은 수에 넣지 않으므로 are가 맞지 않습니다.
+@6
+- 반대되는 말을 잇는다 :: 반대되는 말은 but이나 however로 잇습니다.
+- 문장을 부정한다 :: 부정은 not으로 합니다.
+- 질문을 만든다 :: 질문에는 물음표를 씁니다.
+@7
+- 그녀가 전한 소식 | 그녀가 들은 소식 :: 뒤가 온전하므로 그녀가 전하거나 들은 소식이 아닙니다.
+- 소식이 그녀를 지나갔다 :: passed의 주어는 소식이 아니라 그녀입니다.
+@8
+- 이것은 농담이 아니다. :: not이 없습니다.
+- 이것은 농담의 과정이다. :: of course는 '과정'이 아니라 '물론'입니다.
+- 이것이 농담인가? :: 묻는 문장이 아닙니다.
+@9
+- Yes, I do. :: Yes 뒤에서 한 번 쉬는 쉼표입니다.
+- Ben, my dog, is old. :: 끼어든 my dog를 감싸는 쉼표입니다.
+- When he came, I left. :: 곁가지와 큰 줄기를 나누는 쉼표입니다.
+@10
+- 그리고 :: 두 가지를 보태는 말이 아닙니다.
+- 그렇지 않으면 :: 명령문 뒤의 or가 아닙니다.
+- 또는 :: 둘 가운데 고르는 말이 아니라 같은 것을 풀이한 말입니다.
+@11
+- The boy, wears a blue cap, waved at us. | The boy, wore a blue cap, waved at us. :: 고리 없이 엔진이 둘이 됩니다.
+- The boy, who wearing a blue cap, waved at us. :: who 뒤에는 엔진 wore나 is wearing이 필요합니다.
+@12
+- I had a feeling [that] he was lying. :: he was lying이 온전하므로 동격입니다.
+- The idea [that] we should share is good. :: we should share가 온전하므로 동격입니다.
+- There is a chance [that] it will rain. :: it will rain이 온전하므로 동격입니다.
+@13
+- being :: being은 혼자 엔진이 될 수 없습니다.
+- were | are :: 바로 앞의 students가 아니라 The teacher에 맞춥니다.
+@14
+- 그녀는 혼자 날아가며 생각했다. :: thought는 엔진이 아니라 '생각'이라는 명사입니다.
+- 그녀는 긴장해서 혼자 비행기를 탔다. :: 비행기를 이미 탔다는 말이 아닙니다.
+- 생각이 혼자 날아가서 그녀는 긴장했다. :: 날아가는 것은 생각이 아니라 사람입니다.
+@15
+- 먹이 모으기 :: or 뒤에 먹이 이야기가 없습니다.
+- 겨울 사냥 :: 사냥이 아니라 자는 것입니다.
+- 따뜻한 곳으로 가기 :: 옮겨 간다는 말이 없습니다.
+@16
+- Rome, which I love, is very old. | The house, painted yellow, looks pretty. | Ms. Kim, my neighbor, has a parrot. :: 쉼표 두 개로 끼어든 말을 감쌌습니다.
+@17
+- to make | making :: 문장에 엔진이 없게 됩니다.
+- make :: This medicine이 하나이므로 -s가 필요합니다.
+@18
+- The flowers need water every day. :: The flowers가 여럿이므로 need가 맞습니다.
+- The flowers, which need water, are roses. :: which가 가리키는 것도 큰 줄기의 주어도 여럿이므로 바릅니다.
+- The tree, unlike the flowers, needs little water. :: The tree가 하나이므로 needs가 맞습니다.
+@19
+- however :: however는 '한 가지'의 내용이 될 수 없습니다.
+- he was happy :: 그가 그리워한 것이 아닙니다.
+- but he left :: but he left는 '한 가지'를 풀어 주지 않습니다.
+@20
+- The library was closed in May. :: 5월은 닫힌 때가 아니라 다시 여는 때입니다.
+- The mayor closed the library again. :: 시장이 닫았다는 말은 없습니다.
+- The mayor will open the library for two years. :: 2년은 닫혀 있던 기간입니다.
+@34
+- has - knows - which :: (A) 여럿이므로 has가 틀리고, (B) 끼어든 자리에 엔진이 올 수 없으며, (C) 뒤가 온전하므로 which가 틀립니다.
+- have - knows - which :: (B) 끼어든 자리에 엔진이 올 수 없고, (C) 뒤가 온전하므로 which가 틀립니다.
+- has - known - that :: (A) 주어가 Octopuses로 여럿이므로 has가 틀립니다.
+@35
+- 침대를 만드는 사람 :: 침대는 나오지만 만든다는 말은 없습니다.
+- 잠이 아주 많은 사람 :: 잠들지 못한다고 했으므로 반대입니다.
+- 일찍 일어나는 사람 :: 일찍 일어난다는 말은 없습니다.

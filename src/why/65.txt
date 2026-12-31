@@ -1,0 +1,80 @@
+@1
+- Despite | Because of | During :: 전치사이므로 뒤에 주어 + 동사가 올 수 없습니다.
+@2
+- While | Though | Because :: 접속사이므로 뒤에 명사만 올 수 없습니다.
+@3
+- Because | While | Though :: 접속사이므로 뒤에 명사만 올 수 없습니다.
+@4
+- where :: 뒤가 온전할 때 고릅니다.
+- what :: 앞에 명사가 없을 때 고릅니다.
+- whether :: 앞에 명사가 없고 뒤가 온전할 때 고릅니다.
+@5
+- that :: 앞에 명사가 없으면 뒤가 온전할 때 고릅니다.
+- which :: 앞에 꾸밀 명사가 있어야 합니다.
+- when :: 뒤가 온전할 때 고릅니다.
+@6
+- which :: 뒤가 온전하므로 which가 맞지 않습니다.
+- who :: The house는 사람이 아니고 뒤도 온전합니다.
+- what :: 앞에 명사 The house가 있습니다.
+@7
+- that | who :: 뒤에 mother is a pilot이 온전하게 있어 들어갈 자리가 없습니다.
+- which :: a girl은 사람이고 뒤도 온전합니다.
+@8
+- that :: 전치사 바로 뒤에는 that을 쓰지 않습니다.
+- what :: 앞에 명사 The bed가 있습니다.
+- where :: 전치사 in과 where를 함께 쓰지 않습니다.
+@9
+- that :: 아직 모르는 일이므로 '~라는 것'이 맞지 않습니다.
+- what | which :: 뒤가 온전하므로 맞지 않습니다.
+@10
+- but :: 접속사이므로 이을 수 있습니다.
+- though :: '비록 ~지만'이라는 접속사이므로 이을 수 있습니다.
+- yet :: '그렇지만'이라는 접속사로 쓰여 이을 수 있습니다.
+@11
+- The news [that] we won made us dance. :: we won이 온전하고 소식의 내용입니다.
+- The rumor [that] she left is not true. :: she left가 온전하고 소문의 내용입니다.
+- The fact [that] he is alive is amazing. :: he is alive가 온전하고 사실의 내용입니다.
+@12
+- what - what :: 뒤 문장이 온전하므로 둘째 자리의 what이 틀립니다.
+- that - that :: said의 목적어가 빠졌으므로 첫 자리의 that이 틀립니다.
+- that - what :: 두 자리가 서로 뒤바뀌었습니다.
+@13
+- Because the weather was bad, the trip was canceled. :: 뒤가 주어 + 동사이므로 Because가 맞습니다.
+- Because of the bad weather, the trip was canceled. :: 뒤가 명사이므로 Because of가 맞습니다.
+- Due to the bad weather, the trip was canceled. :: 뒤가 명사이므로 Due to가 맞습니다.
+@14
+- where - where :: love의 목적어가 빠졌으므로 첫 자리의 where가 틀립니다.
+- which - which :: 'my family goes'가 온전하므로 둘째 자리의 which가 틀립니다.
+- where - which :: 두 자리가 서로 뒤바뀌었습니다.
+@15
+- Despite of the hard test, she did well. :: Despite 뒤에는 of를 쓰지 않습니다.
+- Although the hard test, she did well. :: Although 뒤에 명사만 왔습니다.
+- Despite the test was hard, she did well. :: Despite 뒤에 주어 + 동사가 왔습니다.
+@16
+- That's a rule ___ people often break. :: break의 목적어가 빠졌으므로 들어갈 수 있습니다.
+- That's a rule ___ I don't agree with. :: with 뒤가 빠졌으므로 들어갈 수 있습니다.
+- That's a rule ___ is often broken. :: is broken의 주어가 빠졌으므로 들어갈 수 있습니다.
+@17
+- If - whether :: 문장 맨 앞의 주어 칸에는 If를 쓰지 않습니다.
+- If - that :: 주어 칸의 If와 전치사 on 뒤의 that이 모두 틀립니다.
+- Whether - that :: 전치사 on 뒤에는 that 덩어리가 올 수 없습니다.
+@18
+- The hotel that has a pool is near the beach. :: 쉼표 없이 꾸미므로 that을 쓸 수 있습니다.
+- The hotel, which has a pool, is near the beach. :: 쉼표 뒤에 which를 썼으므로 바릅니다.
+- The hotel near the beach has a pool. :: 관계사 없이 전치사 덩어리가 꾸미므로 바릅니다.
+@19
+- However - However :: do의 목적어가 빠졌으므로 둘째 자리의 However가 틀립니다.
+- Whatever - Whatever :: 바로 뒤가 형용사 tired이므로 첫 자리의 Whatever가 틀립니다.
+- Whatever - However :: 두 자리가 서로 뒤바뀌었습니다.
+@20
+- 고칠 필요 없음 :: 뒤가 온전하므로 which를 쓸 수 없습니다.
+- what :: 앞에 명사 The reason이 있습니다.
+- whose :: 뒤에 '그 까닭의 무엇'에 해당하는 명사가 없습니다.
+@34
+- ① :: 뒤가 온전하고 believe의 목적어이므로 바릅니다.
+- ② :: '먹이가 어디에 나타나는지'이고 뒤가 온전하므로 바릅니다.
+- ③ :: 앞에 명사가 없고 surprised의 주어가 빠졌으므로 바릅니다.
+@35
+- While - in which - what :: (A) 뒤가 명사이므로 While이 틀리고, (C) 뒤가 온전하므로 what이 틀립니다.
+- During - which - what :: (B) 뒤가 온전하므로 which가 틀리고, (C) 뒤가 온전하므로 what이 틀립니다.
+- While - which - that :: (A) 뒤가 명사이므로 While이 틀리고, (B) 뒤가 온전하므로 which가 틀립니다.

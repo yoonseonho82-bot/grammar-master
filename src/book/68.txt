@@ -111,7 +111,7 @@
 @c 까닭으로 알맞은 것은? He made me to wait. → wait :: 사역동사의 목적격 보어는 동사원형이므로 | 전치사 뒤이므로 | 과거이므로 | 주어가 3인칭이므로 :: make + 목적어 + 원형입니다.
 @c 틀린 곳을 고친 것은? I am [boring] with this game. :: bored | bore | to bore | boringly :: 내가 느끼는 쪽이므로 -ed입니다.
 =2
-@c 밑줄 친 ⓐ~ⓓ 가운데 틀린 것은? The children ⓐ[who] ⓑ[lives] in this town ⓒ[walk] to school ⓓ[together]. :: ⓑ | ⓐ | ⓒ | ⓓ :: 선행사 The children이 복수이므로 live입니다.
+@C 밑줄 친 ⓐ~ⓓ 가운데 틀린 것은? The children ⓐ[who] ⓑ[lives] in this town ⓒ[walk] to school ⓓ[together]. :: ⓐ | *ⓑ | ⓒ | ⓓ :: 선행사 The children이 복수이므로 live입니다.
 @c 고친 까닭이 바르지 않은 것은? :: the city which I was born → where (뒤가 불완전한 절이므로) | He avoided to answer → answering (avoid는 동명사를 쓰므로) | She was seen cry → to cry (지각동사의 수동태이므로) | Each of us have → has (each는 단수 취급이므로) :: I was born은 완전한 절이므로 where를 씁니다.
 @c 틀린 곳이 두 군데인 문장은? :: She have lost hers keys. | He is good at swim. | They was playing outside. | I don't know where is he. :: has와 her로 고쳐야 합니다. 나머지는 swimming, were, he is 한 군데씩입니다.
 @c 'I haven't seen him since last week.'에 대한 설명으로 알맞은 것은? :: 고칠 곳이 없다 | since를 for로 고친다 | haven't를 didn't로 고친다 | seen을 saw로 고친다 :: last week은 시작한 때이므로 since가 맞습니다.
@@ -125,9 +125,9 @@
 @w 틀린 부분을 고쳐 다시 쓰세요. The information are very useful. :: The information is very useful. :: information은 셀 수 없는 명사이므로 단수로 받습니다.
 @w 까닭의 빈칸을 채우세요. She is good at draw. → drawing. 전치사 뒤이므로 ___를 써야 한다. (우리말 세 글자) :: 동명사 :: 전치사의 목적어는 명사나 동명사입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. There is many people in the park. :: There are many people in the park. :: 주어 many people이 복수입니다.
-@w 까닭의 빈칸을 채우세요. The book is written him. 'by'가 필요한 까닭은 이 문장이 ___태이기 때문이다. (우리말 두 글자) :: 수동 :: be + p.p. + by입니다.
+@w 까닭의 빈칸을 채우세요. The book is written him. → The book is written by him. 이 문장은 ___태이므로 him 앞에 by를 써야 한다. (우리말 두 글자) :: 수동 :: be + p.p. + by입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. I'll call you when I will arrive. :: I'll call you when I arrive. :: 때를 나타내는 부사절에서는 현재형을 씁니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. He speaks English very good. :: He speaks English very well. :: 동사를 꾸미므로 부사입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. He speaks English very good. :: He speaks English very well. / He speaks very good English. :: 동사를 꾸미므로 부사입니다.
 @o 이 방에 있는 창문들은 모두 깨졌다. (상태) :: All the windows in this room are broken. / The windows in this room are all broken. :: 주어 windows가 복수이고 깨진 상태입니다.
 @o 나는 그가 정직하다는 것을 안다. :: I know that he is honest. :: 뒤가 완전한 절이므로 that입니다.
 @o 엄마는 내가 방을 치우게 하셨다. :: Mom made me clean my room. :: 사역동사 make는 목적어 뒤에 동사원형을 씁니다.

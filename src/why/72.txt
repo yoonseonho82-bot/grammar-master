@@ -1,0 +1,82 @@
+@1
+- 동사 :: has가 이미 엔진입니다.
+- 전치사 :: a 뒤에 전치사를 쓰지 않습니다.
+- 부사 :: 부사는 has의 목적어가 될 수 없습니다.
+@2
+- carefulness :: '조심성'이라는 명사입니다.
+- carefully :: 부사는 명사 driver를 꾸미지 않습니다.
+- care :: care는 driver를 꾸미는 형용사가 아닙니다.
+@3
+- differ :: '다르다'라는 동사입니다.
+- differs :: 동사에 -s가 붙은 말입니다.
+- differently :: '다르게'라는 부사입니다.
+@4
+- helped | to help | help :: 전치사 for 뒤에는 -ing를 써야 합니다.
+@5
+- drinks :: 마실 것이 아닙니다.
+- vegetables :: 채소가 아닙니다.
+- animals :: 동물이 아닙니다.
+@6
+- protect :: '보호하다'입니다.
+- increase :: '늘리다, 늘다'입니다.
+- prefer :: '더 좋아하다'입니다.
+@7
+- 부사 :: 부사에는 흔히 -ly가 붙습니다.
+- 동사 :: -ness는 동사를 만들지 않습니다.
+- 형용사 :: -ness는 형용사 뒤에 붙어 품사를 바꿉니다.
+@8
+- He cries why. :: 까닭을 말하지 않고 why를 되풀이했습니다.
+- He did cry sad. :: 까닭이 없고 cry 뒤의 sad도 맞지 않습니다.
+- Because did he sad. :: 답인데 묻는 순서로 썼습니다.
+@9
+- 보기 하나하나 :: 보기는 줄이고 묶어서 말합니다.
+- 사람 이름 :: 이름은 주제가 아니면 버립니다.
+- 날짜 :: 날짜 같은 자세한 것은 버립니다.
+@10
+- beauty :: 명사이므로 동사를 꾸미지 못합니다.
+- more beautiful | beautiful :: 형용사이므로 동사를 꾸미지 못합니다.
+@11
+- open :: '열린'이라는 형용사나 동사입니다.
+- opened :: 과거형이나 p.p.입니다.
+- openly :: '터놓고'라는 부사입니다.
+@12
+- hurry :: 심장이 천천히 뛴다고 했으므로 '서두르다'는 반대입니다.
+- worry :: 걱정이 줄어든다고 했으므로 반대입니다.
+- compete :: 겨룬다는 말은 없습니다.
+@13
+- reduce - memory :: 더 많이 기억했으므로 '줄이다'는 반대입니다.
+- reduce - time :: 시간이 줄었다는 말은 없습니다.
+- improve - health :: 건강 이야기는 없습니다.
+@14
+- arriving to | to arrive | arrive :: prevent는 사람 뒤에 from + -ing를 씁니다.
+@15
+- Everyone in the village liked the plan. :: not everyone이므로 모두가 좋아한 것은 아닙니다.
+- No one in the village liked the plan. | Everyone in the village disliked the plan. :: 좋아한 사람도 있을 수 있으므로 '아무도'나 '모두 싫어했다'가 아닙니다.
+@16
+- It took at three. :: at three는 '세 시에'라는 때이지 걸린 시간이 아닙니다.
+- We took two hours. :: 두 시는 떠난 때이지 걸린 시간이 아닙니다.
+- It takes at five. :: at five는 때이고, 지난 일이므로 takes도 맞지 않습니다.
+@17
+- affecting :: -ing이므로 a calming 뒤의 명사 자리에 맞지 않습니다.
+- affect :: '영향을 주다'라는 동사입니다.
+- effective :: '효과적인'이라는 형용사입니다.
+@18
+- 새로운 일은 하지 마라. :: 시작하지 말라는 말은 없습니다.
+- 다른 사람에게 부탁하라. :: 다른 사람 이야기는 없습니다.
+- 준비가 될 때까지 기다려라. :: 완전히 준비되는 사람은 없다고 했으므로 반대입니다.
+@19
+- willingly :: '기꺼이'라는 부사입니다.
+- will be :: 조동사와 be동사입니다.
+- willing :: '기꺼이 하는'이라는 형용사입니다.
+@20
+- Habits change easily. :: 쉽게 바뀐다는 뜻이 되어 반대입니다.
+- It is easy not to change. :: 바꾸지 않는 것이 쉽다는 말은 본문에 없습니다.
+- Changing a habit is simple. :: 간단하다는 뜻이 되어 반대입니다.
+@34
+- color - affect :: 그릇의 색 이야기는 없습니다.
+- size - prevent :: 먹는 양을 막은 것이 아니라 달라지게 했습니다.
+- taste - reduce :: 맛 이야기는 없고 큰 그릇으로는 더 많이 먹었습니다.
+@35
+- Leo moved to a new school and ate lunch. :: 친구를 사귀게 된 까닭이 빠졌습니다.
+- Leo taught five students at lunch for a week. :: 다섯 명을 일주일 동안 가르쳤다는 말은 없습니다.
+- Leo's new school had many drums. :: 학교에 북이 많다는 말은 없습니다.

@@ -1,0 +1,74 @@
+@1
+- sitting과 are talking :: 고리가 없으므로 엔진은 하나여야 합니다.
+- by the window :: 전치사 덩어리입니다.
+- sitting :: 고리 없이 붙은 -ing는 꾸미는 말입니다.
+@2
+- 없음 :: 문장에는 엔진이 꼭 있어야 합니다.
+- 하나 :: 하나이면 고리가 필요 없습니다.
+- 셋 :: 셋이면 고리가 둘 필요합니다.
+@3
+- slept | is sleeping | sleeps :: 고리가 없는데 belongs 말고 엔진이 하나 더 생깁니다.
+@4
+- barking | to bark | being barked :: 문장에 엔진이 없게 됩니다.
+@5
+- eaten | to eat | eating :: 고리 who 뒤에 엔진이 없게 됩니다.
+@6
+- She [baked] all day. :: 문장의 엔진입니다.
+- Mom [baked] the cookies. :: 뒤에 목적어 the cookies가 있는 엔진입니다.
+- Mom has [baked] cookies. :: has와 한 덩어리로 엔진입니다.
+@7
+- Makes | Make :: 고리가 없는데 엔진이 둘이 됩니다.
+- Made :: 좋은 친구가 '만들어진' 것이 아니라 '만드는 것'이 주어입니다.
+@8
+- To press | Pressing | Pressed :: and가 잇는 앞쪽에 엔진이 없게 됩니다.
+@9
+- clean | were cleaned :: 고리가 없는데 엔진이 둘이 됩니다.
+- cleaning :: 창문이 닦는 쪽이 되어 뜻이 맞지 않습니다.
+@10
+- built :: 길이 지은 쪽이 됩니다.
+- being built | building :: 문장에 엔진이 없게 됩니다.
+@11
+- The boy [stood] at the door. :: 엔진이 stood 하나이므로 바릅니다.
+- The boy who [stood] at the door is my brother. :: 고리 who가 stood와 is를 이으므로 바릅니다.
+- The boy [standing] at the door is my brother. :: standing은 꾸미는 말이고 엔진은 is이므로 바릅니다.
+@12
+- The guests [invited] to the party danced. :: '초대받은'이고 엔진은 danced입니다.
+- The car [parked] there is mine. :: '세워진'이고 엔진은 is입니다.
+- The song [played] at the end was sad. :: '연주된'이고 엔진은 was입니다.
+@13
+- wearing - running :: looked와 나란한 자리이므로 running이 틀립니다.
+- wears - ran :: 고리가 없으므로 앞자리에 wears가 올 수 없습니다.
+- wears - running :: 앞자리에 엔진이 오고 뒷자리에 엔진이 없어 둘 다 틀립니다.
+@14
+- She has two brothers, both of whom living in Busan. :: 고리 whom 뒤에는 living이 아니라 엔진이 필요합니다.
+- She has two brothers, both of them are living in Busan. | She has two brothers, both of them live in Busan. :: them은 고리가 아니어서 두 문장을 잇지 못합니다.
+@15
+- 1개 :: 숨은 which를 빠뜨렸습니다.
+- 없음 :: 엔진이 셋이므로 고리가 둘 있어야 합니다.
+- 3개 :: 고리가 셋이면 엔진이 넷이어야 합니다.
+@16
+- What makes her special is her smile. :: 고리 What에 엔진 makes와 is가 있으므로 바릅니다.
+- She is special because of her smile. :: 엔진이 is 하나이고 because of 뒤가 명사이므로 바릅니다.
+- Her smile makes her special. :: 엔진이 makes 하나이므로 바릅니다.
+@17
+- Pass | Passed | Passes :: 고리가 없는데 studied 말고 엔진이 하나 더 생깁니다.
+@18
+- working - have :: who 뒤에 엔진이 필요하고, 주어는 The number이므로 둘 다 틀립니다.
+- work - have :: 주어가 The number이므로 have가 틀립니다.
+- working - has :: who 뒤에 엔진이 필요하므로 working이 틀립니다.
+@19
+- 고리가 없어서 :: 고리 that이 있습니다.
+- 엔진이 하나 남아서 :: 엔진은 won 하나뿐이므로 남지 않습니다.
+- 주어가 여럿이어서 :: 주어는 The news로 하나입니다.
+@20
+- Comparing :: 서울이 스스로 비교하는 쪽이 됩니다.
+- 고칠 필요 없음 :: 고리가 없는데 엔진이 둘이 됩니다.
+- To compare :: '비교하기 위해'가 되어 뜻이 통하지 않습니다.
+@34
+- ① :: 문장의 엔진이고 A town이 하나이므로 바릅니다.
+- ② :: 문장의 엔진이고 the sun이 하나이므로 바릅니다.
+- ③ :: '가져오기 위해'라는 목적이므로 바릅니다.
+@35
+- shaping - Imagining - learning :: (A) 엔진이 tell 하나뿐이게 되고, (B) 문장에 큰 엔진이 없게 됩니다.
+- shaping - Imagine - learn :: (A) 엔진이 tell 하나뿐이게 되고, (C) 고리 없이 엔진이 하나 더 생깁니다.
+- shape - Imagining - learn :: (B) 문장에 큰 엔진이 없게 되고, (C) 고리 없이 엔진이 하나 더 생깁니다.

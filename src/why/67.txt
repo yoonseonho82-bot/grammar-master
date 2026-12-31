@@ -1,0 +1,84 @@
+@1
+- 형용사인가 부사인가 :: 형용사나 부사에 밑줄이 있을 때 묻습니다.
+- 가리키는 말이 하나인가 :: 대명사에 밑줄이 있을 때 묻습니다.
+- 앞에 명사가 있는가 :: 관계사에 밑줄이 있을 때 묻습니다.
+@2
+- 주어와 같은 사람인가 :: -self가 붙은 대명사일 때 확인합니다.
+- 앞의 동사가 무엇인가 :: 동사 뒤의 모양을 볼 때 확인합니다.
+- 때가 과거인가 :: 동사의 때를 볼 때 확인합니다.
+@3
+- 핵심 주어가 여럿이라서 :: 동사의 수를 정하는 근거입니다.
+- 전치사 뒤라서 :: -ing를 고르는 근거입니다.
+- 앞에 명사가 없고 뒤가 빠져서 :: what을 고르는 근거입니다.
+@4
+- 보어 자리인지 :: 형용사나 부사일 때 확인합니다.
+- 둘 가운데 나머지인지 :: the other나 another일 때 확인합니다.
+- 앞의 명사가 때인지 곳인지 :: when이나 where일 때 확인합니다.
+@5
+- have been :: 핵심이 One이므로 have가 맞지 않습니다.
+- were | are :: 바로 앞의 trees가 아니라 One에 맞춥니다.
+@6
+- was stung | stings :: 고리가 없는데 엔진이 둘이 됩니다.
+- stinging :: 소년이 쏘는 쪽이 됩니다.
+@7
+- which it :: which와 it을 겹쳐 쓰지 않습니다.
+- that :: made의 주어가 빠졌으므로 온전한 문장을 이끄는 that이 맞지 않습니다.
+- whether :: 뒤가 온전하지 않으므로 whether가 맞지 않습니다.
+@8
+- quieting :: quieting은 '조용하게 만드는'이므로 방의 상태가 아닙니다.
+- quietness :: '방 = 조용함'이라는 명사가 되어 맞지 않습니다.
+- quietly :: 보어 자리에는 부사를 쓰지 않습니다.
+@9
+- avoids | avoiding | avoided :: to 뒤이므로 원형이 와야 합니다.
+@10
+- 느낌으로 하나를 고른다 :: 느낌은 근거가 아닙니다.
+- 처음부터 다시 읽는다 :: 확실한 것까지 다시 보면 시간이 모자랍니다.
+- 가장 어려운 낱말을 고른다 :: 낱말의 어려움은 어법과 관계없습니다.
+@11
+- living - has :: that 뒤에 엔진이 필요하고, 주어 The birds가 여럿이므로 둘 다 틀립니다.
+- living - have :: that 뒤에 엔진이 필요하므로 living이 틀립니다.
+- live - has :: 주어 The birds가 여럿이므로 has가 틀립니다.
+@12
+- Although - to work :: keep 뒤에는 to부정사가 아니라 -ing를 씁니다.
+- Despite - to work :: 뒤가 주어 + 동사이고 keep 뒤에는 -ing를 쓰므로 둘 다 틀립니다.
+- Despite - working :: 뒤가 주어 + 동사이므로 Despite가 틀립니다.
+@13
+- The town in [which] I live is quiet. :: 전치사 in 뒤에 which를 썼으므로 바릅니다.
+- The town [which] I visited was quiet. :: visited의 목적어가 빠졌으므로 which가 바릅니다.
+- The town [where] I was born is quiet. :: I was born이 온전하므로 where가 바릅니다.
+@14
+- its - them :: sound가 하나이므로 them이 틀립니다.
+- their - them :: Each dolphin과 sound가 모두 하나이므로 둘 다 틀립니다.
+- their - it :: 수를 하나로 맞추므로 their가 틀립니다.
+@15
+- We were made [to laugh]. :: make의 수동태 뒤에는 to부정사를 쓰므로 바릅니다.
+- He wanted us [to laugh]. :: want는 목적어 뒤에 to부정사를 쓰므로 바릅니다.
+- He got us [to laugh] all day. :: get은 목적어 뒤에 to부정사를 쓰므로 바릅니다.
+@16
+- Seen - that :: 쉼표 뒤에는 that을 쓰지 않습니다.
+- Seeing - that :: 들판은 보이는 쪽이고 쉼표 뒤에는 that을 쓰지 않으므로 둘 다 틀립니다.
+- Seeing - which :: 들판은 보이는 쪽이므로 Seeing이 틀립니다.
+@17
+- made - 엔진이 하나 남아서 :: 고리 which가 있으므로 엔진 made와 tasted가 모두 필요합니다.
+- great - 부사가 와야 해서 :: taste 뒤의 보어 자리이므로 형용사 great가 맞습니다.
+- which - 사람이 아니라서 :: soup은 물건이므로 which가 맞습니다.
+@18
+- The actress [whom] won a prize is 20. :: won의 주어 자리이므로 whom이 아니라 who입니다.
+- The actress [which] won a prize is 20. :: The actress는 사람이므로 who입니다.
+- The actress, [that] is only 20, won a prize. :: 쉼표 뒤에는 that을 쓰지 않습니다.
+@19
+- do - many - actively :: sleep은 셀 수 없으므로 many가 틀리고, stay 뒤에는 형용사이므로 actively가 틀립니다.
+- are - much - active :: 일반동사 sleep을 받으므로 are가 틀립니다.
+- are - many - actively :: 세 자리가 모두 틀립니다.
+@20
+- 고칠 필요 없음 :: '읽어야 한다'는 뜻이면 -s를 붙이지 않습니다.
+- has read :: has read는 '읽은 적이 있다'가 되어 뜻이 다릅니다.
+- reading :: that 뒤에는 엔진이 필요합니다.
+@34
+- ① :: the few foods가 여럿이므로 -s 없이 바릅니다.
+- ② :: 꿀단지는 발견된 쪽이고 엔진 were가 따로 있으므로 바릅니다.
+- ④ :: 뒤가 온전하고 까닭의 내용이므로 바릅니다.
+@35
+- tried - what - which :: (A) 고리가 없는데 엔진이 둘이 되고, (C) 뒤가 온전하므로 which가 틀립니다.
+- tried - that - how :: (A) 고리가 없는데 엔진이 둘이 되고, (B) do의 목적어가 빠졌으므로 that이 틀립니다.
+- trying - that - how :: (B) do의 목적어가 빠졌으므로 that이 틀립니다.

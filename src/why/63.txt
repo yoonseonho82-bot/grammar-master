@@ -1,0 +1,87 @@
+@1
+- blue :: blue는 They를 설명하는 말입니다.
+- I :: I는 pens를 산 사람입니다.
+- a pen :: pens가 둘이므로 '펜 하나'가 아닙니다.
+@2
+- For example :: 계속 일한 것은 피곤함의 보기가 아닙니다.
+- Therefore | So :: 피곤해서 계속 일했다는 까닭과 결과가 아닙니다.
+@3
+- for example :: 보기를 들 때 씁니다.
+- however :: 다른 쪽의 내용으로 갈 때 씁니다.
+- instead :: '대신에'라는 뜻입니다.
+@4
+- instead - in addition :: '대신에'와 '게다가'입니다.
+- however - thus :: '그러나'와 '그러므로'입니다.
+- for example - as a result :: '예를 들어'와 '그 결과'입니다.
+@5
+- Nevertheless :: 뜻밖의 결과가 아닙니다.
+- Otherwise :: '그렇지 않으면'이 아닙니다.
+- However :: 다른 쪽의 내용이 아닙니다.
+@6
+- 강이 불어난 것 :: 강이 불어난 것은 This의 결과입니다.
+- all day :: 때만으로는 강을 불어나게 할 수 없습니다.
+- the river :: 강이 스스로 불어나게 한 것이 아닙니다.
+@7
+- 둘 가운데 뒤의 것 :: 뒤의 것은 the latter입니다.
+- 오래된 농부 :: farmer가 아니라 former입니다.
+- 세 번째 것 :: former는 둘을 가리킬 때 씁니다.
+@8
+- 그 결과 :: '그 결과'는 as a result입니다.
+- 반대로 :: '반대로'는 on the contrary입니다.
+- 다른 사람의 말로 :: 낱말 그대로 옮긴 것으로 연결어의 뜻이 아닙니다.
+@9
+- One day, it closed. :: it이 가리킬 말이 앞에 있어야 합니다.
+- He loved it. :: He와 it이 가리킬 말이 앞에 있어야 합니다.
+- The shop was always busy. :: The shop이라고 했으므로 가게가 앞에 나와야 합니다.
+@10
+- Besides :: 까닭을 보태는 말이 아닙니다.
+- For instance :: 기차를 놓치는 것은 지금 떠나는 것의 보기가 아닙니다.
+- Therefore :: 지금 떠나서 놓친다는 뜻이 되어 반대입니다.
+@11
+- the kids :: 아이들은 돌을 던진 쪽입니다.
+- stones :: 돌은 스스로 뛰어들지 않습니다.
+- the pond :: 연못은 뛰어든 곳입니다.
+@12
+- However - But :: 화면이 깨진 것은 앞과 다른 쪽이 아닙니다.
+- Therefore - Besides :: 낡아서 화면이 깨졌다는 결과가 아니고, 뒤는 보태는 말이 아니라 결과입니다.
+- For example - Instead :: 화면이 깨진 것은 낡고 느린 것의 보기가 아닙니다.
+@13
+- [It] is five o'clock. :: 시각을 말할 때 쓰는 It입니다.
+- [It] is hard to say goodbye. :: to say goodbye를 대신하는 가짜 주어입니다.
+- [It] was Tom that called. :: 힘주어 말하는 It was ~ that입니다.
+@14
+- As a result :: 게으르지 않은 것의 결과를 말한 것이 아닙니다.
+- In the end :: '마침내'이므로 맞지 않습니다.
+- For example :: '누구보다 열심히 한다'는 보기 하나를 든 것이 아닙니다.
+@15
+- Therefore, it is a bus. :: 앞에서 이미 버스라고 했으므로 결과가 될 수 없습니다.
+- One is my friend. :: 길 이야기에서 친구 이야기로 벗어났습니다.
+- They are both lazy. :: 길을 게으르다고 할 수 없습니다.
+@16
+- Korea :: 사람 수와 나라를 견줄 수 없습니다.
+- larger :: larger는 견주는 말입니다.
+- China :: China는 of 뒤의 나라 이름입니다.
+@17
+- For instance :: 앞말의 보기가 아닙니다.
+- As a result :: 사람들의 생각 때문에 포유류가 된 것이 아닙니다.
+- Besides :: 같은 쪽의 내용을 보태는 말이 아닙니다.
+@18
+- A - B - C :: (A)의 he가 누구인지 앞에 나와야 합니다.
+- B - A - C :: 어려움이 나오기 전에 But이 와서 이어지지 않습니다.
+- C - B - A :: (C)의 His가 누구인지 앞에 나와야 합니다.
+@19
+- The food was cold, however, it tasted good. :: however는 쉼표만으로 두 문장을 잇지 못합니다.
+- The food was cold however it tasted good. :: 두 문장이 아무 표시 없이 붙었습니다.
+- However the food was cold it tasted good. :: 앞 문장이 끝난 곳에 마침표가 없습니다.
+@20
+- He is a kind man. :: 친절한 것은 실수가 아닙니다.
+- He has two sons. :: 두 아들이 있는 것은 실수가 아닙니다.
+- He likes sending letters. :: 편지 보내기를 좋아하는 것은 실수가 아닙니다.
+@34
+- In addition - Otherwise :: (A) 같은 쪽을 보태는 것이 아니고, (B) '그렇지 않으면'이 아닙니다.
+- Therefore - However :: (A) 앞말의 결과가 아니고, (B) 다른 쪽이 아니라 보기입니다.
+- For example - As a result :: (A) 앞말의 보기가 아니고, (B) 결과가 아니라 보기입니다.
+@35
+- ① :: this trick이 가리킬 말이 아직 없습니다.
+- ② :: 무늬만 나오고 속이는 이야기가 아직 없습니다.
+- ③ :: 새가 놀라 달아나는 이야기가 아직 나오지 않았습니다.

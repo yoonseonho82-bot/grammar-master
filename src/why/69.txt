@@ -1,0 +1,88 @@
+@1
+- Music likes she. :: 음악이 그녀를 좋아한다는 뜻이 됩니다.
+- She music likes. :: 목적어가 동사 앞에 왔습니다.
+- Likes she music. :: 동사가 주어 앞에 왔습니다.
+@2
+- very a small house :: a가 very보다 앞에 와야 합니다.
+- small a very house :: a가 맨 앞에 와야 합니다.
+- a small very house :: very가 small 앞에 와야 합니다.
+@3
+- I :: I는 주어입니다.
+- him :: him은 '그에게'입니다.
+- a letter :: a letter는 '편지를'입니다.
+@4
+- take off them :: 대명사 them은 off 뒤에 올 수 없습니다.
+- off them take :: 동사 take가 맨 앞에 와야 합니다.
+- them take off :: them이 동사 앞에 왔습니다.
+@5
+- Always he is kind. :: always를 문장 맨 앞에 두지 않습니다.
+- He is kind always. :: always가 is 바로 뒤에 와야 합니다.
+- Always is he kind. :: 묻는 문장이 아닌데 is가 주어 앞에 왔습니다.
+@6
+- special nothing to do :: special은 nothing 뒤에서 꾸밉니다.
+- to do nothing special :: '특별한 일을 하지 않는 것'이 되어 뜻이 다릅니다.
+- nothing to do special :: special이 nothing에서 떨어졌습니다.
+@7
+- 관사 :: 관사는 명사를 찾은 뒤에 붙입니다.
+- 쉼표 :: 쉼표만으로는 틀이 정해지지 않습니다.
+- 가장 긴 낱말 :: 낱말의 길이는 순서와 관계없습니다.
+@8
+- How the baby is cute! :: how와 cute가 갈라졌습니다.
+- The baby how cute is! :: How cute가 맨 앞에 와야 합니다.
+- How is cute the baby! :: 감탄문이므로 주어 the baby가 is보다 앞에 와야 합니다.
+@9
+- Us he told a story. :: Us가 주어 앞에 왔습니다.
+- He us told a story. :: us가 told 앞에 왔습니다.
+- He told a story us. :: a story가 앞에 오려면 us 앞에 to가 필요합니다.
+@10
+- enough rich to buy it :: enough는 형용사 rich 뒤에 옵니다.
+- rich to enough buy it :: rich 뒤에 enough가 바로 와야 합니다.
+- to buy it enough rich :: to buy it이 맨 뒤에 와야 합니다.
+@11
+- I don't know where lives she. :: where 뒤가 동사 + 주어로 뒤집혔습니다.
+- Where she lives don't I know. :: don't I know가 묻는 순서입니다.
+- I don't where know she lives. :: where가 know와 she 사이에 와야 합니다.
+@12
+- is :: is는 두 번째입니다.
+- his father :: his father는 여섯 번째 자리에 오는 마지막 말입니다.
+- he :: he는 첫 번째입니다.
+@13
+- to :: to를 빼면 what 뒤에 주어가 하나 더 필요합니다.
+- do :: '하다'에 해당하는 do가 필요합니다.
+- what :: '무엇을'에 해당하는 what이 필요합니다.
+@14
+- The teacher told him be to quiet. :: to는 be 앞에 와야 합니다.
+- The teacher to told him be quiet. :: to가 told 앞에 왔습니다.
+- The teacher told to him be quiet. :: told 바로 뒤에 him이 오고 to는 be 앞에 와야 합니다.
+@15
+- what :: 앞에 명사 the house가 있습니다.
+- whose :: 뒤에 '그 집의 무엇'에 해당하는 명사가 없습니다.
+- which :: 뒤가 온전하므로 in 없이 which만 쓸 수 없습니다.
+@16
+- To walk it is for her difficult. :: it is가 to walk 뒤에 끼었고 difficult가 맨 뒤로 갔습니다.
+- It difficult is for her to walk. :: is가 difficult보다 앞에 와야 합니다.
+- It is for her difficult to walk. :: difficult가 for her보다 앞에 와야 합니다.
+@17
+- The movie was than I expected more interesting. :: than이 more interesting보다 앞에 왔습니다.
+- The movie more interesting was than I expected. :: was가 more interesting보다 앞에 와야 합니다.
+- The movie was interesting more than I expected. :: more가 interesting 뒤로 떨어졌습니다.
+@18
+- the man who the broken window fixed :: 목적어가 동사 fixed 앞에 왔습니다.
+- the man fixed who the broken window :: who가 fixed 뒤로 갔습니다.
+- the broken window who fixed the man :: 깨진 창문이 남자를 고쳤다는 뜻이 됩니다.
+@19
+- I never have seen such sad a movie. :: a가 sad보다 앞에 와야 하고 never는 have 뒤입니다.
+- I have seen never such a sad movie. :: never가 seen보다 앞에 와야 합니다.
+- I have never seen a such sad movie. :: such가 a보다 앞에 와야 합니다.
+@20
+- box :: box는 주어이므로 앞에 옵니다.
+- too :: too는 heavy 앞에 옵니다.
+- heavy :: heavy 뒤에 to lift가 옵니다.
+@34
+- light :: light는 네 번째입니다.
+- for :: for는 여섯 번째입니다.
+- is :: is는 세 번째입니다.
+@35
+- Few people know where does she live. :: where 뒤가 묻는 순서입니다.
+- Where she lives know few people. :: 목적어가 앞으로 가고 동사가 주어 앞에 왔습니다.
+- People few know where she lives. :: few가 people 앞에 와야 합니다.

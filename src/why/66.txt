@@ -1,0 +1,84 @@
+@1
+- 목적어를 설명하는 자리 :: '목적어 = 어떠한'이므로 형용사가 들어갑니다.
+- 주어를 설명하는 보어 자리 :: '주어 = 어떠한'이므로 형용사가 들어갑니다.
+- 명사를 꾸미는 자리 :: 명사는 형용사가 꾸밉니다.
+@2
+- strangeness :: '우유 = 이상함'이라는 명사가 되어 맞지 않습니다.
+- stranger than :: than 뒤에 견줄 말이 없습니다.
+- strangely :: 보어 자리에는 부사를 쓰지 않습니다.
+@3
+- to angry :: make는 목적어 뒤에 to를 쓰지 않습니다.
+- anger :: '사람들 = 화'가 되어 뜻이 맞지 않습니다.
+- angrily :: 목적어를 설명하는 자리에는 부사를 쓰지 않습니다.
+@4
+- such :: such는 뒤에 명사가 있을 때 씁니다.
+- too much | very much :: 부사 slowly를 꾸미려면 much 없이 too나 very를 쓰고, that과 짝이 되는 말도 아닙니다.
+@5
+- beautiful | more beautiful :: 형용사는 분사 decorated를 꾸밀 수 없습니다.
+- beauty :: 명사는 분사 decorated를 꾸밀 수 없습니다.
+@6
+- hardness :: '단단함'이라는 명사입니다.
+- hard :: '열심히 보았다'가 되어 앞의 비 이야기와 맞지 않습니다.
+- harder :: '더 열심히'가 되어 뜻이 맞지 않습니다.
+@7
+- its :: its 뒤에는 명사가 필요합니다.
+- them :: 고양이는 한 마리입니다.
+- it :: it이면 다른 무엇을 씻은 것이 됩니다.
+@8
+- others | the others :: 남은 펜은 하나이므로 여럿을 가리키는 말이 맞지 않습니다.
+- another :: 둘뿐이어서 남은 것이 정해져 있으므로 another가 맞지 않습니다.
+@9
+- did it :: do만으로 앞의 말을 받으므로 it을 붙이지 않습니다.
+- am :: 앞이 be동사가 아닙니다.
+- have :: 앞이 have + p.p.가 아닙니다.
+@10
+- them :: them 뒤에는 of that cup을 붙이지 않습니다.
+- that :: handles가 여럿이므로 that이 맞지 않습니다.
+- it :: it은 여럿을 받을 수 없고 뒤에 of ~를 붙이지도 않습니다.
+@11
+- The garden is beautifully designed. :: 분사 designed를 부사가 꾸미므로 바릅니다.
+- The flowers in the garden look beautiful. :: 보어 자리에 형용사를 썼으므로 바릅니다.
+- She looked at the flowers happily. :: look at은 '~을 보다'라는 동작이므로 부사가 바릅니다.
+@12
+- easy - easily :: 두 자리가 서로 뒤바뀌었습니다.
+- easily - easily :: 게임이 쉬운 상태이므로 둘째 자리는 easy입니다.
+- easy - easy :: 쉽게 찾은 것이므로 첫 자리는 easily입니다.
+@13
+- The kite flew [highly]. :: '높이'는 high이고, highly는 '매우'입니다.
+- He [near] missed the bus. :: '거의 놓칠 뻔했다'는 부사 nearly를 씁니다.
+- He came home [lately] last night. :: '늦게'는 late이고, lately는 '최근에'입니다.
+@14
+- Most people like chocolate. :: Most가 people을 바로 꾸미므로 바릅니다.
+- Almost all people like chocolate. :: almost가 all을 꾸미므로 바릅니다.
+- Most of the people here like chocolate. :: Most of the 뒤에 명사가 왔으므로 바릅니다.
+@15
+- himself - himself :: 돕는 사람은 나이므로 첫 자리의 himself가 틀립니다.
+- himself - him :: 두 자리가 서로 뒤바뀌었습니다.
+- him - him :: 거울 속 사람이 자신이므로 둘째 자리의 him이 틀립니다.
+@16
+- do - am :: 두 자리가 서로 뒤바뀌었습니다.
+- am - am :: runs를 받으므로 둘째 자리의 am이 틀립니다.
+- do - do :: is를 받으므로 첫 자리의 do가 틀립니다.
+@17
+- It was a so cold day that the lake froze. | It was so a cold day that the lake froze. :: a + 형용사 + 명사 앞에는 so가 아니라 such입니다.
+- It was such cold that the lake froze. :: 뒤에 명사 없이 형용사만 있으므로 so입니다.
+@18
+- the market :: 시장은 파는 곳입니다.
+- 농부와 시장 :: 농부는 파는 사람이고 시장은 파는 곳입니다.
+- The farmers :: 농부들은 파는 사람들입니다.
+@19
+- He lives alone. :: '혼자서'라는 뜻으로 동사 뒤에 썼으므로 바릅니다.
+- He is alone in the house. :: 보어 자리에 썼으므로 바릅니다.
+- He is a lonely man. :: lonely는 명사 앞에 쓸 수 있습니다.
+@20
+- another :: another는 하나를 가리키므로 take와 맞지 않습니다.
+- 고칠 필요 없음 :: the other는 둘 가운데 나머지 하나입니다.
+- the one :: the one은 정해진 하나를 가리킵니다.
+@34
+- ① :: 형용사 smart를 꾸미는 부사이므로 바릅니다.
+- ③ :: '스스로'라고 힘주는 말이므로 바릅니다.
+- ④ :: 동사 solved를 꾸미는 부사이므로 바릅니다.
+@35
+- clearly - themselves - are :: (A) 목적어를 설명하는 자리이므로 clearly가 틀리고, (C) remember를 받으므로 are가 틀립니다.
+- clear - it - are :: (B) The brains가 여럿이고 자신을 청소하므로 it이 틀리고, (C) remember를 받으므로 are가 틀립니다.
+- clearly - it - do :: (A) 목적어를 설명하는 자리이므로 clearly가 틀리고, (B) The brains 자신이므로 it이 틀립니다.

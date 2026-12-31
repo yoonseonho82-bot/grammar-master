@@ -123,10 +123,10 @@
 @c 다음 문장의 틀린 곳과 까닭이 바른 것은? The soup which my aunt made it tasted great. :: it - which가 이미 목적어를 대신해서 | which - 사람이 아니라서 | made - 엔진이 하나 남아서 | great - 부사가 와야 해서 :: made의 목적어는 which로 옮겨 갔으므로 it을 지웁니다.
 @c 밑줄 친 부분이 어법상 바른 것은? :: The actress, [whose] first movie was a hit, is only 20. | The actress, [that] is only 20, won a prize. | The actress [which] won a prize is 20. | The actress [whom] won a prize is 20. :: 뒤에 명사 first movie가 있으므로 '그 배우의'인 whose입니다.
 @c 네모 안에서 알맞은 것끼리 고른 것은?\nCats sleep more than dogs [are / do]. They need [much / many] sleep to stay [active / actively]. :: do - much - active | are - much - active | do - many - actively | are - many - actively :: 일반동사 sleep은 do로 받고, 잠은 셀 수 없으며, stay 뒤에는 형용사입니다.
-@c 밑줄 친 부분을 바르게 고친 것은? She suggested that he [reads] more books. :: read | reading | has read | 고칠 필요 없음 :: suggest that 뒤가 '~해야 한다'이므로 동사원형입니다.
+@C '읽어야 한다고 제안했다'는 뜻이 되도록 밑줄 친 부분을 바르게 고친 것은? She suggested that he [reads] more books. :: 고칠 필요 없음 | has read | *read | reading :: suggest that 뒤가 '~해야 한다'이므로 동사원형입니다.
 =3
 @w 틀린 곳 하나를 고쳐 다시 쓰세요. The kids playing in the pool is my cousins. :: The kids playing in the pool are my cousins. :: 핵심 주어가 The kids라서 여럿입니다.
-@w 틀린 곳 하나를 고쳐 다시 쓰세요. My brother enjoys cooking and to bake bread. :: My brother enjoys cooking and baking bread. :: enjoys 뒤에서 -ing끼리 나란히 이어집니다.
+@w 틀린 곳 하나를 고쳐 다시 쓰세요. My brother enjoys cooking and to bake bread. :: My brother enjoys cooking and baking bread. / My brother enjoys cooking and bakes bread. :: enjoys 뒤에서 -ing끼리 나란히 이어집니다.
 @w 틀린 곳 하나를 고쳐 다시 쓰세요. The new sofa looks comfortably. :: The new sofa looks comfortable. :: look 뒤 보어 자리이므로 형용사입니다.
 @w 틀린 곳 하나를 고쳐 다시 쓰세요. This is the most exciting game what I have ever seen. :: This is the most exciting game that I have ever seen. / This is the most exciting game I have ever seen. :: 앞에 명사 game이 있으므로 what을 쓸 수 없습니다.
 @w 틀린 곳 하나를 고쳐 다시 쓰세요. The letter was wrote in blue ink. :: The letter was written in blue ink. :: be동사 뒤에는 p.p. written입니다.
@@ -137,7 +137,7 @@
 @o 버려진 플라스틱의 대부분은 바다로 간다. :: Most of the plastic thrown away goes to the sea. :: most of는 of 뒤의 plastic을 보고, thrown은 꾸미는 말입니다.
 =4
 @w 어법상 틀린 부분 하나를 찾아 바르게 고쳐 문장 전체를 다시 쓰세요.\nScientists who study sharks say that these animals, fearing by many people, rarely attack humans. :: Scientists who study sharks say that these animals, feared by many people, rarely attack humans. :: 상어는 두려움을 받는 쪽이므로 p.p.입니다.
-@w 어법상 틀린 부분 하나를 찾아 바르게 고쳐 문장 전체를 다시 쓰세요.\nThe museum lets visitors touch the old machines and to try them out. :: The museum lets visitors touch the old machines and try them out. :: lets가 touch와 try를 함께 거느립니다. 모두 원형입니다.
+@w 어법상 틀린 부분 하나를 찾아 바르게 고쳐 문장 전체를 다시 쓰세요.\nThe museum lets visitors touch the old machines and to try them out. :: The museum lets visitors touch the old machines and try them out. / The museum lets visitors touch the old machines to try them out. :: lets가 touch와 try를 함께 거느립니다. 모두 원형입니다.
 @w 틀린 곳을 고친 한 단어를 쓰세요.\nIt was so a hot day that the road began to melt. :: such :: a + 형용사 + 명사 앞에는 such입니다. such a hot day가 됩니다.
 @c 다음 글의 밑줄 친 부분 가운데 어법상 틀린 것은?\nHoney is one of the few foods that ①[never go] bad. Jars of honey ②[found] in old Egyptian tombs were still ③[safely] to eat after 3,000 years. The reason is ④[that] honey has very little water in it, so tiny living things cannot grow there. :: ③ | ① | ② | ④ :: were의 보어 자리이므로 형용사 safe입니다. ①은 foods, ②는 '발견된', ④는 뒤가 온전합니다.
 @c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nIn 1968, a chemist (A)[tried / trying] to make a strong glue made a very weak one instead. Nobody knew (B)[that / what] to do with it. Years later, a friend used it to keep his bookmarks in place. That is (C)[how / which] sticky notes were born. :: trying - what - how | tried - what - which | trying - that - how | tried - that - how :: (A) 엔진 made가 이미 있음, (B) do의 목적어가 빠짐, (C) 뒤가 온전하고 방법입니다.

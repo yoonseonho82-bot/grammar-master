@@ -1,0 +1,86 @@
+@1
+- new :: new는 주어의 상태를 말하는 보어입니다.
+- the box :: the box는 전치사 in 뒤의 명사입니다.
+- in :: in은 전치사입니다.
+@2
+- singing :: 고리 없이 붙은 -ing는 꾸미는 말입니다.
+- in :: in은 전치사입니다.
+- tree :: tree는 전치사 in 뒤의 명사입니다.
+@3
+- enough water :: 앞의 Drinking을 빠뜨렸습니다.
+- Drinking :: Drinking의 목적어 enough water까지 한 덩어리입니다.
+- Drinking enough water is :: is는 엔진이므로 주어에 들어가지 않습니다.
+@4
+- be | being :: be와 being은 혼자 엔진이 될 수 없습니다.
+- are :: 바로 앞의 apples가 아니라 The price에 맞춥니다.
+@5
+- being :: being은 혼자 엔진이 될 수 없습니다.
+- are :: What 덩어리는 여럿으로 세지 않습니다.
+- want :: 엔진 자리에 want를 넣으면 '내가 원하는 것이 원한다'가 되어 뜻이 통하지 않습니다.
+@6
+- 역에서 가는 것 :: to는 '~에서'가 아니라 '~로'입니다.
+- 길에 있는 역 :: 핵심 명사는 역이 아니라 길입니다.
+- 역까지 갔다 :: 엔진이 없으므로 '갔다'로 옮길 수 없습니다.
+@7
+- It :: It은 자리만 지키는 가짜 주어입니다.
+- dangerous :: dangerous는 보어입니다.
+- ice :: ice는 전치사 on 뒤의 명사입니다.
+@8
+- 소년을 다치게 한 사고 :: 핵심 명사는 사고가 아니라 소년입니다.
+- 소년은 사고로 다쳤다 :: 문장이 아니라 꾸미는 말이 붙은 명사 덩어리입니다.
+- 소년이 사고를 냈다 :: 소년은 사고로 다친 쪽입니다.
+@9
+- to get | getting :: 엔진이 study뿐이어서 하나가 더 필요합니다.
+- gets :: 주어가 The students로 여럿이므로 -s를 붙이지 않습니다.
+@10
+- 첫 번째 is :: That 덩어리 안의 엔진입니다.
+- That :: That은 고리입니다.
+- honest :: honest는 That 덩어리 안의 보어입니다.
+@11
+- What :: What은 고리입니다.
+- yesterday :: yesterday는 때를 나타내는 말입니다.
+- told :: told는 What 덩어리 안의 엔진입니다.
+@12
+- The color of the sky was beautiful. :: 핵심 The color가 하나이므로 was가 맞습니다.
+- The colors of the sky were beautiful. :: 핵심 The colors가 여럿이므로 were가 맞습니다.
+- The sky with many colors was beautiful. :: 핵심 The sky가 하나이므로 was가 맞습니다.
+@13
+- [To be honest], I'm nervous. :: 쉼표 뒤에 주어 I가 있고 '솔직히 말하면'이라는 뜻입니다.
+- [To speak in public], she took a class. :: 쉼표 뒤에 주어 she가 있고 '말하기 위해'라는 뜻입니다.
+- He came here [to speak]. :: '말하러' 왔다는 목적입니다.
+@14
+- My uncle told us. :: 꾸미는 말 속의 문장입니다.
+- My uncle was scary. :: 무서운 것은 삼촌이 아니라 이야기입니다.
+- Last night was scary. :: last night는 때를 나타내는 말입니다.
+@15
+- who arrested :: '체포한 사람'이 되고 목적어도 없습니다.
+- arresting :: '체포하는'이 되어 뜻이 반대입니다.
+- was arrested :: 고리가 없는데 엔진이 둘이 됩니다.
+@16
+- speaking - say :: How 뒤의 speaking은 엔진이 될 수 없습니다.
+- speak - saying :: what 뒤의 saying은 엔진이 될 수 없습니다.
+- to speak - to say :: to부정사는 엔진이 될 수 없습니다.
+@17
+- 유일하게 냉장고를 떠난 것은 달걀이었다. :: left는 '떠난'이 아니라 '남겨진'입니다.
+- 냉장고에 달걀만 남겨 두었다. :: 누가 남겨 두었다는 말은 없습니다.
+- 달걀은 냉장고 왼쪽에 있었다. :: 여기의 left는 '왼쪽'이 아닙니다.
+@18
+- If they will come is not certain. :: 문장 맨 앞의 주어 칸에는 If를 쓰지 않습니다.
+- Whether they will come are not certain. :: Whether 덩어리는 하나로 세므로 is입니다.
+- Whether will they come is not certain. :: Whether 뒤는 주어 + 동사 순서입니다.
+@19
+- The people who [came] late stood. :: came은 who가 이끄는 꾸미는 말 속의 엔진입니다.
+- What [happened] next was funny. :: happened는 What 덩어리 안의 엔진입니다.
+- The hotel that we [booked] was full. :: booked는 that이 이끄는 꾸미는 말 속의 엔진입니다.
+@20
+- The chance / to meet the author made me happy. :: to meet the author가 The chance에서 떨어졌습니다.
+- The chance to meet the author made / me happy. :: 엔진 made가 주어 쪽에 붙었습니다.
+- The chance to meet / the author made me happy. :: meet와 목적어 the author가 갈라졌습니다.
+@34
+- has - were - living :: (A) 주어가 여럿이므로 has가 틀리고, (C) where 뒤에 엔진이 없게 됩니다.
+- have - were - living :: (B) What 덩어리는 하나로 세므로 were가 틀리고, (C) where 뒤에 엔진이 없게 됩니다.
+- has - was - lives :: (A) 핵심이 The scientists이므로 has가 틀립니다.
+@35
+- writing은 진행형이다. :: of 뒤에서 '적는 것'이라는 명사 노릇을 합니다.
+- 큰 줄기의 엔진은 happened이다. :: happened는 that이 이끄는 꾸미는 말 속의 엔진입니다.
+- that은 '~라는 것'이라는 뜻이다. :: 뒤에 주어가 빠져 있으므로 things를 꾸미는 관계대명사입니다.

@@ -1,0 +1,85 @@
+@1
+- Under :: Under는 전치사입니다.
+- slept :: slept는 엔진입니다.
+- the chair :: the chair는 전치사 Under 뒤의 명사입니다.
+@2
+- In :: In은 전치사입니다.
+- the morning :: the morning은 전치사 In 뒤의 명사입니다.
+- sing :: sing은 엔진입니다.
+@3
+- it :: it만으로는 be동사가 없습니다.
+- drink :: drink는 뒤의 큰 줄기에 있는 엔진입니다.
+- tea is :: 피곤한 것은 차가 아니라 나입니다.
+@4
+- have been :: 앞의 엔진이 have이므로 되풀이되는 말은 has입니다.
+- is :: is를 넣으면 '그녀가 고양이이다'가 됩니다.
+- a dog :: 뒤에 a cat이 이미 있습니다.
+@5
+- 너는 나를 잊지 않을 것이다. :: 잊지 않는 사람은 나입니다.
+- 나는 너를 잊을 것이다. :: Never를 옮기지 않았습니다.
+- 절대로 나를 잊지 마라. :: 명령문이 아니라 I가 주어인 문장입니다.
+@6
+- what :: 앞에 명사 The song이 있으므로 what은 쓰지 않습니다.
+- and :: and로 이은 말이 아닙니다.
+- is :: 뒤에 you like가 있으므로 is가 들어갈 자리가 아닙니다.
+@7
+- Down the apple. | The apple down. :: 엔진 fell이 빠졌습니다.
+- Fell the apple down. :: 주어보다 엔진이 앞에 있습니다.
+@8
+- there :: there는 빠진 주어가 아닙니다.
+- you are | I am :: '가능한' 것은 사람이 아니라 일입니다.
+@9
+- do :: '여기에 있다'이므로 be동사가 필요합니다.
+- is :: your keys가 여럿이므로 is가 맞지 않습니다.
+- be :: be는 혼자 엔진이 될 수 없습니다.
+@10
+- she :: she는 앞 문장의 주어입니다.
+- than :: than은 두 문장을 잇는 말입니다.
+- faster :: faster는 견주는 말이고 does가 받는 것은 동사입니다.
+@11
+- The book I read was long. :: 엔진 was의 주어가 The book입니다.
+- The book written by him sold well. :: 엔진 sold의 주어가 The book입니다.
+- The book on the desk is mine. :: 엔진 is의 주어가 The book입니다.
+@12
+- Among the crowd is my old friends. | Among the crowd my old friends was. :: 주어 my old friends가 여럿이므로 is나 was가 맞지 않습니다.
+- Among the crowd did my old friends be. :: be동사는 did를 빌리지 않습니다.
+@13
+- though he hurts :: hurts는 지금의 일이고 소년은 다친 쪽입니다.
+- though it hurt :: 빠진 주어는 큰 줄기의 주어인 소년입니다.
+- though hurting him :: 소년이 누구를 다치게 한 것이 아닙니다.
+@14
+- 그들이 떠나자 비가 그쳤다. :: 비가 그친 것이 먼저이고 떠난 것이 나중입니다.
+- 비가 그쳤지만 그들은 떠나지 않았다. :: 그들은 비가 그친 뒤에 떠났습니다.
+- 비가 그치기 전에 그들은 떠났다. :: 떠난 것은 비가 그친 뒤입니다.
+@15
+- do live :: 장소가 앞에 나오면 do를 빌리지 않습니다.
+- lives :: 주어 hundreds of bats가 여럿이므로 -s를 붙이지 않습니다.
+- living :: living은 혼자 엔진이 될 수 없습니다.
+@16
+- He :: He는 주어입니다.
+- open :: open은 목적어를 설명하는 말입니다.
+- the garden :: the garden은 전치사 to 뒤의 명사입니다.
+@17
+- want me :: want me는 if 쪽에 이미 있습니다.
+- will :: to 뒤에는 will을 쓰지 않습니다.
+- want to :: want가 이미 있고 되풀이된 말은 do it입니다.
+@18
+- are :: are는 엔진입니다.
+- Blessed :: Blessed는 앞으로 나온 보어입니다.
+- 없음 :: 엔진 are 뒤에 주어가 있습니다.
+@19
+- He is older than I. :: I 뒤에 am이 빠졌습니다.
+- I know he lied. :: know 뒤에 that이 빠졌습니다.
+- Ask him if necessary. :: if 뒤에 it is가 빠졌습니다.
+@20
+- The music so loud was that I couldn't sleep. :: so loud가 was 앞에 남아 있습니다.
+- So the music was loud that I couldn't sleep. :: So가 loud에서 떨어졌습니다.
+- I couldn't sleep so the music was loud. :: 까닭과 결과가 뒤바뀌었습니다.
+@34
+- were - I had - it :: (B) Never 뒤이므로 I had가 틀리고, (C) 버리는 일 전체를 받으려면 to입니다.
+- was - I had - to :: (A) 주어 some old toys가 여럿이므로 was가 틀리고, (B) Never 뒤이므로 I had가 틀립니다.
+- was - had I - it :: (A) 주어 some old toys가 여럿이므로 was가 틀리고, (C) 버리는 일 전체를 받으려면 to입니다.
+@35
+- 잃어버린 일이 먼저 일어났다. :: had lost가 was보다 앞선 일이므로 바른 설명입니다.
+- 제자리로 돌리면 A small key ... was hidden behind the picture이다. :: 앞으로 나온 Hidden을 was 뒤로 돌렸으므로 바른 설명입니다.
+- my 앞에 which가 빠져 있다. :: had lost의 목적어 자리가 비어 있으므로 바른 설명입니다.

@@ -1,0 +1,84 @@
+@1
+- I :: I는 주어입니다.
+- know :: know는 엔진입니다.
+- honest :: honest는 that 덩어리 안의 보어입니다.
+@2
+- ① :: I와 엔진 hope 사이는 끊을 곳이 아닙니다.
+- ③ :: 주어 you와 엔진 win 사이입니다.
+- ④ :: 문장이 끝난 자리입니다.
+@3
+- what :: 뒤가 온전하므로 what이 맞지 않습니다.
+- if to :: if와 to를 함께 쓰지 않습니다.
+- to :: to 뒤에는 she was가 올 수 없습니다.
+@4
+- be :: want는 목적어 뒤에 원형을 쓰지 않습니다.
+- that I am :: want 뒤에는 that 문장을 쓰지 않습니다.
+- being :: want는 목적어 뒤에 -ing가 아니라 to부정사를 씁니다.
+@5
+- this | that :: 가짜 목적어로는 it만 씁니다.
+- me :: '나를 쉽다고'가 되어 뜻이 통하지 않습니다.
+@6
+- 목적어 :: is는 목적어를 받지 않습니다.
+- 주어 :: 주어는 The problem입니다.
+- 꾸미는 말 :: 명사 뒤가 아니라 is 뒤에 있습니다.
+@7
+- 그것을 어떻게 하는지 너를 보여 줘. :: 하는 방법이 아니라 '네가 어떻게 했는지'입니다.
+- 나는 네가 그것을 한 것을 보았다. :: Show me는 '나에게 보여 줘'라는 부탁입니다.
+- 너는 나에게 그것을 어떻게 보여 주었니? :: 묻는 문장이 아니라 명령문입니다.
+@8
+- to leave :: let은 목적어 뒤에 to부정사를 쓰지 않습니다.
+- leaving | left :: let은 목적어 뒤에 원형을 씁니다.
+@9
+- what :: 뒤가 온전하므로 what이 맞지 않습니다.
+- that :: 아직 모르는 일이므로 '~라는 것'이 맞지 않습니다.
+- to :: to 뒤에는 it will snow가 올 수 없습니다.
+@10
+- 둘 다 :: 나는 본 사람일 뿐입니다.
+- I :: I는 saw의 주어입니다.
+- 알 수 없음 :: running 바로 앞의 a man이 달린 사람입니다.
+@11
+- 나는 유명한 무용수인 소녀를 만났다. :: 만난 사람은 내가 아니라 너입니다.
+- 나는 네가 소녀를 만난 것을 안다. :: is a famous dancer를 빠뜨렸습니다.
+- 나는 네가 만난 그 소녀를 알고, 너는 유명한 무용수이다. :: 무용수는 네가 아니라 네가 만난 소녀입니다.
+@12
+- She admitted [that] he was right. :: admitted의 목적어입니다.
+- They say [that] he was right. :: say의 목적어입니다.
+- I heard [that] he was right. :: heard의 목적어입니다.
+@13
+- The noise made it hard to study. :: 가짜 목적어 it이 있으므로 바릅니다.
+- It was hard to study because of the noise. :: 가짜 주어 It과 to study가 짝이므로 바릅니다.
+- The noise made studying hard. :: studying이 made의 목적어이므로 바릅니다.
+@14
+- told :: told + 사람 + to부정사로 쓸 수 있습니다.
+- encouraged :: encouraged + 사람 + to부정사로 쓸 수 있습니다.
+- advised :: advised + 사람 + to부정사로 쓸 수 있습니다.
+@15
+- She believes the letter / she found is real. :: the letter와 꾸미는 말 she found가 갈라졌습니다.
+- She believes the letter she found / is real. :: believes와 목적어 덩어리 사이가 아니라 덩어리 속에서 끊었습니다.
+- She / believes the letter she found is / real. :: is와 보어 real이 갈라졌습니다.
+@16
+- that - what :: it was so important가 온전하므로 what이 맞지 않습니다.
+- who - which :: the castle was built가 온전하므로 who가 맞지 않습니다.
+- what - when :: the castle was built가 온전하므로 what이 맞지 않습니다.
+@17
+- 두 문장은 뜻이 같다. :: empty의 자리가 달라서 뜻도 다릅니다.
+- 앞은 빈 상자를 찾았고, 뒤는 상자가 비었다는 것을 알았다. :: 앞과 뒤의 설명이 뒤바뀌었습니다.
+- 두 문장 모두 상자를 비웠다는 뜻이다. :: 상자를 비웠다는 말은 어느 쪽에도 없습니다.
+@18
+- Smartphones enable us work anywhere. | Smartphones enable us working anywhere. :: enable은 목적어 뒤에 원형이나 -ing가 아니라 to부정사를 씁니다.
+- Smartphones enable that we work anywhere. :: enable 뒤에는 that 문장을 쓰지 않습니다.
+@19
+- 이것은 네가 나에게 말하고 싶어 한 것이다. :: 말하고 싶었던 사람은 나입니다.
+- 나는 이것이 무엇인지 말하고 싶다. :: This is는 '이것은 ~이다'이므로 '이것이 무엇인지'가 아닙니다.
+- 이것을 왜 말하고 싶었는지 모르겠다. :: why는 문장에 없습니다.
+@20
+- what | which :: 뒤가 온전하므로 맞지 않습니다.
+- whether :: 까닭을 아는 말이므로 '~인지'가 맞지 않습니다.
+@34
+- it - what - solving :: (B) 뒤가 온전하므로 what이 틀리고, (C) help는 목적어 뒤에 -ing를 쓰지 않습니다.
+- that - that - solving :: (A) 가짜 목적어로 that을 쓰지 않고, (C) help는 목적어 뒤에 -ing를 쓰지 않습니다.
+- that - what - solve :: (A) 가짜 목적어로 that을 쓰지 않고, (B) 뒤가 온전하므로 what이 틀립니다.
+@35
+- that 덩어리 안의 주어는 the food이다. :: the food we waste가 주어 덩어리이므로 바른 설명입니다.
+- that 덩어리 안의 엔진은 could feed이다. :: waste는 꾸미는 말 속의 엔진이므로 바른 설명입니다.
+- us와 that 덩어리가 모두 목적어이다. :: '누구에게'와 '무엇을'이므로 바른 설명입니다.

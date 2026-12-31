@@ -1,0 +1,84 @@
+@1
+- in :: in은 전치사입니다.
+- sleeping :: 고리 없이 붙은 -ing는 엔진이 될 수 없습니다.
+- bed :: bed는 전치사 in 뒤의 명사입니다.
+@2
+- 없음 :: 문장에는 엔진이 꼭 있어야 합니다.
+- 3개 :: 엔진은 know와 lives뿐이고 that은 고리입니다.
+- 1개 :: that 뒤의 lives도 엔진입니다.
+@3
+- stay :: stay는 큰 줄기의 엔진입니다.
+- it :: it은 rains의 주어입니다.
+- rains :: rains는 엔진입니다.
+@4
+- 1개 :: 고리 1개로는 엔진 2개만 이을 수 있습니다.
+- 4개 :: 고리가 4개이면 엔진은 5개입니다.
+- 3개 :: 고리는 엔진보다 하나 적습니다.
+@5
+- gone :: gone은 have나 be가 있어야 엔진이 되는 p.p.입니다.
+- to go :: to부정사는 엔진이 될 수 없습니다.
+- going :: -ing는 be동사가 있어야 엔진이 됩니다.
+@6
+- 2개 | 3개 :: will, be, cleaned를 따로 세지 않습니다.
+- 세지 않음 :: '청소될 것이다'라는 엔진이므로 셉니다.
+@7
+- She / sat on the / chair by the window. :: the와 chair가 갈라졌습니다.
+- She sat on / the chair by / the window. :: on과 the chair, by와 the window가 갈라졌습니다.
+- She sat on the / chair by / the window. :: on the와 chair, by와 the window가 갈라졌습니다.
+@8
+- I like red hats. :: 엔진이 like 하나입니다.
+- I bought a red hat. :: 엔진이 bought 하나입니다.
+- The red hat is mine. :: 엔진이 is 하나입니다.
+@9
+- The window [is] broken. :: is는 엔진입니다.
+- He [has] broken it. :: has는 broken과 한 덩어리로 엔진입니다.
+- Tom [broke] the window. :: broke는 뒤에 목적어가 있는 엔진입니다.
+@10
+- 뒤에서부터 해석한다 :: 앞에서부터 읽어야 합니다.
+- 전치사를 센다 :: 전치사의 수로는 칸이 나뉘지 않습니다.
+- 모르는 낱말을 모두 찾는다 :: 낱말보다 문장의 뼈대가 먼저입니다.
+@11
+- car :: car는 fixed의 목적어입니다.
+- who :: who는 고리입니다.
+- fixed :: fixed는 who가 이끄는 꾸미는 말 속의 엔진입니다.
+@12
+- sat | is sitting | sits :: 고리가 없는데 is 말고 엔진이 하나 더 생깁니다.
+@13
+- to sit | sitting :: who 뒤에 엔진이 없게 됩니다.
+- sit :: The girl이 한 명이므로 -s가 필요합니다.
+@14
+- 엔진 2, 고리 1 :: when 뒤의 arrived를 빠뜨렸습니다.
+- 엔진 4, 고리 3 :: would call은 엔진 하나로 셉니다.
+- 엔진 3, 고리 1 :: 숨은 that을 세지 않았습니다.
+@15
+- My teacher wrote the book. :: 엔진 wrote가 있습니다.
+- The book was written by my teacher. :: 엔진 was written이 있습니다.
+- The book by my teacher is good. :: 엔진 is가 있습니다.
+@16
+- People [invited] to the show were lucky. :: 엔진은 were이고 invited는 '초대받은'입니다.
+- The food [served] here is fresh. :: 엔진은 is이고 served는 '차려진'입니다.
+- A car [parked] outside is mine. :: 엔진은 is이고 parked는 '세워진'입니다.
+@17
+- ② :: who와 use는 한 칸입니다.
+- ③ :: use와 목적어 this road는 한 칸입니다.
+- ④ :: 큰 줄기의 엔진 앞은 두 번째로 끊을 곳입니다.
+@18
+- I buy bread. :: where 덩어리 안의 문장입니다.
+- The store buys bread. :: 빵을 사는 것은 가게가 아니라 나입니다.
+- I close the store. :: 내가 가게를 닫는다는 말은 없습니다.
+@19
+- The bus that goes to school leaves at eight. :: 고리 that이 엔진 goes와 leaves를 잇습니다.
+- The bus to school leaves at eight. :: 엔진이 leaves 하나입니다.
+- The bus going to school leaves at eight. :: going은 꾸미는 말이고 엔진은 leaves 하나입니다.
+@20
+- 나는 어제 고양이를 안은 채 소년을 보았다. :: 고양이를 안은 것은 내가 아니라 소년입니다.
+- 소년은 어제 나를 보고 고양이를 안았다. :: 본 사람은 나이고 어제 한 일도 '본 것'입니다.
+- 소년이 본 고양이는 어제 나와 있었다. :: saw의 주어는 소년이 아니라 나입니다.
+@34
+- The machine invented by the scientist became famous. :: invented는 '발명된'이고 엔진은 became 하나입니다.
+- When the scientist invented the machine, he became famous. :: 고리 When이 엔진 둘을 잇습니다.
+- The scientist who invented the machine became famous. :: 고리 who가 엔진 둘을 잇습니다.
+@35
+- 핵심 주어는 The reason이다. :: 큰 줄기가 The reason was not true이므로 바른 설명입니다.
+- 엔진은 gave, asked, was 셋이다. :: 숨은 which와 when, 고리 둘에 엔진 셋이므로 바른 설명입니다.
+- 큰 줄기의 엔진은 was이다. :: gave와 asked는 꾸미는 말 속에 있으므로 바른 설명입니다.

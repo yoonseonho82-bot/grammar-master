@@ -1,0 +1,87 @@
+@1
+- I should swim. :: should는 '~해야 한다'입니다.
+- I may swim. :: may는 '~할지도 모른다'나 '~해도 된다'입니다.
+- I must swim. :: must는 '~해야 한다'입니다.
+@2
+- taller :: Ben이 더 크다는 뜻이 되어 반대입니다.
+- tallest :: than 앞에는 최상급이 아니라 비교급을 씁니다.
+- tall :: than 앞에는 비교급이 와야 합니다.
+@3
+- for :: for는 buy, make와 씁니다.
+- at :: at은 '~에게'가 아닙니다.
+- of :: of는 ask와 씁니다.
+@4
+- were :: This는 하나이므로 were가 맞지 않습니다.
+- did :: 수동태에는 be동사가 필요합니다.
+- is :: wrote가 과거이므로 is가 맞지 않습니다.
+@5
+- It is reading fun. :: '그것은 읽는 재미이다'처럼 되어 뜻이 다릅니다.
+- Fun reads it. :: 재미가 읽는다는 뜻이 됩니다.
+- It reads fun. :: to가 빠져 '그것이 읽는다'가 됩니다.
+@6
+- Though :: '비록 ~지만'입니다.
+- Because :: '~하기 때문에'입니다.
+- As soon as :: '~하자마자'입니다.
+@7
+- Don't go out. :: 나가지 말라는 뜻입니다.
+- How do we go out? :: 나가는 방법을 묻는 말입니다.
+- You must go out. :: 꼭 나가야 한다는 뜻입니다.
+@8
+- didn't have to :: '~할 필요가 없었다'입니다.
+- could :: '~할 수 있었다'가 되어 반대입니다.
+- can :: can은 현재이고 뜻도 반대입니다.
+@9
+- the boy runs | the boy ran :: '소년이 달린다(달렸다)'는 문장이 됩니다.
+- the boy to running :: to running은 명사를 꾸미지 못합니다.
+@10
+- You can't go. :: '갈 수 없다'입니다.
+- You must not go. :: '가면 안 된다'는 금지입니다.
+- You should not go. :: '가지 않는 것이 좋다'입니다.
+@11
+- She is too weak to stand. = She is so weak that she can't stand. :: too ~ to와 so ~ can't는 뜻이 같습니다.
+- As soon as he saw me, he ran. = On seeing me, he ran. :: As soon as와 On -ing는 뜻이 같습니다.
+- It seems that she knows. = She seems to know. :: It seems that과 seem to는 뜻이 같습니다.
+@12
+- Mt. Halla is the highest mountain in South Korea. :: 최상급을 그대로 썼습니다.
+- Mt. Halla is higher than any other mountain in South Korea. :: '다른 어떤 산보다 높다'이므로 가장 높다는 뜻입니다.
+- No other mountain in South Korea is higher than Mt. Halla. :: '더 높은 산이 없다'이므로 가장 높다는 뜻입니다.
+@13
+- weren't :: 사실이 '없다'이므로 상상은 긍정이어야 합니다.
+- had been :: 지금의 일이므로 had been이 맞지 않습니다.
+- is :: 상상은 과거형으로 씁니다.
+@14
+- The soup is so salty that I can eat it. :: '먹을 수 있다'가 되어 반대입니다.
+- The soup is so salty that I can't eat. :: that 뒤는 온전한 문장이어야 하므로 it이 필요합니다.
+- The soup is such salty that I can't eat it. :: 형용사 salty만 있으므로 such가 아니라 so입니다.
+@15
+- The tower is built in 1889. :: built가 과거이므로 is가 맞지 않습니다.
+- The tower was building in 1889. :: 탑이 짓는 쪽이 됩니다.
+- The tower built in 1889. :: be동사가 빠졌습니다.
+@16
+- I must have told you. :: '말했음에 틀림없다'입니다.
+- I didn't have to tell you. :: '말할 필요가 없었다'입니다.
+- I shouldn't have told you. :: '말하지 말았어야 했다'가 되어 반대입니다.
+@17
+- took :: He가 주어이면 took two years writing이라고 쓰지 않습니다.
+- made :: make는 '시간을 들이다'라는 뜻으로 쓰지 않습니다.
+- had :: '2년이 있었다'가 되어 걸린 시간을 나타내지 못합니다.
+@18
+- She told to me that she would help you. :: told 뒤에 to를 쓰지 않고, you를 me로 바꿔야 합니다.
+- She told me that I would help you. :: 돕는 사람은 I가 아니라 she입니다.
+- She said me that she will help me. :: said 뒤에 me를 바로 쓰지 않고, will도 would로 바꿔야 합니다.
+@19
+- He plays either the piano or the violin. :: '둘 가운데 하나'라는 뜻입니다.
+- He plays not the violin but the piano. :: '바이올린이 아니라 피아노'라는 뜻입니다.
+- He plays the piano better than the violin. :: 어느 쪽을 더 잘하는지 견준 말입니다.
+@20
+- I haven't seen her for a year. :: 일 년 동안 못 보았으므로 마지막으로 본 때가 일 년 전입니다.
+- I last saw her a year ago. :: '마지막으로 본 때가 일 년 전'이라는 뜻입니다.
+- It has been a year since I last saw her. :: '마지막으로 본 지 일 년'이라는 뜻입니다.
+@34
+- ⓒ, ⓓ :: ⓓ는 '달리면 안 된다'와 '달릴 필요가 없다'로 뜻이 다릅니다.
+- ⓐ, ⓑ :: ⓑ는 앞으로 잠글 것과 이미 잠근 것으로 뜻이 다릅니다.
+- ⓑ, ⓓ :: ⓑ와 ⓓ 모두 두 문장의 뜻이 다릅니다.
+@35
+- No other game I have played is as exciting as this. :: '이만큼 신나는 다른 경기는 없다'이므로 뜻이 같습니다.
+- I have never played a more exciting game than this. :: '이보다 신나는 경기는 해 본 적이 없다'이므로 뜻이 같습니다.
+- This is more exciting than any other game I have played. :: '해 본 다른 어떤 경기보다 신난다'이므로 뜻이 같습니다.

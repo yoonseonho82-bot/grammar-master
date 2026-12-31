@@ -1,0 +1,82 @@
+@1
+- I have tall. :: '큰 것을 가지고 있다'가 아니라 '나 = 큰'입니다.
+- My tall is big. :: My tall은 '나의 큰'이 되어 뜻이 통하지 않습니다.
+- I tall. :: be동사가 빠졌습니다.
+@2
+- You | They :: 비를 내리는 사람이 있는 것이 아닙니다.
+- The weather :: rain의 주어로는 the weather가 아니라 It을 씁니다.
+@3
+- That is what :: That은 앞의 것을 가리키는 말입니다.
+- There is :: There is는 '~이 있다'입니다.
+- What is :: What은 '~하는 것'입니다.
+@4
+- has locking :: has 뒤에는 -ing를 쓰지 않습니다.
+- locked :: 문이 스스로 무엇을 잠갔다는 뜻이 됩니다.
+- was locking :: 문이 잠그는 쪽이 됩니다.
+@5
+- has slept :: '잠을 잔 적이 있다'나 '잤다'가 됩니다.
+- sleeps :: 늘 하는 일을 나타냅니다.
+- slept :: 지난 일을 나타냅니다.
+@6
+- saw :: 지난 한때의 일을 나타냅니다.
+- am seeing :: '보고 있다'가 됩니다.
+- had see :: had 뒤에는 원형이 아니라 p.p.가 옵니다.
+@7
+- 낱말을 빼라 :: 빼라는 말이 아닙니다.
+- 다른 낱말로 바꾸라 :: 주어진 낱말은 그대로 써야 합니다.
+- 낱말의 순서만 바꾸라 :: 순서가 아니라 모양에 관한 말입니다.
+@8
+- 6개 | 5개 :: don't를 둘 이상으로 나누어 세지 않습니다.
+- 3개 :: I, don't, like, it 가운데 하나를 빠뜨렸습니다.
+@9
+- marry to him | marry with him | marry for him :: marry 뒤에는 전치사 없이 상대가 바로 옵니다.
+@10
+- an :: good은 자음 소리로 시작하므로 an이 아닙니다.
+- to :: to가 들어갈 자리가 아닙니다.
+- the most :: good의 최상급은 the best입니다.
+@11
+- This book is worthy read. :: worthy 뒤에 read를 바로 쓰지 않습니다.
+- This book worth reading. :: 엔진 is가 빠졌습니다.
+- This book is worth to read. :: worth 뒤에는 to부정사가 아니라 동명사를 씁니다.
+@12
+- I saw a bird that it could sing. :: 관계대명사 that 뒤에 it을 겹쳐 썼습니다.
+- I saw a bird and it could sing. :: 관계대명사가 없고 8단어입니다.
+- I saw a singing bird. :: 관계대명사가 없고 5단어입니다.
+@13
+- I had stolen my wallet. :: '내가 지갑을 훔쳤다'는 뜻이 됩니다.
+- I was stolen my wallet. :: 도난당한 것은 내가 아니라 지갑입니다.
+- I stole my wallet. :: 내가 훔쳤다는 뜻이 됩니다.
+@14
+- He must be sick. :: 지금 아픈 것이 틀림없다는 뜻입니다.
+- He had to be sick. :: '아파야만 했다'는 뜻입니다.
+- He should have been sick. :: '아팠어야 했다'는 뜻입니다.
+@15
+- This tea is too hot drinking. :: too + 형용사 뒤에는 to부정사를 씁니다.
+- This tea is too hot to drink it. :: drink 뒤에 it을 겹쳐 썼습니다.
+- This tea is so hot to drink. :: too가 아니라 so를 썼습니다.
+@16
+- We discussed about the plan. | We discussed on the plan. :: discuss 뒤에는 전치사를 쓰지 않습니다.
+- We were discussed the plan. :: 우리가 토론한 쪽이므로 수동태가 맞지 않습니다.
+@17
+- I wish you have been next to me. | I wish you are next to me. :: I wish 뒤에서 지금의 아쉬움은 과거형으로 씁니다.
+- I hope you were next to me. :: hope는 이룰 수 있는 바람에 쓰므로 반대의 상상과 맞지 않습니다.
+@18
+- 그는 역에 도착했다. → He arrived at the station. :: arrive 뒤에 at을 썼으므로 바릅니다.
+- 그는 역에 도착했다. → He reached the station. :: reach는 목적어가 바로 오므로 바릅니다.
+- 그는 역에 도착했다. → He got to the station. :: get to가 '~에 도착하다'이므로 바릅니다.
+@19
+- the built school since ten years :: since는 '10년 전에'라는 뜻이 아닙니다.
+- the school was built ten years ago :: 엔진 was built가 있는 문장입니다.
+- the school building ten years ago :: 학교가 짓는 쪽이 됩니다.
+@20
+- She not only likes cooking but also eating. :: likes와 eating의 모양이 다릅니다.
+- She likes both cooking or eating. :: both는 or가 아니라 and와 짝입니다.
+- She likes not only cook but also eating. :: cook과 eating의 모양이 다릅니다.
+@34
+- I don't have enough money to buy this bag. :: 축약형 don't를 써서 9단어입니다.
+- I do not have the money enough buying this bag. :: enough가 money 앞에 와야 하고 뒤에는 to buy가 옵니다.
+- I am not enough rich so that I buy this bag. :: enough는 rich 뒤에 오고, 뒤에 to부정사가 와야 합니다.
+@35
+- 우리는 서울에 도착했다. → We arrived in Seoul. :: 서울처럼 넓은 곳에는 arrive in을 쓰므로 바릅니다.
+- 나는 이를 뽑았다. → I had my tooth pulled out. :: 이는 뽑히는 것이므로 had + 목적어 + p.p.가 바릅니다.
+- 그는 요리를 잘한다. → He is good at cooking. :: 전치사 at 뒤에 동명사를 썼으므로 바릅니다.

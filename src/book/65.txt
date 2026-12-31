@@ -28,7 +28,7 @@
 ? (Although / Despite) the fact that he was sick, he came. >> Despite :: 뒤의 핵심은 명사 the fact입니다.
 ? (Because / Because of) the snow that fell last night, the road is closed. >> Because of :: the snow가 명사이고 that ~은 꾸미는 말입니다.
 ? (During / While) staying in Rome, I met him. >> While :: 분사 앞에는 접속사를 남길 수 있습니다. during 뒤에는 -ing를 쓰지 않습니다.
-? Do (as / like) I say. >> as :: 뒤에 I say라는 문장이 있습니다.
+? Do (as / like) I say. '접속사'를 고르면? >> as :: 뒤에 I say라는 문장이 있습니다.
 ## that의 네 얼굴
 |얼굴|앞|뒤|예|
 |관계대명사|명사|**빠짐**|the book **that** I bought|
@@ -128,8 +128,8 @@ however, therefore, moreover, then은 부사입니다. 두 문장을 잇지 못�
 =3
 @w 괄호 안에서 알맞은 말을 골라 쓰세요. (Though / Despite) the rain, the children kept playing. :: Despite :: 뒤가 명사 the rain입니다.
 @w 괄호 안에서 알맞은 말을 골라 쓰세요. The museum (which / where) we visited was free. :: which :: visited의 목적어가 빠졌습니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. That I need most is your help. :: What I need most is your help. :: 앞에 명사가 없고 need의 목적어가 빠졌으므로 What입니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. He fell asleep while the movie. :: He fell asleep during the movie. :: 뒤가 명사이므로 전치사 during입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. That I need most is your help. :: What I need most is your help. / The thing that I need most is your help. / The thing I need most is your help. :: 앞에 명사가 없고 need의 목적어가 빠졌으므로 What입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. He fell asleep while the movie. (while만 고칠 것) :: He fell asleep during the movie. :: 뒤가 명사이므로 전치사 during입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. The day which we met was rainy. :: The day when we met was rainy. / The day on which we met was rainy. / The day that we met was rainy. / The day we met was rainy. :: we met이 온전하고 앞의 명사가 때입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. Everybody knows what sugar is bad for teeth. :: Everybody knows that sugar is bad for teeth. :: 뒤가 온전하므로 접속사 that입니다.
 @o 그가 나를 도와준 방식은 놀라웠다. :: The way in which he helped me was amazing. :: he helped me가 온전하므로 in which입니다.
@@ -137,8 +137,8 @@ however, therefore, moreover, then은 부사입니다. 두 문장을 잇지 못�
 @o 네가 듣는 것을 모두 믿지는 마라. :: Don't believe everything that you hear. :: 앞에 명사 everything이 있고 hear의 목적어가 빠졌습니다.
 @o 지구가 둥글다는 사실은 잘 알려져 있다. :: The fact that the earth is round is well known. :: 뒤가 온전한 동격의 that입니다.
 =4
-@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe village which my grandparents still live has only ten houses. :: The village where my grandparents still live has only ten houses. / The village in which my grandparents still live has only ten houses. / The village which my grandparents still live in has only ten houses. :: live는 목적어가 필요 없어 뒤가 온전합니다.
-@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nBecause the strong wind, that we did not expect, the show was canceled. (두 곳) :: Because of the strong wind, which we did not expect, the show was canceled. :: 뒤의 핵심이 명사이므로 Because of, 쉼표 뒤이므로 which입니다.
-@w 빈칸에 알맞은 한 단어를 쓰고 까닭을 떠올려 보세요.\nThe teacher asked us to write down ___ we had learned that day. :: what :: 앞에 꾸밈을 받는 명사가 없고 learned의 목적어가 빠졌습니다.
-@c 다음 글의 밑줄 친 부분 가운데 어법상 틀린 것은?\nSome people believe ①[that] goldfish forget everything in three seconds. ②[However], scientists have found that this is not true. Goldfish can learn ③[where] food appears and remember it for months. ④[What] surprised the scientists more was ⑤[what] the fish could also tell time. :: ⑤ | ① | ③ | ④ :: 뒤의 the fish could also tell time이 온전하므로 that이 맞습니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nThe village which my grandparents still live has only ten houses. :: The village where my grandparents still live has only ten houses. / The village in which my grandparents still live has only ten houses. / The village which my grandparents still live in has only ten houses. / The village that my grandparents still live in has only ten houses. / The village my grandparents still live in has only ten houses. :: live는 목적어가 필요 없어 뒤가 온전합니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nBecause the strong wind, that we did not expect, the show was canceled. (두 곳) :: Because of the strong wind, which we did not expect, the show was canceled. / Due to the strong wind, which we did not expect, the show was canceled. :: 뒤의 핵심이 명사이므로 Because of, 쉼표 뒤이므로 which입니다.
+@w 빈칸에 알맞은 관계대명사를 한 단어로 쓰고 까닭을 떠올려 보세요.\nThe teacher asked us to write down ___ we had learned that day. :: what / whatever :: 앞에 꾸밈을 받는 명사가 없고 learned의 목적어가 빠졌습니다.
+@C 다음 글의 밑줄 친 부분 가운데 어법상 틀린 것은?\nSome people believe ①[that] goldfish forget everything in three seconds. However, scientists have found that this is not true. Goldfish can learn ②[where] food appears and remember it for months. ③[What] surprised the scientists more was ④[what] the fish could also tell time. :: ① | ② | ③ | *④ :: 뒤의 the fish could also tell time이 온전하므로 that이 맞습니다.
 @c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\n(A)[During / While] the 1920s, many families bought their first radio. It changed the way (B)[which / in which] people spent their evenings. The fact (C)[that / what] a voice could travel through the air seemed like magic. :: During - in which - that | During - which - what | While - in which - what | While - which - that :: (A) 뒤가 명사, (B) 뒤가 온전, (C) 앞에 명사 The fact, 뒤가 온전한 동격입니다.

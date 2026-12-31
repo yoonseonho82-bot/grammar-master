@@ -100,8 +100,8 @@
 @c 바르게 놓은 것은? (a / small / house / very) :: a very small house | very a small house | a small very house | small a very house :: 관사 + 부사 + 형용사 + 명사입니다.
 @c '나는 그에게 편지를 썼다'의 엔진은? :: wrote | I | him | a letter :: 우리말의 맨 끝입니다.
 @c 바르게 놓은 것은? (off / take / them) :: take them off | take off them | off them take | them take off :: 대명사는 가운데입니다.
-@c 바르게 놓은 것은? (always / is / he / kind) :: He is always kind. | He always is kind. | Always he is kind. | He is kind always. :: 빈도부사는 be동사 뒤입니다.
-@c 바르게 놓은 것은? (nothing / special / do / to) :: nothing special to do | special nothing to do | nothing to do special | to do nothing special :: 씽 + 형용사 + to부정사입니다.
+@C 바르게 놓은 것은? (always / is / he / kind) :: Always he is kind. | He is kind always. | Always is he kind. | *He is always kind. :: 빈도부사는 be동사 뒤입니다.
+@C '특별히 할 일이 아무것도 없음'을 바르게 놓은 것은? (nothing / special / do / to) :: special nothing to do | *nothing special to do | to do nothing special | nothing to do special :: 씽 + 형용사 + to부정사입니다.
 @c 배열할 때 가장 먼저 찾을 것은? :: 동사(엔진) | 관사 | 가장 긴 낱말 | 쉼표 :: 틀은 동사가 정합니다.
 @c 바르게 놓은 것은? (cute / how / is / the baby) :: How cute the baby is! | How the baby is cute! | How is cute the baby! | The baby how cute is! :: How + 형용사 + 주어 + 동사입니다.
 @c 바르게 놓은 것은? (told / a story / us / he) :: He told us a story. | He told a story us. | He us told a story. | Us he told a story. :: 사람 + 물건 순서입니다.

@@ -119,7 +119,7 @@
 =3
 @w 괄호 안의 동사를 알맞은 모양으로 쓰세요. The woman ___ the red car is a doctor. (drive, 지금 운전하고 있음) :: driving :: 엔진 is가 있으므로 꾸미는 말이고, 여자가 직접 운전합니다.
 @w 괄호 안의 동사를 알맞은 모양으로 쓰세요. The food ___ at the party was amazing. (serve) :: served :: 음식은 차려진 쪽이므로 p.p.입니다.
-@w 틀린 부분을 고쳐 다시 쓰세요. Students joined this club need a camera. (한 단어만 고칠 것) :: Students joining this club need a camera. :: 엔진 need가 있고 고리가 없으며, 뒤에 목적어가 있으므로 -ing입니다.
+@w 틀린 부분을 고쳐 다시 쓰세요. Students joined this club need a camera. (joined만 고칠 것) :: Students joining this club need a camera. :: 엔진 need가 있고 고리가 없으며, 뒤에 목적어가 있으므로 -ing입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. The book I read last week being about space. :: The book I read last week was about space. / The book I read last week is about space. :: 숨은 고리가 있으므로 엔진이 하나 더 필요합니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. Learn a language takes a long time. :: Learning a language takes a long time. / To learn a language takes a long time. :: 엔진 takes가 있으므로 주어 자리에는 준동사가 옵니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. He has many shoes, most of them are black. (them만 고칠 것) :: He has many shoes, most of which are black. :: 엔진이 둘이므로 고리 노릇을 하는 which가 필요합니다.

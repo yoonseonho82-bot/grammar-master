@@ -50,7 +50,7 @@ who, which 바로 뒤에 **I think, I believe, you know, they say**가 끼어들
 * He is the man who I think is a spy. = 그는 내가 생각하기에 스파이인 사람이다.
 이때 who는 is의 **주어**이므로 whom이 아니라 **who**입니다.
 ? She is the girl (who / whom) I believe will win. >> who :: I believe를 묶으면 who will win이 남습니다.
-? He is the boy (who / whom) I believe. >> whom :: 묶을 것이 없습니다. '내가 믿는 소년'입니다. 말할 때는 who도 씁니다.
+? He is the boy (who / whom) I believe. '목적격'을 고르면? >> whom :: 묶을 것이 없습니다. '내가 믿는 소년'입니다. 말할 때는 who도 씁니다.
 ## 문장을 꾸미는 덧붙인 말
 명사가 아니라 **문장 전체**에 붙는 말도 겹칩니다. 언제, 어디서, 왜, 어떻게를 차례로 묻습니다.
 |칸|질문|
@@ -128,7 +128,7 @@ who, which 바로 뒤에 **I think, I believe, you know, they say**가 끼어들
 @o 그는 노래를 부르고 있는 소녀의 사진을 찍었다. :: He took a picture of a girl singing a song. :: of a girl, singing a song이 겹칩니다.
 =4
 @w 우리말로 옮기세요.\nThe movie that the director who won the prize last year made is about a family living on a boat. :: 지난해에 상을 받은 감독이 만든 영화는 배에서 사는 가족에 관한 것이다. / 작년에 상을 받은 감독이 만든 영화는 배에서 사는 가족에 관한 것이다. / 작년에 상을 탄 감독이 만든 영화는 배에서 사는 가족에 관한 것이다. / 지난해 상을 받은 감독이 만든 영화는 배에서 사는 가족에 관한 이야기이다. :: 줄기는 The movie is about a family입니다. 그 감독이 만든(the director ... made) 영화입니다.
-@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nShe is the scientist whom many people believe will change the world. :: She is the scientist who many people believe will change the world. / She is the scientist that many people believe will change the world. :: many people believe를 묶으면 who will change가 남습니다.
+@w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nShe is the scientist whom many people believe will change the world. :: She is the scientist who many people believe will change the world. / She is the scientist that many people believe will change the world. / She is the scientist many people believe will change the world. :: many people believe를 묶으면 who will change가 남습니다.
 @w 조건에 맞게 영어로 쓰세요. '나는 네가 추천한 가수가 부른 노래를 듣고 있다.'\n조건: I am listening to a song으로 시작하고 sing, by, the singer, recommend를 쓰되 필요하면 모양을 바꿀 것 :: I am listening to a song sung by the singer you recommended. / I am listening to a song sung by the singer that you recommended. / I am listening to a song sung by the singer whom you recommended. / I am listening to a song sung by the singer who you recommended. :: 노래는 불린 것이므로 sung, 가수를 you recommended가 꾸밉니다.
 @c (A), (B), (C)에 알맞은 말을 차례대로 고른 것은?\nThe island has a kind of bird that (A)[live / lives] nowhere else. The people who take care of the birds, which (B)[is / are] easily scared, wear green clothes. A guide who we thought (C)[was / were] a tourist told us this. :: lives - are - was | live - is - was | lives - is - were | live - are - were :: (A) a kind of bird는 하나, (B) 겁이 많은 것은 the birds, (C) we thought를 묶으면 A guide who was입니다.
-@c 밑줄 친 관계사가 꾸미는 말이 바르게 짝지어진 것은? :: the roof of the house [that] was built in 1900 - the house | the students in the class [who] wear glasses - the class | the price of the shoes [which] are on sale - the price | a photo of my dad [who] is fishing - a photo :: 지어진 것은 집입니다. 차례로 the students, the shoes, my dad가 맞습니다.
+@C 밑줄 친 관계사가 꾸미는 말이 바르게 짝지어진 것은? :: the students in the class [who] wear glasses - the class | a photo of my dad [who] is fishing - a photo | the price of the shoes [which] are on sale - the price | *the key of the house [that] was built in 1900 - the house :: 1900년에 지어진 것은 집입니다. 안경을 쓴 것은 the students, 할인하는 것은 the shoes, 낚시하는 사람은 my dad입니다.
