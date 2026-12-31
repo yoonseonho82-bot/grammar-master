@@ -53,6 +53,7 @@ def f(s):
     s=re.sub(r'(\(?)___([.?!,)]+)',r'<span class="nw">\1___\2</span>',s)
     return s.replace('(O)','<i class="o">○</i>').replace('___','<u class="bl"></u>')
 nw=lambda x:re.sub(r'(~[가-힣]+(?: 위해)?|-ing)',r'<span class="nw">\1</span>',x)   # 물결표나 -ing가 줄 끝에서 갈라지지 않게
+hd=lambda x:re.sub(r'(had been <span class="nw">-ing</span>|w(?:ill|ould) have p\.p\.|were to, should)',r'<span class="nw">\1</span>',x) if UN[0]>38 and re.search(r'had been <|have p\.p\.|were to, should',x) else nw(x)   # 제목의 영어 덩어리는 한 줄에
 _f=f
 f=lambda x:nw(_f(x)) if UN[0]>38 else _f(x)   # 3권부터는 본문에서도
 def ck(L):
@@ -149,7 +150,7 @@ def unit(n):
         elif h=='한눈에 정리':o+=f'<section class="sec sum"><h2>{h}</h2>{body(L)}</section>'
         else:
             pt+=1;sp=next((P[v] for k,v in SPOT.items() if h.startswith(k)),'')
-            o+=f'<section class="sec pt"><h2><small>POINT<b>{pt}</b></small><span>{nw(f(h))}</span>{sp}</h2>{body(L)}</section>'
+            o+=f'<section class="sec pt"><h2><small>POINT<b>{pt}</b></small><span>{hd(f(h))}</span>{sp}</h2>{body(L)}</section>'
     LV={1:('기본','STEP 1'),2:('응용','STEP 2'),3:('실전','STEP 3'),4:('서술형·도전','STEP 4')}
     N=NOTE.get(str(n),{});h=N.get('m',0)
     if h:

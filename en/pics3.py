@@ -230,3 +230,77 @@ SPOT.update({39:{'만드는':'jjd','뜻은':'findc',"'~하지":'noting','접속�
 42:{'관계부사 네':'four4','the way':'fight','관계부사 =':'eqin','where와':'whwh2','하나를':'drop1','쉼표':'commwh','눈에':'unseen'},
 43:{'쉼표':'commrel','전치사는':'mvprep','뒤 문장':'gapfull','어떤':'retn','그중':'someof'},
 44:{'두 가지':'even2','whoever,':'whoev','앞의':'ownc','whenever,':'anyw','however의':'howhard','뒤 문장':'gapfull'}})
+# 45~50단원
+gray='#eef1f6'
+cloudy=lambda x,y,b,k=1,c='#fff3cf':g(x,y,k,pa('M30 88Q2 86 6 60Q-2 36 24 30Q34 4 66 10Q98 -4 116 22Q144 24 140 52Q146 84 112 86Z',c)+b)+g(x,y,k,ci(18,100,7,c)+ci(6,114,4,c))
+rainy=lambda x,y,k=1:g(x,y,k,pa('M34 62Q8 62 10 40Q14 22 34 26Q42 2 68 8Q90 12 90 34Q114 34 114 50Q112 62 98 62Z','#c9d3df')+limb('M34 78L28 96M60 78L54 96M86 78L80 96','#56b7f0',4))
+rew=lambda x,y,k=1:g(x,y,k,pa('M30 0L4 20L30 40ZM58 0L32 20L58 40Z','#ff7a3d'))
+puddle=lambda x,y,k=1:g(x,y,k,f'<ellipse cx="60" cy="24" rx="58" ry="20" fill="#8fd0f5" {O}/>'+pa('M26 22Q36 14 46 22M66 30Q76 22 88 30','none','stroke-width="4"').replace(D,'#fff'))
+seat=lambda x,y,k=1:g(x,y,k,pa('M8 0H22V60H8Z','#c98a4e')+pa('M8 56H76V70H8Z','#ffb84d')+pa('M12 70V108M72 70V108','none','stroke-width="8"'))
+wings=pa('M34 74Q-6 66 0 24Q14 34 24 36Q22 44 38 56ZM86 74Q126 66 120 24Q106 34 96 36Q98 44 82 56Z','#fff')
+paper0=g(0,0,1,rr(0,0,64,80,'#fff',5)+tx(32,48,'20',34,'#e5352b')+pa('M12 58H52M12 68H42','none','stroke-width="4"').replace(D,'#b9c3d3'))
+tv=pa('M34 0L48 16L62 0','none','stroke-width="5"')+rr(0,16,98,68,'#7f8aa3',9)+rr(9,25,80,50,'#dff1fb',5)+pa('M40 36L62 50L40 64Z','#ff7a3d')+pa('M22 84V94M76 84V94','none','stroke-width="7"')
+flip=lambda x,y:pa(f'M{x} {y}H{x+34}M{x+34} {y+22}H{x}','none','stroke-width="6"')+pa(f'M{x+28} {y-12}L{x+46} {y}L{x+28} {y+12}ZM{x+6} {y+10}L{x-12} {y+22}L{x+6} {y+34}Z','#ff7a3d')
+two=lambda a,b,wa,wb,ca,cb,m,za=26,zb=26:s(tag(0,28,wa,a,ca,za,52)+m+tag(wa+62,28,wb,b,cb,zb,52),wa+wb+64,106)
+new4={
+# 45
+'hooks':tile([('that','w'),('whether','w'),('who','w')],24),
+'seat3':tile([('주어','s'),('목적어','o'),('보어','c')],25),
+'factis':s(tag(0,28,94,'the fact','#fff',22,48)+pa('M100 44H122M100 58H122','none','stroke-width="6"')+tag(130,28,112,'that ~','#fff',26,48,dash),246,100),
+'ifpick':s(tag(0,28,56,'if','#fff',27,50)+xx(42,12,.6)+tag(76,28,130,'whether','#fff',26,50)+tick(196,14,.9),232,100),
+'cloak':s(tag(0,28,102,'should','#f4f5f8',24,50,dash).replace('stroke="#26304a"','stroke="#9aa5b8"')+arrow(112,53,12)+tag(152,28,84,'원형','#ffd0c4',27,50),240,100),
+# 46
+'hadpp':tile([('had','v'),('p.p.','v')],29),
+'ord12':s(ci(34,54,30,'#ffd0c4')+tx(34,65,'1',32)+arrow(76,54,26)+ci(156,54,30,'#dbe8ff')+tx(156,65,'2',32),192,104),
+'upto':s(pa('M8 62H196','none','stroke-width="6"')+limb('M30 62H126','#ff9d5c',9)+ci(126,62,11,'#e5352b')+tx(126,38,'그때',25,D,'Jua')+tx(188,38,'지금',25,'#8b979b','Jua')+ci(188,62,8,'#fff'),216,100),
+'befaft':tile([('before','w'),('after','w')],25),
+'hadbeen':tile([('had been','v'),('-ing','v')],25),
+'willhave':tile([('will have','v'),('p.p.','v')],25),
+'od1':s(kid(0,14,.84,'#5b9bf0')+bub(74,0,58,42,'#ffedb5','Hi!',22)+run(136,16,.92),232,114),
+'od2':s(kid(0,14,.84,'#5b9bf0')+tx(100,36,'?',36,'#ff7a3d')+seat(122,6,.94)+pa('M206 56h22M212 74h26M206 92h18','none','stroke-dasharray="1 0" stroke-width="5"').replace(D,'#9aa5b8'),242,114),
+# 47
+'twoheroes':s(kid(0,24,.78,'#5b9bf0')+crown(16,10,.95)+g(108,30,.72,inn('book'))+crown(132,8,.95),206,112),
+'staysc':tile([('be p.p.','v'),('보어','c')],26),
+'toout':s(tag(0,40,86,'made','#ffd0c4',25,48)+tag(148,40,86,'clean','#ffedb5',25,48)+g(92,2,1,rr(0,0,50,46,'#ffc53d',11)+tx(25,32,'to',27))+pa('M117 52V84','none','stroke-width="6"')+pa('M103 74L117 94L131 74Z','#ff7a3d'),238,104),
+'chunk':tile([('take care of','v')],26),
+'notby':s(tag(0,28,58,'by','#fff',26,50)+xx(42,12,.6)+tag(78,28,58,'in','#fff',26,50)+tag(146,28,84,'with','#fff',26,50),234,100),
+'say2':s(kid(0,20,.8,'#7fd0b8')+kid(76,20,.8,'#ff9d5c','long')+bub(150,6,96,48,'#ffedb5','~래!',25),248,114),
+# 48
+'ib1':s(rainy(10,0,.96)+g(120,6,.92,inn('umbrella')),232,112),
+'ib2':s(g(8,0,.96,wings+kid(12,6,.96,'#5b9bf0'))+heart(136,16,.5)+tx(154,86,'♪',34,'#ff7a3d'),176,114),
+'realim':two('진짜','상상',82,82,'#dbe8ff','#ffedb5',pa('M113 20V88','none','stroke-dasharray="3 9" stroke-width="4"')),
+'pastwould':tile([('과거형','v'),('would','v')],25),
+'flipr':two('상상','사실',82,82,'#ffedb5','#dbe8ff',flip(96,42)),
+'wereto':tile([('were to','v'),('should','v')],24),
+'backone':s(cal(100,4,.92,dots)+rew(20,38,1.05),204,104),
+# 49
+'tn1':s(cloudy(0,2,g(36,10,.72,inn('clock'))),150,122),
+'tn2':s(rew(0,40,1)+cloudy(68,2,g(36,10,.72,inn('clock')),1,gray),218,122),
+'havehave':tile([('had p.p.','v'),('have p.p.','v')],23),
+'mixt':two('그때','지금',82,82,'#eef1f6','#ffedb5',arrow(92,54,22)),
+'wishs':s(face('sad',x=0,y=6,k=.94)+cloudy(108,2,g(40,12,.6,inn('star')),.94),244,118),
+'af1':s(kid(0,14,.9,'#5b9bf0')+crown(112,44,1.15)+xx(118,34,1.0),184,116),
+'af2':s(kid(0,14,.9,'#5b9bf0')+cloudy(96,4,kid(38,20,.62,'#5b9bf0')+crown(51,8,.72),1),244,122),
+'asifs':tile([('as if','w'),('과거형','v')],26),
+'without':s(tag(0,28,128,'Without','#fff',25,50)+rr(140,26,64,54,'#fff',11,dash)+tx(172,66,'?',32,'#ff7a3d'),208,100),
+'swapif':s(tag(0,46,54,'if','#f4f5f8',25,48,dash)+tag(66,46,54,'I','#dbe8ff',26,48)+tag(132,46,86,'were','#ffd0c4',25,48)+pa('M176 40Q150 6 60 14Q34 18 30 26','none','stroke-width="6"')+pa('M14 22L30 44L46 22Z','#ff7a3d'),222,102),
+'hurry':s(g(0,2,.94,inn('clock'))+run(108,14,.94),212,112),
+# 50
+'wt_1':s(puddle(0,74,1.1)+eyes(4,8,.86),142,122),
+'wt_2':s(face('think',x=0,y=14,k=.9)+cloudy(100,2,g(26,12,.76,inn('raining')) if 0 else rainy(28,12,.72),1),244,122),
+'gaugem':s(tag(0,28,94,'must','#ffd0c4',26,50)+tag(104,28,104,'have p.p.','#ffd0c4',19,50),212,100),
+'regret':s(face('sad',x=0,y=6,k=.94)+bub(108,8,112,52,'#ffedb5','~할걸…',24),224,112),
+'threeh':tile([('had to','v'),('should','v'),('must','v')],21),
+'rather':tile([('would rather','v'),('than','w')],23),
+'sh1':s(g(0,14,1,tv)+face('happy',x=110,y=8,k=.92),212,112),
+'sh2':s(face('sad',x=0,y=8,k=.94)+g(122,20,1,paper0,8),202,116),
+}
+for _k in new4:assert _k not in P,_k
+P.update(new4)
+CARD.update({'order2':['od1','od2'],'ifbird':['ib1','ib2'],'tense2':['tn1','tn2'],'asif':['af1','af2'],'wet':['wt_1','wt_2'],'shouldhave':['sh1','sh2']})
+SPOT.update({45:{'고리 네':'hooks','that 덩어리가':'seat3','명사를 풀어':'factis','if와':'ifpick','의문사 덩어리':'whsv','주장하고':'cloak'},
+46:{'먼저 일어난':'hadpp','차례가':'ord12','과거의 어느':'upto','before':'befaft','계속':'hadbeen','앞으로의':'willhave'},
+47:{'목적어가 둘':'twoheroes','목적어를 설명':'staysc','make와':'toout','동사구는':'chunk','by가':'notby','사람들이':'say2'},
+48:{'있을 수':'realim','만드는':'pastwould','상상 뒤에':'flipr','만약 정말':'wereto','다음 단원':'backone'},
+49:{'그때와':'havehave','섞인':'mixt','I wish':'wishs','as if':'asifs','Without':'without','if가':'swapif',"It's time":'hurry'},
+50:{'지난 일을':'gaugem','하지 않아서':'regret','셋을':'threeh','조동사가':'rather'}})

@@ -37,8 +37,8 @@
 ## 명사를 풀어 주는 that (동격)
 fact 사실, news 소식, idea 생각, belief 믿음, hope 희망, rumor 소문, possibility 가능성 뒤에서 '**~라는**' 하고 그 내용을 풀어 줍니다.
 %appos|the fact that she lied는 뒤가 온전한 동격, the fact that she hid는 뒤가 빠진 관계대명사|rows
-%+ ~라는 사실 (온전함) | the_fact:o that:c she:s lied:v
-%+ ~한 사실 (빠짐) | the_fact:o that:c she:s hid:v
+%+ ~라는 사실 (온전함) | the_fact:m that:m she:s lied:v
+%+ ~한 사실 (빠짐) | the_fact:m that:o she:s hid:v
 * The fact that she lied shocked me. = 그녀가 거짓말했다는 사실이 나를 놀라게 했다.
 * The fact that she hid shocked me. = 그녀가 숨긴 사실이 나를 놀라게 했다. (hid의 목적어가 빠짐)
 앞의 that은 뒤가 온전하므로 접속사, 뒤의 that은 빠졌으므로 관계대명사입니다. 관계대명사일 때만 which로 바꿀 수 있습니다.

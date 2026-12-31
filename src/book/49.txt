@@ -65,7 +65,7 @@ if가 없어도 상상입니다. **때는 큰 줄기**를 보고 압니다.
 if를 빼면 그 표시로 **were, had, should가 주어 앞으로** 나옵니다.
 %ifdrop|If I had known it이 Had I known it으로|rows
 %+ if 있음 | If:m I:s had_known:v it,:o ...:m
-%+ if 없음 | Had:c I:s known:v it,:o ...:m
+%+ if 없음 | Had:v I:s known:v it,:o ...:m
 * Were I you, I would wait. = 내가 너라면 기다릴 텐데. (= If I were you)
 * Had I known it, I would have come. = 그것을 알았다면 왔을 텐데. (= If I had known it)
 질문처럼 보이지만 **물음표가 없습니다.**
