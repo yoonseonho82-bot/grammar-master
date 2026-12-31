@@ -172,7 +172,7 @@ function setting(){const s=set(),seg=(k,L)=>`<div class="a-seg">${L.map(([v,t])=
   $$('[data-s]').forEach(b=>b.onclick=()=>{s[b.dataset.s]=b.dataset.v;save();look();setting()});$$('[data-d]').forEach(e=>e.onchange=()=>{(s.exam??={})[e.dataset.d]=e.value;save()});
   $('#ex1').onclick=async()=>{const t=$('#tx');t.value=JSON.stringify(R);t.select();let c=0;try{await navigator.clipboard.writeText(t.value);c=1}catch{}$('#ms').textContent=c?'복사했습니다.':'위 글자를 모두 복사하세요.'};
   $('#im').onclick=()=>{try{const x=JSON.parse($('#tx').value);if(!x.q||!x.u)throw 0;R={q:{},u:{},day:{},set:{},ex:[],...x};save();look();setting();$('#ms').textContent='기록을 불러왔습니다.'}catch{$('#ms').textContent='기록 글자가 아닙니다. 처음부터 끝까지 복사했는지 확인해 주세요.'}};
-  $('#rs').onclick=e=>{if(!e.target.dataset.y){e.target.dataset.y=1;e.target.textContent='한 번 더 누르면 모두 지워집니다';return}const k=R.set;R={q:{},u:{},day:{},set:k,ex:[]};keep();save();location.hash='#home'}}
+  $('#rs').onclick=e=>{if(!e.target.dataset.y){e.target.dataset.y=1;e.target.textContent='한 번 더 누르면 모두 지워집니다';return}const k=R.set;R={q:{},u:{},day:{},set:k,ex:[]};keep();save();location.hash='#home'};window.PWA?.()}
 
 /* ---- 강의 ---- */
 let L=null;const stop=()=>{if(!L)return;cancelAnimationFrame(L.raf);L.a.pause();if(L.url)URL.revokeObjectURL(L.url);L=null};
