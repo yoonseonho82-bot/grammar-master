@@ -5,6 +5,7 @@ sys.path[:0]=['tools','en']
 import bparse
 from pics import P,owl,SPOT as SP
 from pics2 import CARD,TEXT
+import pics3
 r0,OUT=sys.argv[1:3]
 V=int(r0[1:]) if r0[0]=='v' else 0   # v1~v4: 한 권 통째로 (표지, 차례, 시험, 부록까지)
 BK=[];_n=0
@@ -47,7 +48,9 @@ def f(s):
     s=html.escape(s,quote=False)
     s=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',s);s=re.sub(r'\*(.+?)\*',r'<b>\1</b>',s)
     s=re.sub(r"((?:<b>)?[A-Za-z](?:[A-Za-z0-9'’ ,-]|</?b>|\.(?! ))*[.?]?)\(X\)",r'<s>\1</s><i class="x">✕</i>',s)
+    s=re.sub(r'(\(?)___([.?!,)]+)',r'<span class="nw">\1___\2</span>',s)
     return s.replace('(O)','<i class="o">○</i>').replace('___','<u class="bl"></u>')
+nw=lambda x:re.sub(r'(~[가-힣]+(?: 위해)?|-ing)',r'<span class="nw">\1</span>',x)   # 물결표나 -ing가 줄 끝에서 갈라지지 않게
 def ck(L):
     global CN
     o=''
@@ -55,7 +58,7 @@ def ck(L):
         CN+=1;q=f(b[1]);A.append((CN,b[2],b[3]))
         m=re.search(r'\(([^()]* / [^()]*)\)',q)
         if m:q=q.replace(m[0],'<span class="ch">'+'<i>/</i>'.join(f'<em>{x.strip()}</em>' for x in m[1].split(' / '))+'</span>');ln=''
-        else:ln='<span class="ln"></span>'
+        else:ln='' if '___' in b[1] else '<span class="ln"></span>'
         o+=f'<li><span class="n">{CN}</span><span>{q}</span>{ln}</li>'
     return f'<div class="ck"><h4>바로 확인</h4><ol>{o}</ol></div>'
 def tb(R,c=''):
@@ -96,11 +99,11 @@ def mix(o,k):
     if all(re.match(r'\d+(개|명|번)?$|[①-⑤ⓐ-ⓩ㉠-㉭](, ?[①-⑤ⓐ-ⓩ㉠-㉭])*$',x) for x in o):return sorted(o,key=lambda x:(int(re.match(r'\d+',x)[0]) if x[0] in '0123456789' else len(x),x))
     o=o[:];random.Random(k).shuffle(o);return o
 def seed(n):
-    # 정답 자리가 고르고 같은 자리가 셋 이상 이어지지 않는 섞기를 고른다
-    Q=[(i,q['o']) for i,q in enumerate(ALL[n]['qs'],1) if q['t']=='c'];best=None
+    # 정답 자리가 고르고 같은 자리가 셋 이상 이어지지 않는 섞기를 고른다 (1권은 이미 나눠 준 책과 정답 번호가 같도록 옛 계산 그대로)
+    Q=[(i,q['o'],q['o'][q['a'] if n>21 and isinstance(q.get('a'),int) else 0]) for i,q in enumerate(ALL[n]['qs'],1) if q['t']=='c'];best=None
     for s in range(400):
         r=[]
-        for i,o in Q:o_=mix(o,s*1000+i);r.append(o_.index(o[0]))
+        for i,o,a in Q:o_=mix(o,s*1000+i);r.append(o_.index(a))
         v=(sum(r[j]==r[j-1]==r[j-2] for j in range(2,len(r))),max(map(r.count,range(4)))-min(map(r.count,range(4))))
         if best is None or v<best[0]:best=(v,s)
     return best[1]
@@ -130,7 +133,7 @@ def unit(n):
     G={h:L for h,L in S}
     warm='' if '되짚기' not in G else ck([b for b in G.get('되짚기',[]) if b[0]=='c']).replace('>바로 확인<','>앞 단원 되짚기<')
     first=[(h,L) for h,L in S if h.startswith('먼저 보기')][0]
-    op=f'<section class="open"><div class="hero"><div class="no1"><small>UNIT</small>{n:02d}</div><div class="tt"><h1 style="--z:{44 if len(U["title"])<9 else 35 if len(U["title"])<15 else 30}pt">{U["title"]}</h1><p>{f(U["goal"])}</p></div><div class="ow">{owl("ok")}</div></div><div class="in"><div class="see"><h2><small>먼저 보기</small>{f(first[0].split(": ",1)[-1])}</h2>{body(first[1])}</div>{warm and f"<div class=warm>{warm}</div>"}</div></section>'
+    op=f'<section class="open"><div class="hero"><div class="no1"><small>UNIT</small>{n:02d}</div><div class="tt"><h1 style="--z:{44 if len(U["title"])<9 else 35 if len(U["title"])<15 else 30}pt">{nw(U["title"])}</h1><p>{f(U["goal"])}</p></div><div class="ow">{owl("ok")}</div></div><div class="in"><div class="see"><h2><small>먼저 보기</small>{f(first[0].split(": ",1)[-1])}</h2>{body(first[1])}</div>{warm and f"<div class=warm>{warm}</div>"}</div></section>'
     o='';pt=0
     for h,L in S:
         if h=='되짚기' or h.startswith('먼저 보기'):continue
@@ -140,7 +143,7 @@ def unit(n):
         elif h=='한눈에 정리':o+=f'<section class="sec sum"><h2>{h}</h2>{body(L)}</section>'
         else:
             pt+=1;sp=next((P[v] for k,v in SPOT.items() if h.startswith(k)),'')
-            o+=f'<section class="sec pt"><h2><small>POINT<b>{pt}</b></small><span>{f(h)}</span>{sp}</h2>{body(L)}</section>'
+            o+=f'<section class="sec pt"><h2><small>POINT<b>{pt}</b></small><span>{nw(f(h))}</span>{sp}</h2>{body(L)}</section>'
     LV={1:('기본','STEP 1'),2:('응용','STEP 2'),3:('실전','STEP 3'),4:('서술형·도전','STEP 4')}
     N=NOTE.get(str(n),{});h=N.get('m',0)
     if h:

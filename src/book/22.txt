@@ -10,7 +10,7 @@
 ## 먼저 보기: 어떤 애? 하고 물으면
 %rel|I know a girl 뒤에 who dances well을 붙여 a girl을 꾸민다|rows
 %+ 문장 둘 | I:s know:v a_girl.:o She:s dances:v well.:m
-%+ 풀로 붙임 | I:s know:v a_girl:o who:c dances:v well.:m
+%+ 풀로 붙임 | I:s know:v a_girl:o who:s dances:v well.:m
 친구에게 '나 어떤 애를 알아'라고 하면 친구는 '어떤 애?' 하고 묻습니다. 그때 '**춤을 잘 추는** 애'라고 설명을 붙입니다. 영어에서 이런 설명을 명사에 붙여 주는 풀이 **관계대명사**입니다. 고리(접속사) 노릇도 하므로 엔진이 하나 더 늘어나도 됩니다.
 ## 두 문장을 하나로
 * I know a girl. = 나는 소녀를 안다.

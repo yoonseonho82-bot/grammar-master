@@ -21,3 +21,8 @@
 19|msvsvm ssvcm msvovom
 20|svcm svcm smvc
 21|vom oosv svooo
+22|smmvm svomm smmvm
+23|smmvc svomm smmvc
+24|svomm vsmm svcmm
+25|svocm svocc svocm
+26|svocm svocm svocm

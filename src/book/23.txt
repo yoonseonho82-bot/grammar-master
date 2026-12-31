@@ -10,7 +10,7 @@
 ## 먼저 보기: 짐칸에서 떼어 온 풀
 %relobj|I read the book에서 the book을 앞으로 보내고 뒤에 which I read를 붙인다|rows
 %+ 원래 문장 | I:s read:v the_book.:o
-%+ 책을 앞으로 | the_book:o which:c I:s read:v
+%+ 책을 앞으로 | the_book:o which:o I:s read:v
 %+ 큰 문장에 넣기 | The_book:s which_I_read:m was:v fun.:c
 앞 단원의 who는 **주어**를 지우고 들어간 풀이었습니다. 이번에는 **목적어**를 지우고 들어갑니다. 그래서 풀 바로 뒤에 '**누가 한다**'가 그대로 남습니다. '**내가 읽은** 책', '**네가 만난** 사람'처럼 말하고 싶을 때 씁니다.
 ## 목적격 관계대명사 만들기
@@ -44,7 +44,7 @@
 ## 목적격은 빼도 됩니다
 목적격 관계대명사는 **빼도 됩니다.** 뒤에 '누가 한다'가 남아서 뜻이 통하기 때문입니다. 실제로는 빼고 쓰는 일이 더 많습니다.
 %omit|The song which you sang과 The song you sang|rows
-%+ 다 쓰기 | The_song:s which:c you_sang:m was:v great.:c
+%+ 다 쓰기 | The_song:s which:o you_sang:m was:v great.:c
 %+ 빼고 쓰기 | The_song:s you_sang:m was:v great.:c
 * The song you sang was great. = 네가 부른 노래는 훌륭했다.
 * I lost the pen you gave me. = 네가 준 펜을 잃어버렸다.

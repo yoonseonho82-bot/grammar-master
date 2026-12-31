@@ -58,3 +58,4 @@ p{orphans:3;widows:3}
 .apx+.apx,article+article .apx:first-child{break-before:page}.apx .a2{display:grid;grid-template-columns:1fr 1fr;gap:7mm;align-items:start}.B .apx table{font-size:10pt;margin:0}.apx{word-break:keep-all;overflow-wrap:normal}.B .apx td{padding:4px 5px 4px 7px;line-height:1.3}.B .apx th{padding:4px 7px;font-size:10.5pt}.apx td:first-child{font-weight:600;color:var(--d)}.B .confuse table{font-size:11.2pt}.B .confuse td{padding:7px 12px}.confuse td:first-child{width:42mm}
 .B table{overflow-wrap:normal}
 .cover0{page:cover;height:200mm;break-after:page}
+.nw{white-space:nowrap}
