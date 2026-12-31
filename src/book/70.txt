@@ -115,7 +115,7 @@
 ~ 조건은 족쇄가 아니라 힌트. 동사부터 정하고, 다 쓰면 조건마다 체크.
 =1
 @c '나는 키가 크다'를 바르게 옮긴 것은? :: I am tall. | My tall is big. | I have tall. | I tall. :: 영어는 '나 = 큰'으로 말합니다.
-@c '비가 온다'의 주어는? :: It | Rain | The sky | You :: 날씨의 It입니다.
+@C '비가 온다'를 영어로 쓸 때 빈칸에 알맞은 주어는? ___ is raining. :: You | They | *It | The weather :: 날씨의 It입니다.
 @c '가주어를 쓸 것'이라는 조건에 맞는 첫머리는? :: It is | There is | What is | That is what :: It is ~ to 틀입니다.
 @c '그 문은 잠겨 있었다'에 알맞은 동사는? :: was locked | locked | was locking | has locking :: 문은 잠기는 것이므로 be + p.p.입니다.
 @c '그녀는 지금 자고 있다'에 알맞은 동사는? :: is sleeping | sleeps | slept | has slept :: 지금 하고 있는 일입니다.
