@@ -18,7 +18,7 @@ def feud(q=0):
     b=bg(400,168,'#fdf8f1')
     b+=f'<g transform="translate(62 0)">{man(0,40,"#8a2f2f",1.7)}<path d="M-13 26V12l7 7l6 -10l6 10l7 -7V26Z" fill="#ffd23f" stroke="#a06a00" stroke-width="2"/></g>'+man(338,40,'#5d6675',1.7)+'<path d="M372 34V92M364 44h16" stroke="#8a94a6" stroke-width="5" stroke-linecap="round"/>'
     b+=t(62,118,'주군',19,INK,'middle')+t(338,118,'봉신',19,INK,'middle')+go(112,48,290,48,GR)+go(290,86,112,86,RE)
-    b+=t(200,38,'(가)와 보호' if q else '봉토(땅)를 주고 지켜 준다',16,GR,'middle')+t(200,108,'(나)과 군사' if q else '충성하고 싸움터에 나간다',16,RE,'middle')+t(200,150,'서로 의무를 지는 계약' if not q else '한쪽이 어기면 깰 수 있다',16.5,OR,'middle')
+    b+=t(200,38,'(가), 보호' if q else '봉토(땅)를 주고 지켜 준다',16,GR,'middle')+t(200,108,'(나), 군사' if q else '충성하고 싸움터에 나간다',16,RE,'middle')+t(200,150,'서로 의무를 지는 계약' if not q else '한쪽이 어기면 깰 수 있다',16.5,OR,'middle')
     return svg(400,168,b,'주군은 봉토를 주고 지켜 주며 봉신은 충성하고 싸움터에 나간다' if not q else '주군이 주는 (가)와 봉신이 바치는 (나)')
 def manor(q=0):
     b=bg(400,262,'#dcebc6')
