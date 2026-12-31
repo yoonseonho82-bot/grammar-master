@@ -122,7 +122,7 @@ want와 to go 사이에 **you** 한 단어가 들어갔을 뿐인데, 가는 사
 @o 이 앱은 당신이 무료로 전화할 수 있게 해 준다. :: This app enables you to make free calls. :: enable + 목적어 + to부정사입니다.
 @o 나는 누군가 문을 두드리는 것을 들었다. :: I heard someone knock on the door. :: hear + 목적어 + 동사원형입니다.
 =4
-@w 대화를 보고 빈칸을 채워 한 문장으로 쓰세요.\nTeacher: Turn off your phones.\n→ The teacher told us ___. :: The teacher told us to turn off our phones. / to turn off our phones :: 명령문의 동사에 to를 씌우고, 우리가 들은 말이므로 your는 our로 바뀝니다.
+@w 대화를 보고 빈칸을 채워 한 문장으로 쓰세요.\nTeacher: Turn off your phones.\n→ The teacher told us ___. :: The teacher told us to turn off our phones. / The teacher told us to turn our phones off. / to turn off our phones / to turn our phones off :: 명령문의 동사에 to를 씌우고, 우리가 들은 말이므로 your는 our로 바뀝니다.
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nHer parents don't allow her stay out late. :: Her parents don't allow her to stay out late. / Her parents do not allow her to stay out late. :: allow + 사람 + to부정사입니다.
 @w 조건에 맞게 영어로 쓰세요. '나는 네가 그것을 잊지 않기를 바란다.'\n조건: want, forget을 쓰고 not을 to 앞에 놓을 것 :: I want you not to forget it. / I want you not to forget that. :: want + 목적어 + not to + 동사원형 순서입니다.
 @c 밑줄 친 부분이 목적어를 설명하는 말인 것끼리 묶은 것은?\nⓐ The movie made her [famous].\nⓑ He sent me [a postcard].\nⓒ We found the test [difficult].\nⓓ My aunt bought me [a watch]. :: ⓐ, ⓒ | ⓐ, ⓑ | ⓑ, ⓓ | ⓒ, ⓓ :: ⓐ 그녀 = 유명한, ⓒ 시험 = 어려운입니다. ⓑ와 ⓓ는 나 ≠ 엽서, 나 ≠ 시계이므로 두 번째 목적어입니다.

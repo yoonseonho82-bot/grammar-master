@@ -137,7 +137,7 @@ all, every, both에 not을 붙이면 '**모두가 ~한 것은 아니다**'입니
 @w 빈칸에 알맞은 한 단어를 쓰세요. Would you like ___ piece of cake? (한 조각 더) :: another :: '하나 더'입니다.
 @w 틀린 부분을 고쳐 다시 쓰세요. He made the desk hisself. :: He made the desk himself. :: him + self입니다.
 @o 우리는 서로 매일 전화한다. :: We call each other every day. :: '서로'는 each other이고, call의 목적어 칸에 앉습니다.
-@o 나는 이 사진들을 직접 찍었다. :: I took these pictures myself. :: 힘주는 말은 끝에 놓습니다.
+@o 나는 이 사진들을 직접 찍었다. :: I took these pictures myself. / I myself took these pictures. :: 힘주는 말은 보통 끝에 놓습니다.
 @o 모든 꽃이 향기가 좋은 것은 아니다. :: Not every flower smells good. :: '모두가 ~한 것은 아니다'는 Not every이고, 뒤에는 단수 명사가 옵니다.
 @o 파티에서 즐거운 시간 보내셨나요? :: Did you enjoy yourself at the party? :: enjoy oneself가 '즐거운 시간을 보내다'입니다.
 =4

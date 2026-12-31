@@ -6,13 +6,13 @@
 @c 밑줄 친 to부정사의 용법이 나머지와 다른 것은? :: She has a plan [to open] a café. | She hopes [to open] a café. | Her dream is [to open] a café. | It is not easy [to open] a café. :: a plan을 꾸미는 형용사적 용법입니다. 나머지는 명사적 용법입니다. #24
 @c 어법상 틀린 문장은? :: Please give me a chair to sit. | Please give me a chair to sit on. | I need someone to talk to. | He has a family to support. :: sit on a chair이므로 on이 필요합니다. #24
 @c 빈칸에 차례로 알맞은 말은? I saw a man ___ a tree, and I asked him ___ careful. :: climbing - to be | to climb - be | climbed - being | climbs - to be :: 지각동사는 원형/-ing, ask는 to부정사입니다. #26
-@c 밑줄 친 동사의 쓰임이 '~에게 …을 해 주다'인 것은? :: He [made] his sister a doll. | He [made] his sister angry. | He [made] his sister clean the room. | He [made] his sister a star. :: his sister ≠ a doll인 4형식입니다. 나머지는 5형식입니다. #26
+@c 밑줄 친 동사의 쓰임이 '~에게 …을 해 주다'인 것은? :: He [made] his sister a doll. | He [made] his sister angry. | He [made] his sister clean the room. | He [made] his sister a star. :: his sister ≠ a doll인 4형식입니다. 나머지는 5형식입니다. #25
 @c 빈칸에 알맞은 말은? The noise made ___ hard to sleep. :: it | that | this | me :: 진짜 목적어 to sleep이 뒤에 있으므로 make 바로 뒤에는 가목적어 it이 옵니다. #27
 @c 밑줄 친 현재완료의 용법이 보기와 같은 것은? <보기> I [have been] to Vietnam twice. :: [Have] you ever [ridden] a horse? | He [has worked] here since May. | I [have lost] my umbrella. | They [have] just [arrived]. :: 경험 용법입니다. #28
 @c 어법상 틀린 문장은? :: When have you seen the movie? | Have you seen the movie? | When did you see the movie? | I saw the movie last Friday. :: when은 특정 시점을 물으므로 과거형을 씁니다. #28
-@c 빈칸에 알맞은 말은? She ___ on the phone since noon, and she is still talking. :: has been talking | had talked | talked | was talking :: 정오부터 지금까지 계속 진행 중인 동작입니다. #29
+@c 빈칸에 알맞은 말은? She ___ on the phone since noon, and she is still talking. :: has been talking | talks | talked | was talking :: 정오부터 지금까지 계속 진행 중인 동작입니다. #29
 @c 수동태로 바르게 바꾼 것은? They will hold the festival in May. :: The festival will be held in May. | The festival will held in May. | The festival will be hold in May. | The festival will been held in May. :: 조동사 will 뒤에는 원형이 오므로 will be + p.p.입니다. hold의 p.p.는 held입니다. #30
-@c 어법상 틀린 문장은? :: My dog was disappeared last night. | My dog disappeared last night. | My dog was found this morning. | My dog was hit by a bike. :: disappear는 자동사로 수동태를 만들 수 없습니다. #30
+@c 어법상 틀린 문장은? :: My dog was disappeared last night. | My dog disappeared last night. | My dog was found this morning. | My dog was hit by a bike. :: disappear는 목적어가 없는 동사이므로 수동태로 쓸 수 없습니다. #30
 @c 빈칸에 차례로 알맞은 말은? The ___ audience clapped after the ___ performance. :: excited - amazing | exciting - amazed | excited - amazed | exciting - amazing :: 관객은 감정을 느끼므로 excited, 공연은 감정을 주므로 amazing입니다. #31
 @c 두 문장의 뜻이 같도록 할 때 빈칸에 알맞은 말은? He ran too fast for me to catch. = He ran so fast that I ___. :: couldn't catch him | can't catch him | couldn't catch | could catch him :: 과거이므로 couldn't, 목적어 him을 되살립니다. #32
 @c 두 문장을 하나로 바르게 연결한 것은? Do you think? + What is in the box? :: What do you think is in the box? | Do you think what is in the box? | What do you think in the box is? | Do you think is what in the box? :: think가 있으면 의문사가 맨 앞으로 갑니다. #33
@@ -23,10 +23,10 @@
 @w 관계대명사를 사용해 한 문장으로 쓰세요. The boy is my friend. His bike was stolen. :: The boy whose bike was stolen is my friend. :: His를 whose로 바꾸고, whose bike를 함께 the boy 뒤에 붙입니다. #22
 @w 틀린 부분을 고쳐 다시 쓰세요. My parents want me being a doctor. :: My parents want me to be a doctor. :: want는 목적어 뒤에 to부정사를 데려옵니다. #25
 @w 틀린 부분을 고쳐 다시 쓰세요. She has went to Spain, so she isn't here. :: She has gone to Spain, so she isn't here. :: go의 p.p.는 gone입니다. 가고 지금 여기 없다는 뜻입니다. #28
-@w 수동태로 바꿔 쓰세요. People speak Spanish in Mexico. :: Spanish is spoken in Mexico. / Spanish is spoken in Mexico by people. :: 일반인 행위자는 보통 생략합니다. #30
+@w 수동태로 바꿔 쓰세요. People speak Spanish in Mexico. :: Spanish is spoken in Mexico. / Spanish is spoken in Mexico by people. :: 말하는 사람이 뻔하면 by people은 보통 뺍니다. #30
 @w enough를 사용해 바꿔 쓰세요. He was so kind that he helped me. = He was ___ me. :: kind enough to help :: enough는 형용사 뒤에 오고, 그 뒤에 to부정사가 이어집니다. #32
 @w 한 문장으로 연결하세요. I wonder. + Did he pass the test? → I wonder if ___. :: he passed the test :: if 뒤는 주어 + 동사 순서이고, did가 사라지면서 pass가 passed로 돌아옵니다. #33
 @o 우리가 어제 본 영화는 실화에 바탕을 둔 것이다. :: The movie we saw yesterday is based on a true story. :: the movie와 we saw 사이에 목적격 관계대명사가 빠져 있습니다. #23
 @o 나는 그녀를 어디서 만나야 할지 잊어버렸다. :: I forgot where to meet her. :: '어디서 ~해야 할지'는 where + to부정사입니다. #33
 @o 한국에서 제주도보다 더 큰 섬은 없다. :: No island in Korea is larger than Jejudo. :: No + 명사 + 비교급 + than은 최상급과 같은 뜻입니다. #35
-@o 비가 세차게 왔지만 그들은 축구를 계속했다. :: Although it was raining hard, they kept playing soccer. / They kept playing soccer although it was raining hard. :: Although가 이끄는 절에는 주어와 동사가 있습니다. keep 뒤에는 동명사를 씁니다. #37
+@o 비가 세차게 왔지만 그들은 축구를 계속했다. :: Although it was raining hard, they kept playing soccer. / They kept playing soccer although it was raining hard. :: Although 뒤에는 주어 + 동사가 옵니다. keep 뒤에는 -ing를 씁니다. #37

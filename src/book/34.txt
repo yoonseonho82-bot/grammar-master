@@ -115,7 +115,7 @@ stop to의 to부정사는 목적어가 아니라 '~하기 위해'라는 **덧붙
 @o 우리는 그 문제에 대해 이야기하는 것을 피했다. :: We avoided talking about the problem. :: avoid 뒤에는 -ing입니다.
 @o 내일 아침에 약 먹을 것을 기억해라. :: Remember to take your medicine tomorrow morning. :: 앞으로 할 일이므로 to부정사입니다.
 @o 그는 큰 소리로 웃기 시작했다. :: He began to laugh loudly. :: begin 뒤에 to부정사를 썼습니다.
-@o 나는 그 표를 버린 것을 후회한다. :: I regret throwing the ticket away. :: 이미 한 일을 후회하므로 -ing입니다.
+@o 나는 그 표를 버린 것을 후회한다. :: I regret throwing the ticket away. / I regret throwing away the ticket. :: 이미 한 일을 후회하므로 -ing입니다.
 =4
 @w 어법상 틀린 부분을 고쳐 문장 전체를 다시 쓰세요.\nWe should avoid to eat too much sugar. :: We should avoid eating too much sugar. :: avoid는 -ing를 좋아합니다.
 @w 우리말에 맞게 영어로 쓰세요. '나는 어제 약을 먹는 것을 잊었다.' (먹지 않았음)\n조건: forget, take, my medicine을 쓰되 필요하면 모양을 바꿀 것 :: I forgot to take my medicine yesterday. / Yesterday I forgot to take my medicine. :: 할 일을 잊은 것이므로 to부정사입니다.

@@ -105,7 +105,7 @@ to부정사가 나타내는 일을 **누가** 하는지는 to 바로 앞에 **fo
 @c 두 문장의 뜻이 같도록 할 때 빈칸에 알맞은 말은? You are brave to tell the truth. = It is brave ___ you to tell the truth. :: of | for | to | that :: 사람의 성격이므로 of입니다.
 @c 빈칸에 차례로 알맞은 말은? It is strange ___ the store is closed. It was hard ___ us to find another one. :: that - for | to - for | that - of | to - of :: 뒤에 주어 + 동사가 있으면 that, 성격이 아닌 형용사 뒤는 for입니다.
 @c 어법상 틀린 문장은? :: This is not easy to get up at five. | It is not easy to get up at five. | Getting up at five is not easy. | To get up at five is not easy. :: 가짜 주어로는 It만 쓸 수 있습니다.
-@c 밑줄 친 It이 날씨, 시간, 거리를 나타내는 것은? :: [It] is getting dark outside. | [It] is important to be kind. | [It] is my favorite cup. | [It] is said that he is rich. :: 밝고 어두움을 나타내는 뜻 없는 It입니다.
+@c 밑줄 친 It이 날씨, 시간, 거리를 나타내는 것은? :: [It] is getting dark outside. | [It] is important to be kind. | [It] is my favorite cup. | [It] is true that he is rich. :: 밝고 어두움을 나타내는 뜻 없는 It입니다.
 @c 문장의 해석이 바른 것은? She made it possible for me to study abroad. :: 그녀는 내가 외국에서 공부하는 것을 가능하게 해 주었다. | 그녀는 나를 위해 그것을 만들었다. | 그녀는 외국에서 공부할 수 있었다. | 그것은 그녀가 나를 공부하게 만들었다. :: it은 해석하지 않고 to study를 '공부하는 것을'로 읽습니다.
 =3
 @w It으로 시작하여 다시 쓰세요. To answer all the questions is impossible. :: It is impossible to answer all the questions. :: 긴 주어를 뒤로 보냅니다.
