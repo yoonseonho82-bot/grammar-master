@@ -116,7 +116,7 @@ def quiz(u,d='q'):
             if r:=q.get('r'): # 틀린 보기, 또는 상자 속 말이 하나도 빠지지 않아야 한다
                 if isinstance(r[0][0],list):assert sorted(i for a,_ in r for i in a)==[i for i in range(5) if i!=q['a']],(u,q['id'])
                 else:
-                    L=[a for a,_ in r];assert L==re.findall(r'(?:<p>|　)([ㄱ-ㅎ]|[가-힣]+)[.:] ',q['x']) and set(L)=={y for x in q['c'] for y in x.split(', ')},(u,q['id'],L);q['r']=[[a,b,int(a in q['c'][q['a']].split(', '))] for a,b in r]
+                    L=[a for a,_ in r];assert L==(re.findall(r'(?:<p>|　)([ㄱ-ㅎ]|[가-힣]+)[.:] ',q['x']) or re.findall(r'<tr><t[dh][^>]*>([ㄱ-ㅎ])</t',q['x'])) and set(L)=={y for x in q['c'] for y in x.split(', ')},(u,q['id'],L);q['r']=[[a,b,int(a in q['c'][q['a']].split(', '))] for a,b in r]
             else:NOR.append((u,q['id']))
     return Q
 NOR=[]
