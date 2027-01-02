@@ -6,3 +6,4 @@ __pycache__/
 sh/out/*
 !sh/out/lec/
 nae/out/
+nae2/out/
