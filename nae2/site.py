@@ -1,9 +1,8 @@
 """설치하는 웹앱 만들기: python3 nae2/build.py && python3 nae2/site.py [내보낼 곳]
 nae2/out/ + nae2/web/ → 깃허브 페이지에 올리는 저장소(기본 ../naesin-plus). 거기 있는 파일은 직접 고치지 않는다.
-기존 '중등 내신 마스터'(nae/, ../naesin-master)는 건드리지 않는다. --private로 만든 판은 올리지 않는다"""
+기존 '중등 내신 마스터'(nae/, ../naesin-master)는 건드리지 않는다."""
 import os,re,sys,json,shutil,hashlib,glob
 A,W,NAME='nae2/out/','nae2/web/','naesin-plus'
-assert 'PA_EG' not in open(A+'menu.js').read(),'비공개 예시가 든 판입니다. python3 nae2/build.py 로 다시 만든 뒤 올리세요'
 D=(sys.argv[1] if len(sys.argv)>1 else '../'+NAME).rstrip('/')+'/';md=lambda b:hashlib.md5(b).hexdigest()[:10]
 os.makedirs(D,exist_ok=True)
 for x in('u','img','lec','icons'):shutil.rmtree(D+x,ignore_errors=True)   # 이 도구가 만든 폴더만 비운다

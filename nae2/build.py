@@ -1,5 +1,4 @@
-"""중등 내신 마스터 플러스 만들기: python3 nae2/build.py [--private] (저장소 맨 위에서) → nae2/out/
---private: Claude 안의 비공개 판. ../study-private의 수행평가 예시를 넣는다. 설치 주소(site.py)용으로는 쓰지 않는다
+"""중등 내신 마스터 플러스 만들기: python3 nae2/build.py (저장소 맨 위에서) → nae2/out/
 단원 원고와 그림은 sh/, 부엉이와 배경은 app/pic.js, 화면은 nae2/src/, 차례는 nae2/menu.py"""
 import os,re,sys,json,shutil,io,contextlib
 sys.path[:0]=['sh/tools','nae2']
@@ -40,9 +39,7 @@ for t in TERMS:
         subs.append({k:v for k,v in s.items() if k not in('groups','src')}|dict(groups=G,mocks=M))
     T.append(dict(id=t['id'],name=t['name'],subs=subs))
 shutil.copytree('sh/img',O+'img',ignore=shutil.ignore_patterns('*.md'))
-EG='' # 수행평가 견본: --private일 때만 비공개 저장소의 작년 학교 계획 기준 예시를 넣는다. 공개 주소(site.py)에는 넣지 않는다
-if '--private' in sys.argv:EG='const PA_EG='+J(json.load(open('../study-private/학교자료/수행평가_예시.json'))['it'])+';\n'
-open(O+'menu.js','w').write('const KIND='+J(sh.KIND)+';\nconst TERMS='+J(T)+';\n'+EG)
+open(O+'menu.js','w').write('const KIND='+J(sh.KIND)+';\nconst TERMS='+J(T)+';\n')
 shutil.copy('app/pic.js',O+'owl.js')
 for f in('teacher.js','pa.js','app.js'):shutil.copy('nae2/src/'+f,O+f)
 open(O+'index.html','w').write(open('nae2/src/index.html').read().replace('/*BOOK*/',open('sh/tools/style.css').read()).replace('/*APP*/',open('nae2/src/app.css').read()))

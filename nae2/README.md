@@ -1,7 +1,7 @@
 # 중등 내신 마스터 플러스 (nae2)
 기존 '중등 내신 마스터'(`nae/`)를 복사해 수행평가 도구와 새 과목을 더해 가는 새 앱이다. 기존 앱은 손대지 않는다([앱 설계](../기획/앱_중등내신.md), [수행평가 설계](../기획/수행평가.md)).
 
-- 만들기: `python3 nae2/build.py` → `nae2/out/`. Claude 안에서 쓰는 비공개 판은 `python3 nae2/build.py --private`(비공개 저장소 `study-private`의 수행평가 예시가 들어간다. 설치 주소에는 올리지 않는다)
+- 만들기: `python3 nae2/build.py` → `nae2/out/`. Claude 안의 판과 설치 주소 판은 같다(01-02 사용자 결정으로 한 판). 수행평가 견본은 `src/pa.js`의 paSeed
 - 설치용: `python3 nae2/site.py` → `../naesin-plus`(저장소를 만들기 전이다)
 - 점검: `node nae2/test/pa.js nae2/out`(수행평가, 누가 공부하나, 기록 가져오기. jsdom 필요), `node nae2/test/t.js`(기존 학습 기능, playwright 필요)
 - 과학·역사 단원은 `sh/`에서 함께 만든다. `sh/`를 고치면 두 앱 모두 다시 만든다

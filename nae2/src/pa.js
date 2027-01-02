@@ -33,20 +33,28 @@ const PAST=[['ck','채점기준 읽기','무엇을 보고 점수를 주는지 �
 const PAO={ck:7,tpl:7,go:3,prep:1}; // 며칠 전부터 하는 단계인지(설계: 7일 전 기준 읽고 틀 고르기, 3일 전 실전 연습, 1일 전 준비물과 용어). 먼저 해 보는 것은 언제든 된다
 
 /* ---- 자료 ---- */
-const paD=()=>{if(!R.pa){R.pa={it:paSeed(),pc:[]};save()}return R.pa},pit=id=>paD().it.find(x=>x.id===id);
+const paD=()=>{if(!R.pa||(R.pa.v||1)<PAV&&R.pa.it.every(x=>x.sample&&!x.st&&!x.got&&!x.pr)){R.pa={it:paSeed(),pc:R.pa?.pc||[],v:PAV};save()}return R.pa},pit=id=>paD().it.find(x=>x.id===id);
 const dn=s=>s?Math.round(Date.parse(s)/864e5):NaN,ds=n=>new Date(n*864e5).toISOString().slice(0,10),left=x=>dn(x.d)-day();
 const when=x=>{const n=dn(x.d);if(!x.ap)return dt(n);const d=new Date(n*864e5);return`${d.getUTCMonth()+1}월 ${['첫','둘','셋','넷','다섯'][Math.ceil(d.getUTCDate()/7)-1]}째 주쯤`};
 const dleft=x=>{const L=left(x);return L>0?`${L}일 남음`:L===0?'오늘':`${-L}일 지남`};
 const paCls=x=>{const s=subs().find(s=>s.name===x.sub);return s?cls(s.key):'a-pn'};
-const paTag=x=>x.sample?'<em class="a-eg">예시</em>':'',paEgT=()=>typeof PA_EG!=='undefined'?'작년(2026년) 학교 계획을 바탕으로 날짜를 올해로 옮긴 예시예요':'예시예요';
+const paTag=x=>x.sample?'<em class="a-eg">예시</em>':'',paEgT=()=>'작년(2026년) 학교 평가계획을 바탕으로 날짜를 올해 같은 주로 옮긴 예시예요';
 const paEl=x=>x.el?.length?x.el.map(e=>({o:e.o,k:e.k||e.o,g:0})):PAK[x.k].ck.map(k=>({o:'',k,g:1})); // g: 짐작
 const paUid=()=>'p'+Date.now().toString(36)+Math.random().toString(36).slice(2,5);
-function paSeed(){if(typeof PA_EG!=='undefined')return PA_EG.map(x=>({...x,sample:1,el:[]})); // 비공개 판에만 든다(nae2/build.py --private)
- const t=day(),I=(o,k)=>({o,k});return[ // 3월 학교 평가계획을 받기 전의 견본. 날짜는 오늘에서 센다
- {id:'eg1',sample:1,sub:'과학',k:'lab',t:'무지개탑 쌓기 실험 보고서',d:ds(t+9),pts:20,m:45,prep:'필기구, 실험 순서 떠올리기',el:[I('실험 목적에 맞는 가설을 세운다.','가설을 "~하면 ~할 것이다"로 세웠나?'),I('조작 변인과 통제 변인을 구분하여 실험을 설계한다.','바꾸는 것과 같게 하는 것을 나눠 썼나?'),I('실험 결과를 표로 정리한다.','결과를 표로 정리했나?'),I('실험 결과를 근거로 결론을 서술한다.','결론에 결과를 들어 가설이 맞았는지 썼나?')]},
- {id:'eg2',sample:1,sub:'역사',k:'essay',t:'농업 혁명이 가져온 변화 글쓰기',d:ds(t+16),pts:15,m:45,prep:'필기구',el:[I('자신의 주장을 분명하게 제시한다.','첫 부분에 내 주장을 분명히 썼나?'),I('역사적 사실을 근거로 제시한다.','배운 사실을 근거로 두 개 들었나?'),I('배운 개념을 정확하게 사용한다.','신석기 혁명, 정착 같은 배운 말을 맞게 썼나?')]},
- {id:'eg3',sample:1,sub:'국어',k:'read',t:'한 학기 한 권 읽기 독서 기록',d:ds(t+23),ap:1,pts:10,m:45,prep:'읽고 있는 책',el:[]},
- {id:'eg4',sample:1,sub:'과학',k:'talk',t:'암석 분류 결과 발표',d:ds(t+30),pts:10,m:5,prep:'',el:[]}]}
+// 견본: 작년(2026년) 중2 1학기 학교 평가계획의 과목, 영역 이름, 배점, 주를 올해 같은 주로 옮긴 것. 채점기준 원문은 넣지 않는다(체크리스트는 '짐작').
+// 틀(유형)은 영역 이름을 보고 고른 것이다. PAV가 바뀌면 손대지 않은 예만 있는 기록은 새 견본으로 바꾼다
+const PAV=2;function paSeed(){return[
+ {"id":"eg1","sub":"과학","k":"lab","t":"밀도를 이용한 무지개탑","d":"2027-03-24","ap":1,"pts":20,"m":45,"prep":"","sample":1,"el":[]},
+ {"id":"eg2","sub":"역사","k":"essay","t":"농업 혁명 역사 글쓰기","d":"2027-03-24","ap":1,"pts":15,"m":45,"prep":"","sample":1,"el":[]},
+ {"id":"eg3","sub":"국어","k":"talk","t":"책 광고 만들기(4월 1~2주)","d":"2027-04-07","ap":1,"pts":20,"m":45,"prep":"","sample":1,"el":[]},
+ {"id":"eg4","sub":"영어","k":"expl","t":"소개하는 글쓰기","d":"2027-04-14","ap":1,"pts":25,"m":45,"prep":"","sample":1,"el":[]},
+ {"id":"eg5","sub":"도덕","k":"essay","t":"삶과 죽음에 관한 글쓰기","d":"2027-04-21","ap":1,"pts":30,"m":45,"prep":"","sample":1,"el":[]},
+ {"id":"eg6","sub":"과학","k":"lab","t":"암석의 분류","d":"2027-04-28","ap":1,"pts":20,"m":45,"prep":"","sample":1,"el":[]},
+ {"id":"eg7","sub":"수학","k":"math","t":"개념원리 서술 1","d":"2027-04-28","ap":1,"pts":20,"m":45,"prep":"","sample":1,"el":[]},
+ {"id":"eg8","sub":"역사","k":"essay","t":"제자백가로 문제 해결하기","d":"2027-05-06","ap":1,"pts":15,"m":45,"prep":"","sample":1,"el":[]},
+ {"id":"eg9","sub":"영어","k":"talk","t":"실생활 인터뷰","d":"2027-05-26","ap":1,"pts":15,"m":45,"prep":"","sample":1,"el":[]},
+ {"id":"eg10","sub":"국어","k":"expl","t":"설명하는 글 쓰기","d":"2027-06-16","ap":1,"pts":20,"m":45,"prep":"","sample":1,"el":[]},
+ {"id":"eg11","sub":"수학","k":"math","t":"개념원리 서술 2","d":"2027-06-16","ap":1,"pts":20,"m":45,"prep":"","sample":1,"el":[]}]}
 // 평가계획 원문을 아이 말 물음으로 바꾼다. 맞지 않으면 부모가 고친다
 function kidQ(o){let s=String(o).trim().replace(/[.。]$/,'').replace(/(할 수 있는가|할 수 있다|하였는가|하는가|하였다|함)$/,'한다');
  const T=[['한다','했나?'],['쓴다','썼나?'],['든다','들었나?'],['세운다','세웠나?'],['낸다','냈나?'],['본다','봤나?'],['그린다','그렸나?'],['만든다','만들었나?'],['밝힌다','밝혔나?'],['읽는다','읽었나?'],['찾는다','찾았나?'],['나눈다','나눴나?'],['지킨다','지켰나?'],['맞춘다','맞췄나?'],['말한다','말했나?'],['이다','인가?']];
@@ -67,7 +75,7 @@ function paHome(){const U=paUp();if(!U.length)return'';const x=U.find(x=>left(x)
 function paList(){const D=paD(),U=paUp(),P=D.it.filter(x=>x.got).sort((a,b)=>dn(b.d)-dn(a.d)),S=subs(),names=S[0].exams.map(e=>e[0]),eg=D.it.some(x=>x.sample);
  const it=x=>{const n=paNow(x);return`<a class="a-row ${paCls(x)}" href="#pa/${x.id}"><span class="a-ic a-dk">${x.got?IC.ok:left(x)>=0?left(x):'!'}</span><span><b>${esc(x.t)} ${paTag(x)}</b><small>${esc(x.sub)} ${PAK[x.k].n} · ${when(x)} · ${x.got?`받은 점수 ${x.got.g??'?'} / ${x.pts||'?'}`:n.k==='wait'?`${dt(n.on)}부터 ${pst(n.next)[1]}`:n.k==='rest'?'준비를 다 했어요':`오늘 할 일: ${pst(n.k)[1]}`}</small></span>${IC.next}</a>`};
  page('exam',hero('수행평가','수업 시간에 혼자 해낼 수 있도록 미리 연습해요.',owl('paper'),1)+`<main class="a-w"><div class="a-chs">${names.map((n,i)=>`<button data-e="${i}" aria-pressed="false">${n}</button>`).join('')}<button aria-pressed="true">수행평가</button></div>
- ${eg?`<p class="a-note"><em class="a-eg">예시</em> 표시가 붙은 것은 ${paEgT()}. 3월에 올해 학교 평가계획을 받으면 부모님 화면에서 바꿔요.</p>`:''}
+ ${eg?`<div class="a-card a-egbox"><p><em class="a-eg">예시</em> 표시가 붙은 것은 ${paEgT()}. 실제 일정이 나오면 부모님 화면에서 <b>수행평가 넣기</b>로 넣고, 예시는 <b>예시 모두 지우기</b>로 한 번에 지워요.</p><a class="a-s" href="#parent">부모님 화면에서 실제 일정 넣기</a></div>`:''}
  ${U.length?`<h2 class="a-h">다가오는 수행평가</h2><div class="a-again">${U.map(it).join('')}</div>`:`<div class="a-card a-ex"><h2>넣은 수행평가가 없어요</h2><p>학교 평가계획의 날짜와 평가 요소를 부모님 화면에서 넣어요.</p><a class="a-p" href="#parent">부모님 화면으로</a></div>`}
  ${P.length?`<h2 class="a-h">끝난 수행평가</h2><div class="a-again">${P.map(it).join('')}</div>`:''}
  <h2 class="a-h">유형별 틀로 연습하기</h2><div class="a-again">${Object.entries(PAK).map(([k,v])=>row('#tpl/'+k,null,IC.pen,v.n,v.box.map(b=>b[1]).slice(0,4).join(' → ')+(v.box.length>4?' …':''))).join('')}</div>
@@ -161,6 +169,7 @@ function paParent(){const D=paD(),t=day(),U=paUp(),wk=[];
  const pr=D.it.flatMap(x=>(x.pr||[]).filter(p=>p.t>t-7)).length,lc=D.pc.at(-1);
  show(`<header class="a-hd"><a class="a-g" href="#set" aria-label="설정으로">${IC.back}</a><h1><small>${esc(whoNow().n)}</small>부모님 화면</h1></header><main class="a-w pa">
  <p class="a-lead">일주일에 한 번, 10분이면 돼요. 잘한 것 하나를 먼저 말하고, 고칠 것은 하나만 말해 주세요.${lc?` 지난 점검: ${dt(lc)}.`:''}</p>
+ ${D.it.some(x=>x.sample)?`<div class="a-card a-egbox"><p>지금 달력에는 ${paEgT()}. 올해 학교 평가계획이 나오면 아래 <b>수행평가 넣기</b>로 실제 일정을 넣고, <b>예시 모두 지우기</b>로 예시를 지워 주세요. 예시를 눌러 날짜와 평가 요소만 고쳐 써도 돼요(그때 '예시로 표시'를 꺼 주세요).</p></div>`:''}
  <section class="a-card"><h2>이번 주 할 일</h2>${wk.length?`<ul class="a-pl2">${wk.map(([d,x,s])=>`<li><b>${dt(d)}</b> ${esc(x.sub)} ${esc(x.t)}: ${s}</li>`).join('')}</ul>`:'<p>이번 주에 할 단계가 없어요.</p>'}<p class="a-note">지난 7일 동안 실전 연습 ${pr}번, 공부 도장 ${Object.keys(R.day).filter(d=>+d>t-7).length}일.</p></section>
  <section class="a-card"><h2>달력</h2>${U.length?Object.entries(M).map(([m,L])=>`<h3>${m}</h3><div class="a-again">${L.map(x=>`<a class="a-row ${paCls(x)}" href="#pa/${x.id}/edit"><span><b>${when(x)} ${esc(x.sub)} ${esc(x.t)} ${paTag(x)}</b><small>${PAK[x.k].n} · 배점 ${x.pts||'?'}점 · ${x.el?.length?`평가 요소 ${x.el.length}개`:'평가 요소 아직 없음'} · ${dleft(x)}</small></span>${IC.pen}</a>`).join('')}</div>`).join(''):'<p>넣은 수행평가가 없어요.</p>'}
  <div class="a-act"><a class="a-p" href="#pa/new/edit">수행평가 넣기</a>${D.it.some(x=>x.sample)?'<button class="a-s" id="eg">예시 모두 지우기</button>':''}</div></section>

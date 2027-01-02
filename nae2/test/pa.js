@@ -1,4 +1,4 @@
-// 수행평가 도구와 '누가 공부하나' 점검(jsdom, 브라우저 없이): npm i jsdom@26 한 뒤 node nae2/test/pa.js nae2/out  (python3 nae2/build.py 먼저, --private 판도 같은 시험을 통과해야 한다)
+// 수행평가 도구와 '누가 공부하나' 점검(jsdom, 브라우저 없이): npm i jsdom@26 한 뒤 node nae2/test/pa.js nae2/out  (python3 nae2/build.py 먼저)
 const{JSDOM,VirtualConsole}=require('jsdom'),fs=require('fs'),path=require('path'),O=process.argv[2];let bad=0,errs=[];
 const ck=(n,v,x='')=>{if(!v)bad++;console.log(v?'통과':'실패',n,v?'':x)};
 const html=fs.readFileSync(O+'/index.html','utf8'),scripts=[...html.matchAll(/<script src="([^"]+)"><\/script>/g)].map(m=>m[1]);
@@ -18,12 +18,12 @@ const Rk=w=>JSON.parse(w.localStorage.getItem('naesin2-a'));
  ck('처음 화면 오류 없음',!errs.length,errs.join(' / '));
  ck('앱 이름',tx(w,'.a-top').includes('중등 내신 마스터 플러스'));
  ck('홈 첫 카드가 수행평가',$(w,'main.a-w > :first-child')?.classList.contains('a-pa'),$(w,'main.a-w > :first-child')?.className);
- const priv=w.eval("typeof PA_EG!=='undefined'");
+ const priv=true;
  ck('견본에 예시 표시',tx(w,'.a-pa').includes('예시')&&Rk(w).pa.it.every(x=>x.sample),tx(w,'.a-pa'));
  ck('홈 카드 단추',/부터: 채점기준 읽기|오늘 할 일: 채점기준 읽기/.test(tx(w,'.a-pa')),tx(w,'.a-pa'));
  ck('기록은 새 키에만',w.localStorage.getItem('naesin-v1')===null&&!!w.localStorage.getItem('naesin2-a'));
  await go(w,'exam');ck('시험 탭에 수행평가 칸',!!$(w,'#pa0'));await click(w,'#pa0');await sleep(30);ck('수행평가 목록',w.location.hash==='#pa'&&$$(w,'.a-again .a-row').length>=4+8,$$(w,'.a-again .a-row').length);
- ck('목록에 예시 안내',tx(w,'.a-note').includes('예시'));
+ ck('목록에 예시 안내와 부모님 화면 단추',tx(w,'.a-egbox').includes('작년(2026년)')&&!!$(w,'.a-egbox [href="#parent"]'));
  await click(w,'[data-e="1"]');ck('기말고사 칸으로 돌아감',w.location.hash==='#exam'&&tx(w,'.a-chs [aria-pressed=true]')==='기말고사');
  const x0=w.eval("paUp().find(x=>x.k==='lab')");const id=x0.id;
  w.eval(`(()=>{const x=pit('${id}');x.d=ds(day()+9);save()})()`);await go(w,'home');ck('7일 넘게 남으면 홈 카드는 날짜 안내',tx(w,'.a-pa .a-s').includes('부터: 채점기준 읽기'),tx(w,'.a-pa'));
@@ -64,7 +64,7 @@ const Rk=w=>JSON.parse(w.localStorage.getItem('naesin2-a'));
  await go(w,'pa/'+nw.id+'/ck');ck('넣은 기준이 체크리스트로',tx(w,'.a-ckl').includes('조직하여 썼나?')&&tx(w,'.a-ckl').includes('평가계획 원문: 주제에')&&!tx(w,'.a-ckl').includes('(예시)'));
  await go(w,'pa/'+nw.id+'/edit');$(w,'#pt').value='20';await click(w,'#sv');ck('고치기',Rk(w).pa.it.find(x=>x.id===nw.id).pts===20);
  await go(w,'parent');const E=Rk(w).pa.it.length;await click(w,'#eg');await click(w,'#eg');ck('예시 모두 지우기',Rk(w).pa.it.every(x=>!x.sample)&&Rk(w).pa.it.length<E);
- await go(w,'pa');ck('예시 안내 사라짐',!tx(w,'main').includes('예시 표시가'));
+ await go(w,'pa');ck('예시 안내 사라짐',!$(w,'.a-egbox'));
  await go(w,'pa/'+nw.id+'/edit');await click(w,'#dl');await click(w,'#dl');ck('지우기',!Rk(w).pa.it.some(x=>x.id===nw.id));
  ck('수행평가 화면들 오류 없음',!errs.length,errs.join(' / '));
  // 아이 말 바꾸기
@@ -87,6 +87,10 @@ const Rk=w=>JSON.parse(w.localStorage.getItem('naesin2-a'));
  ck('기존 기록 복사',r3.q['m2-1-his-01#3']&&r3.u['m2-1-his-01'].book&&r3.pa.it.length>0&&w3.localStorage.getItem('naesin-v1')===old,JSON.stringify(Object.keys(r3)));
  await go(w3,'bad');ck('가져온 오답이 오답노트에',tx(w3,'main').includes('틀린 문제 1개'));
  const w4=mk({'naesin-v1':old,'naesin2-a':JSON.stringify({q:{'m2-1-sci-01#1':{v:1,ok:1,t:1}},u:{},day:{},set:{},ex:[]})});await sleep(50);await go(w4,'set');await click(w4,'#og');ck('지금 기록이 있으면 한 번 더 물음',tx(w4,'#og').includes('한 번 더'));
+ // 옛 견본 바꾸기, 실제 일정은 그대로
+ {const w5=mk({'naesin2-a':JSON.stringify({q:{},u:{},day:{},set:{},ex:[],pa:{it:[{id:'eg1',sample:1,sub:'과학',k:'lab',t:'옛 예시',d:'2027-01-11',el:[]}],pc:[]}})});await sleep(50);ck('옛 견본은 새 견본으로',w5.eval('paD().it.length')===11&&w5.eval('paD().v')===2);
+ const w6=mk({'naesin2-a':JSON.stringify({q:{},u:{},day:{},set:{},ex:[],pa:{it:[{id:'eg1',sample:1,sub:'과학',k:'lab',t:'옛 예시',d:'2027-01-11',el:[],st:{ck:1}},{id:'x',sub:'과학',k:'lab',t:'내 일정',d:'2027-03-11',el:[]}],pc:[]}})});await sleep(50);ck('쓰던 기록이 있으면 그대로',w6.eval('paD().it.length')===2);
+ await go(w5,'parent');ck('부모님 화면 예시 안내',tx(w5,'.a-egbox').includes('수행평가 넣기'))}
  // 모든 화면
  w=mk();await sleep(50);const ids=w.eval("Object.values(UN).filter(u=>u.q&&!u.mock).map(u=>u.id)");for(const g of['home','room','bad','exam','set','pa','parent','sum/m2-1-sci/0','task/m2-1-his/0',...ids.flatMap(i=>[`u/${i}/book`,`u/${i}/quiz`])]){await go(w,g);await sleep(10)}
  ck('모든 화면 오류 없음('+ids.length+'단원)',!errs.length,errs.slice(0,5).join(' / '));
