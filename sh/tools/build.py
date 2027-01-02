@@ -2,6 +2,7 @@
 import re,os,json,html,shutil,sys
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(H);sys.path.insert(0,H)
 from fig import F,table
+import mathfig
 import fig1,fig2,fig3,fig3h,fig4,fig4h,fig5,fig5h,fig6,fig7,fig6h,fig7h,fig8,fig9,fig8h,fig9h,fig11h,fig12h,fig10,fig12,fig13,fig14,fig15,fig16,fig17,fig13h,fig14h,fig18,fig19,fig15h,fig16h,fig20,fig21,fig17h,fig18h,fig22,fig23,fig19h,fig20h,fig24,fig25,fig21h,fig22h,fig26,fig27,figm
 U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 특성',pic=['saltsugar']),
 's02':dict(sub='과학',no=2,t='밀도',big='물질의 특성',pic=[],art='layers'),
@@ -69,6 +70,15 @@ U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 �
  'k15':dict(sub='국어',no=15,t='한자어와 헷갈리는 말',big='기본기 더하기',pic=[]),
  'k16':dict(sub='국어',no=16,t='관용 표현과 속담',big='기본기 더하기',pic=[]),
  'k17':dict(sub='국어',no=17,t='요약하며 읽기',big='기본기 더하기',pic=[])}
+# 수학 중2-1: 원고(book/mNN.html, q/mNN.txt)가 있는 단원만 넣는다. 수식 표시는 mathfig.py
+MATH=[('중간고사 범위',['유리수와 소수','유한소수가 되는 분수','순환소수를 분수로','지수법칙','단항식의 곱셈과 나눗셈','다항식의 덧셈과 뺄셈','단항식과 다항식의 곱셈과 나눗셈','부등식과 그 성질','일차부등식 풀기','일차부등식의 활용']),
+ ('기말고사 범위',['연립일차방정식과 그 해','가감법과 대입법','여러 가지 연립일차방정식','연립일차방정식의 활용','함수와 함숫값','일차함수와 그 그래프','기울기와 그래프의 성질','일차함수의 식 구하기와 활용','일차함수와 일차방정식','연립일차방정식의 해와 그래프']),
+ ('기본기 더하기',['중1 복습: 유리수 계산과 일차방정식','개념원리 서술 쓰는 법'])]
+_n=0
+for _g,_L in MATH:
+    for _t in _L:
+        _n+=1;_u=f'm{_n:02d}'
+        if os.path.exists(f'{R}/book/{_u}.html') and os.path.exists(f'{R}/q/{_u}.txt'):U[_u]=dict(sub='수학',no=_n,t=_t,big=_g,pic=[])
 # 강의는 교재가 확정된 뒤에 만든다. 음성이 있는 단원만 강의 화면을 연다
 LEC={u:L for u in U if(L:=[u+p for p in('','a','b') if os.path.exists(f'{R}/out/lec/{u}{p}.json')])} # 긴 단원은 1편(a), 2편(b)
 KIND={0:'되짚기',1:'기본',2:'자주 나오는 유형',3:'함정',4:'서술형',5:'만점 도전',6:'7일 뒤 복습'}
@@ -87,6 +97,7 @@ def book(u):
     s=open(f'{R}/book/{u}.html',encoding='utf8').read()
     def sub(tag,f):
         nonlocal s;s=re.sub(rf'<{tag}>(.*?)</{tag}>',lambda m:f(*m[1].split('|')),s,flags=re.S)
+    if os.path.basename(u)[0]=='m':s=re.sub(r'<graph>(.*?)</graph>',lambda m:'<div class="fig f-mg">'+mathfig.graph(m[1])+'</div>',s);s=re.sub(r'<nline>(.*?)</nline>',lambda m:'<div class="fig f-mg">'+mathfig.nline(m[1])+'</div>',s);s=mathfig.mt(s)
     s=re.sub(r'<fig n="(\w+)"></fig>',lambda m:fg(m[1]),s);s=s.replace('<x></x>','<span class="no">틀린 말</span>')
     sub('ask',lambda a,b:f'<div class="ask"><h2>{a}</h2><p>{b}</p></div>')
     sub('word',lambda a:WORD[a])
@@ -96,6 +107,17 @@ def book(u):
     for t in('tip','trap','sum'):sub(t,lambda a,b,t=t:f'<section class="{t}"><h3>{a}</h3><div>{b}</div></section>')
     sub('note',lambda a,b=None:f'<section class="note"><h3>{a}</h3><div>{b}</div></section>' if b else f'<div class="note"><p>{a}</p></div>')
     assert not re.search(r'<(fig|x|ask|word|ck|say|fill|tip|trap|sum|note)>',s);return s
+def mathq(Q): # 수학 문제: 수식을 화면용으로 바꾸고, 단답은 정확히 같은 꼴만 정답(앱의 q.m)
+    mt=mathfig.mt
+    for q in Q:
+        q['m']=1
+        for k in('q','x','e','w'):
+            if k in q:q[k]=mt(q[k])
+        for k in('c','p'):
+            if k in q:q[k]=[mt(x) for x in q[k]]
+        if 'r' in q:q['r']=[[a,mt(b),*z] for a,b,*z in q['r']]
+        if q.get('t')=='es':q['a']=mt(q['a'])
+        if q.get('t')=='sa':q['ad']=mt(q['ad']) if 'ad' in q else mathfig.ans(q['a'][0])
 def quiz(u,d='q'):
     Q=[];kind=0;ref='';body='';inbox=0
     txt=open(f'{R}/{d}/{u}.txt',encoding='utf8').read()
@@ -111,6 +133,8 @@ def quiz(u,d='q'):
         if c=='{':
             if l[:3]=='{T}':
                 h,*r=[x.split('|') for x in l[3:].split('//')];q['x']+='<div class="fig f-mt">'+table(h,r)+'</div>'
+            elif l[:3]=='{G ':q['x']+='<div class="fig f-mg">'+mathfig.graph(l[3:-1])+'</div>'
+            elif l[:3]=='{N ':q['x']+='<div class="fig f-mg">'+mathfig.nline(l[3:-1])+'</div>'
             elif l[:3]=='{B}':
                 b=l[3:];q['x']+='<div class="bx">'+''.join(f'<p>{p}</p>' for p in b.split('<br>'))+'</div>'
             else:q['x']+=fg(l[1:-1])
@@ -124,7 +148,9 @@ def quiz(u,d='q'):
         if c=='&':q['w']=v
         if c=='!':a,b=v.split(' ',1);q.setdefault('r',[]).append([[int(i)-1 for i in a.split(',')] if a[0].isdigit() else a,b])  # 까닭: '! 1,4 글'은 보기 번호, '! ㄱ 글'은 상자 속 말
         if c=='>':q['e']=v
+        if c=='%':q['ad']=v  # 수학: 단답 정답을 화면에 보일 꼴
     assert len({q['id'] for q in Q})==len(Q),u
+    if u[0]=='m':mathq(Q)
     for q in Q:
         assert q.get('e') and 'a' in q,q
         assert q['t']!='es' or q.get('w'),q
@@ -142,7 +168,7 @@ for u,m in U.items():
     if m.get('art'):m['artsvg']=re.search(r'<svg.*?</svg>',F[m['art']],re.S)[0]
 # 모의시험: 원고는 mock/, 이름은 과목(s h), 시험(m 중간 f 기말), 회. 문제마다 '#s02 a5'로 이어진 단원을 적는다
 MOCK={}
-for a,sub in(('s','과학'),('h','역사'),('k','국어')):
+for a,sub in(('s','과학'),('h','역사'),('k','국어'),('m','수학')):
     for b,ex in(('m','중간고사'),('f','기말고사')):
         for n in(1,2):
             k=f'{a}{b}{n}'
@@ -150,7 +176,7 @@ for a,sub in(('s','과학'),('h','역사'),('k','국어')):
             Q=quiz(k,'mock')
             for q in Q:q['u'],q['ref']=q['ref'].split();assert q['u'] in U and f'id="{q["ref"]}"' in U[q['u']]['b'],(k,q['id'])
             assert len(Q)==25 and sum(q['t']=='es' for q in Q)==3 and all(len(q['p'])==2 for q in Q if q['t']=='es'),k
-            MOCK[k]=dict(sub=sub,ex=ex,n=n,lv='기본' if n==1 else '도전',q=Q,r={'s':((1,15),(16,27)),'h':((1,12),(13,22)),'k':((1,5),(6,10))}[a][b=='f'])
+            MOCK[k]=dict(sub=sub,ex=ex,n=n,lv='기본' if n==1 else '도전',q=Q,r={'s':((1,15),(16,27)),'h':((1,12),(13,22)),'k':((1,5),(6,10)),'m':((1,10),(11,20))}[a][b=='f'])
 os.makedirs(R+'/out/lec',exist_ok=True)
 lecfig={}
 for u in LEC:U[u]['min']=str(round(sum(json.load(open(f'{R}/out/lec/{x}.json'))['d'] for x in LEC[u])/60))+'분'
