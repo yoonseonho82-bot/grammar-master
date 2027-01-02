@@ -35,7 +35,15 @@ const pct=u=>{const L=main(u),o=R.u[u.id]||{},p=[...(u.lec?[heard(u)?1:0]:[]),o.
 const exam=()=>{const E=Object.entries(set().exam||{}).filter(([,d])=>d).map(([n,d])=>[n,Math.round(Date.parse(d)/864e5)-day()]).filter(e=>e[1]>=0).sort((a,b)=>a[1]-b[1]);return E[0]};
 
 /* ---- 자료 ---- */
-const C={},load=id=>C[id]??=fetch(`u/${id}.json`).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>(d.by=Object.fromEntries(d.q.map(q=>[q.id,q])),d)).catch(e=>{delete C[id];throw e});
+// 교과서 단원(lock)은 가족 암호로 잠근 파일(u/<id>.enc)이다. 암호는 기기에 한 번 넣으면 풀쇠(키)로 바꿔 'naesin2-lock'에 둔다
+const LK2='naesin2-lock',b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),ub64=b=>btoa(String.fromCharCode(...new Uint8Array(b)));
+const aes=raw=>crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']),open8=async(k,b)=>new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},k,b.slice(12)));
+async function lockKey(){if(typeof LOCK==='undefined'||!LOCK)throw 'nolock';let raw=localStorage.getItem(LK2);if(raw)return aes(b64(raw));
+  const p=prompt('교과서 단원은 가족 암호를 넣어야 열려요. 가족 암호를 넣으세요. (이 기기에서는 한 번만 넣으면 돼요)');if(!p)throw 'nokey';
+  const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(p.trim().normalize('NFC')),'PBKDF2',false,['deriveBits']),bits=await crypto.subtle.deriveBits({name:'PBKDF2',salt:b64(LOCK.s),iterations:LOCK.n,hash:'SHA-256'},base,256),k=await aes(bits);
+  try{await open8(k,b64(LOCK.v))}catch{alert('가족 암호가 맞지 않아요. 부모님께 여쭤 보세요.');throw 'bad'}try{localStorage.setItem(LK2,ub64(bits))}catch{}return k}
+const unlockLoad=async id=>{const k=await lockKey(),r=await fetch(`u/${id}.enc`);if(!r.ok)throw r.status;let t;try{t=await open8(k,new Uint8Array(await r.arrayBuffer()))}catch(e){try{localStorage.removeItem(LK2)}catch{}throw 'bad'}return JSON.parse(new TextDecoder().decode(t))};
+const C={},load=id=>C[id]??=(UN[id]?.lock?unlockLoad(id):fetch(`u/${id}.json`).then(r=>{if(!r.ok)throw r.status;return r.json()})).then(d=>(d.by=Object.fromEntries(d.q.map(q=>[q.id,q])),d)).catch(e=>{delete C[id];throw e});
 const fail=()=>show(`<div class="a-w"><div class="a-card" style="margin-top:24px"><p>자료를 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.</p><button class="a-p" onclick="route()">다시 불러오기</button></div></div>`);
 
 /* ---- 화면 틀 ---- */
