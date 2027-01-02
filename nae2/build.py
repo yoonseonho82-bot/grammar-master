@@ -60,6 +60,7 @@ for t in TERMS:
                 L.append(e)
             G.append([g,L])
         L=lock_units(t,s)   # 교과서 단원: 비공개 저장소에만 원고가 있고, 가족 암호로 잠가 넣는다
+        if not L and s.get('wait',{}).get('book'):L=[dict(id=f"{t['id']}-{s['id']}-w{i}",no='준비 중',t=a,wait=b) for i,(a,b) in enumerate(s['wait']['book'],1)]
         if L:G.append(['교과서 작품',L])
         M=[] # 모의시험
         for k,m in sh.MOCK.items():
@@ -67,7 +68,7 @@ for t in TERMS:
             if k[0]!=s['src'] or m['ex'] not in E:continue
             i=f"{t['id']}-{s['id']}-{k[1:]}";M.append(dict(id=i,e=E.index(m['ex']),t=f"{m['ex']} 모의시험 {m['n']}회",n=m['n'],lv=m['lv']))
             open(f"{O}u/{i}.json",'w').write(J(dict(q=[q|dict(u=f"{t['id']}-{s['id']}-{q['u'][1:]}") for q in m['q']])))
-        subs.append({k:v for k,v in s.items() if k not in('groups','src')}|dict(groups=G,mocks=M))
+        subs.append({k:v for k,v in s.items() if k not in('groups','src','wait')}|dict(groups=G,mocks=M)|({'lecWait':s['wait']['lec']} if s.get('wait',{}).get('lec') else {}))
     T.append(dict(id=t['id'],name=t['name'],subs=subs))
 shutil.copytree('sh/img',O+'img',ignore=shutil.ignore_patterns('*.md'))
 open(O+'menu.js','w').write('const KIND='+J(sh.KIND)+';\nconst TERMS='+J(T)+';\nconst LOCK='+J(LOCK)+';\n')
