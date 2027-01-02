@@ -8,7 +8,10 @@ const WEAR={
   coat:'<path d="M58 146c30 16 74 16 104 0l4 12c-32 18-80 18-112 0z" fill="#e2513f"/><path d="m92 164 22 2 8 34-14-6-12 8z" fill="#c93c2c"/>'},
  kor:{b:['#cdbcff','#7b5cd6','#3f2a8f'],w:['#9a80ee','#35237d'],ln:'#2c1d6b',bl:'#d3c6f5',v:['#fff','#f5f1ff','#d9cffa'],
   hat:'<path d="M38 60C38 22 72 4 112 4s72 14 72 52c-42 14-104 14-146 4z" fill="#2f3b66"/><ellipse cx="112" cy="5" rx="9" ry="6" fill="#2f3b66"/><path d="M60 40C66 24 84 14 102 12" fill="none" stroke="#5a6aa0" stroke-width="6" stroke-linecap="round"/><path d="M164 50l28-34" stroke="#f2c14e" stroke-width="8" stroke-linecap="round"/><path d="M192 16l5-6" stroke="#3a3a3a" stroke-width="6" stroke-linecap="round"/>',
-  coat:'<path d="M58 146c30 16 74 16 104 0l4 12c-32 18-80 18-112 0z" fill="#f2c14e"/><path d="m118 164 22 2-6 36-12-7-10 6z" fill="#dba42c"/>'}};
+  coat:'<path d="M58 146c30 16 74 16 104 0l4 12c-32 18-80 18-112 0z" fill="#f2c14e"/><path d="m118 164 22 2-6 36-12-7-10 6z" fill="#dba42c"/>'},
+ mat:{b:['#ffc1d3','#e8578a','#a31f4f'],w:['#f27aa3','#8f1d45'],ln:'#7a1539',bl:'#f7bfd0',v:['#fff','#fff1f5','#fbd0dd'],
+  hat:'<path d="M60 58C60 36 84 28 112 28s52 8 52 30c-30 10-74 10-104 0z" fill="#2b2f45"/><path d="M112-4l86 26-86 26-86-26z" fill="#3a405e"/><path d="M112 2l66 20" stroke="#5b6388" stroke-width="5" stroke-linecap="round"/><path d="M112 22l66 12v26" fill="none" stroke="#f2c14e" stroke-width="4" stroke-linecap="round"/><path d="M172 58h12l-2 14h-8z" fill="#f2c14e"/><circle cx="112" cy="22" r="5" fill="#f2c14e"/>',
+  coat:'<path d="M88 150l22 11-22 11zM136 150l-22 11 22 11z" fill="#2a6fdb"/><circle cx="112" cy="161" r="6" fill="#1d4fa3"/>'}};
 const DEFT=`<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${Object.entries(WEAR).map(([k,w])=>{const g=(id,c,r)=>`<${r}Gradient id="${id}-${k}" ${r==='radial'?'cx=".36" cy=".2" r=".95"':'x2=".6" y2="1"'}>${c.map((x,i)=>`<stop offset="${i/(c.length-1)}" stop-color="${x}"/>`).join('')}</${r}Gradient>`;return g('oB',w.b,'radial')+g('oW',w.w,'linear')+g('oV',w.v,'radial')}).join('')}</defs></svg>`;
 const teacher=(who,pose,c='')=>{let s=owl(pose,c);const w=WEAR[who];if(!w)return s;
   s=s.replace(/<path d="M64 36v20c12-9.*?<ellipse cx="110" cy="29" rx="6" ry="4" fill="#ffc52e"\/>/,w.hat);

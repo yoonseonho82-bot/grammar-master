@@ -3,6 +3,7 @@
 
 - 만들기: `python3 nae2/build.py` → `nae2/out/`. Claude 안의 판과 설치 주소 판은 같다(01-02 사용자 결정으로 한 판). 수행평가 견본은 `src/pa.js`의 paSeed
 - 설치용: `python3 nae2/site.py` → `../naesin-plus`(저장소를 만들기 전이다)
+- 수학(01-02): 원고 `sh/book/m01~m22.html`, `sh/q/m01~m22.txt`. 수식·그래프는 `sh/tools/mathfig.py`, 수학 단답 채점은 `src/app.js`의 `mz`·`mq`(q.m인 문제만). 점검 `node nae2/test/math.js nae2/out`
 - 점검: `node nae2/test/pa.js nae2/out`(수행평가, 누가 공부하나, 기록 가져오기. jsdom 필요), `node nae2/test/t.js`(기존 학습 기능, playwright 필요)
 - 과학·역사 단원은 `sh/`에서 함께 만든다. `sh/`를 고치면 두 앱 모두 다시 만든다
 - 수행평가 화면은 `src/pa.js`, 과목·학기 차림표는 `menu.py`. 새 과목은 차림표에 한 줄 더하고 단원 원고를 넣는다
