@@ -116,3 +116,5 @@ svg{display:block}.owl{flex:none;height:auto}
 .a-egbox{margin:14px 0 0;background:#fff8e1;box-shadow:none;border:1.5px solid #f0c75e}.a-egbox p{margin:0 0 6px;line-height:1.6}.a-egbox .a-s{margin-top:6px}
 :root[data-theme=dark] .a-egbox{background:transparent}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .a-egbox{background:transparent}}
+
+.ku{--k:light-dark(#5b3fc4,#b9a6ff);--f:#5b3fc4;--t:light-dark(#f1edff,#27213d)}
