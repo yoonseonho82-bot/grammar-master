@@ -51,7 +51,24 @@ U={'s01':dict(sub='과학',no=1,t='물질의 고유한 성질',big='물질의 �
  'h19':dict(sub='역사',no=19,t='봉건제와 교황',big='유럽 세계',pic=[],art='canossa19'),
  'h20':dict(sub='역사',no=20,t='비잔티움 제국',big='유럽 세계',pic=[],art='sophiaq'),
  'h21':dict(sub='역사',no=21,t='십자군 전쟁',big='유럽 세계',pic=[],art='seesaw21'),
- 'h22':dict(sub='역사',no=22,t='르네상스',big='유럽 세계',pic=[],art='shift22')}
+ 'h22':dict(sub='역사',no=22,t='르네상스',big='유럽 세계',pic=[],art='shift22'),
+ 'k01':dict(sub='국어',no=1,t='따져 보며 읽기: 타당성과 신뢰성',big='중간고사 범위',pic=[]),
+ 'k02':dict(sub='국어',no=2,t='광고와 홍보물 읽기',big='중간고사 범위',pic=[]),
+ 'k03':dict(sub='국어',no=3,t='청중을 고려한 발표와 말하기 불안',big='중간고사 범위',pic=[]),
+ 'k04':dict(sub='국어',no=4,t='피동 표현',big='중간고사 범위',pic=[]),
+ 'k05':dict(sub='국어',no=5,t='인용 표현',big='중간고사 범위',pic=[]),
+ 'k06':dict(sub='국어',no=6,t='시의 화자',big='기말고사 범위',pic=[]),
+ 'k07':dict(sub='국어',no=7,t='소설의 서술자와 시점',big='기말고사 범위',pic=[]),
+ 'k08':dict(sub='국어',no=8,t='설명 방법',big='기말고사 범위',pic=[]),
+ 'k09':dict(sub='국어',no=9,t='논증 방법',big='기말고사 범위',pic=[]),
+ 'k10':dict(sub='국어',no=10,t='설명하는 글 쓰기',big='기말고사 범위',pic=[]),
+ 'k11':dict(sub='국어',no=11,t='조건에 맞는 서술형 답 쓰기',big='기본기 더하기',pic=[]),
+ 'k12':dict(sub='국어',no=12,t='품사 다시 보기',big='기본기 더하기',pic=[]),
+ 'k13':dict(sub='국어',no=13,t='단어의 짜임',big='기본기 더하기',pic=[]),
+ 'k14':dict(sub='국어',no=14,t='문장 성분과 문장의 짜임',big='기본기 더하기',pic=[]),
+ 'k15':dict(sub='국어',no=15,t='한자어와 헷갈리는 말',big='기본기 더하기',pic=[]),
+ 'k16':dict(sub='국어',no=16,t='관용 표현과 속담',big='기본기 더하기',pic=[]),
+ 'k17':dict(sub='국어',no=17,t='요약하며 읽기',big='기본기 더하기',pic=[])}
 # 강의는 교재가 확정된 뒤에 만든다. 음성이 있는 단원만 강의 화면을 연다
 LEC={u:L for u in U if(L:=[u+p for p in('','a','b') if os.path.exists(f'{R}/out/lec/{u}{p}.json')])} # 긴 단원은 1편(a), 2편(b)
 KIND={0:'되짚기',1:'기본',2:'자주 나오는 유형',3:'함정',4:'서술형',5:'만점 도전',6:'7일 뒤 복습'}
