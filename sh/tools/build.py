@@ -142,7 +142,7 @@ for u,m in U.items():
     if m.get('art'):m['artsvg']=re.search(r'<svg.*?</svg>',F[m['art']],re.S)[0]
 # 모의시험: 원고는 mock/, 이름은 과목(s h), 시험(m 중간 f 기말), 회. 문제마다 '#s02 a5'로 이어진 단원을 적는다
 MOCK={}
-for a,sub in(('s','과학'),('h','역사')):
+for a,sub in(('s','과학'),('h','역사'),('k','국어')):
     for b,ex in(('m','중간고사'),('f','기말고사')):
         for n in(1,2):
             k=f'{a}{b}{n}'
@@ -150,7 +150,7 @@ for a,sub in(('s','과학'),('h','역사')):
             Q=quiz(k,'mock')
             for q in Q:q['u'],q['ref']=q['ref'].split();assert q['u'] in U and f'id="{q["ref"]}"' in U[q['u']]['b'],(k,q['id'])
             assert len(Q)==25 and sum(q['t']=='es' for q in Q)==3 and all(len(q['p'])==2 for q in Q if q['t']=='es'),k
-            MOCK[k]=dict(sub=sub,ex=ex,n=n,lv='기본' if n==1 else '도전',q=Q,r=(1,15 if a=='s' else 12) if b=='m' else (16,27) if a=='s' else (13,22))
+            MOCK[k]=dict(sub=sub,ex=ex,n=n,lv='기본' if n==1 else '도전',q=Q,r={'s':((1,15),(16,27)),'h':((1,12),(13,22)),'k':((1,5),(6,10))}[a][b=='f'])
 os.makedirs(R+'/out/lec',exist_ok=True)
 lecfig={}
 for u in LEC:U[u]['min']=str(round(sum(json.load(open(f'{R}/out/lec/{x}.json'))['d'] for x in LEC[u])/60))+'분'
